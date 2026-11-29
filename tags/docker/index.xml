@@ -1,4 +1,19 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Docker - Tag - My Notes</title><link>https://blog.emecas.net/tags/docker/</link><description>Docker - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 17 Nov 2026 18:08:06 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/docker/" rel="self" type="application/rss+xml"/><item><title>Kiri : A Docker Desktop Replacement in Rust That Starts Containers in 2.5 Milliseconds</title><link>https://blog.emecas.net/posts/2026-11-17-kiri-a-docker-desktop-replacement-in-rust-that-starts-contai/</link><pubDate>Tue, 17 Nov 2026 18:08:06 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-17-kiri-a-docker-desktop-replacement-in-rust-that-starts-contai/</guid><description><![CDATA[<p>Kiri : A Docker Desktop Replacement in Rust That Starts Containers in 2.5 Milliseconds<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Docker - Tag - My Notes</title><link>https://blog.emecas.net/tags/docker/</link><description>Docker - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 29 Nov 2026 11:49:01 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/tags/docker/" rel="self" type="application/rss+xml"/><item><title>Local Kubernetes for development: Kind and Tilt</title><link>https://blog.emecas.net/posts/2026-11-29-local-kubernetes-for-development-kind-and-tilt/</link><pubDate>Sun, 29 Nov 2026 11:49:01 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-29-local-kubernetes-for-development-kind-and-tilt/</guid><description><![CDATA[<p>Two tools in my notes deal with the same problem from opposite ends: having Kubernetes on my own
+machine while I develop. Kind gives me the cluster. Tilt keeps my app running on a cluster while I
+change the code.</p>
+<h2 id="kind">Kind</h2>
+<p><a href="https://kind.sigs.k8s.io/" target="_blank" rel="noopener noreffer ">Kind</a> (Kubernetes IN Docker) is &ldquo;a tool for running local Kubernetes
+clusters using Docker container &rsquo;nodes&rsquo;&rdquo;. It was &ldquo;primarily designed for testing Kubernetes itself,
+but may be used for local development or CI&rdquo;. Each node is a container, bootstrapped with
+<code>kubeadm</code>, so a whole cluster, even one with several nodes, runs on one laptop and is gone when you
+delete it. It is a Kubernetes SIGs project, written in Go, under the Apache 2.0 license
+(<a href="https://github.com/kubernetes-sigs/kind" target="_blank" rel="noopener noreffer ">kubernetes-sigs/kind</a> <a class="star-note-link" href="/posts/2026-11-29-kubernetes-sigs-kind/" title="kubernetes-sigs/kind: my star note">★&nbsp;star&nbsp;note</a>, v0.33.0 the latest release).<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup></p>]]></description></item><item><title>kubernetes-sigs/kind</title><link>https://blog.emecas.net/posts/2026-11-29-kubernetes-sigs-kind/</link><pubDate>Sun, 29 Nov 2026 02:58:52 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-29-kubernetes-sigs-kind/</guid><description><![CDATA[<p>kubernetes-sigs/kind<br>
+Kubernetes IN Docker - local clusters for testing Kubernetes<br>
+Go repository by kubernetes-sigs, created in 2018, with 15,655 stars and 1,836 forks. License: Apache-2.0. Starred on 2026-11-29.<br>
+Homepage: <a href="https://kind.sigs.k8s.io/" target="_blank" rel="noopener noreffer ">https://kind.sigs.k8s.io/</a><br>
+<a href="https://github.com/kubernetes-sigs/kind" target="_blank" rel="noopener noreffer ">https://github.com/kubernetes-sigs/kind</a></p>
+<hr>
+<p><em>Source: starred on GitHub on 2026-11-29: <a href="https://github.com/kubernetes-sigs/kind" target="_blank" rel="noopener noreffer ">kubernetes-sigs/kind</a>.</em></p>]]></description></item><item><title>Kiri : A Docker Desktop Replacement in Rust That Starts Containers in 2.5 Milliseconds</title><link>https://blog.emecas.net/posts/2026-11-17-kiri-a-docker-desktop-replacement-in-rust-that-starts-contai/</link><pubDate>Tue, 17 Nov 2026 18:08:06 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-17-kiri-a-docker-desktop-replacement-in-rust-that-starts-contai/</guid><description><![CDATA[<p>Kiri : A Docker Desktop Replacement in Rust That Starts Containers in 2.5 Milliseconds<br>
 Project Description</p>
 <p>View on GitHub: <a href="https://github.com/libracoder/kiri?utm_source=opensourceprojects.dev&amp;ref=opensourceprojects.dev" target="_blank" rel="noopener noreffer ">https://github.com/libracoder/kiri?utm_source=opensourceprojects.dev&ref=opensourceprojects.dev</a> <a class="star-note-link" href="/posts/2026-11-17-libracoder-kiri/" title="libracoder/kiri: my star note">★&nbsp;star&nbsp;note</a></p>
 <p>A Docker Desktop Replacement in Rust That Starts Containers in 2.5 Milliseconds</p>
@@ -64,23 +79,4 @@ Virtual whiteboard for sketching hand-drawn like diagrams.<br>
 Read our blog: <a href="https://blog.excalidraw.com/" target="_blank" rel="noopener noreffer ">https://blog.excalidraw.com/</a> and follow the guides: <a href="https://howto.excalidraw.com/" target="_blank" rel="noopener noreffer ">https://howto.excalidraw.com/</a> to learn more about Excalidraw and how to use it effectively.<br>
 repo: <a href="https://github.com/excalidraw/excalidraw" target="_blank" rel="noopener noreffer ">https://github.com/excalidraw/excalidraw</a> <a class="star-note-link" href="/posts/2020-10-24-excalidraw-excalidraw/" title="excalidraw/excalidraw: my star note">★&nbsp;star&nbsp;note</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/c7362c09fb3e7fbfafb2978b9bbd1abfb2431843" target="_blank" rel="noopener noreffer "><code>c7362c0</code></a> in My-Notes.</em></p>]]></description></item><item><title>Microdnf</title><link>https://blog.emecas.net/posts/2020-08-06-microdnf/</link><pubDate>Thu, 06 Aug 2020 13:26:27 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-08-06-microdnf/</guid><description><![CDATA[<p>Microdnf<br>
-<a href="https://www.redhat.com/en/blog/introducing-red-hat-enterprise-linux-atomic-base-image" target="_blank" rel="noopener noreffer ">https://www.redhat.com/en/blog/introducing-red-hat-enterprise-linux-atomic-base-image</a><br>
-Introducing the Red Hat Enterprise Linux Atomic Base Image</p>
-<p>With YUM (Before)</p>
-<p>FROM registry.access.redhat.com/rhel7<br>
-RUN yum-config-manager --enable rhel-7-server-rpms<br>
-RUN yum install -y --setopt=tsflags=nodocs java-1.8.0-openjdk-headless ;\\
-yum clean all</p>
-<p>With Microdnf, the Atomic Base Image this becomes:</p>
-<p>FROM registry.access.redhat.com/rhel7-atomic<br>
-RUN microdnf --enablerepo=rhel-7-server-rpms \\
-install java-1.8.0-openjdk-headless --nodocs ;\\
-microdnf clean all</p>
-<hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/02fa883c413b61cb71baa6480b32669b38d8aa46" target="_blank" rel="noopener noreffer "><code>02fa883</code></a> in My-Notes.</em></p>]]></description></item><item><title>jfloff/alpine-python</title><link>https://blog.emecas.net/posts/2020-03-26-jfloff-alpine-python/</link><pubDate>Thu, 26 Mar 2020 01:03:32 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-03-26-jfloff-alpine-python/</guid><description><![CDATA[<p>jfloff/alpine-python<br>
-A small, more complete, Python Docker image based on Alpine Linux.<br>
-Dockerfile repository by jfloff, created in 2015, with 483 stars and 96 forks. License: MIT. Starred on 2020-03-26.<br>
-<a href="https://github.com/jfloff/alpine-python" target="_blank" rel="noopener noreffer ">https://github.com/jfloff/alpine-python</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2020-03-26: <a href="https://github.com/jfloff/alpine-python" target="_blank" rel="noopener noreffer ">jfloff/alpine-python</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/c7362c09fb3e7fbfafb2978b9bbd1abfb2431843" target="_blank" rel="noopener noreffer "><code>c7362c0</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>

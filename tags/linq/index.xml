@@ -1,5 +1,7 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Linq - Tag - My Notes</title><link>https://blog.emecas.net/tags/linq/</link><description>Linq - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 17 Feb 2014 12:37:00 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/tags/linq/" rel="self" type="application/rss+xml"/><item><title>LINQ - Language Integrated Query</title><link>https://blog.emecas.net/posts/2014-02-17-linq-language-integrated-query/</link><pubDate>Mon, 17 Feb 2014 12:37:00 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2014-02-17-linq-language-integrated-query/</guid><description><![CDATA[<p>LINQ<br>
 Language Integrated Query<br>
-<a href="http://en.wikipedia.org/wiki/Language_Integrated_Query" target="_blank" rel="noopener noreffer ">http://en.wikipedia.org/wiki/Language_Integrated_Query</a></p>
-<hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/3718fbf8d6330cbd315f6e0c0382fd74d0f20857" target="_blank" rel="noopener noreffer "><code>3718fbf</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+LINQ builds queries into C# (and the other .NET languages) as part of the language, checked when the code compiles, so one query syntax filters, orders and groups data from collections, SQL databases, XML and other sources. It came with .NET Framework 3.5 and C# 3.0 in 2007.<br>
+<a href="https://en.wikipedia.org/wiki/Language_Integrated_Query" target="_blank" rel="noopener noreffer ">https://en.wikipedia.org/wiki/Language_Integrated_Query</a><sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup></p>
+<blockquote>
+<p>Language Integrated Query (LINQ, pronounced &ldquo;link&rdquo;) is a Microsoft .NET framework component that adds native data querying abilities to .NET languages, originally released as a major part of .NET Framework 3.5 and C# 3.0 in 2007.</p>
+</blockquote>]]></description></item></channel></rss>

@@ -1,4 +1,10 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Starred Repo - Category - My Notes</title><link>https://blog.emecas.net/categories/starred-repo/</link><description>Starred Repo - Category - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 26 Nov 2026 02:28:22 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/categories/starred-repo/" rel="self" type="application/rss+xml"/><item><title>dizitart/bcup2kdbx</title><link>https://blog.emecas.net/posts/2026-11-26-dizitart-bcup2kdbx/</link><pubDate>Thu, 26 Nov 2026 02:28:22 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-26-dizitart-bcup2kdbx/</guid><description><![CDATA[<p>dizitart/bcup2kdbx<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Starred Repo - Category - My Notes</title><link>https://blog.emecas.net/categories/starred-repo/</link><description>Starred Repo - Category - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 29 Nov 2026 02:58:52 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/categories/starred-repo/" rel="self" type="application/rss+xml"/><item><title>kubernetes-sigs/kind</title><link>https://blog.emecas.net/posts/2026-11-29-kubernetes-sigs-kind/</link><pubDate>Sun, 29 Nov 2026 02:58:52 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-29-kubernetes-sigs-kind/</guid><description><![CDATA[<p>kubernetes-sigs/kind<br>
+Kubernetes IN Docker - local clusters for testing Kubernetes<br>
+Go repository by kubernetes-sigs, created in 2018, with 15,655 stars and 1,836 forks. License: Apache-2.0. Starred on 2026-11-29.<br>
+Homepage: <a href="https://kind.sigs.k8s.io/" target="_blank" rel="noopener noreffer ">https://kind.sigs.k8s.io/</a><br>
+<a href="https://github.com/kubernetes-sigs/kind" target="_blank" rel="noopener noreffer ">https://github.com/kubernetes-sigs/kind</a></p>
+<hr>
+<p><em>Source: starred on GitHub on 2026-11-29: <a href="https://github.com/kubernetes-sigs/kind" target="_blank" rel="noopener noreffer ">kubernetes-sigs/kind</a>.</em></p>]]></description></item><item><title>dizitart/bcup2kdbx</title><link>https://blog.emecas.net/posts/2026-11-26-dizitart-bcup2kdbx/</link><pubDate>Thu, 26 Nov 2026 02:28:22 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-26-dizitart-bcup2kdbx/</guid><description><![CDATA[<p>dizitart/bcup2kdbx<br>
 Convert a Buttercup vault (.bcup) into a KDBX 4 (KeePass) database, preserving groups, fields, attachments and trash<br>
 JavaScript repository by dizitart, created in 2026, with 1 stars and 1 forks. License: Apache-2.0. Starred on 2026-11-26.<br>
 Homepage: <a href="https://www.npmjs.com/package/@dizitart/bcup2kdbx" target="_blank" rel="noopener noreffer ">https://www.npmjs.com/package/@dizitart/bcup2kdbx</a><br>
@@ -52,10 +58,4 @@ Clojure repository by penpot, created in 2015, with 62,590 stars and 4,434 forks
 Homepage: <a href="https://penpot.app" target="_blank" rel="noopener noreffer ">https://penpot.app</a><br>
 <a href="https://github.com/penpot/penpot" target="_blank" rel="noopener noreffer ">https://github.com/penpot/penpot</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-11-18: <a href="https://github.com/penpot/penpot" target="_blank" rel="noopener noreffer ">penpot/penpot</a>.</em></p>]]></description></item><item><title>libracoder/kiri</title><link>https://blog.emecas.net/posts/2026-11-17-libracoder-kiri/</link><pubDate>Tue, 17 Nov 2026 12:59:20 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-17-libracoder-kiri/</guid><description><![CDATA[<p>libracoder/kiri<br>
-A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative<br>
-Rust repository by libracoder, created in 2026, with 11,718 stars and 547 forks. License: Apache-2.0. Starred on 2026-11-17.<br>
-Homepage: <a href="https://runkiri.com" target="_blank" rel="noopener noreffer ">https://runkiri.com</a><br>
-<a href="https://github.com/libracoder/kiri" target="_blank" rel="noopener noreffer ">https://github.com/libracoder/kiri</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2026-11-17: <a href="https://github.com/libracoder/kiri" target="_blank" rel="noopener noreffer ">libracoder/kiri</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2026-11-18: <a href="https://github.com/penpot/penpot" target="_blank" rel="noopener noreffer ">penpot/penpot</a>.</em></p>]]></description></item></channel></rss>

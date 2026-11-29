@@ -1,0 +1,10 @@
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Kind - Tag - My Notes</title><link>https://blog.emecas.net/tags/kind/</link><description>Kind - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 29 Nov 2026 11:49:01 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/tags/kind/" rel="self" type="application/rss+xml"/><item><title>Local Kubernetes for development: Kind and Tilt</title><link>https://blog.emecas.net/posts/2026-11-29-local-kubernetes-for-development-kind-and-tilt/</link><pubDate>Sun, 29 Nov 2026 11:49:01 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-29-local-kubernetes-for-development-kind-and-tilt/</guid><description><![CDATA[<p>Two tools in my notes deal with the same problem from opposite ends: having Kubernetes on my own
+machine while I develop. Kind gives me the cluster. Tilt keeps my app running on a cluster while I
+change the code.</p>
+<h2 id="kind">Kind</h2>
+<p><a href="https://kind.sigs.k8s.io/" target="_blank" rel="noopener noreffer ">Kind</a> (Kubernetes IN Docker) is &ldquo;a tool for running local Kubernetes
+clusters using Docker container &rsquo;nodes&rsquo;&rdquo;. It was &ldquo;primarily designed for testing Kubernetes itself,
+but may be used for local development or CI&rdquo;. Each node is a container, bootstrapped with
+<code>kubeadm</code>, so a whole cluster, even one with several nodes, runs on one laptop and is gone when you
+delete it. It is a Kubernetes SIGs project, written in Go, under the Apache 2.0 license
+(<a href="https://github.com/kubernetes-sigs/kind" target="_blank" rel="noopener noreffer ">kubernetes-sigs/kind</a> <a class="star-note-link" href="/posts/2026-11-29-kubernetes-sigs-kind/" title="kubernetes-sigs/kind: my star note">★&nbsp;star&nbsp;note</a>, v0.33.0 the latest release).<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup></p>]]></description></item></channel></rss>

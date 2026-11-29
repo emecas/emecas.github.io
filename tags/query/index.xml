@@ -20,6 +20,8 @@ GIT: <a href="https://github.com/apache/incubator-druid" target="_blank" rel="no
 Abstract</p>
 <p>As more and more information is either stored in XML, exchanged in XML, or presented as XML through various interfaces, the ability to intelligently query our XML data sources becomes increasingly important. XML documents are structured documents – they blur the distinction between data and documents, allowing documents to be treated as data sources, and traditional data sources to be treated as documents.</p>]]></description></item><item><title>LINQ - Language Integrated Query</title><link>https://blog.emecas.net/posts/2014-02-17-linq-language-integrated-query/</link><pubDate>Mon, 17 Feb 2014 12:37:00 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2014-02-17-linq-language-integrated-query/</guid><description><![CDATA[<p>LINQ<br>
 Language Integrated Query<br>
-<a href="http://en.wikipedia.org/wiki/Language_Integrated_Query" target="_blank" rel="noopener noreffer ">http://en.wikipedia.org/wiki/Language_Integrated_Query</a></p>
-<hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/3718fbf8d6330cbd315f6e0c0382fd74d0f20857" target="_blank" rel="noopener noreffer "><code>3718fbf</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+LINQ builds queries into C# (and the other .NET languages) as part of the language, checked when the code compiles, so one query syntax filters, orders and groups data from collections, SQL databases, XML and other sources. It came with .NET Framework 3.5 and C# 3.0 in 2007.<br>
+<a href="https://en.wikipedia.org/wiki/Language_Integrated_Query" target="_blank" rel="noopener noreffer ">https://en.wikipedia.org/wiki/Language_Integrated_Query</a><sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup></p>
+<blockquote>
+<p>Language Integrated Query (LINQ, pronounced &ldquo;link&rdquo;) is a Microsoft .NET framework component that adds native data querying abilities to .NET languages, originally released as a major part of .NET Framework 3.5 and C# 3.0 in 2007.</p>
+</blockquote>]]></description></item></channel></rss>

@@ -1,4 +1,26 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>My Notes</title><link>https://blog.emecas.net/</link><description>Personal notes and links</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 26 Nov 2026 02:28:22 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/index.xml" rel="self" type="application/rss+xml"/><item><title>dizitart/bcup2kdbx</title><link>https://blog.emecas.net/posts/2026-11-26-dizitart-bcup2kdbx/</link><pubDate>Thu, 26 Nov 2026 02:28:22 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-26-dizitart-bcup2kdbx/</guid><description><![CDATA[<p>dizitart/bcup2kdbx<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>My Notes</title><link>https://blog.emecas.net/</link><description>Personal notes and links</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 29 Nov 2026 16:27:37 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/index.xml" rel="self" type="application/rss+xml"/><item><title>The Big Four and the Big Three: accountants who consult, consultants who don't audit</title><link>https://blog.emecas.net/posts/2026-11-29-the-big-four-and-the-big-three-accountants-who-consult-consu/</link><pubDate>Sun, 29 Nov 2026 16:27:37 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-29-the-big-four-and-the-big-three-accountants-who-consult-consu/</guid><description><![CDATA[<p>Two names come up whenever large companies need outside help: the Big Four, the accounting
+networks, and the Big Three, the strategy consultancies, also called MBB. They are often
+mentioned together, and both sell consulting, but they are very different businesses.</p>
+<h2 id="the-big-four">The Big Four</h2>
+<p>The Big Four are &ldquo;the four largest professional services networks in the world: Deloitte, EY, KPMG,
+and PwC&rdquo;. They offer &ldquo;audit, assurance, taxation, management consulting, valuation, market
+research, actuarial, corporate finance, and legal services&rdquo;, and they audit most large public
+companies: in 2011 they audited 99% of the FTSE 100 and 96% of the FTSE 250.</p>]]></description></item><item><title>Local Kubernetes for development: Kind and Tilt</title><link>https://blog.emecas.net/posts/2026-11-29-local-kubernetes-for-development-kind-and-tilt/</link><pubDate>Sun, 29 Nov 2026 11:49:01 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-29-local-kubernetes-for-development-kind-and-tilt/</guid><description><![CDATA[<p>Two tools in my notes deal with the same problem from opposite ends: having Kubernetes on my own
+machine while I develop. Kind gives me the cluster. Tilt keeps my app running on a cluster while I
+change the code.</p>
+<h2 id="kind">Kind</h2>
+<p><a href="https://kind.sigs.k8s.io/" target="_blank" rel="noopener noreffer ">Kind</a> (Kubernetes IN Docker) is &ldquo;a tool for running local Kubernetes
+clusters using Docker container &rsquo;nodes&rsquo;&rdquo;. It was &ldquo;primarily designed for testing Kubernetes itself,
+but may be used for local development or CI&rdquo;. Each node is a container, bootstrapped with
+<code>kubeadm</code>, so a whole cluster, even one with several nodes, runs on one laptop and is gone when you
+delete it. It is a Kubernetes SIGs project, written in Go, under the Apache 2.0 license
+(<a href="https://github.com/kubernetes-sigs/kind" target="_blank" rel="noopener noreffer ">kubernetes-sigs/kind</a> <a class="star-note-link" href="/posts/2026-11-29-kubernetes-sigs-kind/" title="kubernetes-sigs/kind: my star note">★&nbsp;star&nbsp;note</a>, v0.33.0 the latest release).<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup></p>]]></description></item><item><title>kubernetes-sigs/kind</title><link>https://blog.emecas.net/posts/2026-11-29-kubernetes-sigs-kind/</link><pubDate>Sun, 29 Nov 2026 02:58:52 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-29-kubernetes-sigs-kind/</guid><description><![CDATA[<p>kubernetes-sigs/kind<br>
+Kubernetes IN Docker - local clusters for testing Kubernetes<br>
+Go repository by kubernetes-sigs, created in 2018, with 15,655 stars and 1,836 forks. License: Apache-2.0. Starred on 2026-11-29.<br>
+Homepage: <a href="https://kind.sigs.k8s.io/" target="_blank" rel="noopener noreffer ">https://kind.sigs.k8s.io/</a><br>
+<a href="https://github.com/kubernetes-sigs/kind" target="_blank" rel="noopener noreffer ">https://github.com/kubernetes-sigs/kind</a></p>
+<hr>
+<p><em>Source: starred on GitHub on 2026-11-29: <a href="https://github.com/kubernetes-sigs/kind" target="_blank" rel="noopener noreffer ">kubernetes-sigs/kind</a>.</em></p>]]></description></item><item><title>dizitart/bcup2kdbx</title><link>https://blog.emecas.net/posts/2026-11-26-dizitart-bcup2kdbx/</link><pubDate>Thu, 26 Nov 2026 02:28:22 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-26-dizitart-bcup2kdbx/</guid><description><![CDATA[<p>dizitart/bcup2kdbx<br>
 Convert a Buttercup vault (.bcup) into a KDBX 4 (KeePass) database, preserving groups, fields, attachments and trash<br>
 JavaScript repository by dizitart, created in 2026, with 1 stars and 1 forks. License: Apache-2.0. Starred on 2026-11-26.<br>
 Homepage: <a href="https://www.npmjs.com/package/@dizitart/bcup2kdbx" target="_blank" rel="noopener noreffer ">https://www.npmjs.com/package/@dizitart/bcup2kdbx</a><br>
@@ -41,20 +63,4 @@ Jupyter Notebook repository by RichmondAlake, created in 2026, with 47 stars and
 Homepage: <a href="https://www.oreilly.com/live-events/harness-engineering-for-ai-agents/0642572381264" target="_blank" rel="noopener noreffer ">https://www.oreilly.com/live-events/harness-engineering-for-ai-agents/0642572381264</a><br>
 <a href="https://github.com/RichmondAlake/agent_harness_course" target="_blank" rel="noopener noreffer ">https://github.com/RichmondAlake/agent_harness_course</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-11-23: <a href="https://github.com/RichmondAlake/agent_harness_course" target="_blank" rel="noopener noreffer ">RichmondAlake/agent_harness_course</a>.</em></p>]]></description></item><item><title>Measuring and improving the quality of my notes</title><link>https://blog.emecas.net/posts/2026-11-22-measuring-and-improving-the-quality-of-my-notes/</link><pubDate>Sun, 22 Nov 2026 20:31:20 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-22-measuring-and-improving-the-quality-of-my-notes/</guid><description>&lt;p>This blog started as a text file. For more than ten years I kept short notes in one file, &lt;code>Index.txt&lt;/code>,
-in a Git repository: a title, a link, sometimes a line or two about why it mattered. Later came notes
-from the repositories I star on GitHub, from issues I open as reminders, and from articles. Today
-there are 1,432 of them on this site, and more are coming: I have more than 20 other data sources still
-to process and include, such as bookmarks, podcast notes, notes on my favorite blogs and the books I read.&lt;/p></description></item><item><title>conorbronsdon/avoid-ai-writing</title><link>https://blog.emecas.net/posts/2026-11-22-conorbronsdon-avoid-ai-writing/</link><pubDate>Sun, 22 Nov 2026 03:42:56 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-22-conorbronsdon-avoid-ai-writing/</guid><description><![CDATA[<p>conorbronsdon/avoid-ai-writing<br>
-Skill that audits and rewrites content to remove AI writing patterns. Use it with your favorite agents including Claude Code, OpenClaw, Codex, and Hermes.<br>
-JavaScript repository by conorbronsdon, created in 2026, with 5,997 stars and 496 forks. License: MIT. Starred on 2026-11-22.<br>
-Homepage: <a href="https://chainofthought.show/go/avoid-ai-writing/" target="_blank" rel="noopener noreffer ">https://chainofthought.show/go/avoid-ai-writing/</a><br>
-<a href="https://github.com/conorbronsdon/avoid-ai-writing" target="_blank" rel="noopener noreffer ">https://github.com/conorbronsdon/avoid-ai-writing</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2026-11-22: <a href="https://github.com/conorbronsdon/avoid-ai-writing" target="_blank" rel="noopener noreffer ">conorbronsdon/avoid-ai-writing</a>.</em></p>]]></description></item><item><title>opensandbox-group/OpenSandbox</title><link>https://blog.emecas.net/posts/2026-11-22-opensandbox-group-opensandbox/</link><pubDate>Sun, 22 Nov 2026 03:42:15 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-22-opensandbox-group-opensandbox/</guid><description><![CDATA[<p>opensandbox-group/OpenSandbox<br>
-Secure, Fast, and Extensible Sandbox runtime for AI agents.<br>
-Go repository by opensandbox-group, created in 2025, with 17,810 stars and 1,720 forks. License: Apache-2.0. Starred on 2026-11-22.<br>
-Homepage: <a href="https://open-sandbox.ai" target="_blank" rel="noopener noreffer ">https://open-sandbox.ai</a><br>
-<a href="https://github.com/opensandbox-group/OpenSandbox" target="_blank" rel="noopener noreffer ">https://github.com/opensandbox-group/OpenSandbox</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2026-11-22: <a href="https://github.com/opensandbox-group/OpenSandbox" target="_blank" rel="noopener noreffer ">opensandbox-group/OpenSandbox</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2026-11-23: <a href="https://github.com/RichmondAlake/agent_harness_course" target="_blank" rel="noopener noreffer ">RichmondAlake/agent_harness_course</a>.</em></p>]]></description></item></channel></rss>

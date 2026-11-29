@@ -5,7 +5,11 @@ Plunker is the best tool to prototype, experiment, share and debug your ideas on
 <hr>
 <p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/344d7ff3b3de9cc0af3413d52f32dac73c15aef3" target="_blank" rel="noopener noreffer "><code>344d7ff</code></a> in My-Notes.</em></p>]]></description></item><item><title>Plunker</title><link>https://blog.emecas.net/posts/2013-03-19-plunker/</link><pubDate>Tue, 19 Mar 2013 03:27:59 +0100</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-03-19-plunker/</guid><description><![CDATA[<p>Plunker<br>
 The next generation of lightweight collaborative online editing.<br>
-<a href="http://plnkr.co" target="_blank" rel="noopener noreffer ">http://plnkr.co</a><br>
-<a href="https://github.com/filearts/plunker" target="_blank" rel="noopener noreffer ">https://github.com/filearts/plunker</a></p>
-<hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/12d26b07cc647330fa0cb3a2dab8110fc556d347" target="_blank" rel="noopener noreffer "><code>12d26b0</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+Plunker (plnkr.co, &ldquo;Helping you build the web&rdquo;) is an online editor for writing, running and sharing small web examples in the browser. The site still runs; the GitHub repository the note links to was archived on 2019-11-19, and its README says the code behind plnkr.co lives in other repositories.<br>
+<a href="https://plnkr.co/" target="_blank" rel="noopener noreffer ">https://plnkr.co/</a><sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup><br>
+<a href="https://github.com/filearts/plunker" target="_blank" rel="noopener noreffer ">https://github.com/filearts/plunker</a><br>
+The repository&rsquo;s README:</p>
+<blockquote>
+<p>WARNING: This repository does not contain the code for what you see running on <a href="http://plnkr.co" target="_blank" rel="noopener noreffer ">http://plnkr.co</a></p>
+<p>Originally, Plunker was coded in a single repository with different sub-servers existing in the /servers path. The entire application was run on a single server.</p>
+</blockquote>]]></description></item></channel></rss>
