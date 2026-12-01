@@ -1,6 +1,6 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Web - Tag - My Notes</title><link>https://blog.emecas.net/tags/web/</link><description>Web - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 04 Jul 2025 16:33:47 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/web/" rel="self" type="application/rss+xml"/><item><title>firecrawl/firecrawl</title><link>https://blog.emecas.net/posts/2025-07-04-firecrawl-firecrawl/</link><pubDate>Fri, 04 Jul 2025 16:33:47 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2025-07-04-firecrawl-firecrawl/</guid><description><![CDATA[<p>firecrawl/firecrawl<br>
-Supercharge your AI agents with data from the web and beyond. Building the library for superintelligence. 🔥<br>
-TypeScript repository by firecrawl, created in 2024, with 200,597 stars and 10,550 forks. License: AGPL-3.0. Starred on 2025-07-04.<br>
+Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.<br>
+TypeScript repository by firecrawl, created in 2024, with 214,461 stars and 11,429 forks. License: AGPL-3.0. Starred on 2025-07-04.<br>
 Homepage: <a href="https://firecrawl.dev" target="_blank" rel="noopener noreffer ">https://firecrawl.dev</a><br>
 <a href="https://github.com/firecrawl/firecrawl" target="_blank" rel="noopener noreffer ">https://github.com/firecrawl/firecrawl</a></p>
 <hr>

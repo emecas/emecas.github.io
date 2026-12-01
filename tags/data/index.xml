@@ -27,13 +27,7 @@ Apache Superset is an open-source modern data exploration and visualization plat
 • Semantic layer for SQL data transformations<br>
 • Cross-filters, drill-to-detail, and drill-by features for deeper data analysis<br>
 • Virtual datasets for ad-hoc data exploration<br>
-• Access to new functionalities through feature flags</p>]]></description></item><item><title>firecrawl/firecrawl</title><link>https://blog.emecas.net/posts/2025-07-04-firecrawl-firecrawl/</link><pubDate>Fri, 04 Jul 2025 16:33:47 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2025-07-04-firecrawl-firecrawl/</guid><description><![CDATA[<p>firecrawl/firecrawl<br>
-Supercharge your AI agents with data from the web and beyond. Building the library for superintelligence. 🔥<br>
-TypeScript repository by firecrawl, created in 2024, with 200,597 stars and 10,550 forks. License: AGPL-3.0. Starred on 2025-07-04.<br>
-Homepage: <a href="https://firecrawl.dev" target="_blank" rel="noopener noreffer ">https://firecrawl.dev</a><br>
-<a href="https://github.com/firecrawl/firecrawl" target="_blank" rel="noopener noreffer ">https://github.com/firecrawl/firecrawl</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2025-07-04: <a href="https://github.com/firecrawl/firecrawl" target="_blank" rel="noopener noreffer ">firecrawl/firecrawl</a>.</em></p>]]></description></item><item><title>Waikato/moa</title><link>https://blog.emecas.net/posts/2024-09-29-waikato-moa/</link><pubDate>Sun, 29 Sep 2024 18:18:43 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-09-29-waikato-moa/</guid><description><![CDATA[<p>Waikato/moa<br>
+• Access to new functionalities through feature flags</p>]]></description></item><item><title>Waikato/moa</title><link>https://blog.emecas.net/posts/2024-09-29-waikato-moa/</link><pubDate>Sun, 29 Sep 2024 18:18:43 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-09-29-waikato-moa/</guid><description><![CDATA[<p>Waikato/moa<br>
 MOA is an open source framework for Big Data stream mining. It includes a collection of machine learning algorithms (classification, regression, clustering, outlier detection, concept drift detection and recommender systems) and tools for evaluation.<br>
 Java repository by Waikato, created in 2014, with 671 stars and 370 forks. License: GPL-3.0. Starred on 2024-09-29.<br>
 Homepage: <a href="http://moa.cms.waikato.ac.nz/" target="_blank" rel="noopener noreffer ">http://moa.cms.waikato.ac.nz/</a><br>
@@ -65,4 +59,8 @@ An Athlete-Centered, Coach-Driven Approach<br>
 <p>Issue #101 in emecas/commitit, open, opened on 2022-08-24.<br>
 <a href="https://github.com/emecas/commitit/issues/101" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/101</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/101" target="_blank" rel="noopener noreffer ">#101</a> in emecas/commitit, opened on 2022-08-24.</em></p>]]></description></item></channel></rss>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/101" target="_blank" rel="noopener noreffer ">#101</a> in emecas/commitit, opened on 2022-08-24.</em></p>]]></description></item><item><title>OpenRefine</title><link>https://blog.emecas.net/posts/2022-07-31-openrefine-ce960ac/</link><pubDate>Sun, 31 Jul 2022 16:11:33 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-07-31-openrefine-ce960ac/</guid><description><![CDATA[<p>OpenRefine<br>
+<a href="https://openrefine.org/" target="_blank" rel="noopener noreffer ">https://openrefine.org/</a></p>
+<p><a href="https://github.com/OpenRefine/OpenRefine" target="_blank" rel="noopener noreffer ">https://github.com/OpenRefine/OpenRefine</a></p>
+<p>OpenRefine (previously Google Refine) is a powerful tool for working with messy data: cleaning it; transforming it from one format into another; and extending it with web services and external data.</p>
+<p>OpenRefine always keeps your data private on your own computer until YOU want to share or collaborate. Your private data never leaves your computer unless you want it to. (It works by running a small server on your computer and you use your web browser to interact with it)</p>]]></description></item></channel></rss>
