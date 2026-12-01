@@ -8,8 +8,12 @@ A SonarQube plugin for Netbeans<br>
 Java repository by hmvictor, created in 2015, with 34 stars and 22 forks. Starred on 2017-02-21.<br>
 <a href="https://github.com/hmvictor/radar-netbeans" target="_blank" rel="noopener noreffer ">https://github.com/hmvictor/radar-netbeans</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2017-02-21: <a href="https://github.com/hmvictor/radar-netbeans" target="_blank" rel="noopener noreffer ">hmvictor/radar-netbeans</a>.</em></p>]]></description></item><item><title>FerriEnvironment for Development - Init</title><link>https://blog.emecas.net/posts/2015-07-10-ferrienvironment-for-development-init/</link><pubDate>Fri, 10 Jul 2015 16:14:55 +0200</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2015-07-10-ferrienvironment-for-development-init/</guid><description><![CDATA[<p>FerriEnvironment for Development</p>
-<p>Resources:<br>
+<p><em>Source: starred on GitHub on 2017-02-21: <a href="https://github.com/hmvictor/radar-netbeans" target="_blank" rel="noopener noreffer ">hmvictor/radar-netbeans</a>.</em></p>]]></description></item><item><title>FerriEnvironment for Development - Init</title><link>https://blog.emecas.net/posts/2015-07-10-ferrienvironment-for-development-init/</link><pubDate>Fri, 10 Jul 2015 16:14:55 +0200</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2015-07-10-ferrienvironment-for-development-init/</guid><description><![CDATA[<p>FerriEnvironment for Development<br>
+A development environment for a Java prototype of an HFC<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup> Assurance concept: a network graph and big data processing (Apache Spark, Hadoop and Impala) for near real time analytics, built by a distributed team. This note, started (&ldquo;Init&rdquo;) on 2015-07-10, was to describe that environment and coordinate the team.<br>
+Resources:<br>
 NetBeans: <a href="https://netbeans.org/downloads/zip.html" target="_blank" rel="noopener noreffer ">https://netbeans.org/downloads/zip.html</a></p>
-<hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/405e82a6770942a827043664ccc1b6034a83414a" target="_blank" rel="noopener noreffer "><code>405e82a</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<h2 id="the-prototypes-stack">The prototype&rsquo;s stack</h2>
+<p>Apache NetBeans: <a href="https://netbeans.apache.org/" target="_blank" rel="noopener noreffer ">https://netbeans.apache.org/</a></p>
+<blockquote>
+<p>Development Environment, Tooling Platform and Application Framework.</p>
+</blockquote>]]></description></item></channel></rss>

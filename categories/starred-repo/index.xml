@@ -1,4 +1,16 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Starred Repo - Category - My Notes</title><link>https://blog.emecas.net/categories/starred-repo/</link><description>Starred Repo - Category - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 29 Nov 2026 02:58:52 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/categories/starred-repo/" rel="self" type="application/rss+xml"/><item><title>kubernetes-sigs/kind</title><link>https://blog.emecas.net/posts/2026-11-29-kubernetes-sigs-kind/</link><pubDate>Sun, 29 Nov 2026 02:58:52 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-29-kubernetes-sigs-kind/</guid><description><![CDATA[<p>kubernetes-sigs/kind<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Starred Repo - Category - My Notes</title><link>https://blog.emecas.net/categories/starred-repo/</link><description>Starred Repo - Category - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 01 Dec 2026 18:51:11 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/categories/starred-repo/" rel="self" type="application/rss+xml"/><item><title>apache/seatunnel</title><link>https://blog.emecas.net/posts/2026-12-01-apache-seatunnel/</link><pubDate>Tue, 01 Dec 2026 18:51:11 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-01-apache-seatunnel/</guid><description><![CDATA[<p>apache/seatunnel<br>
+SeaTunnel is a multimodal, high-performance, distributed, massive data integration tool.<br>
+Java repository by apache, created in 2017, with 9,846 stars and 2,479 forks. License: Apache-2.0. Starred on 2026-12-01.<br>
+Homepage: <a href="https://seatunnel.apache.org/" target="_blank" rel="noopener noreffer ">https://seatunnel.apache.org/</a><br>
+<a href="https://github.com/apache/seatunnel" target="_blank" rel="noopener noreffer ">https://github.com/apache/seatunnel</a></p>
+<hr>
+<p><em>Source: starred on GitHub on 2026-12-01: <a href="https://github.com/apache/seatunnel" target="_blank" rel="noopener noreffer ">apache/seatunnel</a>.</em></p>]]></description></item><item><title>StarRocks/starrocks</title><link>https://blog.emecas.net/posts/2026-12-01-starrocks-starrocks/</link><pubDate>Tue, 01 Dec 2026 18:51:05 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-01-starrocks-starrocks/</guid><description><![CDATA[<p>StarRocks/starrocks<br>
+The world&rsquo;s fastest open query engine for sub-second analytics both on and off the data lakehouse. With the flexibility to support nearly any scenario, StarRocks provides best-in-class performance for multi-dimensional analytics, real-time analytics, and ad-hoc queries. A Linux Foundation project.<br>
+Java repository by StarRocks, created in 2021, with 12,305 stars and 2,699 forks. License: Apache-2.0. Starred on 2026-12-01.<br>
+Homepage: <a href="https://starrocks.io" target="_blank" rel="noopener noreffer ">https://starrocks.io</a><br>
+<a href="https://github.com/StarRocks/starrocks" target="_blank" rel="noopener noreffer ">https://github.com/StarRocks/starrocks</a></p>
+<hr>
+<p><em>Source: starred on GitHub on 2026-12-01: <a href="https://github.com/StarRocks/starrocks" target="_blank" rel="noopener noreffer ">StarRocks/starrocks</a>.</em></p>]]></description></item><item><title>kubernetes-sigs/kind</title><link>https://blog.emecas.net/posts/2026-11-29-kubernetes-sigs-kind/</link><pubDate>Sun, 29 Nov 2026 02:58:52 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-29-kubernetes-sigs-kind/</guid><description><![CDATA[<p>kubernetes-sigs/kind<br>
 Kubernetes IN Docker - local clusters for testing Kubernetes<br>
 Go repository by kubernetes-sigs, created in 2018, with 15,655 stars and 1,836 forks. License: Apache-2.0. Starred on 2026-11-29.<br>
 Homepage: <a href="https://kind.sigs.k8s.io/" target="_blank" rel="noopener noreffer ">https://kind.sigs.k8s.io/</a><br>
@@ -46,16 +58,4 @@ Go repository by opensandbox-group, created in 2025, with 17,810 stars and 1,720
 Homepage: <a href="https://open-sandbox.ai" target="_blank" rel="noopener noreffer ">https://open-sandbox.ai</a><br>
 <a href="https://github.com/opensandbox-group/OpenSandbox" target="_blank" rel="noopener noreffer ">https://github.com/opensandbox-group/OpenSandbox</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-11-22: <a href="https://github.com/opensandbox-group/OpenSandbox" target="_blank" rel="noopener noreffer ">opensandbox-group/OpenSandbox</a>.</em></p>]]></description></item><item><title>universal-tool-calling-protocol/utcp-specification</title><link>https://blog.emecas.net/posts/2026-11-21-universal-tool-calling-protocol-utcp-specification/</link><pubDate>Sat, 21 Nov 2026 13:34:19 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-21-universal-tool-calling-protocol-utcp-specification/</guid><description><![CDATA[<p>universal-tool-calling-protocol/utcp-specification<br>
-The specification for the Universal Tool Calling Protocol<br>
-TypeScript repository by universal-tool-calling-protocol, created in 2025, with 339 stars and 33 forks. Starred on 2026-11-21.<br>
-Homepage: <a href="https://www.utcp.io/" target="_blank" rel="noopener noreffer ">https://www.utcp.io/</a><br>
-<a href="https://github.com/universal-tool-calling-protocol/utcp-specification" target="_blank" rel="noopener noreffer ">https://github.com/universal-tool-calling-protocol/utcp-specification</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2026-11-21: <a href="https://github.com/universal-tool-calling-protocol/utcp-specification" target="_blank" rel="noopener noreffer ">universal-tool-calling-protocol/utcp-specification</a>.</em></p>]]></description></item><item><title>penpot/penpot</title><link>https://blog.emecas.net/posts/2026-11-18-penpot-penpot/</link><pubDate>Wed, 18 Nov 2026 15:10:46 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-18-penpot-penpot/</guid><description><![CDATA[<p>penpot/penpot<br>
-Penpot: The open-source design platform for Product teams that need scalable collaboration.<br>
-Clojure repository by penpot, created in 2015, with 62,590 stars and 4,434 forks. License: MPL-2.0. Starred on 2026-11-18.<br>
-Homepage: <a href="https://penpot.app" target="_blank" rel="noopener noreffer ">https://penpot.app</a><br>
-<a href="https://github.com/penpot/penpot" target="_blank" rel="noopener noreffer ">https://github.com/penpot/penpot</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2026-11-18: <a href="https://github.com/penpot/penpot" target="_blank" rel="noopener noreffer ">penpot/penpot</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2026-11-22: <a href="https://github.com/opensandbox-group/OpenSandbox" target="_blank" rel="noopener noreffer ">opensandbox-group/OpenSandbox</a>.</em></p>]]></description></item></channel></rss>

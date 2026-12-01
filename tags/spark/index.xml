@@ -59,4 +59,12 @@ Archived copy (2017): <a href="https://web.archive.org/web/20170112205549/http:/
 <p>Sort Benchmark Home Page</p>
 <p>New: The 2016 records are listed below in green. Thank you to all of the many 2016 entrants!<br>
 Background</p>
-<p>Until 2007, the sort benchmarks were primary defined, sponsored and administered by Jim Gray. Following Jim&rsquo;s disappearance at sea in January 2007, the sort benchmarks have been continued by a committee of past colleagues and sort benchmark winners. The Sort Benchmark committee members include:</p>]]></description></item></channel></rss>
+<p>Until 2007, the sort benchmarks were primary defined, sponsored and administered by Jim Gray. Following Jim&rsquo;s disappearance at sea in January 2007, the sort benchmarks have been continued by a committee of past colleagues and sort benchmark winners. The Sort Benchmark committee members include:</p>]]></description></item><item><title>FerriEnvironment for Development - Init</title><link>https://blog.emecas.net/posts/2015-07-10-ferrienvironment-for-development-init/</link><pubDate>Fri, 10 Jul 2015 16:14:55 +0200</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2015-07-10-ferrienvironment-for-development-init/</guid><description><![CDATA[<p>FerriEnvironment for Development<br>
+A development environment for a Java prototype of an HFC<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup> Assurance concept: a network graph and big data processing (Apache Spark, Hadoop and Impala) for near real time analytics, built by a distributed team. This note, started (&ldquo;Init&rdquo;) on 2015-07-10, was to describe that environment and coordinate the team.<br>
+Resources:<br>
+NetBeans: <a href="https://netbeans.org/downloads/zip.html" target="_blank" rel="noopener noreffer ">https://netbeans.org/downloads/zip.html</a></p>
+<h2 id="the-prototypes-stack">The prototype&rsquo;s stack</h2>
+<p>Apache NetBeans: <a href="https://netbeans.apache.org/" target="_blank" rel="noopener noreffer ">https://netbeans.apache.org/</a></p>
+<blockquote>
+<p>Development Environment, Tooling Platform and Application Framework.</p>
+</blockquote>]]></description></item></channel></rss>

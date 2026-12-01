@@ -1,5 +1,10 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Mapbox - Tag - My Notes</title><link>https://blog.emecas.net/tags/mapbox/</link><description>Mapbox - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 11 Apr 2014 12:17:19 +0200</lastBuildDate><atom:link href="https://blog.emecas.net/tags/mapbox/" rel="self" type="application/rss+xml"/><item><title>TileMill</title><link>https://blog.emecas.net/posts/2014-04-11-tilemill/</link><pubDate>Fri, 11 Apr 2014 12:17:19 +0200</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2014-04-11-tilemill/</guid><description><![CDATA[<p>TileMill<br>
-<a href="https://www.mapbox.com/tilemill/" target="_blank" rel="noopener noreffer ">https://www.mapbox.com/tilemill/</a><br>
-Create beautiful interactive maps</p>
-<hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/4e0559bb4180cb66e0201a41f281556f36fe402a" target="_blank" rel="noopener noreffer "><code>4e0559b</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+Create beautiful interactive maps<br>
+TileMill is a desktop map design studio: it loads geographic data (Shapefile, KML, GeoJSON, GeoTIFF, PostGIS, CSV, SQLite), styles it with CartoCSS, renders it with Mapnik and exports maps as MBTiles. Mapbox made it; its page on mapbox.com now leads to Mapbox Studio, and TileMill goes on as an open source project on GitHub.<br>
+<del>https://www.mapbox.com/tilemill/</del><sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup><br>
+Archived copy (2014-04-22): <a href="http://web.archive.org/web/20140422003702/https://www.mapbox.com/tilemill/" target="_blank" rel="noopener noreffer ">http://web.archive.org/web/20140422003702/https://www.mapbox.com/tilemill/</a></p>
+<blockquote>
+<p>Whether you&rsquo;re a journalist, web designer, researcher, or seasoned cartographer, TileMill is the design studio to create stunning interactive maps.</p>
+<p>At TileMill&rsquo;s core is Mapnik, a powerful, full-featured library including support for RGBA color, True Type fonts, rasters, patterns, and even SVG transforms.</p>
+<p>Export to the MBTiles format and every map you make in TileMill is desktop and mobile ready.</p>
+</blockquote>]]></description></item></channel></rss>
