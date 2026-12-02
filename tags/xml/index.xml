@@ -49,4 +49,14 @@ xstream.codehaus.org (2013), features:</p>
 <p>Clean XML. No information is duplicated that can be obtained via reflection. This results in XML that is easier to read for humans and more compact than native Java serialization.</p>
 <p>Requires no modifications to objects. Serializes internal fields, including private and final. Supports non-public and inner classes. Classes are not required to have default constructor.</p>
 <p>Full object graph support. Duplicate references encountered in the object-model will be maintained. Supports circular references.</p>
-</blockquote>]]></description></item></channel></rss>
+</blockquote>]]></description></item><item><title>FasterXML y Jackson</title><link>https://blog.emecas.net/posts/2013-03-12-fasterxml-y-jackson/</link><pubDate>Tue, 12 Mar 2013 11:42:09 +0100</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-03-12-fasterxml-y-jackson/</guid><description><![CDATA[<p>Look for FasterXML y Jackson<br>
+Jackson<br>
+<a href="http://stackoverflow.com/tags/jackson/info" target="_blank" rel="noopener noreffer ">http://stackoverflow.com/tags/jackson/info</a><br>
+FasterXML<br>
+<a href="http://stackoverflow.com/tags/fasterxml/info" target="_blank" rel="noopener noreffer ">http://stackoverflow.com/tags/fasterxml/info</a><br>
+<a href="http://stackoverflow.com/questions/15357514/failed-to-parse-list-of-elements-with-attributes" target="_blank" rel="noopener noreffer ">http://stackoverflow.com/questions/15357514/failed-to-parse-list-of-elements-with-attributes</a></p>
+<p>Stack Overflow&rsquo;s tag pages for Jackson, the Java library for JSON, and for FasterXML, the name under which Jackson is published, and a question of 2013-03-12 about reading a list of XML elements with attributes with Jackson&rsquo;s XML module. All three pages still answer.</p>
+<h2 id="jackson">Jackson</h2>
+<p>Archived copy (2013-02-02): <a href="http://web.archive.org/web/20130202083354/http://stackoverflow.com/tags/jackson/info" target="_blank" rel="noopener noreffer ">http://web.archive.org/web/20130202083354/http://stackoverflow.com/tags/jackson/info</a><br>
+In 2013 the tag page described &ldquo;Jackson JSON processor, a Java library for handling JSON tasks like reading and writing (parsing / generating) and data binding to/from Java objects&rdquo;, with its home page at wiki.fasterxml.com and the project hosted by Codehaus (jackson.codehaus.org); 1,324 questions were tagged.<br>
+Today it says:</p>]]></description></item></channel></rss>

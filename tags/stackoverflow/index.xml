@@ -19,5 +19,8 @@ Jackson<br>
 FasterXML<br>
 <a href="http://stackoverflow.com/tags/fasterxml/info" target="_blank" rel="noopener noreffer ">http://stackoverflow.com/tags/fasterxml/info</a><br>
 <a href="http://stackoverflow.com/questions/15357514/failed-to-parse-list-of-elements-with-attributes" target="_blank" rel="noopener noreffer ">http://stackoverflow.com/questions/15357514/failed-to-parse-list-of-elements-with-attributes</a></p>
-<hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/bde390cd48046ccbe2a25dc6ee37fa6156ef4da8" target="_blank" rel="noopener noreffer "><code>bde390c</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p>Stack Overflow&rsquo;s tag pages for Jackson, the Java library for JSON, and for FasterXML, the name under which Jackson is published, and a question of 2013-03-12 about reading a list of XML elements with attributes with Jackson&rsquo;s XML module. All three pages still answer.</p>
+<h2 id="jackson">Jackson</h2>
+<p>Archived copy (2013-02-02): <a href="http://web.archive.org/web/20130202083354/http://stackoverflow.com/tags/jackson/info" target="_blank" rel="noopener noreffer ">http://web.archive.org/web/20130202083354/http://stackoverflow.com/tags/jackson/info</a><br>
+In 2013 the tag page described &ldquo;Jackson JSON processor, a Java library for handling JSON tasks like reading and writing (parsing / generating) and data binding to/from Java objects&rdquo;, with its home page at wiki.fasterxml.com and the project hosted by Codehaus (jackson.codehaus.org); 1,324 questions were tagged.<br>
+Today it says:</p>]]></description></item></channel></rss>

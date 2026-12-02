@@ -1,4 +1,12 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Command - Tag - My Notes</title><link>https://blog.emecas.net/tags/command/</link><description>Command - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 08 Apr 2026 11:02:51 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/command/" rel="self" type="application/rss+xml"/><item><title>jesseduffield/lazygit</title><link>https://blog.emecas.net/posts/2026-04-08-jesseduffield-lazygit/</link><pubDate>Wed, 08 Apr 2026 11:02:51 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-04-08-jesseduffield-lazygit/</guid><description><![CDATA[<p>jesseduffield/lazygit<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Command - Tag - My Notes</title><link>https://blog.emecas.net/tags/command/</link><description>Command - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 02 Dec 2026 17:19:32 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/command/" rel="self" type="application/rss+xml"/><item><title>Data Science at the Command Line, 2.5 Edition by Jeroen Janssens</title><link>https://blog.emecas.net/posts/2026-12-02-data-science-at-the-command-line-2-5-edition-by-jeroen-janss/</link><pubDate>Wed, 02 Dec 2026 17:19:32 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-02-data-science-at-the-command-line-2-5-edition-by-jeroen-janss/</guid><description><![CDATA[<p>Data Science at the Command Line, 2.5 Edition by Jeroen Janssens<br>
+Obtain, Scrub, Explore, and Model Data with Unix Power Tools</p>
+<p>Read it free online: <a href="https://dsatcl.jeroenjanssens.com/" target="_blank" rel="noopener noreffer ">https://dsatcl.jeroenjanssens.com/</a><br>
+Book cover, 2.5 Edition: <a href="https://blog.emecas.net/note-images/dsatcl-2-5-edition-cover.jpg" target="_blank" rel="noopener noreffer ">https://blog.emecas.net/note-images/dsatcl-2-5-edition-cover.jpg</a><a class="note-image note-image-portrait" href="/note-images/dsatcl-2-5-edition-cover.jpg"></a></p>
+<p>About the book<br>
+▸ Author: Jeroen Janssens · <a href="https://jeroenjanssens.com/" target="_blank" rel="noopener noreffer ">https://jeroenjanssens.com/</a><br>
+▸ Publisher: O’Reilly Media, second edition, October 2021<br>
+▸ Print copy: <a href="https://www.amazon.com/Data-Science-Command-Line-Explore-dp-1492087912/dp/1492087912" target="_blank" rel="noopener noreffer ">https://www.amazon.com/Data-Science-Command-Line-Explore-dp-1492087912/dp/1492087912</a><br>
+▸ Online edition: 2.5, last updated on December 2, 2026</p>]]></description></item><item><title>jesseduffield/lazygit</title><link>https://blog.emecas.net/posts/2026-04-08-jesseduffield-lazygit/</link><pubDate>Wed, 08 Apr 2026 11:02:51 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-04-08-jesseduffield-lazygit/</guid><description><![CDATA[<p>jesseduffield/lazygit<br>
 simple terminal UI for git commands<br>
 Go repository by jesseduffield, created in 2018, with 83,812 stars and 3,253 forks. License: MIT. Starred on 2026-04-08.<br>
 <a href="https://github.com/jesseduffield/lazygit" target="_blank" rel="noopener noreffer ">https://github.com/jesseduffield/lazygit</a></p>
@@ -50,9 +58,4 @@ Content<br>
 5. Simple routing overview. . . . . . . . . . . . . 4<br>
 6. Examples. . . . . . . . . . . . . . . . . . . . . . . . . . . 5<br>
 7. Additional operations. . . . . . . . . . . . . . . 10<br>
-8. About the author. . . . . . . . . . . . . . . . . . . . 11</p>]]></description></item><item><title>nvbn/thefuck</title><link>https://blog.emecas.net/posts/2018-07-15-nvbn-thefuck/</link><pubDate>Sun, 15 Jul 2018 22:59:05 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-07-15-nvbn-thefuck/</guid><description><![CDATA[<p>nvbn/thefuck<br>
-Magnificent app which corrects your previous console command.<br>
-Python repository by nvbn, created in 2015, with 97,952 stars and 3,978 forks. License: MIT. Starred on 2018-07-15.<br>
-<a href="https://github.com/nvbn/thefuck" target="_blank" rel="noopener noreffer ">https://github.com/nvbn/thefuck</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2018-07-15: <a href="https://github.com/nvbn/thefuck" target="_blank" rel="noopener noreffer ">nvbn/thefuck</a>.</em></p>]]></description></item></channel></rss>
+8. About the author. . . . . . . . . . . . . . . . . . . . 11</p>]]></description></item></channel></rss>
