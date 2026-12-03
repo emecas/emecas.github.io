@@ -32,4 +32,8 @@ Jakarta Connectors<br>
 Java repository by jakartaee, created in 2018, with 14 stars and 28 forks. Starred on 2019-08-18.<br>
 <a href="https://github.com/jakartaee/connectors" target="_blank" rel="noopener noreffer ">https://github.com/jakartaee/connectors</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2019-08-18: <a href="https://github.com/jakartaee/connectors" target="_blank" rel="noopener noreffer ">jakartaee/connectors</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2019-08-18: <a href="https://github.com/jakartaee/connectors" target="_blank" rel="noopener noreffer ">jakartaee/connectors</a>.</em></p>]]></description></item><item><title>Grizzly</title><link>https://blog.emecas.net/posts/2018-02-15-grizzly/</link><pubDate>Thu, 15 Feb 2018 11:02:21 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-02-15-grizzly/</guid><description><![CDATA[<p>Project Grizzly<br>
+NIO Event Development Simplified<br>
+<a href="https://javaee.github.io/grizzly/" target="_blank" rel="noopener noreffer ">https://javaee.github.io/grizzly/</a><br>
+repo: <a href="https://github.com/javaee/grizzly" target="_blank" rel="noopener noreffer ">https://github.com/javaee/grizzly</a></p>
+<p>Writing scalable server applications in the Java™ programming language has always been difficult. Before the advent of the Java New I/O API (NIO), thread management issues made it impossible for a server to scale to thousands of users. The Grizzly NIO framework has been designed to help developers to take advantage of the Java™ NIO API. Grizzly’s goal is to help developers to build scalable and robust servers using NIO as well as offering extended framework components: Web Framework (HTTP/S), WebSocket, Comet, and more!</p>]]></description></item></channel></rss>
