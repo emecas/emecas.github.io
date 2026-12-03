@@ -24,11 +24,11 @@ Homepage: <a href="https://uptime.kuma.pet" target="_blank" rel="noopener noreff
 <a href="https://github.com/louislam/uptime-kuma" target="_blank" rel="noopener noreffer ">https://github.com/louislam/uptime-kuma</a></p>
 <hr>
 <p><em>Source: starred on GitHub on 2026-09-18: <a href="https://github.com/louislam/uptime-kuma" target="_blank" rel="noopener noreffer ">louislam/uptime-kuma</a>.</em></p>]]></description></item><item><title>vitepress</title><link>https://blog.emecas.net/posts/2026-08-24-vitepress/</link><pubDate>Mon, 24 Aug 2026 20:17:18 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-08-24-vitepress/</guid><description><![CDATA[<p>vitepress<br>
-<a href="https://github.com/vuejs/vitepress" target="_blank" rel="noopener noreffer ">https://github.com/vuejs/vitepress</a></p>
-<p>Issue #213 in emecas/commitit, open, opened on 2026-08-24.<br>
-<a href="https://github.com/emecas/commitit/issues/213" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/213</a></p>
-<hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/213" target="_blank" rel="noopener noreffer ">#213</a> in emecas/commitit, opened on 2026-08-24.</em></p>]]></description></item><item><title>addyosmani/agent-skills</title><link>https://blog.emecas.net/posts/2026-08-16-addyosmani-agent-skills/</link><pubDate>Sun, 16 Aug 2026 15:50:45 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-08-16-addyosmani-agent-skills/</guid><description><![CDATA[<p>addyosmani/agent-skills<br>
+<strong>VitePress: Vite &amp; Vue Powered Static Site Generator</strong><br>
+Markdown to beautiful docs in minutes</p>
+<p>Logo, from vitepress.dev: <a href="https://blog.emecas.net/note-images/vitepress-logo.png" target="_blank" rel="noopener noreffer ">https://blog.emecas.net/note-images/vitepress-logo.png</a><a class="note-image note-image-portrait" href="/note-images/vitepress-logo.png"></a></p>
+<h2 id="what-it-is">What it is</h2>
+<p>VitePress is a static site generator for fast, content-centric websites: you write Markdown, it applies a theme and generates static HTML pages that can be deployed anywhere. It is built on Vite and Vue 3, is MIT licensed, and is the successor to VuePress 1 (Vue 2 and webpack).</p>]]></description></item><item><title>addyosmani/agent-skills</title><link>https://blog.emecas.net/posts/2026-08-16-addyosmani-agent-skills/</link><pubDate>Sun, 16 Aug 2026 15:50:45 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-08-16-addyosmani-agent-skills/</guid><description><![CDATA[<p>addyosmani/agent-skills<br>
 Production-grade engineering skills for AI coding agents.<br>
 JavaScript repository by addyosmani, created in 2026, with 115,271 stars and 12,104 forks. License: MIT. Starred on 2026-08-16.<br>
 Homepage: <a href="https://skills.addy.ie" target="_blank" rel="noopener noreffer ">https://skills.addy.ie</a><br>

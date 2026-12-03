@@ -11,8 +11,10 @@ Repo: <a href="https://github.com/agrestio/agrest" target="_blank" rel="noopener
 <a href="http://nosql-database.org/" target="_blank" rel="noopener noreffer ">http://nosql-database.org/</a><br>
 Your Ultimate Guide to the<br>
 Non - Relational Universe!</p>
-<hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/1cb8aff92e6e3408c2a14270c4a61f7c4a0c15c6" target="_blank" rel="noopener noreffer "><code>1cb8aff</code></a> in My-Notes.</em></p>]]></description></item><item><title>MongoDB Vs SQL</title><link>https://blog.emecas.net/posts/2013-04-01-mongodb-vs-sql/</link><pubDate>Mon, 01 Apr 2013 02:17:09 +0200</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-04-01-mongodb-vs-sql/</guid><description><![CDATA[<p>MongoDB Vs SQL<br>
+<p>A bookmark from April 2013 to the &ldquo;NoSQL Archive&rdquo; at nosql-database.org: one long page that tried to put every non-relational database on a single map, kept by Prof. Dr. Stefan Edlich in Berlin. The two lines above are its tagline, copied from the page. The address still answers, but today it belongs to a different site.</p>
+<h2 id="a-tour-of-the-non-relational-universe-april-2013">A tour of the Non-Relational Universe, April 2013</h2>
+<p>Archived copy (2013-04-24, the day of the note): <a href="http://web.archive.org/web/20130424130413/http://nosql-database.org/" target="_blank" rel="noopener noreffer ">http://web.archive.org/web/20130424130413/http://nosql-database.org/</a><br>
+The page opened with a definition:</p>]]></description></item><item><title>MongoDB Vs SQL</title><link>https://blog.emecas.net/posts/2013-04-01-mongodb-vs-sql/</link><pubDate>Mon, 01 Apr 2013 02:17:09 +0200</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-04-01-mongodb-vs-sql/</guid><description><![CDATA[<p>MongoDB Vs SQL<br>
 SQL to Aggregation Framework Mapping Chart<br>
 MongoDB&rsquo;s chart of SQL aggregation terms and the aggregation pipeline stages that do the same job: WHERE and HAVING are $match, GROUP BY is $group, SELECT is $project, ORDER BY is $sort, LIMIT is $limit, and SUM() and COUNT() are $sum. In 2013 (MongoDB 2.4) a join had no stage of its own; today it is $lookup.<br>
 <a href="https://www.mongodb.com/docs/manual/reference/sql-aggregation-comparison/" target="_blank" rel="noopener noreffer ">https://www.mongodb.com/docs/manual/reference/sql-aggregation-comparison/</a><sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup><br>
