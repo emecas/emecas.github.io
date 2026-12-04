@@ -1,4 +1,30 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Developer Tools - Category - My Notes</title><link>https://blog.emecas.net/categories/developer-tools/</link><description>Developer Tools - Category - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 02 Dec 2026 17:19:32 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/categories/developer-tools/" rel="self" type="application/rss+xml"/><item><title>Data Science at the Command Line, 2.5 Edition by Jeroen Janssens</title><link>https://blog.emecas.net/posts/2026-12-02-data-science-at-the-command-line-2-5-edition-by-jeroen-janss/</link><pubDate>Wed, 02 Dec 2026 17:19:32 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-02-data-science-at-the-command-line-2-5-edition-by-jeroen-janss/</guid><description><![CDATA[<p>Data Science at the Command Line, 2.5 Edition by Jeroen Janssens<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Developer Tools - Category - My Notes</title><link>https://blog.emecas.net/categories/developer-tools/</link><description>Developer Tools - Category - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 04 Dec 2026 00:26:15 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/categories/developer-tools/" rel="self" type="application/rss+xml"/><item><title>ArcadeData/arcadedb</title><link>https://blog.emecas.net/posts/2026-12-04-arcadedata-arcadedb/</link><pubDate>Fri, 04 Dec 2026 00:26:15 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-04-arcadedata-arcadedb/</guid><description><![CDATA[<p>ArcadeData/arcadedb<br>
+<a class="note-image note-image-logo" href="https://arcadedb.com/" title="https://arcadedb.com/"></a><br>
+ArcadeDB Multi-Model Database, one DBMS that supports SQL, Cypher, Gremlin, HTTP/JSON, MongoDB and Redis. ArcadeDB is a conceptual fork of OrientDB, the first Multi-Model DBMS. ArcadeDB supports Vector Embeddings.<br>
+Java repository by ArcadeData, created in 2021, with 1,279 stars and 177 forks. License: Apache-2.0. Starred on 2026-12-04.<br>
+Homepage: <a href="https://arcadedb.com" target="_blank" rel="noopener noreffer ">https://arcadedb.com</a><br>
+<a href="https://github.com/ArcadeData/arcadedb" target="_blank" rel="noopener noreffer ">https://github.com/ArcadeData/arcadedb</a></p>
+<hr>
+<p><em>Source: starred on GitHub on 2026-12-04: <a href="https://github.com/ArcadeData/arcadedb" target="_blank" rel="noopener noreffer ">ArcadeData/arcadedb</a>.</em></p>]]></description></item><item><title>LadybugDB/ladybug</title><link>https://blog.emecas.net/posts/2026-12-04-ladybugdb-ladybug/</link><pubDate>Fri, 04 Dec 2026 00:26:05 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-04-ladybugdb-ladybug/</guid><description><![CDATA[<p>LadybugDB/ladybug<br>
+<a class="note-image note-image-logo" href="https://ladybugdb.com/" title="https://ladybugdb.com/"></a><br>
+LadybugDB: an embedded columnar graph database. Supports cypher over transactional local storage and object storage.<br>
+C++ repository by LadybugDB, created in 2025, with 1,990 stars and 183 forks. License: MIT. Starred on 2026-12-04.<br>
+Homepage: <a href="https://ladybugdb.com/" target="_blank" rel="noopener noreffer ">https://ladybugdb.com/</a><br>
+<a href="https://github.com/LadybugDB/ladybug" target="_blank" rel="noopener noreffer ">https://github.com/LadybugDB/ladybug</a></p>
+<hr>
+<p><em>Source: starred on GitHub on 2026-12-04: <a href="https://github.com/LadybugDB/ladybug" target="_blank" rel="noopener noreffer ">LadybugDB/ladybug</a>.</em></p>]]></description></item><item><title>Lakr233/vphone-cli</title><link>https://blog.emecas.net/posts/2026-12-03-lakr233-vphone-cli/</link><pubDate>Thu, 03 Dec 2026 05:02:04 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-03-lakr233-vphone-cli/</guid><description><![CDATA[<p>Lakr233/vphone-cli<br>
+<a class="note-image note-image-logo" href="https://lakr233.github.io/vphone-cli/" title="https://lakr233.github.io/vphone-cli/"></a><br>
+Run a virtual iPhone on an Apple Silicon Mac.<br>
+Swift repository by Lakr233, created in 2026, with 17,244 stars and 2,016 forks. License: MIT. Starred on 2026-12-03.<br>
+<a href="https://github.com/Lakr233/vphone-cli" target="_blank" rel="noopener noreffer ">https://github.com/Lakr233/vphone-cli</a></p>
+<hr>
+<p><em>Source: starred on GitHub on 2026-12-03: <a href="https://github.com/Lakr233/vphone-cli" target="_blank" rel="noopener noreffer ">Lakr233/vphone-cli</a>.</em></p>]]></description></item><item><title>HQarroum/docker-android</title><link>https://blog.emecas.net/posts/2026-12-03-hqarroum-docker-android/</link><pubDate>Thu, 03 Dec 2026 05:00:59 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-03-hqarroum-docker-android/</guid><description><![CDATA[<p>HQarroum/docker-android<br>
+<a class="note-image note-image-logo" href="https://github.com/HQarroum/docker-android" title="https://github.com/HQarroum/docker-android"></a><br>
+🤖 A minimal and customizable Docker image running the Android emulator as a service.<br>
+Shell repository by HQarroum, created in 2023, with 7,853 stars and 616 forks. License: MIT. Starred on 2026-12-03.<br>
+<a href="https://github.com/HQarroum/docker-android" target="_blank" rel="noopener noreffer ">https://github.com/HQarroum/docker-android</a></p>
+<hr>
+<p><em>Source: starred on GitHub on 2026-12-03: <a href="https://github.com/HQarroum/docker-android" target="_blank" rel="noopener noreffer ">HQarroum/docker-android</a>.</em></p>]]></description></item><item><title>Data Science at the Command Line, 2.5 Edition by Jeroen Janssens</title><link>https://blog.emecas.net/posts/2026-12-02-data-science-at-the-command-line-2-5-edition-by-jeroen-janss/</link><pubDate>Wed, 02 Dec 2026 17:19:32 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-02-data-science-at-the-command-line-2-5-edition-by-jeroen-janss/</guid><description><![CDATA[<p>Data Science at the Command Line, 2.5 Edition by Jeroen Janssens<br>
 Obtain, Scrub, Explore, and Model Data with Unix Power Tools</p>
 <p>Read it free online: <a href="https://dsatcl.jeroenjanssens.com/" target="_blank" rel="noopener noreffer ">https://dsatcl.jeroenjanssens.com/</a><br>
 Book cover, 2.5 Edition: <a href="https://blog.emecas.net/note-images/dsatcl-2-5-edition-cover.jpg" target="_blank" rel="noopener noreffer ">https://blog.emecas.net/note-images/dsatcl-2-5-edition-cover.jpg</a><a class="note-image note-image-portrait" href="/note-images/dsatcl-2-5-edition-cover.jpg"></a></p>
@@ -40,26 +66,4 @@ March 3, 2025 that the project was ending, it wasn&rsquo;t something I could ign
 since co-founder Sallar left, he had been the only active maintainer, and that the project&rsquo;s scope,
 across operating systems, mobile platforms and third-party services, with ongoing security
 requirements, was too much for one person. On June 26, 2025 the desktop app&rsquo;s repository was
-archived and is now read-only, like the rest of the project.</p>]]></description></item><item><title>keepassxreboot/keepassxc</title><link>https://blog.emecas.net/posts/2026-11-24-keepassxreboot-keepassxc/</link><pubDate>Tue, 24 Nov 2026 02:36:33 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-24-keepassxreboot-keepassxc/</guid><description><![CDATA[<p>keepassxreboot/keepassxc<br>
-KeePassXC is a cross-platform community-driven port of the Windows application “KeePass Password Safe”.<br>
-C++ repository by keepassxreboot, created in 2016, with 30,136 stars and 2,069 forks. Starred on 2026-11-24.<br>
-Homepage: <a href="https://keepassxc.org/" target="_blank" rel="noopener noreffer ">https://keepassxc.org/</a><br>
-<a href="https://github.com/keepassxreboot/keepassxc" target="_blank" rel="noopener noreffer ">https://github.com/keepassxreboot/keepassxc</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2026-11-24: <a href="https://github.com/keepassxreboot/keepassxc" target="_blank" rel="noopener noreffer ">keepassxreboot/keepassxc</a>.</em></p>]]></description></item><item><title>mattpocock/skills</title><link>https://blog.emecas.net/posts/2026-08-16-mattpocock-skills/</link><pubDate>Sun, 16 Aug 2026 15:47:21 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-08-16-mattpocock-skills/</guid><description><![CDATA[<p>mattpocock/skills<br>
-Skills for Real Engineers. Straight from my .agents directory.<br>
-Shell repository by mattpocock, created in 2026, with 321,085 stars and 26,920 forks. License: MIT. Starred on 2026-08-16.<br>
-Homepage: <a href="https://aihero.dev/skills" target="_blank" rel="noopener noreffer ">https://aihero.dev/skills</a><br>
-<a href="https://github.com/mattpocock/skills" target="_blank" rel="noopener noreffer ">https://github.com/mattpocock/skills</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2026-08-16: <a href="https://github.com/mattpocock/skills" target="_blank" rel="noopener noreffer ">mattpocock/skills</a>.</em></p>]]></description></item><item><title>Mise</title><link>https://blog.emecas.net/posts/2026-04-29-mise/</link><pubDate>Wed, 29 Apr 2026 17:14:38 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-04-29-mise/</guid><description><![CDATA[<p>Mise<br>
-<a href="https://mise.jdx.dev/" target="_blank" rel="noopener noreffer ">https://mise.jdx.dev/</a><br>
-Your dev env,already prepped. One tool to manage languages, env vars, and tasks per project, reproducibly.</p>
-<p>Everything in its place, before you code.<br>
-In a professional kitchen, mise en place is the ritual of prep: knives sharpened, onions diced, stock warm, station clean. The work before the work.<br>
-mise does the same for your dev env. It activates the right language versions, loads the right env vars, and wires up the right tasks for the commands you run.</p>]]></description></item><item><title>jesseduffield/lazygit</title><link>https://blog.emecas.net/posts/2026-04-08-jesseduffield-lazygit/</link><pubDate>Wed, 08 Apr 2026 11:02:51 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-04-08-jesseduffield-lazygit/</guid><description><![CDATA[<p>jesseduffield/lazygit<br>
-simple terminal UI for git commands<br>
-Go repository by jesseduffield, created in 2018, with 83,812 stars and 3,253 forks. License: MIT. Starred on 2026-04-08.<br>
-<a href="https://github.com/jesseduffield/lazygit" target="_blank" rel="noopener noreffer ">https://github.com/jesseduffield/lazygit</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2026-04-08: <a href="https://github.com/jesseduffield/lazygit" target="_blank" rel="noopener noreffer ">jesseduffield/lazygit</a>.</em></p>]]></description></item></channel></rss>
+archived and is now read-only, like the rest of the project.</p>]]></description></item></channel></rss>

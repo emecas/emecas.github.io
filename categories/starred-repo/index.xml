@@ -1,4 +1,53 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Starred Repo - Category - My Notes</title><link>https://blog.emecas.net/categories/starred-repo/</link><description>Starred Repo - Category - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 01 Dec 2026 18:51:11 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/categories/starred-repo/" rel="self" type="application/rss+xml"/><item><title>apache/seatunnel</title><link>https://blog.emecas.net/posts/2026-12-01-apache-seatunnel/</link><pubDate>Tue, 01 Dec 2026 18:51:11 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-01-apache-seatunnel/</guid><description><![CDATA[<p>apache/seatunnel<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Starred Repo - Category - My Notes</title><link>https://blog.emecas.net/categories/starred-repo/</link><description>Starred Repo - Category - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 04 Dec 2026 15:38:03 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/categories/starred-repo/" rel="self" type="application/rss+xml"/><item><title>NousResearch/hermes-agent</title><link>https://blog.emecas.net/posts/2026-12-04-nousresearch-hermes-agent/</link><pubDate>Fri, 04 Dec 2026 15:38:03 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-04-nousresearch-hermes-agent/</guid><description><![CDATA[<p>NousResearch/hermes-agent<br>
+<a class="note-image note-image-logo" href="https://hermes-agent.nousresearch.com/" title="https://hermes-agent.nousresearch.com/"></a><br>
+The agent that grows with you<br>
+Python repository by NousResearch, created in 2025, with 268,271 stars and 61,132 forks. License: MIT. Starred on 2026-12-04.<br>
+Homepage: <a href="https://hermes-agent.nousresearch.com" target="_blank" rel="noopener noreffer ">https://hermes-agent.nousresearch.com</a><br>
+<a href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener noreffer ">https://github.com/NousResearch/hermes-agent</a></p>
+<hr>
+<p><em>Source: starred on GitHub on 2026-12-04: <a href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener noreffer ">NousResearch/hermes-agent</a>.</em></p>]]></description></item><item><title>EnkrateiaLucca/hermes-course</title><link>https://blog.emecas.net/posts/2026-12-04-enkrateialucca-hermes-course/</link><pubDate>Fri, 04 Dec 2026 12:56:37 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-04-enkrateialucca-hermes-course/</guid><description><![CDATA[<p>EnkrateiaLucca/hermes-course<br>
+HTML repository by EnkrateiaLucca, created in 2026, with 14 stars and 10 forks. Starred on 2026-12-04.<br>
+<a href="https://github.com/EnkrateiaLucca/hermes-course" target="_blank" rel="noopener noreffer ">https://github.com/EnkrateiaLucca/hermes-course</a></p>
+<hr>
+<p><em>Source: starred on GitHub on 2026-12-04: <a href="https://github.com/EnkrateiaLucca/hermes-course" target="_blank" rel="noopener noreffer ">EnkrateiaLucca/hermes-course</a>.</em></p>]]></description></item><item><title>opensearch-project/OpenSearch</title><link>https://blog.emecas.net/posts/2026-12-04-opensearch-project-opensearch/</link><pubDate>Fri, 04 Dec 2026 00:37:47 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-04-opensearch-project-opensearch/</guid><description><![CDATA[<p>opensearch-project/OpenSearch<br>
+<a class="note-image note-image-logo" href="https://opensearch.org/" title="https://opensearch.org/"></a><br>
+🔎 Open source distributed and RESTful search engine.<br>
+Java repository by opensearch-project, created in 2021, with 14,113 stars and 3,035 forks. License: Apache-2.0. Starred on 2026-12-04.<br>
+Homepage: <a href="https://opensearch.org/docs/latest/opensearch/index/" target="_blank" rel="noopener noreffer ">https://opensearch.org/docs/latest/opensearch/index/</a><br>
+<a href="https://github.com/opensearch-project/OpenSearch" target="_blank" rel="noopener noreffer ">https://github.com/opensearch-project/OpenSearch</a></p>
+<hr>
+<p><em>Source: starred on GitHub on 2026-12-04: <a href="https://github.com/opensearch-project/OpenSearch" target="_blank" rel="noopener noreffer ">opensearch-project/OpenSearch</a>.</em></p>]]></description></item><item><title>langchain4j/langchain4j</title><link>https://blog.emecas.net/posts/2026-12-04-langchain4j-langchain4j/</link><pubDate>Fri, 04 Dec 2026 00:36:31 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-04-langchain4j-langchain4j/</guid><description><![CDATA[<p>langchain4j/langchain4j<br>
+<a class="note-image note-image-logo" href="https://docs.langchain4j.dev/" title="https://docs.langchain4j.dev/"></a><br>
+LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agents and RAG easy. It integrates seamlessly with enterprise Java frameworks like Quarkus and Spring Boot.<br>
+Java repository by langchain4j, created in 2023, with 13,481 stars and 2,730 forks. License: Apache-2.0. Starred on 2026-12-04.<br>
+Homepage: <a href="https://docs.langchain4j.dev" target="_blank" rel="noopener noreffer ">https://docs.langchain4j.dev</a><br>
+<a href="https://github.com/langchain4j/langchain4j" target="_blank" rel="noopener noreffer ">https://github.com/langchain4j/langchain4j</a></p>]]></description></item><item><title>ArcadeData/arcadedb</title><link>https://blog.emecas.net/posts/2026-12-04-arcadedata-arcadedb/</link><pubDate>Fri, 04 Dec 2026 00:26:15 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-04-arcadedata-arcadedb/</guid><description><![CDATA[<p>ArcadeData/arcadedb<br>
+<a class="note-image note-image-logo" href="https://arcadedb.com/" title="https://arcadedb.com/"></a><br>
+ArcadeDB Multi-Model Database, one DBMS that supports SQL, Cypher, Gremlin, HTTP/JSON, MongoDB and Redis. ArcadeDB is a conceptual fork of OrientDB, the first Multi-Model DBMS. ArcadeDB supports Vector Embeddings.<br>
+Java repository by ArcadeData, created in 2021, with 1,279 stars and 177 forks. License: Apache-2.0. Starred on 2026-12-04.<br>
+Homepage: <a href="https://arcadedb.com" target="_blank" rel="noopener noreffer ">https://arcadedb.com</a><br>
+<a href="https://github.com/ArcadeData/arcadedb" target="_blank" rel="noopener noreffer ">https://github.com/ArcadeData/arcadedb</a></p>
+<hr>
+<p><em>Source: starred on GitHub on 2026-12-04: <a href="https://github.com/ArcadeData/arcadedb" target="_blank" rel="noopener noreffer ">ArcadeData/arcadedb</a>.</em></p>]]></description></item><item><title>LadybugDB/ladybug</title><link>https://blog.emecas.net/posts/2026-12-04-ladybugdb-ladybug/</link><pubDate>Fri, 04 Dec 2026 00:26:05 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-04-ladybugdb-ladybug/</guid><description><![CDATA[<p>LadybugDB/ladybug<br>
+<a class="note-image note-image-logo" href="https://ladybugdb.com/" title="https://ladybugdb.com/"></a><br>
+LadybugDB: an embedded columnar graph database. Supports cypher over transactional local storage and object storage.<br>
+C++ repository by LadybugDB, created in 2025, with 1,990 stars and 183 forks. License: MIT. Starred on 2026-12-04.<br>
+Homepage: <a href="https://ladybugdb.com/" target="_blank" rel="noopener noreffer ">https://ladybugdb.com/</a><br>
+<a href="https://github.com/LadybugDB/ladybug" target="_blank" rel="noopener noreffer ">https://github.com/LadybugDB/ladybug</a></p>
+<hr>
+<p><em>Source: starred on GitHub on 2026-12-04: <a href="https://github.com/LadybugDB/ladybug" target="_blank" rel="noopener noreffer ">LadybugDB/ladybug</a>.</em></p>]]></description></item><item><title>Lakr233/vphone-cli</title><link>https://blog.emecas.net/posts/2026-12-03-lakr233-vphone-cli/</link><pubDate>Thu, 03 Dec 2026 05:02:04 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-03-lakr233-vphone-cli/</guid><description><![CDATA[<p>Lakr233/vphone-cli<br>
+<a class="note-image note-image-logo" href="https://lakr233.github.io/vphone-cli/" title="https://lakr233.github.io/vphone-cli/"></a><br>
+Run a virtual iPhone on an Apple Silicon Mac.<br>
+Swift repository by Lakr233, created in 2026, with 17,244 stars and 2,016 forks. License: MIT. Starred on 2026-12-03.<br>
+<a href="https://github.com/Lakr233/vphone-cli" target="_blank" rel="noopener noreffer ">https://github.com/Lakr233/vphone-cli</a></p>
+<hr>
+<p><em>Source: starred on GitHub on 2026-12-03: <a href="https://github.com/Lakr233/vphone-cli" target="_blank" rel="noopener noreffer ">Lakr233/vphone-cli</a>.</em></p>]]></description></item><item><title>HQarroum/docker-android</title><link>https://blog.emecas.net/posts/2026-12-03-hqarroum-docker-android/</link><pubDate>Thu, 03 Dec 2026 05:00:59 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-03-hqarroum-docker-android/</guid><description><![CDATA[<p>HQarroum/docker-android<br>
+<a class="note-image note-image-logo" href="https://github.com/HQarroum/docker-android" title="https://github.com/HQarroum/docker-android"></a><br>
+🤖 A minimal and customizable Docker image running the Android emulator as a service.<br>
+Shell repository by HQarroum, created in 2023, with 7,853 stars and 616 forks. License: MIT. Starred on 2026-12-03.<br>
+<a href="https://github.com/HQarroum/docker-android" target="_blank" rel="noopener noreffer ">https://github.com/HQarroum/docker-android</a></p>
+<hr>
+<p><em>Source: starred on GitHub on 2026-12-03: <a href="https://github.com/HQarroum/docker-android" target="_blank" rel="noopener noreffer ">HQarroum/docker-android</a>.</em></p>]]></description></item><item><title>apache/seatunnel</title><link>https://blog.emecas.net/posts/2026-12-01-apache-seatunnel/</link><pubDate>Tue, 01 Dec 2026 18:51:11 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-01-apache-seatunnel/</guid><description><![CDATA[<p>apache/seatunnel<br>
 SeaTunnel is a multimodal, high-performance, distributed, massive data integration tool.<br>
 Java repository by apache, created in 2017, with 9,846 stars and 2,479 forks. License: Apache-2.0. Starred on 2026-12-01.<br>
 Homepage: <a href="https://seatunnel.apache.org/" target="_blank" rel="noopener noreffer ">https://seatunnel.apache.org/</a><br>
@@ -10,52 +59,4 @@ Java repository by StarRocks, created in 2021, with 12,305 stars and 2,699 forks
 Homepage: <a href="https://starrocks.io" target="_blank" rel="noopener noreffer ">https://starrocks.io</a><br>
 <a href="https://github.com/StarRocks/starrocks" target="_blank" rel="noopener noreffer ">https://github.com/StarRocks/starrocks</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-12-01: <a href="https://github.com/StarRocks/starrocks" target="_blank" rel="noopener noreffer ">StarRocks/starrocks</a>.</em></p>]]></description></item><item><title>kubernetes-sigs/kind</title><link>https://blog.emecas.net/posts/2026-11-29-kubernetes-sigs-kind/</link><pubDate>Sun, 29 Nov 2026 02:58:52 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-29-kubernetes-sigs-kind/</guid><description><![CDATA[<p>kubernetes-sigs/kind<br>
-Kubernetes IN Docker - local clusters for testing Kubernetes<br>
-Go repository by kubernetes-sigs, created in 2018, with 15,655 stars and 1,836 forks. License: Apache-2.0. Starred on 2026-11-29.<br>
-Homepage: <a href="https://kind.sigs.k8s.io/" target="_blank" rel="noopener noreffer ">https://kind.sigs.k8s.io/</a><br>
-<a href="https://github.com/kubernetes-sigs/kind" target="_blank" rel="noopener noreffer ">https://github.com/kubernetes-sigs/kind</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2026-11-29: <a href="https://github.com/kubernetes-sigs/kind" target="_blank" rel="noopener noreffer ">kubernetes-sigs/kind</a>.</em></p>]]></description></item><item><title>dizitart/bcup2kdbx</title><link>https://blog.emecas.net/posts/2026-11-26-dizitart-bcup2kdbx/</link><pubDate>Thu, 26 Nov 2026 02:28:22 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-26-dizitart-bcup2kdbx/</guid><description><![CDATA[<p>dizitart/bcup2kdbx<br>
-Convert a Buttercup vault (.bcup) into a KDBX 4 (KeePass) database, preserving groups, fields, attachments and trash<br>
-JavaScript repository by dizitart, created in 2026, with 1 stars and 1 forks. License: Apache-2.0. Starred on 2026-11-26.<br>
-Homepage: <a href="https://www.npmjs.com/package/@dizitart/bcup2kdbx" target="_blank" rel="noopener noreffer ">https://www.npmjs.com/package/@dizitart/bcup2kdbx</a><br>
-<a href="https://github.com/dizitart/bcup2kdbx" target="_blank" rel="noopener noreffer ">https://github.com/dizitart/bcup2kdbx</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2026-11-26: <a href="https://github.com/dizitart/bcup2kdbx" target="_blank" rel="noopener noreffer ">dizitart/bcup2kdbx</a>.</em></p>]]></description></item><item><title>keepassxreboot/keepassxc</title><link>https://blog.emecas.net/posts/2026-11-24-keepassxreboot-keepassxc/</link><pubDate>Tue, 24 Nov 2026 02:36:33 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-24-keepassxreboot-keepassxc/</guid><description><![CDATA[<p>keepassxreboot/keepassxc<br>
-KeePassXC is a cross-platform community-driven port of the Windows application “KeePass Password Safe”.<br>
-C++ repository by keepassxreboot, created in 2016, with 30,136 stars and 2,069 forks. Starred on 2026-11-24.<br>
-Homepage: <a href="https://keepassxc.org/" target="_blank" rel="noopener noreffer ">https://keepassxc.org/</a><br>
-<a href="https://github.com/keepassxreboot/keepassxc" target="_blank" rel="noopener noreffer ">https://github.com/keepassxreboot/keepassxc</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2026-11-24: <a href="https://github.com/keepassxreboot/keepassxc" target="_blank" rel="noopener noreffer ">keepassxreboot/keepassxc</a>.</em></p>]]></description></item><item><title>VoltAgent/awesome-agent-skills</title><link>https://blog.emecas.net/posts/2026-11-23-voltagent-awesome-agent-skills/</link><pubDate>Mon, 23 Nov 2026 19:40:58 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-23-voltagent-awesome-agent-skills/</guid><description><![CDATA[<p>VoltAgent/awesome-agent-skills<br>
-A curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.<br>
-Repository by VoltAgent, created in 2025, with 37,517 stars and 4,221 forks. License: MIT. Starred on 2026-11-23.<br>
-Homepage: <a href="https://mobile-starterkit.getdesign.md/" target="_blank" rel="noopener noreffer ">https://mobile-starterkit.getdesign.md/</a><br>
-<a href="https://github.com/VoltAgent/awesome-agent-skills" target="_blank" rel="noopener noreffer ">https://github.com/VoltAgent/awesome-agent-skills</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2026-11-23: <a href="https://github.com/VoltAgent/awesome-agent-skills" target="_blank" rel="noopener noreffer ">VoltAgent/awesome-agent-skills</a>.</em></p>]]></description></item><item><title>harbor-framework/terminal-bench</title><link>https://blog.emecas.net/posts/2026-11-23-harbor-framework-terminal-bench/</link><pubDate>Mon, 23 Nov 2026 16:44:38 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-23-harbor-framework-terminal-bench/</guid><description><![CDATA[<p>harbor-framework/terminal-bench<br>
-Measuring and evolving with the frontier of agent work<br>
-Python repository by harbor-framework, created in 2026, with 1,133 stars and 667 forks. License: Apache-2.0. Starred on 2026-11-23.<br>
-Homepage: <a href="https://tbench.ai" target="_blank" rel="noopener noreffer ">https://tbench.ai</a><br>
-<a href="https://github.com/harbor-framework/terminal-bench" target="_blank" rel="noopener noreffer ">https://github.com/harbor-framework/terminal-bench</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2026-11-23: <a href="https://github.com/harbor-framework/terminal-bench" target="_blank" rel="noopener noreffer ">harbor-framework/terminal-bench</a>.</em></p>]]></description></item><item><title>RichmondAlake/agent_harness_course</title><link>https://blog.emecas.net/posts/2026-11-23-richmondalake-agent-harness-course/</link><pubDate>Mon, 23 Nov 2026 16:18:48 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-23-richmondalake-agent-harness-course/</guid><description><![CDATA[<p>RichmondAlake/agent_harness_course<br>
-Technical companion to the O&rsquo;Reilly Harness Engineering for AI Agents workshop<br>
-Jupyter Notebook repository by RichmondAlake, created in 2026, with 47 stars and 23 forks. Starred on 2026-11-23.<br>
-Homepage: <a href="https://www.oreilly.com/live-events/harness-engineering-for-ai-agents/0642572381264" target="_blank" rel="noopener noreffer ">https://www.oreilly.com/live-events/harness-engineering-for-ai-agents/0642572381264</a><br>
-<a href="https://github.com/RichmondAlake/agent_harness_course" target="_blank" rel="noopener noreffer ">https://github.com/RichmondAlake/agent_harness_course</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2026-11-23: <a href="https://github.com/RichmondAlake/agent_harness_course" target="_blank" rel="noopener noreffer ">RichmondAlake/agent_harness_course</a>.</em></p>]]></description></item><item><title>conorbronsdon/avoid-ai-writing</title><link>https://blog.emecas.net/posts/2026-11-22-conorbronsdon-avoid-ai-writing/</link><pubDate>Sun, 22 Nov 2026 03:42:56 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-22-conorbronsdon-avoid-ai-writing/</guid><description><![CDATA[<p>conorbronsdon/avoid-ai-writing<br>
-Skill that audits and rewrites content to remove AI writing patterns. Use it with your favorite agents including Claude Code, OpenClaw, Codex, and Hermes.<br>
-JavaScript repository by conorbronsdon, created in 2026, with 5,997 stars and 496 forks. License: MIT. Starred on 2026-11-22.<br>
-Homepage: <a href="https://chainofthought.show/go/avoid-ai-writing/" target="_blank" rel="noopener noreffer ">https://chainofthought.show/go/avoid-ai-writing/</a><br>
-<a href="https://github.com/conorbronsdon/avoid-ai-writing" target="_blank" rel="noopener noreffer ">https://github.com/conorbronsdon/avoid-ai-writing</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2026-11-22: <a href="https://github.com/conorbronsdon/avoid-ai-writing" target="_blank" rel="noopener noreffer ">conorbronsdon/avoid-ai-writing</a>.</em></p>]]></description></item><item><title>opensandbox-group/OpenSandbox</title><link>https://blog.emecas.net/posts/2026-11-22-opensandbox-group-opensandbox/</link><pubDate>Sun, 22 Nov 2026 03:42:15 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-22-opensandbox-group-opensandbox/</guid><description><![CDATA[<p>opensandbox-group/OpenSandbox<br>
-Secure, Fast, and Extensible Sandbox runtime for AI agents.<br>
-Go repository by opensandbox-group, created in 2025, with 17,810 stars and 1,720 forks. License: Apache-2.0. Starred on 2026-11-22.<br>
-Homepage: <a href="https://open-sandbox.ai" target="_blank" rel="noopener noreffer ">https://open-sandbox.ai</a><br>
-<a href="https://github.com/opensandbox-group/OpenSandbox" target="_blank" rel="noopener noreffer ">https://github.com/opensandbox-group/OpenSandbox</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2026-11-22: <a href="https://github.com/opensandbox-group/OpenSandbox" target="_blank" rel="noopener noreffer ">opensandbox-group/OpenSandbox</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2026-12-01: <a href="https://github.com/StarRocks/starrocks" target="_blank" rel="noopener noreffer ">StarRocks/starrocks</a>.</em></p>]]></description></item></channel></rss>

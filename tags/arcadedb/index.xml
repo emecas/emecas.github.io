@@ -1,0 +1,8 @@
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Arcadedb - Tag - My Notes</title><link>https://blog.emecas.net/tags/arcadedb/</link><description>Arcadedb - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 04 Dec 2026 00:26:15 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/arcadedb/" rel="self" type="application/rss+xml"/><item><title>ArcadeData/arcadedb</title><link>https://blog.emecas.net/posts/2026-12-04-arcadedata-arcadedb/</link><pubDate>Fri, 04 Dec 2026 00:26:15 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-04-arcadedata-arcadedb/</guid><description><![CDATA[<p>ArcadeData/arcadedb<br>
+<a class="note-image note-image-logo" href="https://arcadedb.com/" title="https://arcadedb.com/"></a><br>
+ArcadeDB Multi-Model Database, one DBMS that supports SQL, Cypher, Gremlin, HTTP/JSON, MongoDB and Redis. ArcadeDB is a conceptual fork of OrientDB, the first Multi-Model DBMS. ArcadeDB supports Vector Embeddings.<br>
+Java repository by ArcadeData, created in 2021, with 1,279 stars and 177 forks. License: Apache-2.0. Starred on 2026-12-04.<br>
+Homepage: <a href="https://arcadedb.com" target="_blank" rel="noopener noreffer ">https://arcadedb.com</a><br>
+<a href="https://github.com/ArcadeData/arcadedb" target="_blank" rel="noopener noreffer ">https://github.com/ArcadeData/arcadedb</a></p>
+<hr>
+<p><em>Source: starred on GitHub on 2026-12-04: <a href="https://github.com/ArcadeData/arcadedb" target="_blank" rel="noopener noreffer ">ArcadeData/arcadedb</a>.</em></p>]]></description></item></channel></rss>

@@ -1,4 +1,11 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>C++ - Tag - My Notes</title><link>https://blog.emecas.net/tags/c++/</link><description>C++ - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 24 Nov 2026 02:36:33 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/c++/" rel="self" type="application/rss+xml"/><item><title>keepassxreboot/keepassxc</title><link>https://blog.emecas.net/posts/2026-11-24-keepassxreboot-keepassxc/</link><pubDate>Tue, 24 Nov 2026 02:36:33 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-24-keepassxreboot-keepassxc/</guid><description><![CDATA[<p>keepassxreboot/keepassxc<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>C++ - Tag - My Notes</title><link>https://blog.emecas.net/tags/c++/</link><description>C++ - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 04 Dec 2026 00:26:05 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/c++/" rel="self" type="application/rss+xml"/><item><title>LadybugDB/ladybug</title><link>https://blog.emecas.net/posts/2026-12-04-ladybugdb-ladybug/</link><pubDate>Fri, 04 Dec 2026 00:26:05 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-04-ladybugdb-ladybug/</guid><description><![CDATA[<p>LadybugDB/ladybug<br>
+<a class="note-image note-image-logo" href="https://ladybugdb.com/" title="https://ladybugdb.com/"></a><br>
+LadybugDB: an embedded columnar graph database. Supports cypher over transactional local storage and object storage.<br>
+C++ repository by LadybugDB, created in 2025, with 1,990 stars and 183 forks. License: MIT. Starred on 2026-12-04.<br>
+Homepage: <a href="https://ladybugdb.com/" target="_blank" rel="noopener noreffer ">https://ladybugdb.com/</a><br>
+<a href="https://github.com/LadybugDB/ladybug" target="_blank" rel="noopener noreffer ">https://github.com/LadybugDB/ladybug</a></p>
+<hr>
+<p><em>Source: starred on GitHub on 2026-12-04: <a href="https://github.com/LadybugDB/ladybug" target="_blank" rel="noopener noreffer ">LadybugDB/ladybug</a>.</em></p>]]></description></item><item><title>keepassxreboot/keepassxc</title><link>https://blog.emecas.net/posts/2026-11-24-keepassxreboot-keepassxc/</link><pubDate>Tue, 24 Nov 2026 02:36:33 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-24-keepassxreboot-keepassxc/</guid><description><![CDATA[<p>keepassxreboot/keepassxc<br>
 KeePassXC is a cross-platform community-driven port of the Windows application “KeePass Password Safe”.<br>
 C++ repository by keepassxreboot, created in 2016, with 30,136 stars and 2,069 forks. Starred on 2026-11-24.<br>
 Homepage: <a href="https://keepassxc.org/" target="_blank" rel="noopener noreffer ">https://keepassxc.org/</a><br>
@@ -48,9 +55,4 @@ C++ repository by ggerganov, created in 2018, with 9,039 stars and 605 forks. Li
 Homepage: <a href="https://ggerganov.github.io/keytap" target="_blank" rel="noopener noreffer ">https://ggerganov.github.io/keytap</a><br>
 <a href="https://github.com/ggerganov/kbd-audio" target="_blank" rel="noopener noreffer ">https://github.com/ggerganov/kbd-audio</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-12-18: <a href="https://github.com/ggerganov/kbd-audio" target="_blank" rel="noopener noreffer ">ggerganov/kbd-audio</a>.</em></p>]]></description></item><item><title>happynear/caffe-windows</title><link>https://blog.emecas.net/posts/2020-11-01-happynear-caffe-windows/</link><pubDate>Sun, 01 Nov 2020 01:19:56 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-11-01-happynear-caffe-windows/</guid><description><![CDATA[<p>happynear/caffe-windows<br>
-Configure Caffe in one hour for Windows users.<br>
-C++ repository by happynear, created in 2015, with 1,310 stars and 637 forks. Starred on 2020-11-01.<br>
-<a href="https://github.com/happynear/caffe-windows" target="_blank" rel="noopener noreffer ">https://github.com/happynear/caffe-windows</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2020-11-01: <a href="https://github.com/happynear/caffe-windows" target="_blank" rel="noopener noreffer ">happynear/caffe-windows</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2020-12-18: <a href="https://github.com/ggerganov/kbd-audio" target="_blank" rel="noopener noreffer ">ggerganov/kbd-audio</a>.</em></p>]]></description></item></channel></rss>

@@ -1,4 +1,10 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Shell - Tag - My Notes</title><link>https://blog.emecas.net/tags/shell/</link><description>Shell - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 16 Aug 2026 15:47:21 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/shell/" rel="self" type="application/rss+xml"/><item><title>mattpocock/skills</title><link>https://blog.emecas.net/posts/2026-08-16-mattpocock-skills/</link><pubDate>Sun, 16 Aug 2026 15:47:21 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-08-16-mattpocock-skills/</guid><description><![CDATA[<p>mattpocock/skills<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Shell - Tag - My Notes</title><link>https://blog.emecas.net/tags/shell/</link><description>Shell - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 03 Dec 2026 05:00:59 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/shell/" rel="self" type="application/rss+xml"/><item><title>HQarroum/docker-android</title><link>https://blog.emecas.net/posts/2026-12-03-hqarroum-docker-android/</link><pubDate>Thu, 03 Dec 2026 05:00:59 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-03-hqarroum-docker-android/</guid><description><![CDATA[<p>HQarroum/docker-android<br>
+<a class="note-image note-image-logo" href="https://github.com/HQarroum/docker-android" title="https://github.com/HQarroum/docker-android"></a><br>
+🤖 A minimal and customizable Docker image running the Android emulator as a service.<br>
+Shell repository by HQarroum, created in 2023, with 7,853 stars and 616 forks. License: MIT. Starred on 2026-12-03.<br>
+<a href="https://github.com/HQarroum/docker-android" target="_blank" rel="noopener noreffer ">https://github.com/HQarroum/docker-android</a></p>
+<hr>
+<p><em>Source: starred on GitHub on 2026-12-03: <a href="https://github.com/HQarroum/docker-android" target="_blank" rel="noopener noreffer ">HQarroum/docker-android</a>.</em></p>]]></description></item><item><title>mattpocock/skills</title><link>https://blog.emecas.net/posts/2026-08-16-mattpocock-skills/</link><pubDate>Sun, 16 Aug 2026 15:47:21 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-08-16-mattpocock-skills/</guid><description><![CDATA[<p>mattpocock/skills<br>
 Skills for Real Engineers. Straight from my .agents directory.<br>
 Shell repository by mattpocock, created in 2026, with 321,085 stars and 26,920 forks. License: MIT. Starred on 2026-08-16.<br>
 Homepage: <a href="https://aihero.dev/skills" target="_blank" rel="noopener noreffer ">https://aihero.dev/skills</a><br>
@@ -56,9 +62,4 @@ Shell repository by facebookarchive, created in 2015, with 8,369 stars and 1,895
 Homepage: <a href="https://caffe2.ai" target="_blank" rel="noopener noreffer ">https://caffe2.ai</a><br>
 <a href="https://github.com/facebookarchive/caffe2" target="_blank" rel="noopener noreffer ">https://github.com/facebookarchive/caffe2</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-11-01: <a href="https://github.com/facebookarchive/caffe2" target="_blank" rel="noopener noreffer ">facebookarchive/caffe2</a>.</em></p>]]></description></item><item><title>johnzeng/ResumableGitClone</title><link>https://blog.emecas.net/posts/2020-10-25-johnzeng-resumablegitclone/</link><pubDate>Sun, 25 Oct 2020 20:14:32 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-25-johnzeng-resumablegitclone/</guid><description><![CDATA[<p>johnzeng/ResumableGitClone<br>
-Clone a large repo without retrying again and again<br>
-Shell repository by johnzeng, created in 2016, with 122 stars and 33 forks. License: GPL-3.0. Starred on 2020-10-25.<br>
-<a href="https://github.com/johnzeng/ResumableGitClone" target="_blank" rel="noopener noreffer ">https://github.com/johnzeng/ResumableGitClone</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2020-10-25: <a href="https://github.com/johnzeng/ResumableGitClone" target="_blank" rel="noopener noreffer ">johnzeng/ResumableGitClone</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2020-11-01: <a href="https://github.com/facebookarchive/caffe2" target="_blank" rel="noopener noreffer ">facebookarchive/caffe2</a>.</em></p>]]></description></item></channel></rss>

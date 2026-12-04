@@ -1,4 +1,10 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Android - Tag - My Notes</title><link>https://blog.emecas.net/tags/android/</link><description>Android - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 19 Apr 2026 20:56:06 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/android/" rel="self" type="application/rss+xml"/><item><title>taskdroid/taskdroid</title><link>https://blog.emecas.net/posts/2026-04-19-taskdroid-taskdroid/</link><pubDate>Sun, 19 Apr 2026 20:56:06 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-04-19-taskdroid-taskdroid/</guid><description><![CDATA[<p>taskdroid/taskdroid<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Android - Tag - My Notes</title><link>https://blog.emecas.net/tags/android/</link><description>Android - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 03 Dec 2026 05:00:59 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/android/" rel="self" type="application/rss+xml"/><item><title>HQarroum/docker-android</title><link>https://blog.emecas.net/posts/2026-12-03-hqarroum-docker-android/</link><pubDate>Thu, 03 Dec 2026 05:00:59 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-03-hqarroum-docker-android/</guid><description><![CDATA[<p>HQarroum/docker-android<br>
+<a class="note-image note-image-logo" href="https://github.com/HQarroum/docker-android" title="https://github.com/HQarroum/docker-android"></a><br>
+🤖 A minimal and customizable Docker image running the Android emulator as a service.<br>
+Shell repository by HQarroum, created in 2023, with 7,853 stars and 616 forks. License: MIT. Starred on 2026-12-03.<br>
+<a href="https://github.com/HQarroum/docker-android" target="_blank" rel="noopener noreffer ">https://github.com/HQarroum/docker-android</a></p>
+<hr>
+<p><em>Source: starred on GitHub on 2026-12-03: <a href="https://github.com/HQarroum/docker-android" target="_blank" rel="noopener noreffer ">HQarroum/docker-android</a>.</em></p>]]></description></item><item><title>taskdroid/taskdroid</title><link>https://blog.emecas.net/posts/2026-04-19-taskdroid-taskdroid/</link><pubDate>Sun, 19 Apr 2026 20:56:06 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-04-19-taskdroid-taskdroid/</guid><description><![CDATA[<p>taskdroid/taskdroid<br>
 Android frontend for Taskwarrior<br>
 Dart repository by taskdroid, created in 2026, with 27 stars and 2 forks. License: GPL-3.0. Starred on 2026-04-19.<br>
 <a href="https://github.com/taskdroid/taskdroid" target="_blank" rel="noopener noreffer ">https://github.com/taskdroid/taskdroid</a></p>
@@ -49,10 +55,4 @@ Share movies, TV shows, games, and whatever you want with 100+ people.</p>
 Weex is a framework for building performant mobile apps with modern web technology.<br>
 <a href="https://weex.apache.org/" target="_blank" rel="noopener noreffer ">https://weex.apache.org/</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/86bb018ca7a220f3b2911add20ba4ba18e7216a9" target="_blank" rel="noopener noreffer "><code>86bb018</code></a> in My-Notes.</em></p>]]></description></item><item><title>Tasks</title><link>https://blog.emecas.net/posts/2020-02-28-tasks/</link><pubDate>Fri, 28 Feb 2020 20:00:52 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-28-tasks/</guid><description><![CDATA[<p>Tasks<br>
-<a href="https://tasks.org/" target="_blank" rel="noopener noreffer ">https://tasks.org/</a><br>
-Astrid To-Do List Clone<br>
-Bringing Astrid Tasks back from the dead <a href="http://tasks.org" target="_blank" rel="noopener noreffer ">http://tasks.org</a><br>
-github <a href="https://github.com/tasks/tasks" target="_blank" rel="noopener noreffer ">https://github.com/tasks/tasks</a> <a class="star-note-link" href="/posts/2020-03-02-tasks-tasks/" title="tasks/tasks: my star note">★&nbsp;star&nbsp;note</a></p>
-<hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/c99e4accd82a8505e18d28cd43ac162c71bcad4f" target="_blank" rel="noopener noreffer "><code>c99e4ac</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/86bb018ca7a220f3b2911add20ba4ba18e7216a9" target="_blank" rel="noopener noreffer "><code>86bb018</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
