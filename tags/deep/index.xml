@@ -38,6 +38,7 @@ Homepage: <a href="http://caffe.berkeleyvision.org/" target="_blank" rel="noopen
 <a href="https://github.com/BVLC/caffe" target="_blank" rel="noopener noreffer ">https://github.com/BVLC/caffe</a></p>
 <hr>
 <p><em>Source: starred on GitHub on 2016-07-05: <a href="https://github.com/BVLC/caffe" target="_blank" rel="noopener noreffer ">BVLC/caffe</a>.</em></p>]]></description></item><item><title>floydhub/dl-docker</title><link>https://blog.emecas.net/posts/2016-06-21-floydhub-dl-docker/</link><pubDate>Tue, 21 Jun 2016 09:00:52 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2016-06-21-floydhub-dl-docker/</guid><description><![CDATA[<p>floydhub/dl-docker<br>
+<a class="note-image note-image-logo" href="https://www.floydhub.com" title="https://www.floydhub.com"></a><br>
 An all-in-one Docker image for deep learning. Contains all the popular DL frameworks (TensorFlow, Theano, Torch, Caffe, etc.)<br>
 Python repository by floydhub, created in 2016, with 3,856 stars and 798 forks. Starred on 2016-06-21.<br>
 Homepage: <a href="https://www.floydhub.com" target="_blank" rel="noopener noreffer ">https://www.floydhub.com</a><br>

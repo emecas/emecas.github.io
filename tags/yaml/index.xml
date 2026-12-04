@@ -11,6 +11,7 @@ examples/init-db-with-rails - load database tables and fixtures from rails model
 examples/init-named-volume - create or update the files in a named docker volume.<br>
 examples/inline-dockerfile - inline Dockerfiles in the dobi.yaml to reduce the number of build files.<br>
 examples/env-vars - populate environment variables from job task output</p>]]></description></item><item><title>apache/camel</title><link>https://blog.emecas.net/posts/2016-08-03-apache-camel/</link><pubDate>Wed, 03 Aug 2016 19:29:53 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2016-08-03-apache-camel/</guid><description><![CDATA[<p>apache/camel<br>
+<a class="note-image note-image-logo" href="https://camel.apache.org" title="https://camel.apache.org"></a><br>
 Apache Camel is an open source integration framework with 350+ connectors. Write routes in Java, YAML, or XML. Run on Spring Boot, Quarkus, or standalone. Apache License 2.0.<br>
 Java repository by apache, created in 2009, with 6,403 stars and 5,182 forks. License: Apache-2.0. Starred on 2016-08-03.<br>
 Homepage: <a href="https://camel.apache.org" target="_blank" rel="noopener noreffer ">https://camel.apache.org</a><br>
