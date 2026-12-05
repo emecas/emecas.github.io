@@ -4,9 +4,8 @@ Java repository by HypothesisWorks, created in 2016, with 110 stars and 10 forks
 Homepage: <a href="http://hypothesis.works" target="_blank" rel="noopener noreffer ">http://hypothesis.works</a><br>
 <a href="https://github.com/HypothesisWorks/hypothesis-java" target="_blank" rel="noopener noreffer ">https://github.com/HypothesisWorks/hypothesis-java</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2019-05-23: <a href="https://github.com/HypothesisWorks/hypothesis-java" target="_blank" rel="noopener noreffer ">HypothesisWorks/hypothesis-java</a>.</em></p>]]></description></item><item><title>JetBrains/jetCheck</title><link>https://blog.emecas.net/posts/2018-09-20-jetbrains-jetcheck/</link><pubDate>Thu, 20 Sep 2018 18:30:24 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-09-20-jetbrains-jetcheck/</guid><description><![CDATA[<p>JetBrains/jetCheck<br>
-Property-based test framework<br>
-Java repository by JetBrains, created in 2018, with 99 stars and 7 forks. License: Apache-2.0. Starred on 2018-09-20.<br>
-<a href="https://github.com/JetBrains/jetCheck" target="_blank" rel="noopener noreffer ">https://github.com/JetBrains/jetCheck</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2018-09-20: <a href="https://github.com/JetBrains/jetCheck" target="_blank" rel="noopener noreffer ">JetBrains/jetCheck</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2019-05-23: <a href="https://github.com/HypothesisWorks/hypothesis-java" target="_blank" rel="noopener noreffer ">HypothesisWorks/hypothesis-java</a>.</em></p>]]></description></item><item><title>JetBrains/jetCheck</title><link>https://blog.emecas.net/posts/2018-09-20-jetbrains-jetcheck/</link><pubDate>Thu, 20 Sep 2018 18:30:24 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-09-20-jetbrains-jetcheck/</guid><description><![CDATA[<p>JetBrains/jetCheck</p>
+<p>Property-based test framework</p>
+<p>A property-based testing library for Java 8 and later from JetBrains, inspired by QuickCheck and Hypothesis. It shrinks a failing example on its own, without shrinkers written by hand, reruns the shrunk example directly to debug it, and can test a system with generated sequences of commands (its README). QuickTheories, starred the same day, does the same job: <a href="https://github.com/quicktheories/QuickTheories" target="_blank" rel="noopener noreffer ">https://github.com/quicktheories/QuickTheories</a> <a class="star-note-link" href="/posts/2018-09-20-quicktheories-quicktheories/" title="quicktheories/QuickTheories: my star note">★&nbsp;star&nbsp;note</a>.</p>
+<p>Java repository by JetBrains, created in 2018, with 99 stars and 7 forks. License: Apache-2.0. Starred on 2018-09-20.<br>
+<a href="https://github.com/JetBrains/jetCheck" target="_blank" rel="noopener noreffer ">https://github.com/JetBrains/jetCheck</a></p>]]></description></item></channel></rss>

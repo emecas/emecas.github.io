@@ -3,10 +3,9 @@
 By beanstalk<br>
 See too: <a href="http://guides.beanstalkapp.com/" target="_blank" rel="noopener noreffer ">http://guides.beanstalkapp.com/</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/e2a401f8926b760934761baf6f09824efe91b0ae" target="_blank" rel="noopener noreffer "><code>e2a401f</code></a> in My-Notes.</em></p>]]></description></item><item><title>openai/gym</title><link>https://blog.emecas.net/posts/2018-12-06-openai-gym/</link><pubDate>Thu, 06 Dec 2018 14:47:19 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-12-06-openai-gym/</guid><description><![CDATA[<p>openai/gym<br>
-A toolkit for developing and comparing reinforcement learning algorithms.<br>
-Python repository by openai, created in 2016, with 37,235 stars and 8,663 forks. Archived by its owner. Starred on 2018-12-06.<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/e2a401f8926b760934761baf6f09824efe91b0ae" target="_blank" rel="noopener noreffer "><code>e2a401f</code></a> in My-Notes.</em></p>]]></description></item><item><title>openai/gym</title><link>https://blog.emecas.net/posts/2018-12-06-openai-gym/</link><pubDate>Thu, 06 Dec 2018 14:47:19 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-12-06-openai-gym/</guid><description><![CDATA[<p>openai/gym</p>
+<p>A toolkit for developing and comparing reinforcement learning algorithms.</p>
+<p>Gym gave reinforcement learning a standard API between learning algorithms and environments, with a standard set of environments, and that API became the field&rsquo;s standard. It is no longer updated: the team that kept it from 2021 moved all work to Gymnasium, a drop-in replacement (its README): <a href="https://github.com/Farama-Foundation/Gymnasium" target="_blank" rel="noopener noreffer ">https://github.com/Farama-Foundation/Gymnasium</a>. Its documentation site, gymlibrary.dev, no longer answers.</p>
+<p>Python repository by openai, created in 2016, with 37,235 stars and 8,663 forks. Archived by its owner. Starred on 2018-12-06.<br>
 Homepage: <a href="https://www.gymlibrary.dev" target="_blank" rel="noopener noreffer ">https://www.gymlibrary.dev</a><br>
-<a href="https://github.com/openai/gym" target="_blank" rel="noopener noreffer ">https://github.com/openai/gym</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2018-12-06: <a href="https://github.com/openai/gym" target="_blank" rel="noopener noreffer ">openai/gym</a>.</em></p>]]></description></item></channel></rss>
+<a href="https://github.com/openai/gym" target="_blank" rel="noopener noreffer ">https://github.com/openai/gym</a></p>]]></description></item></channel></rss>

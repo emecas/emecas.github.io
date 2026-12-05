@@ -63,9 +63,10 @@ REF: <a href="https://stackoverflow.com/a/909712/833336" target="_blank" rel="no
 Ref: <a href="https://github.com/aspnet/Configuration" target="_blank" rel="noopener noreffer ">https://github.com/aspnet/Configuration</a><br>
 Ref: <a href="https://docs.microsoft.com/en-us/aspnet/core/fundamentals/configuration/?view=aspnetcore-2.1&amp;tabs=basicconfiguration" target="_blank" rel="noopener noreffer ">https://docs.microsoft.com/en-us/aspnet/core/fundamentals/configuration/?view=aspnetcore-2.1&tabs=basicconfiguration</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/680733600eac73c7fd87f64a4a34b3e26f1e9b4e" target="_blank" rel="noopener noreffer "><code>6807336</code></a> in My-Notes.</em></p>]]></description></item><item><title>teracyhq/httpie-jwt-auth</title><link>https://blog.emecas.net/posts/2018-07-30-teracyhq-httpie-jwt-auth/</link><pubDate>Mon, 30 Jul 2018 17:19:41 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-07-30-teracyhq-httpie-jwt-auth/</guid><description><![CDATA[<p>teracyhq/httpie-jwt-auth<br>
-JWTAuth (JSON Web Tokens) auth plugin for HTTPie<br>
-Python repository by teracyhq, created in 2015, with 177 stars and 13 forks. License: BSD-3-Clause. Starred on 2018-07-30.<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/680733600eac73c7fd87f64a4a34b3e26f1e9b4e" target="_blank" rel="noopener noreffer "><code>6807336</code></a> in My-Notes.</em></p>]]></description></item><item><title>teracyhq/httpie-jwt-auth</title><link>https://blog.emecas.net/posts/2018-07-30-teracyhq-httpie-jwt-auth/</link><pubDate>Mon, 30 Jul 2018 17:19:41 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-07-30-teracyhq-httpie-jwt-auth/</guid><description><![CDATA[<p>teracyhq/httpie-jwt-auth</p>
+<p>JWTAuth (JSON Web Tokens) auth plugin for HTTPie</p>
+<p>A plugin that adds JSON Web Token authentication to HTTPie: install it with pip, then call http --auth-type=jwt. Version 0.4 and later need HTTPie 1.0 or later (its README).</p>
+<p>Python repository by teracyhq, created in 2015, with 177 stars and 13 forks. License: BSD-3-Clause. Starred on 2018-07-30.<br>
 <a href="https://github.com/teracyhq/httpie-jwt-auth" target="_blank" rel="noopener noreffer ">https://github.com/teracyhq/httpie-jwt-auth</a></p>
 <hr>
 <p><em>Source: starred on GitHub on 2018-07-30: <a href="https://github.com/teracyhq/httpie-jwt-auth" target="_blank" rel="noopener noreffer ">teracyhq/httpie-jwt-auth</a>.</em></p>]]></description></item></channel></rss>

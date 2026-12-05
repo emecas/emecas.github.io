@@ -26,9 +26,10 @@ FastAPI framework, high performance, easy to learn, fast to code, ready for prod
 <p>Fast: Very high performance, on par with NodeJS and Go (thanks to Starlette and Pydantic). One of the fastest Python frameworks available.</p>
 <p>Fast to code: Increase the speed to develop features by about 200% to 300% *.</p>
 <p>Fewer bugs: Reduce about 40% of human (developer) induced errors. *</p>
-<p>Intuitive: Great editor support. Completion everywhere. Less time debugging.</p>]]></description></item><item><title>vladmihalcea/high-performance-java-persistence</title><link>https://blog.emecas.net/posts/2018-05-29-vladmihalcea-high-performance-java-persistence/</link><pubDate>Tue, 29 May 2018 18:43:08 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-05-29-vladmihalcea-high-performance-java-persistence/</guid><description><![CDATA[<p>vladmihalcea/high-performance-java-persistence<br>
-The High-Performance Java Persistence book and video course code examples<br>
-Java repository by vladmihalcea, created in 2015, with 1,505 stars and 520 forks. License: Apache-2.0. Starred on 2018-05-29.<br>
+<p>Intuitive: Great editor support. Completion everywhere. Less time debugging.</p>]]></description></item><item><title>vladmihalcea/high-performance-java-persistence</title><link>https://blog.emecas.net/posts/2018-05-29-vladmihalcea-high-performance-java-persistence/</link><pubDate>Tue, 29 May 2018 18:43:08 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-05-29-vladmihalcea-high-performance-java-persistence/</guid><description><![CDATA[<p>vladmihalcea/high-performance-java-persistence</p>
+<p>The High-Performance Java Persistence book and video course code examples</p>
+<p>Code examples from Vlad Mihalcea&rsquo;s book and video course High-Performance Java Persistence. He suggests the repository as a way to test JDBC, JPA, Hibernate and jOOQ code (its README).</p>
+<p>Java repository by vladmihalcea, created in 2015, with 1,505 stars and 520 forks. License: Apache-2.0. Starred on 2018-05-29.<br>
 <a href="https://github.com/vladmihalcea/high-performance-java-persistence" target="_blank" rel="noopener noreffer ">https://github.com/vladmihalcea/high-performance-java-persistence</a></p>
 <hr>
 <p><em>Source: starred on GitHub on 2018-05-29: <a href="https://github.com/vladmihalcea/high-performance-java-persistence" target="_blank" rel="noopener noreffer ">vladmihalcea/high-performance-java-persistence</a>.</em></p>]]></description></item></channel></rss>

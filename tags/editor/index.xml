@@ -9,12 +9,11 @@ JavaScript repository by atom, created in 2012, with 60,692 stars and 17,166 for
 Homepage: <a href="https://atom.io" target="_blank" rel="noopener noreffer ">https://atom.io</a><br>
 <a href="https://github.com/atom/atom" target="_blank" rel="noopener noreffer ">https://github.com/atom/atom</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2019-12-03: <a href="https://github.com/atom/atom" target="_blank" rel="noopener noreffer ">atom/atom</a>.</em></p>]]></description></item><item><title>daaain/JSSoundRecorder</title><link>https://blog.emecas.net/posts/2018-03-26-daaain-jssoundrecorder/</link><pubDate>Mon, 26 Mar 2018 22:24:13 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-03-26-daaain-jssoundrecorder/</guid><description><![CDATA[<p>daaain/JSSoundRecorder<br>
-A simple JavaScript sound recorder and editor<br>
-JavaScript repository by daaain, created in 2012, with 346 stars and 82 forks. License: MIT. Starred on 2018-03-26.<br>
-<a href="https://github.com/daaain/JSSoundRecorder" target="_blank" rel="noopener noreffer ">https://github.com/daaain/JSSoundRecorder</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2018-03-26: <a href="https://github.com/daaain/JSSoundRecorder" target="_blank" rel="noopener noreffer ">daaain/JSSoundRecorder</a>.</em></p>]]></description></item><item><title>JSON EDITOR ONLINE</title><link>https://blog.emecas.net/posts/2016-04-21-json-editor-online/</link><pubDate>Thu, 21 Apr 2016 04:39:02 +0200</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2016-04-21-json-editor-online/</guid><description><![CDATA[<p>JSON Editor Online - Documentation<br>
+<p><em>Source: starred on GitHub on 2019-12-03: <a href="https://github.com/atom/atom" target="_blank" rel="noopener noreffer ">atom/atom</a>.</em></p>]]></description></item><item><title>daaain/JSSoundRecorder</title><link>https://blog.emecas.net/posts/2018-03-26-daaain-jssoundrecorder/</link><pubDate>Mon, 26 Mar 2018 22:24:13 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-03-26-daaain-jssoundrecorder/</guid><description><![CDATA[<p>daaain/JSSoundRecorder</p>
+<p>A simple JavaScript sound recorder and editor</p>
+<p>It records sound from your microphone straight in the browser, lets you edit the clips and save them as WAV files, and has a small sequencer for loops over a drone synth, using only the Web Audio API, with no server. Its author updated it in November 2025 to work with current browsers (its README).</p>
+<p>JavaScript repository by daaain, created in 2012, with 346 stars and 82 forks. License: MIT. Starred on 2018-03-26.<br>
+<a href="https://github.com/daaain/JSSoundRecorder" target="_blank" rel="noopener noreffer ">https://github.com/daaain/JSSoundRecorder</a></p>]]></description></item><item><title>JSON EDITOR ONLINE</title><link>https://blog.emecas.net/posts/2016-04-21-json-editor-online/</link><pubDate>Thu, 21 Apr 2016 04:39:02 +0200</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2016-04-21-json-editor-online/</guid><description><![CDATA[<p>JSON Editor Online - Documentation<br>
 JSON Editor Online is a web-based tool to view, edit, and format JSON. It shows your data side by side in a clear, editable treeview and in a code editor.<br>
 Supported browsers: Chrome, Firefox, Safari, Opera, Internet Explorer 8+.<br>
 <a href="http://jsoneditoronline.org" target="_blank" rel="noopener noreffer ">http://jsoneditoronline.org</a>.</p>

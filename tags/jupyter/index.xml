@@ -11,9 +11,10 @@ Jupyter Notebook repository by toxtli, created in 2019, with 326 stars and 78 fo
 Homepage: <a href="http://www.carlostoxtli.com/#colab-awesome" target="_blank" rel="noopener noreffer ">http://www.carlostoxtli.com/#colab-awesome</a><br>
 <a href="https://github.com/toxtli/awesome-machine-learning-jupyter-notebooks-for-colab" target="_blank" rel="noopener noreffer ">https://github.com/toxtli/awesome-machine-learning-jupyter-notebooks-for-colab</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-03-18: <a href="https://github.com/toxtli/awesome-machine-learning-jupyter-notebooks-for-colab" target="_blank" rel="noopener noreffer ">toxtli/awesome-machine-learning-jupyter-notebooks-for-colab</a>.</em></p>]]></description></item><item><title>lgpage/nbtutor</title><link>https://blog.emecas.net/posts/2018-12-11-lgpage-nbtutor/</link><pubDate>Tue, 11 Dec 2018 13:48:13 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-12-11-lgpage-nbtutor/</guid><description><![CDATA[<p>lgpage/nbtutor<br>
-Visualize Python code execution (line-by-line) in Jupyter Notebook cells.<br>
-TypeScript repository by lgpage, created in 2016, with 474 stars and 42 forks. Starred on 2018-12-11.<br>
+<p><em>Source: starred on GitHub on 2020-03-18: <a href="https://github.com/toxtli/awesome-machine-learning-jupyter-notebooks-for-colab" target="_blank" rel="noopener noreffer ">toxtli/awesome-machine-learning-jupyter-notebooks-for-colab</a>.</em></p>]]></description></item><item><title>lgpage/nbtutor</title><link>https://blog.emecas.net/posts/2018-12-11-lgpage-nbtutor/</link><pubDate>Tue, 11 Dec 2018 13:48:13 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-12-11-lgpage-nbtutor/</guid><description><![CDATA[<p>lgpage/nbtutor</p>
+<p>Visualize Python code execution (line-by-line) in Jupyter Notebook cells.</p>
+<p>A Jupyter Notebook extension that shows Python code running line by line in a cell, inspired by Online Python Tutor; install it with pip or conda and load it with %load_ext nbtutor (its README).</p>
+<p>TypeScript repository by lgpage, created in 2016, with 474 stars and 42 forks. Starred on 2018-12-11.<br>
 <a href="https://github.com/lgpage/nbtutor" target="_blank" rel="noopener noreffer ">https://github.com/lgpage/nbtutor</a></p>
 <hr>
 <p><em>Source: starred on GitHub on 2018-12-11: <a href="https://github.com/lgpage/nbtutor" target="_blank" rel="noopener noreffer ">lgpage/nbtutor</a>.</em></p>]]></description></item></channel></rss>
