@@ -1,10 +1,32 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Property - Tag - My Notes</title><link>https://blog.emecas.net/tags/property/</link><description>Property - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 20 Sep 2018 18:31:40 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/property/" rel="self" type="application/rss+xml"/><item><title>quicktheories/QuickTheories</title><link>https://blog.emecas.net/posts/2018-09-20-quicktheories-quicktheories/</link><pubDate>Thu, 20 Sep 2018 18:31:40 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-09-20-quicktheories-quicktheories/</guid><description><![CDATA[<p>quicktheories/QuickTheories</p>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Property - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/property/</link>
+        <description>Property - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 20 Sep 2018 18:31:40 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/property/" rel="self" type="application/rss+xml" /><item>
+    <title>quicktheories/QuickTheories</title>
+    <link>http://localhost:1313/posts/2018-09-20-quicktheories-quicktheories/</link>
+    <pubDate>Thu, 20 Sep 2018 18:31:40 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2018-09-20-quicktheories-quicktheories/</guid>
+    <description><![CDATA[<p>quicktheories/QuickTheories</p>
 <p>Property based testing for Java 8</p>
 <p>Instead of a few examples, a test states a property, and QuickTheories checks it against random inputs it generates, shrinking any failure to a small case and using coverage data to aim its search; tests stay repeatable (its README). jetCheck, from JetBrains, was starred the same day: <a href="https://github.com/JetBrains/jetCheck" target="_blank" rel="noopener noreffer ">https://github.com/JetBrains/jetCheck</a> <a class="star-note-link" href="/posts/2018-09-20-jetbrains-jetcheck/" title="JetBrains/jetCheck: my star note">★&nbsp;star&nbsp;note</a>.</p>
 <p>Java repository by quicktheories, created in 2015, with 519 stars and 50 forks. License: Apache-2.0. Starred on 2018-09-20.<br>
-<a href="https://github.com/quicktheories/QuickTheories" target="_blank" rel="noopener noreffer ">https://github.com/quicktheories/QuickTheories</a></p>]]></description></item><item><title>QuickCheck</title><link>https://blog.emecas.net/posts/2018-09-20-quickcheck/</link><pubDate>Thu, 20 Sep 2018 14:13:17 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-09-20-quickcheck/</guid><description><![CDATA[<p>QuickCheck<br>
+<a href="https://github.com/quicktheories/QuickTheories" target="_blank" rel="noopener noreffer ">https://github.com/quicktheories/QuickTheories</a></p>]]></description>
+</item>
+<item>
+    <title>QuickCheck</title>
+    <link>http://localhost:1313/posts/2018-09-20-quickcheck/</link>
+    <pubDate>Thu, 20 Sep 2018 14:13:17 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2018-09-20-quickcheck/</guid>
+    <description><![CDATA[<p>QuickCheck<br>
 <a href="http://www.cse.chalmers.se/~rjmh/QuickCheck/" target="_blank" rel="noopener noreffer ">http://www.cse.chalmers.se/~rjmh/QuickCheck/</a><br>
 QuickCheck is a tool for testing Haskell programs automatically. The programmer provides a specification of the program,<br>
 in the form of properties which functions should satisfy, and QuickCheck then tests that the properties hold in a large number<br>
 of randomly generated cases. Specifications are expressed in Haskell, using combinators defined in the QuickCheck library.<br>
-QuickCheck provides combinators to define properties, observe the distribution of test data, and define test data generators.</p>]]></description></item></channel></rss>
+QuickCheck provides combinators to define properties, observe the distribution of test data, and define test data generators.</p>]]></description>
+</item>
+</channel>
+</rss>

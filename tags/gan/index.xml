@@ -1,11 +1,33 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Gan - Tag - My Notes</title><link>https://blog.emecas.net/tags/gan/</link><description>Gan - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 12 Mar 2020 03:50:41 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/gan/" rel="self" type="application/rss+xml"/><item><title>nashory/gans-awesome-applications</title><link>https://blog.emecas.net/posts/2020-03-12-nashory-gans-awesome-applications/</link><pubDate>Thu, 12 Mar 2020 03:50:41 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-03-12-nashory-gans-awesome-applications/</guid><description><![CDATA[<p>nashory/gans-awesome-applications<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Gan - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/gan/</link>
+        <description>Gan - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 12 Mar 2020 03:50:41 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/gan/" rel="self" type="application/rss+xml" /><item>
+    <title>nashory/gans-awesome-applications</title>
+    <link>http://localhost:1313/posts/2020-03-12-nashory-gans-awesome-applications/</link>
+    <pubDate>Thu, 12 Mar 2020 03:50:41 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-03-12-nashory-gans-awesome-applications/</guid>
+    <description><![CDATA[<p>nashory/gans-awesome-applications<br>
 Curated list of awesome GAN applications and demo<br>
 Repository by nashory, created in 2017, with 5,101 stars and 813 forks. License: CC0-1.0. Starred on 2020-03-12.<br>
 <a href="https://github.com/nashory/gans-awesome-applications" target="_blank" rel="noopener noreffer ">https://github.com/nashory/gans-awesome-applications</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-03-12: <a href="https://github.com/nashory/gans-awesome-applications" target="_blank" rel="noopener noreffer ">nashory/gans-awesome-applications</a>.</em></p>]]></description></item><item><title>hindupuravinash/the-gan-zoo</title><link>https://blog.emecas.net/posts/2018-07-02-hindupuravinash-the-gan-zoo/</link><pubDate>Mon, 02 Jul 2018 18:01:21 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-07-02-hindupuravinash-the-gan-zoo/</guid><description><![CDATA[<p>hindupuravinash/the-gan-zoo</p>
+<p><em>Source: starred on GitHub on 2020-03-12: <a href="https://github.com/nashory/gans-awesome-applications" target="_blank" rel="noopener noreffer ">nashory/gans-awesome-applications</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>hindupuravinash/the-gan-zoo</title>
+    <link>http://localhost:1313/posts/2018-07-02-hindupuravinash-the-gan-zoo/</link>
+    <pubDate>Mon, 02 Jul 2018 18:01:21 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2018-07-02-hindupuravinash-the-gan-zoo/</guid>
+    <description><![CDATA[<p>hindupuravinash/the-gan-zoo</p>
 <p><a class="note-image note-image-logo" href="https://github.com/hindupuravinash/the-gan-zoo" title="https://github.com/hindupuravinash/the-gan-zoo"></a></p>
 <p>A list of all named GANs!</p>
 <p>A list of every named GAN (generative adversarial network) its author could find, each linked to its paper, started because new GAN papers came out every week with ever more creative names. The same list is in gans.tsv, as a table you can filter by year or search by title (its README).</p>
 <p>Python repository by hindupuravinash, created in 2017, with 14,697 stars and 2,516 forks. License: MIT. Starred on 2018-07-02.<br>
-<a href="https://github.com/hindupuravinash/the-gan-zoo" target="_blank" rel="noopener noreffer ">https://github.com/hindupuravinash/the-gan-zoo</a></p>]]></description></item></channel></rss>
+<a href="https://github.com/hindupuravinash/the-gan-zoo" target="_blank" rel="noopener noreffer ">https://github.com/hindupuravinash/the-gan-zoo</a></p>]]></description>
+</item>
+</channel>
+</rss>

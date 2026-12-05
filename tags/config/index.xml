@@ -1,10 +1,29 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Config - Tag - My Notes</title><link>https://blog.emecas.net/tags/config/</link><description>Config - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 22 Apr 2019 11:20:43 -0400</lastBuildDate><atom:link href="https://blog.emecas.net/tags/config/" rel="self" type="application/rss+xml"/><item><title>SmallRye</title><link>https://blog.emecas.net/posts/2019-04-22-smallrye/</link><pubDate>Mon, 22 Apr 2019 11:20:43 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-04-22-smallrye/</guid><description><![CDATA[<p>SmallRye<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Config - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/config/</link>
+        <description>Config - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 22 Apr 2019 11:20:43 -0400</lastBuildDate><atom:link href="http://localhost:1313/tags/config/" rel="self" type="application/rss+xml" /><item>
+    <title>SmallRye</title>
+    <link>http://localhost:1313/posts/2019-04-22-smallrye/</link>
+    <pubDate>Mon, 22 Apr 2019 11:20:43 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-04-22-smallrye/</guid>
+    <description><![CDATA[<p>SmallRye<br>
 <a href="https://smallrye.io/" target="_blank" rel="noopener noreffer ">https://smallrye.io/</a><br>
 Community driven implementations of Eclipse MicroProfile.<br>
 <a href="https://github.com/smallrye" target="_blank" rel="noopener noreffer ">https://github.com/smallrye</a><br>
 <a href="https://smallrye.io/projects/overview" target="_blank" rel="noopener noreffer ">https://smallrye.io/projects/overview</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/b431338e26f95b4215187658524bd94890e6b6a2" target="_blank" rel="noopener noreffer "><code>b431338</code></a> in My-Notes.</em></p>]]></description></item><item><title>Centralized configuration with Spring Cloud Config</title><link>https://blog.emecas.net/posts/2019-03-07-centralized-configuration-with-spring-cloud-config/</link><pubDate>Thu, 07 Mar 2019 14:22:51 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-03-07-centralized-configuration-with-spring-cloud-config/</guid><description><![CDATA[<p>Centralized configuration with Spring Cloud Config<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/b431338e26f95b4215187658524bd94890e6b6a2" target="_blank" rel="noopener noreffer "><code>b431338</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>Centralized configuration with Spring Cloud Config</title>
+    <link>http://localhost:1313/posts/2019-03-07-centralized-configuration-with-spring-cloud-config/</link>
+    <pubDate>Thu, 07 Mar 2019 14:22:51 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-03-07-centralized-configuration-with-spring-cloud-config/</guid>
+    <description><![CDATA[<p>Centralized configuration with Spring Cloud Config<br>
 <a href="https://zoltanaltfatter.com/2016/06/30/centralized-configuration-with-spring-cloud-config/" target="_blank" rel="noopener noreffer ">https://zoltanaltfatter.com/2016/06/30/centralized-configuration-with-spring-cloud-config/</a><br>
 By<br>
 Zoltan Altfatter</p>
@@ -13,12 +32,28 @@ configuration management in a microservice environment. I have prepared a simple
 which you can find on my github account. It contains a config-service leveraging Spring Cloud<br>
 Config Server and three little services using Spring Cloud Config Client.</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/b5a44d6b83ee5ba7249995bfdc95fc1e28f2948d" target="_blank" rel="noopener noreffer "><code>b5a44d6</code></a> in My-Notes.</em></p>]]></description></item><item><title>Apache Spark: Config Cheatsheets</title><link>https://blog.emecas.net/posts/2016-12-14-apache-spark-config-cheatsheets/</link><pubDate>Wed, 14 Dec 2016 10:32:53 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2016-12-14-apache-spark-config-cheatsheets/</guid><description><![CDATA[<p>Apache Spark: Config Cheatsheets (parts 1 &amp; 2)<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/b5a44d6b83ee5ba7249995bfdc95fc1e28f2948d" target="_blank" rel="noopener noreffer "><code>b5a44d6</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>Apache Spark: Config Cheatsheets</title>
+    <link>http://localhost:1313/posts/2016-12-14-apache-spark-config-cheatsheets/</link>
+    <pubDate>Wed, 14 Dec 2016 10:32:53 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2016-12-14-apache-spark-config-cheatsheets/</guid>
+    <description><![CDATA[<p>Apache Spark: Config Cheatsheets (parts 1 &amp; 2)<br>
 How C2FO sized Spark&rsquo;s executors and driver by hand on AWS EMR, instead of <code>maximizeResourceAllocation</code>, which gave the driver a whole node: part 1 for cluster mode, where the driver runs on a worker node, and part 2 for client mode, where it runs on the master node.<br>
 Part 1, cluster mode: <del>http://c2fo.io/c2fo/spark/aws/emr/2016/07/06/apache-spark-config-cheatsheet/</del><sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup><br>
 Archived copy (2017): <a href="https://web.archive.org/web/20170115072914/http://c2fo.io:80/c2fo/spark/aws/emr/2016/07/06/apache-spark-config-cheatsheet/" target="_blank" rel="noopener noreffer ">https://web.archive.org/web/20170115072914/http://c2fo.io:80/c2fo/spark/aws/emr/2016/07/06/apache-spark-config-cheatsheet/</a><br>
 Part 2, client mode: <del>http://c2fo.io/c2fo/spark/aws/emr/2016/09/01/apache-spark-config-cheatsheet-part2/</del><sup id="fnref:2"><a href="#fn:2" class="footnote-ref" role="doc-noteref">2</a></sup><br>
-Archived copy (2017): <a href="https://web.archive.org/web/20170112205549/http://c2fo.io:80/c2fo/spark/aws/emr/2016/09/01/apache-spark-config-cheatsheet-part2/" target="_blank" rel="noopener noreffer ">https://web.archive.org/web/20170112205549/http://c2fo.io:80/c2fo/spark/aws/emr/2016/09/01/apache-spark-config-cheatsheet-part2/</a></p>]]></description></item><item><title>The Twelve-Factor App (Methodology)</title><link>https://blog.emecas.net/posts/2016-12-07-the-twelve-factor-app-methodology/</link><pubDate>Wed, 07 Dec 2016 09:21:34 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2016-12-07-the-twelve-factor-app-methodology/</guid><description><![CDATA[<p>The twelve-factor app (Methodology)<br>
+Archived copy (2017): <a href="https://web.archive.org/web/20170112205549/http://c2fo.io:80/c2fo/spark/aws/emr/2016/09/01/apache-spark-config-cheatsheet-part2/" target="_blank" rel="noopener noreffer ">https://web.archive.org/web/20170112205549/http://c2fo.io:80/c2fo/spark/aws/emr/2016/09/01/apache-spark-config-cheatsheet-part2/</a></p>]]></description>
+</item>
+<item>
+    <title>The Twelve-Factor App (Methodology)</title>
+    <link>http://localhost:1313/posts/2016-12-07-the-twelve-factor-app-methodology/</link>
+    <pubDate>Wed, 07 Dec 2016 09:21:34 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2016-12-07-the-twelve-factor-app-methodology/</guid>
+    <description><![CDATA[<p>The twelve-factor app (Methodology)<br>
 <a href="https://12factor.net/" target="_blank" rel="noopener noreffer ">https://12factor.net/</a></p>
 <blockquote>
 <p>In the modern era, software is commonly delivered as a service: called web apps, or software-as-a-service. The twelve-factor app is a methodology for building software-as-a-service apps.</p>
@@ -39,4 +74,7 @@ Archived copy (2017): <a href="https://web.archive.org/web/20170112205549/http:/
 <li>XII. Admin processes: Run admin/management tasks as one-off processes</li>
 </ul>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/43e4f30ee4a9ca0c827b6ed98cb3239a8bcc6aef" target="_blank" rel="noopener noreffer "><code>43e4f30</code></a> in My-Notes, improved in <a href="https://github.com/emecas/My-Notes/commit/3f7d65daa387ce5ae0430b9abff16e3db7f9b330" target="_blank" rel="noopener noreffer "><code>3f7d65d</code></a> (2026-11-23).</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/43e4f30ee4a9ca0c827b6ed98cb3239a8bcc6aef" target="_blank" rel="noopener noreffer "><code>43e4f30</code></a> in My-Notes, improved in <a href="https://github.com/emecas/My-Notes/commit/3f7d65daa387ce5ae0430b9abff16e3db7f9b330" target="_blank" rel="noopener noreffer "><code>3f7d65d</code></a> (2026-11-23).</em></p>]]></description>
+</item>
+</channel>
+</rss>

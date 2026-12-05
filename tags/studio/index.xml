@@ -1,19 +1,55 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Studio - Tag - My Notes</title><link>https://blog.emecas.net/tags/studio/</link><description>Studio - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sat, 13 Jun 2026 04:19:10 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/studio/" rel="self" type="application/rss+xml"/><item><title>Copilot Studio ALM - Know Before You Go</title><link>https://blog.emecas.net/posts/2026-06-13-copilot-studio-alm-know-before-you-go/</link><pubDate>Sat, 13 Jun 2026 04:19:10 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-06-13-copilot-studio-alm-know-before-you-go/</guid><description><![CDATA[<p>Copilot Studio ALM - Know Before You Go<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Studio - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/studio/</link>
+        <description>Studio - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sat, 13 Jun 2026 04:19:10 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/studio/" rel="self" type="application/rss+xml" /><item>
+    <title>Copilot Studio ALM - Know Before You Go</title>
+    <link>http://localhost:1313/posts/2026-06-13-copilot-studio-alm-know-before-you-go/</link>
+    <pubDate>Sat, 13 Jun 2026 04:19:10 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-06-13-copilot-studio-alm-know-before-you-go/</guid>
+    <description><![CDATA[<p>Copilot Studio ALM - Know Before You Go<br>
 <a href="https://community.powerplatform.com/blogs/post/?postid=b6500ba8-af27-f111-8341-002248240f92" target="_blank" rel="noopener noreffer ">https://community.powerplatform.com/blogs/post/?postid=b6500ba8-af27-f111-8341-002248240f92</a></p>
 <p>Issue #208 in emecas/commitit, open, opened on 2026-06-13.<br>
 <a href="https://github.com/emecas/commitit/issues/208" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/208</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/208" target="_blank" rel="noopener noreffer ">#208</a> in emecas/commitit, opened on 2026-06-13.</em></p>]]></description></item><item><title>kousen/HelloWorldAS</title><link>https://blog.emecas.net/posts/2019-02-09-kousen-helloworldas/</link><pubDate>Sat, 09 Feb 2019 16:14:57 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-02-09-kousen-helloworldas/</guid><description><![CDATA[<p>kousen/HelloWorldAS<br>
-Android &ldquo;Hello, World&rdquo; example, using Android Studio<br>
-Java repository by kousen, created in 2014, with 40 stars and 49 forks. Starred on 2019-02-09.<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/208" target="_blank" rel="noopener noreffer ">#208</a> in emecas/commitit, opened on 2026-06-13.</em></p>]]></description>
+</item>
+<item>
+    <title>kousen/HelloWorldAS</title>
+    <link>http://localhost:1313/posts/2019-02-09-kousen-helloworldas/</link>
+    <pubDate>Sat, 09 Feb 2019 16:14:57 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-02-09-kousen-helloworldas/</guid>
+    <description><![CDATA[<p>kousen/HelloWorldAS</p>
+<p>Android &ldquo;Hello, World&rdquo; example, using Android Studio</p>
+<p>The simple app Ken Kousen uses in his Android talks at No Fluff Just Stuff conferences (its README).</p>
+<p>Java repository by kousen, created in 2014, with 40 stars and 49 forks. Starred on 2019-02-09.<br>
 <a href="https://github.com/kousen/HelloWorldAS" target="_blank" rel="noopener noreffer ">https://github.com/kousen/HelloWorldAS</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2019-02-09: <a href="https://github.com/kousen/HelloWorldAS" target="_blank" rel="noopener noreffer ">kousen/HelloWorldAS</a>.</em></p>]]></description></item><item><title>NuGet/NuGet.Client</title><link>https://blog.emecas.net/posts/2018-11-14-nuget-nuget-client/</link><pubDate>Wed, 14 Nov 2018 18:49:55 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-11-14-nuget-nuget-client/</guid><description><![CDATA[<p>NuGet/NuGet.Client</p>
+<p><em>Source: starred on GitHub on 2019-02-09: <a href="https://github.com/kousen/HelloWorldAS" target="_blank" rel="noopener noreffer ">kousen/HelloWorldAS</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>NuGet/NuGet.Client</title>
+    <link>http://localhost:1313/posts/2018-11-14-nuget-nuget-client/</link>
+    <pubDate>Wed, 14 Nov 2018 18:49:55 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2018-11-14-nuget-nuget-client/</guid>
+    <description><![CDATA[<p>NuGet/NuGet.Client</p>
 <p><a class="note-image note-image-logo" href="https://github.com/NuGet/NuGet.Client" title="https://github.com/NuGet/NuGet.Client"></a></p>
 <p>Client Tools for NuGet - including Visual Studio extensions, command line tools, and msbuild support. (Open issues on <a href="https://github.com/nuget/home/issues" target="_blank" rel="noopener noreffer ">https://github.com/nuget/home/issues</a>)</p>
 <p>The NuGet clients: the nuget.exe command line, the Package Manager in Visual Studio, the PowerShell cmdlets and NuGet inside the dotnet command (its README). The gallery behind nuget.org is another star: <a href="https://github.com/NuGet/NuGetGallery" target="_blank" rel="noopener noreffer ">https://github.com/NuGet/NuGetGallery</a> <a class="star-note-link" href="/posts/2018-11-14-nuget-nugetgallery/" title="NuGet/NuGetGallery: my star note">★&nbsp;star&nbsp;note</a>.</p>
 <p>C# repository by NuGet, created in 2014, with 824 stars and 771 forks. Starred on 2018-11-14.<br>
-<a href="https://github.com/NuGet/NuGet.Client" target="_blank" rel="noopener noreffer ">https://github.com/NuGet/NuGet.Client</a></p>]]></description></item><item><title>C# Version History</title><link>https://blog.emecas.net/posts/2017-07-03-c-version-history/</link><pubDate>Mon, 03 Jul 2017 14:41:41 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-07-03-c-version-history/</guid><description><![CDATA[<p>C# Version History:<br>
+<a href="https://github.com/NuGet/NuGet.Client" target="_blank" rel="noopener noreffer ">https://github.com/NuGet/NuGet.Client</a></p>]]></description>
+</item>
+<item>
+    <title>C# Version History</title>
+    <link>http://localhost:1313/posts/2017-07-03-c-version-history/</link>
+    <pubDate>Mon, 03 Jul 2017 14:41:41 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-07-03-c-version-history/</guid>
+    <description><![CDATA[<p>C# Version History:<br>
 <a href="http://www.tutorialsteacher.com/csharp/csharp-version-history" target="_blank" rel="noopener noreffer ">http://www.tutorialsteacher.com/csharp/csharp-version-history</a></p>
 <p>Version	.NET Framework	Visual Studio	Important Features<br>
 C# 1.0	.NET Framework 1.0/1.1	Visual Studio .NET 2002<br>
@@ -53,4 +89,7 @@ nameof Expression<br>
 Primary constructor<br>
 Await in catch block<br>
 Exception Filter<br>
-String Interpolation</p>]]></description></item></channel></rss>
+String Interpolation</p>]]></description>
+</item>
+</channel>
+</rss>

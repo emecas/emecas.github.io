@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Help - Tag - My Notes</title><link>https://blog.emecas.net/tags/help/</link><description>Help - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 28 Mar 2019 19:26:03 -0400</lastBuildDate><atom:link href="https://blog.emecas.net/tags/help/" rel="self" type="application/rss+xml"/><item><title>DEV Community (dev.to)</title><link>https://blog.emecas.net/posts/2019-03-28-dev-to/</link><pubDate>Thu, 28 Mar 2019 19:26:03 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-03-28-dev-to/</guid><description><![CDATA[<p>DEV Community (dev.to)<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Help - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/help/</link>
+        <description>Help - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 28 Mar 2019 19:26:03 -0400</lastBuildDate><atom:link href="http://localhost:1313/tags/help/" rel="self" type="application/rss+xml" /><item>
+    <title>DEV Community (dev.to)</title>
+    <link>http://localhost:1313/posts/2019-03-28-dev-to/</link>
+    <pubDate>Thu, 28 Mar 2019 19:26:03 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-03-28-dev-to/</guid>
+    <description><![CDATA[<p>DEV Community (dev.to)<br>
 <a href="https://dev.to/about" target="_blank" rel="noopener noreffer ">https://dev.to/about</a></p>
 <p>About dev.to (2019):</p>
 <blockquote>
@@ -7,4 +18,7 @@
 <p>About dev.to (2026-11-23):</p>
 <blockquote>
 <p>DEV is a community of software developers getting together to help one another out. The software industry relies on collaboration and networked learning. We provide a place for that to happen.</p>
-</blockquote>]]></description></item></channel></rss>
+</blockquote>]]></description>
+</item>
+</channel>
+</rss>

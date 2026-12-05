@@ -1,18 +1,48 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Usb - Tag - My Notes</title><link>https://blog.emecas.net/tags/usb/</link><description>Usb - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 27 Sep 2020 19:34:38 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/usb/" rel="self" type="application/rss+xml"/><item><title>makerdiary/python-keyboard</title><link>https://blog.emecas.net/posts/2020-09-27-makerdiary-python-keyboard/</link><pubDate>Sun, 27 Sep 2020 19:34:38 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-27-makerdiary-python-keyboard/</guid><description><![CDATA[<p>makerdiary/python-keyboard<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Usb - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/usb/</link>
+        <description>Usb - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 27 Sep 2020 19:34:38 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/usb/" rel="self" type="application/rss+xml" /><item>
+    <title>makerdiary/python-keyboard</title>
+    <link>http://localhost:1313/posts/2020-09-27-makerdiary-python-keyboard/</link>
+    <pubDate>Sun, 27 Sep 2020 19:34:38 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-09-27-makerdiary-python-keyboard/</guid>
+    <description><![CDATA[<p>makerdiary/python-keyboard<br>
 A hand-wired USB &amp; Bluetooth keyboard powered by Python and more<br>
 Python repository by makerdiary, created in 2020, with 500 stars and 59 forks. License: MIT. Starred on 2020-09-27.<br>
 Homepage: <a href="https://makerdiary.com/m60" target="_blank" rel="noopener noreffer ">https://makerdiary.com/m60</a><br>
 <a href="https://github.com/makerdiary/python-keyboard" target="_blank" rel="noopener noreffer ">https://github.com/makerdiary/python-keyboard</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-09-27: <a href="https://github.com/makerdiary/python-keyboard" target="_blank" rel="noopener noreffer ">makerdiary/python-keyboard</a>.</em></p>]]></description></item><item><title>Keysweepe by Samy Kamkar</title><link>https://blog.emecas.net/posts/2017-01-03-keysweepe-by-samy-kamkar/</link><pubDate>Tue, 03 Jan 2017 08:35:52 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-01-03-keysweepe-by-samy-kamkar/</guid><description><![CDATA[<p>Keysweeper<br>
+<p><em>Source: starred on GitHub on 2020-09-27: <a href="https://github.com/makerdiary/python-keyboard" target="_blank" rel="noopener noreffer ">makerdiary/python-keyboard</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Keysweepe by Samy Kamkar</title>
+    <link>http://localhost:1313/posts/2017-01-03-keysweepe-by-samy-kamkar/</link>
+    <pubDate>Tue, 03 Jan 2017 08:35:52 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-01-03-keysweepe-by-samy-kamkar/</guid>
+    <description><![CDATA[<p>Keysweeper<br>
 Is the brainchild of hardware hacker and security researcher Samy Kamkar<br>
 A $10 USB charger with built-in wireless keylogger means more security headaches<br>
 <a href="http://www.codejava.net/frameworks/spring/spring-mvc-beginner-tutorial-with-spring-tool-suite-ide" target="_blank" rel="noopener noreffer ">http://www.codejava.net/frameworks/spring/spring-mvc-beginner-tutorial-with-spring-tool-suite-ide</a><br>
 Author Blog Post: <a href="http://samy.pl/keysweeper/" target="_blank" rel="noopener noreffer ">http://samy.pl/keysweeper/</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/aac4027b5e561b1b4581986052188186ebb37b00" target="_blank" rel="noopener noreffer "><code>aac4027</code></a> in My-Notes.</em></p>]]></description></item><item><title>winPenPack: Portable Software Collection</title><link>https://blog.emecas.net/posts/2014-05-16-winpenpack-portable-software-collection/</link><pubDate>Fri, 16 May 2014 06:44:27 +0200</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2014-05-16-winpenpack-portable-software-collection/</guid><description><![CDATA[<p>winPenPack<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/aac4027b5e561b1b4581986052188186ebb37b00" target="_blank" rel="noopener noreffer "><code>aac4027</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>winPenPack: Portable Software Collection</title>
+    <link>http://localhost:1313/posts/2014-05-16-winpenpack-portable-software-collection/</link>
+    <pubDate>Fri, 16 May 2014 06:44:27 &#43;0200</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2014-05-16-winpenpack-portable-software-collection/</guid>
+    <description><![CDATA[<p>winPenPack<br>
 Portable Software Collection<br>
 Everything you need, completely free, open source and portable!</p>
 <p><a href="http://www.winpenpack.com" target="_blank" rel="noopener noreffer ">http://www.winpenpack.com</a><br>
 <a href="http://sourceforge.net/projects/winpenpack" target="_blank" rel="noopener noreffer ">http://sourceforge.net/projects/winpenpack</a></p>
-<p>winPenPack is a project that aims at collecting the most frequently used and most popular open source applications made portable, so that they can be executed without installation from any USB Flash Drive or Hard Disk. The winPenPack suites offer a wide range of portable applications like office tools, internet tools, multimedia tools, development tools, security applications and other frequently used utilities. Everything you need, completely free, open source and portable!</p>]]></description></item></channel></rss>
+<p>winPenPack is a project that aims at collecting the most frequently used and most popular open source applications made portable, so that they can be executed without installation from any USB Flash Drive or Hard Disk. The winPenPack suites offer a wide range of portable applications like office tools, internet tools, multimedia tools, development tools, security applications and other frequently used utilities. Everything you need, completely free, open source and portable!</p>]]></description>
+</item>
+</channel>
+</rss>

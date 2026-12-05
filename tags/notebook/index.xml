@@ -1,25 +1,63 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Notebook - Tag - My Notes</title><link>https://blog.emecas.net/tags/notebook/</link><description>Notebook - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sat, 08 Nov 2025 12:55:25 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/tags/notebook/" rel="self" type="application/rss+xml"/><item><title>Quarto</title><link>https://blog.emecas.net/posts/2025-11-08-quarto/</link><pubDate>Sat, 08 Nov 2025 12:55:25 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2025-11-08-quarto/</guid><description><![CDATA[<p>Quarto<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Notebook - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/notebook/</link>
+        <description>Notebook - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sat, 08 Nov 2025 12:55:25 -0500</lastBuildDate><atom:link href="http://localhost:1313/tags/notebook/" rel="self" type="application/rss+xml" /><item>
+    <title>Quarto</title>
+    <link>http://localhost:1313/posts/2025-11-08-quarto/</link>
+    <pubDate>Sat, 08 Nov 2025 12:55:25 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2025-11-08-quarto/</guid>
+    <description><![CDATA[<p>Quarto<br>
 <a href="https://quarto.org/" target="_blank" rel="noopener noreffer ">https://quarto.org/</a></p>
 <p>An open-source scientific and technical publishing system</p>
 <p>Author using Jupyter notebooks or with plain text markdown in your favorite editor.<br>
 Create dynamic content with Python, R, Julia, and Observable.<br>
 Publish reproducible, production quality articles, presentations, dashboards, websites, blogs, and books in HTML, PDF, MS Word, ePub, and more.<br>
 Share knowledge and insights organization-wide by publishing to Posit Connect, Confluence, or other publishing systems.<br>
-Write using Pandoc markdown, including equations, citations, crossrefs, figure panels, callouts, advanced layout, and more.</p>]]></description></item><item><title>toxtli/awesome-machine-learning-jupyter-notebooks-for-colab</title><link>https://blog.emecas.net/posts/2020-03-18-toxtli-awesome-machine-learning-jupyter-notebooks-for-colab/</link><pubDate>Wed, 18 Mar 2020 15:10:25 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-03-18-toxtli-awesome-machine-learning-jupyter-notebooks-for-colab/</guid><description><![CDATA[<p>toxtli/awesome-machine-learning-jupyter-notebooks-for-colab<br>
+Write using Pandoc markdown, including equations, citations, crossrefs, figure panels, callouts, advanced layout, and more.</p>]]></description>
+</item>
+<item>
+    <title>toxtli/awesome-machine-learning-jupyter-notebooks-for-colab</title>
+    <link>http://localhost:1313/posts/2020-03-18-toxtli-awesome-machine-learning-jupyter-notebooks-for-colab/</link>
+    <pubDate>Wed, 18 Mar 2020 15:10:25 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-03-18-toxtli-awesome-machine-learning-jupyter-notebooks-for-colab/</guid>
+    <description><![CDATA[<p>toxtli/awesome-machine-learning-jupyter-notebooks-for-colab<br>
 A curated list of Machine Learning and Deep Learning tutorials in Jupyter Notebook format ready to run in Google Colaboratory<br>
 Jupyter Notebook repository by toxtli, created in 2019, with 326 stars and 78 forks. Starred on 2020-03-18.<br>
 Homepage: <a href="http://www.carlostoxtli.com/#colab-awesome" target="_blank" rel="noopener noreffer ">http://www.carlostoxtli.com/#colab-awesome</a><br>
 <a href="https://github.com/toxtli/awesome-machine-learning-jupyter-notebooks-for-colab" target="_blank" rel="noopener noreffer ">https://github.com/toxtli/awesome-machine-learning-jupyter-notebooks-for-colab</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-03-18: <a href="https://github.com/toxtli/awesome-machine-learning-jupyter-notebooks-for-colab" target="_blank" rel="noopener noreffer ">toxtli/awesome-machine-learning-jupyter-notebooks-for-colab</a>.</em></p>]]></description></item><item><title>mattharrison/Tiny-Python-3.6-Notebook</title><link>https://blog.emecas.net/posts/2019-02-13-mattharrison-tiny-python-3-6-notebook/</link><pubDate>Wed, 13 Feb 2019 19:42:18 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-02-13-mattharrison-tiny-python-3-6-notebook/</guid><description><![CDATA[<p>mattharrison/Tiny-Python-3.6-Notebook<br>
-This repository contains the text for the Tiny Python 3.6 Notebook.<br>
-Repository by mattharrison, created in 2017, with 1,336 stars and 180 forks. Starred on 2019-02-13.<br>
-<a href="https://github.com/mattharrison/Tiny-Python-3.6-Notebook" target="_blank" rel="noopener noreffer ">https://github.com/mattharrison/Tiny-Python-3.6-Notebook</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-02-13: <a href="https://github.com/mattharrison/Tiny-Python-3.6-Notebook" target="_blank" rel="noopener noreffer ">mattharrison/Tiny-Python-3.6-Notebook</a>.</em></p>]]></description></item><item><title>lgpage/nbtutor</title><link>https://blog.emecas.net/posts/2018-12-11-lgpage-nbtutor/</link><pubDate>Tue, 11 Dec 2018 13:48:13 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-12-11-lgpage-nbtutor/</guid><description><![CDATA[<p>lgpage/nbtutor</p>
+<p><em>Source: starred on GitHub on 2020-03-18: <a href="https://github.com/toxtli/awesome-machine-learning-jupyter-notebooks-for-colab" target="_blank" rel="noopener noreffer ">toxtli/awesome-machine-learning-jupyter-notebooks-for-colab</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>mattharrison/Tiny-Python-3.6-Notebook</title>
+    <link>http://localhost:1313/posts/2019-02-13-mattharrison-tiny-python-3-6-notebook/</link>
+    <pubDate>Wed, 13 Feb 2019 19:42:18 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-02-13-mattharrison-tiny-python-3-6-notebook/</guid>
+    <description><![CDATA[<p>mattharrison/Tiny-Python-3.6-Notebook</p>
+<p><a class="note-image note-image-logo" href="https://github.com/mattharrison/Tiny-Python-3.6-Notebook" title="https://github.com/mattharrison/Tiny-Python-3.6-Notebook"></a></p>
+<p>This repository contains the text for the Tiny Python 3.6 Notebook.</p>
+<p>Matt Harrison&rsquo;s notebook of curated examples of Python 3 syntax and of the features new in 3.6, written to go with his corporate training or as a quick refresher, not as an introduction. It is outdated; the 3.9 edition replaces it (its README): <a href="https://github.com/mattharrison/Tiny-Python-3.9-Notebook" target="_blank" rel="noopener noreffer ">https://github.com/mattharrison/Tiny-Python-3.9-Notebook</a>.</p>
+<p>Repository by mattharrison, created in 2017, with 1,336 stars and 180 forks. Starred on 2019-02-13.<br>
+<a href="https://github.com/mattharrison/Tiny-Python-3.6-Notebook" target="_blank" rel="noopener noreffer ">https://github.com/mattharrison/Tiny-Python-3.6-Notebook</a></p>]]></description>
+</item>
+<item>
+    <title>lgpage/nbtutor</title>
+    <link>http://localhost:1313/posts/2018-12-11-lgpage-nbtutor/</link>
+    <pubDate>Tue, 11 Dec 2018 13:48:13 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2018-12-11-lgpage-nbtutor/</guid>
+    <description><![CDATA[<p>lgpage/nbtutor</p>
 <p>Visualize Python code execution (line-by-line) in Jupyter Notebook cells.</p>
 <p>A Jupyter Notebook extension that shows Python code running line by line in a cell, inspired by Online Python Tutor; install it with pip or conda and load it with %load_ext nbtutor (its README).</p>
 <p>TypeScript repository by lgpage, created in 2016, with 474 stars and 42 forks. Starred on 2018-12-11.<br>
 <a href="https://github.com/lgpage/nbtutor" target="_blank" rel="noopener noreffer ">https://github.com/lgpage/nbtutor</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2018-12-11: <a href="https://github.com/lgpage/nbtutor" target="_blank" rel="noopener noreffer ">lgpage/nbtutor</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2018-12-11: <a href="https://github.com/lgpage/nbtutor" target="_blank" rel="noopener noreffer ">lgpage/nbtutor</a>.</em></p>]]></description>
+</item>
+</channel>
+</rss>

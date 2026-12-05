@@ -1,7 +1,21 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Porting - Tag - My Notes</title><link>https://blog.emecas.net/tags/porting/</link><description>Porting - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 31 May 2017 16:08:33 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/porting/" rel="self" type="application/rss+xml"/><item><title>ben/python-2-3-exercises</title><link>https://blog.emecas.net/posts/2017-05-31-ben-python-2-3-exercises/</link><pubDate>Wed, 31 May 2017 16:08:33 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-05-31-ben-python-2-3-exercises/</guid><description><![CDATA[<p>ben/python-2-3-exercises</p>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Porting - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/porting/</link>
+        <description>Porting - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 31 May 2017 16:08:33 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/porting/" rel="self" type="application/rss+xml" /><item>
+    <title>ben/python-2-3-exercises</title>
+    <link>http://localhost:1313/posts/2017-05-31-ben-python-2-3-exercises/</link>
+    <pubDate>Wed, 31 May 2017 16:08:33 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-05-31-ben-python-2-3-exercises/</guid>
+    <description><![CDATA[<p>ben/python-2-3-exercises</p>
 <p>Exercises for Porting Python class</p>
 <p>Two exercises, by Ben Straub, for a class on porting code from Python 2 to Python 3 (the repository).</p>
 <p>Python repository by ben, created in 2017, with 9 stars and 7 forks. Starred on 2017-05-31.<br>
 <a href="https://github.com/ben/python-2-3-exercises" target="_blank" rel="noopener noreffer ">https://github.com/ben/python-2-3-exercises</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2017-05-31: <a href="https://github.com/ben/python-2-3-exercises" target="_blank" rel="noopener noreffer ">ben/python-2-3-exercises</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2017-05-31: <a href="https://github.com/ben/python-2-3-exercises" target="_blank" rel="noopener noreffer ">ben/python-2-3-exercises</a>.</em></p>]]></description>
+</item>
+</channel>
+</rss>

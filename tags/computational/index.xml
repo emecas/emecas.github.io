@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Computational - Tag - My Notes</title><link>https://blog.emecas.net/tags/computational/</link><description>Computational - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 01 Jan 2021 10:32:52 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/tags/computational/" rel="self" type="application/rss+xml"/><item><title>Computational model reveals how the brain manages short-term memories</title><link>https://blog.emecas.net/posts/2021-01-01-computational-model-reveals-how-the-brain-manages-short-term/</link><pubDate>Fri, 01 Jan 2021 10:32:52 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2021-01-01-computational-model-reveals-how-the-brain-manages-short-term/</guid><description><![CDATA[<p>Computational model reveals how the brain manages short-term memories<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Computational - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/computational/</link>
+        <description>Computational - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 01 Jan 2021 10:32:52 -0500</lastBuildDate><atom:link href="http://localhost:1313/tags/computational/" rel="self" type="application/rss+xml" /><item>
+    <title>Computational model reveals how the brain manages short-term memories</title>
+    <link>http://localhost:1313/posts/2021-01-01-computational-model-reveals-how-the-brain-manages-short-term/</link>
+    <pubDate>Fri, 01 Jan 2021 10:32:52 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2021-01-01-computational-model-reveals-how-the-brain-manages-short-term/</guid>
+    <description><![CDATA[<p>Computational model reveals how the brain manages short-term memories<br>
 <a href="https://www.salk.edu/news-release/computational-model-reveals-how-the-brain-manages-short-term-memories/" target="_blank" rel="noopener noreffer ">https://www.salk.edu/news-release/computational-model-reveals-how-the-brain-manages-short-term-memories/</a></p>
 <p>Salk scientists show how “working memories” might be stored by neurons that can maintain information longer than average<br>
 DOI: 10.1038/s41593-020-00753-w <a href="https://doi.org/10.1038/s41593-020-00753-w" target="_blank" rel="noopener noreffer ">https://doi.org/10.1038/s41593-020-00753-w</a></p>
@@ -10,7 +21,15 @@ DOI: 10.1038/s41593-020-00753-w <a href="https://doi.org/10.1038/s41593-020-0075
 <p>94 Altmetric</p>
 <p>Metrics</p>
 <p>Abstract</p>
-<p>Cortical neurons process information on multiple timescales, and areas important for working memory (WM) contain neurons capable of integrating information over a long timescale. However, the underlying mechanisms for the emergence of neuronal timescales stable enough to support WM are unclear. By analyzing a spiking recurrent neural network model trained on a WM task and activity of single neurons in the primate prefrontal cortex, we show that the temporal properties of our model and the neural data are remarkably similar. Dissecting our recurrent neural network model revealed strong inhibitory-to-inhibitory connections underlying a disinhibitory microcircuit as a critical component for long neuronal timescales and WM maintenance. We also found that enhancing inhibitory-to-inhibitory connections led to more stable temporal dynamics and improved task performance. Finally, we show that a network with such microcircuitry can perform other tasks without disrupting its pre-existing timescale architecture, suggesting that strong inhibitory signaling underlies a flexible WM network.</p>]]></description></item><item><title>Computational Creativity - 2020-2021 Conferences</title><link>https://blog.emecas.net/posts/2020-02-23-computational-creativity-2020-2021-conferences/</link><pubDate>Sun, 23 Feb 2020 15:58:15 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-23-computational-creativity-2020-2021-conferences/</guid><description><![CDATA[<p>Computational Creativity - 2020-2021 Conferences<br>
+<p>Cortical neurons process information on multiple timescales, and areas important for working memory (WM) contain neurons capable of integrating information over a long timescale. However, the underlying mechanisms for the emergence of neuronal timescales stable enough to support WM are unclear. By analyzing a spiking recurrent neural network model trained on a WM task and activity of single neurons in the primate prefrontal cortex, we show that the temporal properties of our model and the neural data are remarkably similar. Dissecting our recurrent neural network model revealed strong inhibitory-to-inhibitory connections underlying a disinhibitory microcircuit as a critical component for long neuronal timescales and WM maintenance. We also found that enhancing inhibitory-to-inhibitory connections led to more stable temporal dynamics and improved task performance. Finally, we show that a network with such microcircuitry can perform other tasks without disrupting its pre-existing timescale architecture, suggesting that strong inhibitory signaling underlies a flexible WM network.</p>]]></description>
+</item>
+<item>
+    <title>Computational Creativity - 2020-2021 Conferences</title>
+    <link>http://localhost:1313/posts/2020-02-23-computational-creativity-2020-2021-conferences/</link>
+    <pubDate>Sun, 23 Feb 2020 15:58:15 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-02-23-computational-creativity-2020-2021-conferences/</guid>
+    <description><![CDATA[<p>Computational Creativity - 2020-2021 Conferences<br>
 International Conference on Computational Creativity<br>
 Coimbra, Portugal.<br>
 June 29 – July 3, 2020<br>
@@ -27,4 +46,7 @@ July 8th-12th 2020<br>
 <p>Issue #15 in emecas/commitit, open, opened on 2020-02-23. Labels: EPIC.<br>
 <a href="https://github.com/emecas/commitit/issues/15" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/15</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/15" target="_blank" rel="noopener noreffer ">#15</a> in emecas/commitit, opened on 2020-02-23.</em></p>]]></description></item></channel></rss>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/15" target="_blank" rel="noopener noreffer ">#15</a> in emecas/commitit, opened on 2020-02-23.</em></p>]]></description>
+</item>
+</channel>
+</rss>

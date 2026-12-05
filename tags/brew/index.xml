@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Brew - Tag - My Notes</title><link>https://blog.emecas.net/tags/brew/</link><description>Brew - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sat, 11 May 2024 21:06:37 -0400</lastBuildDate><atom:link href="https://blog.emecas.net/tags/brew/" rel="self" type="application/rss+xml"/><item><title>adr-tools</title><link>https://blog.emecas.net/posts/2024-05-11-adr-tools/</link><pubDate>Sat, 11 May 2024 21:06:37 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-05-11-adr-tools/</guid><description><![CDATA[<p>adr-tools<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Brew - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/brew/</link>
+        <description>Brew - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sat, 11 May 2024 21:06:37 -0400</lastBuildDate><atom:link href="http://localhost:1313/tags/brew/" rel="self" type="application/rss+xml" /><item>
+    <title>adr-tools</title>
+    <link>http://localhost:1313/posts/2024-05-11-adr-tools/</link>
+    <pubDate>Sat, 11 May 2024 21:06:37 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-05-11-adr-tools/</guid>
+    <description><![CDATA[<p>adr-tools<br>
 CLI tool for working with Architecture Decision Records<br>
 Keeps a project&rsquo;s architecture decisions as numbered Markdown files (in <code>doc/adr</code> by default), with commands to create them and to supersede earlier ones.<br>
 <a href="https://formulae.brew.sh/formula/adr-tools" target="_blank" rel="noopener noreffer ">https://formulae.brew.sh/formula/adr-tools</a><br>
@@ -13,4 +24,7 @@ repo : <a href="https://github.com/npryce/adr-tools" target="_blank" rel="noopen
 <p>Originally linked as <a href="https://github.com/joelparkerhenderson/architecture-decision-record/issues/51#issuecomment-944221133" target="_blank" rel="noopener noreffer ">https://github.com/joelparkerhenderson/architecture-decision-record/issues/51#issuecomment-944221133</a>.&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
 </li>
 </ol>
-</div>]]></description></item></channel></rss>
+</div>]]></description>
+</item>
+</channel>
+</rss>

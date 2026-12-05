@@ -1,7 +1,21 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Comments - Tag - My Notes</title><link>https://blog.emecas.net/tags/comments/</link><description>Comments - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 19 Apr 2017 01:05:50 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/comments/" rel="self" type="application/rss+xml"/><item><title>trac-hacks/trac-code-comments-plugin</title><link>https://blog.emecas.net/posts/2017-04-19-trac-hacks-trac-code-comments-plugin/</link><pubDate>Wed, 19 Apr 2017 01:05:50 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-04-19-trac-hacks-trac-code-comments-plugin/</guid><description><![CDATA[<p>trac-hacks/trac-code-comments-plugin</p>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Comments - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/comments/</link>
+        <description>Comments - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 19 Apr 2017 01:05:50 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/comments/" rel="self" type="application/rss+xml" /><item>
+    <title>trac-hacks/trac-code-comments-plugin</title>
+    <link>http://localhost:1313/posts/2017-04-19-trac-hacks-trac-code-comments-plugin/</link>
+    <pubDate>Wed, 19 Apr 2017 01:05:50 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-04-19-trac-hacks-trac-code-comments-plugin/</guid>
+    <description><![CDATA[<p>trac-hacks/trac-code-comments-plugin</p>
 <p>Trac plugin for code comments and sending them to tickets</p>
 <p>You leave comments on files, changesets and attachments, then send them to tickets, each with a link back to its comment. &ldquo;It&rsquo;s GitHub, in your Trac,&rdquo; says its README. Trac itself: <a href="https://github.com/edgewall/trac" target="_blank" rel="noopener noreffer ">https://github.com/edgewall/trac</a> <a class="star-note-link" href="/posts/2017-06-10-edgewall-trac/" title="edgewall/trac: my star note">★&nbsp;star&nbsp;note</a></p>
 <p>Python repository by trac-hacks, created in 2011, with 53 stars and 22 forks. License: GPL-2.0. Starred on 2017-04-19.<br>
 <a href="https://github.com/trac-hacks/trac-code-comments-plugin" target="_blank" rel="noopener noreffer ">https://github.com/trac-hacks/trac-code-comments-plugin</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2017-04-19: <a href="https://github.com/trac-hacks/trac-code-comments-plugin" target="_blank" rel="noopener noreffer ">trac-hacks/trac-code-comments-plugin</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2017-04-19: <a href="https://github.com/trac-hacks/trac-code-comments-plugin" target="_blank" rel="noopener noreffer ">trac-hacks/trac-code-comments-plugin</a>.</em></p>]]></description>
+</item>
+</channel>
+</rss>

@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Possibilities - Tag - My Notes</title><link>https://blog.emecas.net/tags/possibilities/</link><description>Possibilities - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 28 Jun 2020 13:04:29 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/possibilities/" rel="self" type="application/rss+xml"/><item><title>Explore Posibilities for Keeping retry simple with: BlockingQueue or/and PriorityQueue</title><link>https://blog.emecas.net/posts/2020-06-28-explore-posibilities-for-keeping-retry-simple-with-blockingq/</link><pubDate>Sun, 28 Jun 2020 13:04:29 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-06-28-explore-posibilities-for-keeping-retry-simple-with-blockingq/</guid><description><![CDATA[<p>Explore Posibilities for Keeping retry simple with: BlockingQueue or/and PriorityQueue<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Possibilities - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/possibilities/</link>
+        <description>Possibilities - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 28 Jun 2020 13:04:29 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/possibilities/" rel="self" type="application/rss+xml" /><item>
+    <title>Explore Posibilities for Keeping retry simple with: BlockingQueue or/and PriorityQueue</title>
+    <link>http://localhost:1313/posts/2020-06-28-explore-posibilities-for-keeping-retry-simple-with-blockingq/</link>
+    <pubDate>Sun, 28 Jun 2020 13:04:29 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-06-28-explore-posibilities-for-keeping-retry-simple-with-blockingq/</guid>
+    <description><![CDATA[<p>Explore Posibilities for Keeping retry simple with: BlockingQueue or/and PriorityQueue<br>
 10 Collection classes every Java programmer should learn<br>
 1. List<br>
 2. Set<br>
@@ -15,15 +26,34 @@ learn more:<br>
 <p><a href="https://twitter.com/javinpaul/status/1276747683030425600?s=19" target="_blank" rel="noopener noreffer ">https://twitter.com/javinpaul/status/1276747683030425600?s=19</a><span class="embed embed-x">
             <span class="embed-text">10 Collection classes every Java programmer should learn<br>1. List<br>2. Set<br>3. Map<br>4. ArrayList<br>5. LinkedList<br>6. HashSet<br>7. HashMap<br>8. ConcurrentHashMap<br>9. BlockingQueue<br>10. PriorityQueue<br>learn more:https://t.co/hdDp9WdAeB #Java #programming via @javarevisited #100DaysOfCode</span>
             <span class="embed-meta">— javinpaul (@javinpaul) · June 27, 2020 · copied 2026-11-20</span>
-        </span></p>]]></description></item><item><title>GraphQL Adoption</title><link>https://blog.emecas.net/posts/2020-03-04-graphql-adoption/</link><pubDate>Wed, 04 Mar 2020 23:09:50 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-03-04-graphql-adoption/</guid><description><![CDATA[<p>GraphQL Adoption<br>
+        </span></p>]]></description>
+</item>
+<item>
+    <title>GraphQL Adoption</title>
+    <link>http://localhost:1313/posts/2020-03-04-graphql-adoption/</link>
+    <pubDate>Wed, 04 Mar 2020 23:09:50 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-03-04-graphql-adoption/</guid>
+    <description><![CDATA[<p>GraphQL Adoption<br>
 ☐ [Insert Updates Deletes and GraphQL Possibilities - Bidirectional Sync](#18)</p>
 <p>Issue #25 in emecas/commitit, open, opened on 2020-03-04. Labels: EPIC.<br>
 <a href="https://github.com/emecas/commitit/issues/25" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/25</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/25" target="_blank" rel="noopener noreffer ">#25</a> in emecas/commitit, opened on 2020-03-04.</em></p>]]></description></item><item><title>Insert Updates Deletes and GraphQL Possibilities - Bidirectional Sync</title><link>https://blog.emecas.net/posts/2020-02-26-insert-updates-deletes-and-graphql-possibilities-bidirection/</link><pubDate>Wed, 26 Feb 2020 13:57:44 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-26-insert-updates-deletes-and-graphql-possibilities-bidirection/</guid><description><![CDATA[<p>Insert Updates Deletes and GraphQL Possibilities - Bidirectional Sync<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/25" target="_blank" rel="noopener noreffer ">#25</a> in emecas/commitit, opened on 2020-03-04.</em></p>]]></description>
+</item>
+<item>
+    <title>Insert Updates Deletes and GraphQL Possibilities - Bidirectional Sync</title>
+    <link>http://localhost:1313/posts/2020-02-26-insert-updates-deletes-and-graphql-possibilities-bidirection/</link>
+    <pubDate>Wed, 26 Feb 2020 13:57:44 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-02-26-insert-updates-deletes-and-graphql-possibilities-bidirection/</guid>
+    <description><![CDATA[<p>Insert Updates Deletes and GraphQL Possibilities - Bidirectional Sync<br>
 Or is is only a CQRS escenary?</p>
 <p><a href="https://www.martinfowler.com/bliki/CQRS.html" target="_blank" rel="noopener noreffer ">https://www.martinfowler.com/bliki/CQRS.html</a></p>
 <p>GraphQL<br>
 <a href="https://graphql.org/" target="_blank" rel="noopener noreffer ">https://graphql.org/</a><br>
 A query language for your API</p>
-<p>GraphQL is a query language for APIs and a runtime for fulfilling those queries with your existing data. GraphQL provides a complete and understandable description of the data in your API, gives clients the power to ask for exactly what they need and nothing more, makes it easier to evolve APIs over time, and enables powerful developer tools.</p>]]></description></item></channel></rss>
+<p>GraphQL is a query language for APIs and a runtime for fulfilling those queries with your existing data. GraphQL provides a complete and understandable description of the data in your API, gives clients the power to ask for exactly what they need and nothing more, makes it easier to evolve APIs over time, and enables powerful developer tools.</p>]]></description>
+</item>
+</channel>
+</rss>

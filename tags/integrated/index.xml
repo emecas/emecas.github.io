@@ -1,7 +1,21 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Integrated - Tag - My Notes</title><link>https://blog.emecas.net/tags/integrated/</link><description>Integrated - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 17 Feb 2014 12:37:00 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/tags/integrated/" rel="self" type="application/rss+xml"/><item><title>LINQ - Language Integrated Query</title><link>https://blog.emecas.net/posts/2014-02-17-linq-language-integrated-query/</link><pubDate>Mon, 17 Feb 2014 12:37:00 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2014-02-17-linq-language-integrated-query/</guid><description><![CDATA[<p>LINQ<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Integrated - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/integrated/</link>
+        <description>Integrated - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 17 Feb 2014 12:37:00 -0500</lastBuildDate><atom:link href="http://localhost:1313/tags/integrated/" rel="self" type="application/rss+xml" /><item>
+    <title>LINQ - Language Integrated Query</title>
+    <link>http://localhost:1313/posts/2014-02-17-linq-language-integrated-query/</link>
+    <pubDate>Mon, 17 Feb 2014 12:37:00 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2014-02-17-linq-language-integrated-query/</guid>
+    <description><![CDATA[<p>LINQ<br>
 Language Integrated Query<br>
 LINQ builds queries into C# (and the other .NET languages) as part of the language, checked when the code compiles, so one query syntax filters, orders and groups data from collections, SQL databases, XML and other sources. It came with .NET Framework 3.5 and C# 3.0 in 2007.<br>
 <a href="https://en.wikipedia.org/wiki/Language_Integrated_Query" target="_blank" rel="noopener noreffer ">https://en.wikipedia.org/wiki/Language_Integrated_Query</a><sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup></p>
 <blockquote>
 <p>Language Integrated Query (LINQ, pronounced &ldquo;link&rdquo;) is a Microsoft .NET framework component that adds native data querying abilities to .NET languages, originally released as a major part of .NET Framework 3.5 and C# 3.0 in 2007.</p>
-</blockquote>]]></description></item></channel></rss>
+</blockquote>]]></description>
+</item>
+</channel>
+</rss>

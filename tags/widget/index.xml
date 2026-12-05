@@ -1,9 +1,28 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Widget - Tag - My Notes</title><link>https://blog.emecas.net/tags/widget/</link><description>Widget - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 28 Aug 2013 19:23:32 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/widget/" rel="self" type="application/rss+xml"/><item><title>Androideity/-Aprende-a-crear-tus-propios-widget</title><link>https://blog.emecas.net/posts/2013-08-28-androideity-aprende-a-crear-tus-propios-widget/</link><pubDate>Wed, 28 Aug 2013 19:23:32 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-08-28-androideity-aprende-a-crear-tus-propios-widget/</guid><description><![CDATA[<p>Androideity/-Aprende-a-crear-tus-propios-widget</p>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Widget - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/widget/</link>
+        <description>Widget - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 28 Aug 2013 19:23:32 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/widget/" rel="self" type="application/rss+xml" /><item>
+    <title>Androideity/-Aprende-a-crear-tus-propios-widget</title>
+    <link>http://localhost:1313/posts/2013-08-28-androideity-aprende-a-crear-tus-propios-widget/</link>
+    <pubDate>Wed, 28 Aug 2013 19:23:32 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2013-08-28-androideity-aprende-a-crear-tus-propios-widget/</guid>
+    <description><![CDATA[<p>Androideity/-Aprende-a-crear-tus-propios-widget</p>
 <p>The code of Androideity&rsquo;s Spanish tutorial &ldquo;Aprende a crear tus propios widget!&rdquo; (2012), by Sebastian Cipolat of Buenos Aires: an Eclipse project, Primer_Widget, for a first Android home-screen widget (its README). The tutorial&rsquo;s page on androideity.com no longer loads.</p>
 <p>Java repository by Androideity, created in 2013, with 5 stars and 5 forks. Starred on 2013-08-28.<br>
 <a href="https://github.com/Androideity/-Aprende-a-crear-tus-propios-widget" target="_blank" rel="noopener noreffer ">https://github.com/Androideity/-Aprende-a-crear-tus-propios-widget</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2013-08-28: <a href="https://github.com/Androideity/-Aprende-a-crear-tus-propios-widget" target="_blank" rel="noopener noreffer ">Androideity/-Aprende-a-crear-tus-propios-widget</a>.</em></p>]]></description></item><item><title>Android Lock Screen</title><link>https://blog.emecas.net/posts/2013-07-29-android-lock-screen/</link><pubDate>Mon, 29 Jul 2013 14:43:39 +0200</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-07-29-android-lock-screen/</guid><description><![CDATA[<p>Android Lock Screen</p>
+<p><em>Source: starred on GitHub on 2013-08-28: <a href="https://github.com/Androideity/-Aprende-a-crear-tus-propios-widget" target="_blank" rel="noopener noreffer ">Androideity/-Aprende-a-crear-tus-propios-widget</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Android Lock Screen</title>
+    <link>http://localhost:1313/posts/2013-07-29-android-lock-screen/</link>
+    <pubDate>Mon, 29 Jul 2013 14:43:39 &#43;0200</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2013-07-29-android-lock-screen/</guid>
+    <description><![CDATA[<p>Android Lock Screen</p>
 <p>Android Screen Saver Sample Code<br>
 <a href="http://stackoverflow.com/questions/5261388/android-screen-saver-sample-code/5261452#5261452" target="_blank" rel="noopener noreffer ">http://stackoverflow.com/questions/5261388/android-screen-saver-sample-code/5261452#5261452</a></p>
 <p>Custom Android Screensaver (or sleep screen)<br>
@@ -22,4 +41,7 @@ author: <a href="http://www.celltick.com/active/" target="_blank" rel="noopener 
 <a href="http://code.google.com/p/mylockforandroid/" target="_blank" rel="noopener noreffer ">http://code.google.com/p/mylockforandroid/</a><br>
 <a href="http://mylockandroid.blogspot.com.es/2010/03/widget-lockscreen-beta-11-r2.html" target="_blank" rel="noopener noreffer ">http://mylockandroid.blogspot.com.es/2010/03/widget-lockscreen-beta-11-r2.html</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/645159d08a4fdcc76a265548280698de9e9857b4" target="_blank" rel="noopener noreffer "><code>645159d</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/645159d08a4fdcc76a265548280698de9e9857b4" target="_blank" rel="noopener noreffer "><code>645159d</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

@@ -1,9 +1,28 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Debugger - Tag - My Notes</title><link>https://blog.emecas.net/tags/debugger/</link><description>Debugger - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 27 Mar 2017 16:48:49 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/debugger/" rel="self" type="application/rss+xml"/><item><title>chao/RESTClient</title><link>https://blog.emecas.net/posts/2017-03-27-chao-restclient/</link><pubDate>Mon, 27 Mar 2017 16:48:49 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-03-27-chao-restclient/</guid><description><![CDATA[<p>chao/RESTClient</p>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Debugger - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/debugger/</link>
+        <description>Debugger - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 27 Mar 2017 16:48:49 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/debugger/" rel="self" type="application/rss+xml" /><item>
+    <title>chao/RESTClient</title>
+    <link>http://localhost:1313/posts/2017-03-27-chao-restclient/</link>
+    <pubDate>Mon, 27 Mar 2017 16:48:49 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-03-27-chao-restclient/</guid>
+    <description><![CDATA[<p>chao/RESTClient</p>
 <p>RESTClient, a debugger for RESTful web services.</p>
 <p>RESTClient is a Firefox add-on for sending requests to REST web services and reading their responses, with basic, OAuth 1.0 and OAuth 2.0 authentication and requests copied as or pasted from curl commands. Its website, restclient.net, no longer answers (its README).</p>
 <p>JavaScript repository by chao, created in 2009, with 704 stars and 168 forks. License: BSD-3-Clause. Starred on 2017-03-27.<br>
 Homepage: <a href="http://www.restclient.net" target="_blank" rel="noopener noreffer ">http://www.restclient.net</a><br>
-<a href="https://github.com/chao/RESTClient" target="_blank" rel="noopener noreffer ">https://github.com/chao/RESTClient</a></p>]]></description></item><item><title>FIREBUG - FIREFOX PROBLEM solution</title><link>https://blog.emecas.net/posts/2013-03-13-firebug-firefox-problem-solution/</link><pubDate>Wed, 13 Mar 2013 13:26:27 +0100</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-03-13-firebug-firefox-problem-solution/</guid><description><![CDATA[<p>firebug says &ldquo;debugger not activated&rdquo; even when script panel is activated&hellip;<br>
+<a href="https://github.com/chao/RESTClient" target="_blank" rel="noopener noreffer ">https://github.com/chao/RESTClient</a></p>]]></description>
+</item>
+<item>
+    <title>FIREBUG - FIREFOX PROBLEM solution</title>
+    <link>http://localhost:1313/posts/2013-03-13-firebug-firefox-problem-solution/</link>
+    <pubDate>Wed, 13 Mar 2013 13:26:27 &#43;0100</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2013-03-13-firebug-firefox-problem-solution/</guid>
+    <description><![CDATA[<p>firebug says &ldquo;debugger not activated&rdquo; even when script panel is activated&hellip;<br>
 FIREBUG - FIREFOX PROBLEM</p>
 <p><a href="https://groups.google.com/forum/?fromgroups=#!topic/firebug/HW1uNT-VwSQ" target="_blank" rel="noopener noreffer ">https://groups.google.com/forum/?fromgroups=#!topic/firebug/HW1uNT-VwSQ</a><br>
 Quick and easy fix that worked for me:</p>
@@ -14,4 +33,7 @@ here: <a href="http://kb.mozillazine.org/About:config" target="_blank" rel="noop
 * Close the window / tab and reload your page.  Debugger should<br>
 appear.</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/4139fb23242e2b15f0d8af2f1e26b27e2c913eab" target="_blank" rel="noopener noreffer "><code>4139fb2</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/4139fb23242e2b15f0d8af2f1e26b27e2c913eab" target="_blank" rel="noopener noreffer "><code>4139fb2</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

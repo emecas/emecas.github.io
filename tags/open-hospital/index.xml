@@ -1,10 +1,29 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Open-Hospital - Tag - My Notes</title><link>https://blog.emecas.net/tags/open-hospital/</link><description>Open-Hospital - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 12 Apr 2020 16:07:07 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/open-hospital/" rel="self" type="application/rss+xml"/><item><title>OpenHospital API Project - 2020</title><link>https://blog.emecas.net/posts/2020-04-12-openhospital-api-project-2020/</link><pubDate>Sun, 12 Apr 2020 16:07:07 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-04-12-openhospital-api-project-2020/</guid><description><![CDATA[<p>OpenHospital API Project - 2020<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Open-Hospital - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/open-hospital/</link>
+        <description>Open-Hospital - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 12 Apr 2020 16:07:07 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/open-hospital/" rel="self" type="application/rss+xml" /><item>
+    <title>OpenHospital API Project - 2020</title>
+    <link>http://localhost:1313/posts/2020-04-12-openhospital-api-project-2020/</link>
+    <pubDate>Sun, 12 Apr 2020 16:07:07 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-04-12-openhospital-api-project-2020/</guid>
+    <description><![CDATA[<p>OpenHospital API Project - 2020<br>
 Issues &amp; PRs<br>
 ☐ [[OP-238] Fixing Compilation Issue](<a href="https://github.com/informatici/openhospital-api/pull/48" target="_blank" rel="noopener noreffer ">https://github.com/informatici/openhospital-api/pull/48</a>)</p>
 <p>Issue #45 in emecas/commitit, open, opened on 2020-04-12. Labels: EPIC.<br>
 <a href="https://github.com/emecas/commitit/issues/45" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/45</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/45" target="_blank" rel="noopener noreffer ">#45</a> in emecas/commitit, opened on 2020-04-12.</em></p>]]></description></item><item><title>Open Hospital</title><link>https://blog.emecas.net/posts/2020-03-05-open-hospital/</link><pubDate>Thu, 05 Mar 2020 20:28:27 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-03-05-open-hospital/</guid><description><![CDATA[<p>Open Hospital<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/45" target="_blank" rel="noopener noreffer ">#45</a> in emecas/commitit, opened on 2020-04-12.</em></p>]]></description>
+</item>
+<item>
+    <title>Open Hospital</title>
+    <link>http://localhost:1313/posts/2020-03-05-open-hospital/</link>
+    <pubDate>Thu, 05 Mar 2020 20:28:27 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-03-05-open-hospital/</guid>
+    <description><![CDATA[<p>Open Hospital<br>
 is a free and open source software for healthcare data management.</p>
 <p>The organization web page:<br>
 <a href="https://www.open-hospital.org/en/" target="_blank" rel="noopener noreffer ">https://www.open-hospital.org/en/</a></p>
@@ -19,4 +38,7 @@ This repository is used to build its portable releases.</p>
 <a href="https://github.com/informatici/openhospital-core" target="_blank" rel="noopener noreffer ">https://github.com/informatici/openhospital-core</a><br>
 <a href="https://github.com/informatici/openhospital-api" target="_blank" rel="noopener noreffer ">https://github.com/informatici/openhospital-api</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/f262870586c0479dda30a4f580eb343a4cde0c74" target="_blank" rel="noopener noreffer "><code>f262870</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/f262870586c0479dda30a4f580eb343a4cde0c74" target="_blank" rel="noopener noreffer "><code>f262870</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

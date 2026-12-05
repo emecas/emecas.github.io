@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Spring-Cloud - Tag - My Notes</title><link>https://blog.emecas.net/tags/spring-cloud/</link><description>Spring-Cloud - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 11 Aug 2019 14:29:00 -0400</lastBuildDate><atom:link href="https://blog.emecas.net/tags/spring-cloud/" rel="self" type="application/rss+xml"/><item><title>Discovery Services Consul vs. Eureka vs. Zookeeper vs. Zuul</title><link>https://blog.emecas.net/posts/2019-08-11-discovery-services-consul-vs-eureka-vs-zookeeper-vs-zuul/</link><pubDate>Sun, 11 Aug 2019 14:29:00 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-08-11-discovery-services-consul-vs-eureka-vs-zookeeper-vs-zuul/</guid><description><![CDATA[<p>Discovery Services Consul vs. Eureka vs. Zookeeper vs. Zuul</p>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Spring-Cloud - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/spring-cloud/</link>
+        <description>Spring-Cloud - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 11 Aug 2019 14:29:00 -0400</lastBuildDate><atom:link href="http://localhost:1313/tags/spring-cloud/" rel="self" type="application/rss+xml" /><item>
+    <title>Discovery Services Consul vs. Eureka vs. Zookeeper vs. Zuul</title>
+    <link>http://localhost:1313/posts/2019-08-11-discovery-services-consul-vs-eureka-vs-zookeeper-vs-zuul/</link>
+    <pubDate>Sun, 11 Aug 2019 14:29:00 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-08-11-discovery-services-consul-vs-eureka-vs-zookeeper-vs-zuul/</guid>
+    <description><![CDATA[<p>Discovery Services Consul vs. Eureka vs. Zookeeper vs. Zuul</p>
 <p>Consul vs. Eureka<br>
 <a href="https://www.consul.io/intro/vs/eureka.html" target="_blank" rel="noopener noreffer ">https://www.consul.io/intro/vs/eureka.html</a></p>
 <p>Comparison of Spring Cloud with Eureka vs. Consul.io<br>
@@ -14,4 +25,7 @@
 <p>What is the role of Zookeeper vs Eureka for microservices?<br>
 <a href="https://stackoverflow.com/questions/48635782/what-is-the-role-of-zookeeper-vs-eureka-for-microservices" target="_blank" rel="noopener noreffer ">https://stackoverflow.com/questions/48635782/what-is-the-role-of-zookeeper-vs-eureka-for-microservices</a></p>
 <p>Spring Cloud: use consul instead of eureka for service discovery with zuul<br>
-<a href="https://stackoverflow.com/questions/36859433/spring-cloud-use-consul-instead-of-eureka-for-service-discovery-with-zuul" target="_blank" rel="noopener noreffer ">https://stackoverflow.com/questions/36859433/spring-cloud-use-consul-instead-of-eureka-for-service-discovery-with-zuul</a></p>]]></description></item></channel></rss>
+<a href="https://stackoverflow.com/questions/36859433/spring-cloud-use-consul-instead-of-eureka-for-service-discovery-with-zuul" target="_blank" rel="noopener noreffer ">https://stackoverflow.com/questions/36859433/spring-cloud-use-consul-instead-of-eureka-for-service-discovery-with-zuul</a></p>]]></description>
+</item>
+</channel>
+</rss>

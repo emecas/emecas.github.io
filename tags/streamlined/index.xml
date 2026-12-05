@@ -1,4 +1,18 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Streamlined - Tag - My Notes</title><link>https://blog.emecas.net/tags/streamlined/</link><description>Streamlined - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 29 Oct 2014 12:36:08 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/streamlined/" rel="self" type="application/rss+xml"/><item><title>knowm/XChange</title><link>https://blog.emecas.net/posts/2014-10-29-knowm-xchange/</link><pubDate>Wed, 29 Oct 2014 12:36:08 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2014-10-29-knowm-xchange/</guid><description><![CDATA[<p>knowm/XChange</p>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Streamlined - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/streamlined/</link>
+        <description>Streamlined - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 29 Oct 2014 12:36:08 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/streamlined/" rel="self" type="application/rss+xml" /><item>
+    <title>knowm/XChange</title>
+    <link>http://localhost:1313/posts/2014-10-29-knowm-xchange/</link>
+    <pubDate>Wed, 29 Oct 2014 12:36:08 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2014-10-29-knowm-xchange/</guid>
+    <description><![CDATA[<p>knowm/XChange</p>
 <p><a class="note-image note-image-logo" href="http://knowm.org/open-source/xchange/" title="http://knowm.org/open-source/xchange/"></a></p>
 <p>XChange is a Java library providing a streamlined API for interacting with 60+ Bitcoin and Altcoin exchanges providing a consistent interface for trading and accessing market data.</p>
-<p>To use it, you create an Exchange instance, get the service you need, such as market data or trading, and ask for data; the same calls work across exchanges. Its maintainers suggest the snapshot builds or the develop branch, since the world of Bitcoin changes quickly (its README).</p>]]></description></item></channel></rss>
+<p>To use it, you create an Exchange instance, get the service you need, such as market data or trading, and ask for data; the same calls work across exchanges. Its maintainers suggest the snapshot builds or the develop branch, since the world of Bitcoin changes quickly (its README).</p>]]></description>
+</item>
+</channel>
+</rss>

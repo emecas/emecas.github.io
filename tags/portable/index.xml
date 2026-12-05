@@ -1,27 +1,73 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Portable - Tag - My Notes</title><link>https://blog.emecas.net/tags/portable/</link><description>Portable - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 14 Oct 2020 13:24:16 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/portable/" rel="self" type="application/rss+xml"/><item><title>dapr/dapr</title><link>https://blog.emecas.net/posts/2020-10-14-dapr-dapr/</link><pubDate>Wed, 14 Oct 2020 13:24:16 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-14-dapr-dapr/</guid><description><![CDATA[<p>dapr/dapr<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Portable - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/portable/</link>
+        <description>Portable - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 14 Oct 2020 13:24:16 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/portable/" rel="self" type="application/rss+xml" /><item>
+    <title>dapr/dapr</title>
+    <link>http://localhost:1313/posts/2020-10-14-dapr-dapr/</link>
+    <pubDate>Wed, 14 Oct 2020 13:24:16 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-10-14-dapr-dapr/</guid>
+    <description><![CDATA[<p>dapr/dapr<br>
 Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.<br>
 Go repository by dapr, created in 2019, with 26,183 stars and 2,178 forks. License: Apache-2.0. Starred on 2020-10-14.<br>
 Homepage: <a href="https://dapr.io" target="_blank" rel="noopener noreffer ">https://dapr.io</a><br>
 <a href="https://github.com/dapr/dapr" target="_blank" rel="noopener noreffer ">https://github.com/dapr/dapr</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-10-14: <a href="https://github.com/dapr/dapr" target="_blank" rel="noopener noreffer ">dapr/dapr</a>.</em></p>]]></description></item><item><title>linuxkit/linuxkit</title><link>https://blog.emecas.net/posts/2017-04-18-linuxkit-linuxkit/</link><pubDate>Tue, 18 Apr 2017 15:20:56 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-04-18-linuxkit-linuxkit/</guid><description><![CDATA[<p>linuxkit/linuxkit</p>
+<p><em>Source: starred on GitHub on 2020-10-14: <a href="https://github.com/dapr/dapr" target="_blank" rel="noopener noreffer ">dapr/dapr</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>linuxkit/linuxkit</title>
+    <link>http://localhost:1313/posts/2017-04-18-linuxkit-linuxkit/</link>
+    <pubDate>Tue, 18 Apr 2017 15:20:56 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-04-18-linuxkit-linuxkit/</guid>
+    <description><![CDATA[<p>linuxkit/linuxkit</p>
 <p>A toolkit for building secure, portable and lean operating systems for containers</p>
 <p>LinuxKit builds small, immutable Linux systems made of containers, with secure defaults and every part replaceable. Docker built it from its experience with Docker Editions (Docker for Mac, Windows and the clouds), and it is still maintained (its README).</p>
 <p>Go repository by linuxkit, created in 2015, with 8,672 stars and 1,023 forks. License: Apache-2.0. Starred on 2017-04-18.<br>
-<a href="https://github.com/linuxkit/linuxkit" target="_blank" rel="noopener noreffer ">https://github.com/linuxkit/linuxkit</a></p>]]></description></item><item><title>Apache Beam</title><link>https://blog.emecas.net/posts/2017-02-07-apache-beam/</link><pubDate>Tue, 07 Feb 2017 08:25:37 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-02-07-apache-beam/</guid><description><![CDATA[<p>Apache Beam<br>
+<a href="https://github.com/linuxkit/linuxkit" target="_blank" rel="noopener noreffer ">https://github.com/linuxkit/linuxkit</a></p>]]></description>
+</item>
+<item>
+    <title>Apache Beam</title>
+    <link>http://localhost:1313/posts/2017-02-07-apache-beam/</link>
+    <pubDate>Tue, 07 Feb 2017 08:25:37 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-02-07-apache-beam/</guid>
+    <description><![CDATA[<p>Apache Beam<br>
 <a href="https://beam.apache.org/" target="_blank" rel="noopener noreffer ">https://beam.apache.org/</a><br>
 Apache Beam provides an advanced unified programming model, allowing you to implement batch and streaming data processing jobs that can run on any execution engine</p>
 <p>Apache Beam is:<br>
 •UNIFIED - Use a single programming model for both batch and streaming use cases.<br>
 •PORTABLE - Execute pipelines on multiple execution environments, including Apache Apex, Apache Flink, Apache Spark, and Google Cloud Dataflow.<br>
-•EXTENSIBLE - Write and share new SDKs, IO connectors, and transformation libraries.</p>]]></description></item><item><title>winPenPack: Portable Software Collection</title><link>https://blog.emecas.net/posts/2014-05-16-winpenpack-portable-software-collection/</link><pubDate>Fri, 16 May 2014 06:44:27 +0200</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2014-05-16-winpenpack-portable-software-collection/</guid><description><![CDATA[<p>winPenPack<br>
+•EXTENSIBLE - Write and share new SDKs, IO connectors, and transformation libraries.</p>]]></description>
+</item>
+<item>
+    <title>winPenPack: Portable Software Collection</title>
+    <link>http://localhost:1313/posts/2014-05-16-winpenpack-portable-software-collection/</link>
+    <pubDate>Fri, 16 May 2014 06:44:27 &#43;0200</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2014-05-16-winpenpack-portable-software-collection/</guid>
+    <description><![CDATA[<p>winPenPack<br>
 Portable Software Collection<br>
 Everything you need, completely free, open source and portable!</p>
 <p><a href="http://www.winpenpack.com" target="_blank" rel="noopener noreffer ">http://www.winpenpack.com</a><br>
 <a href="http://sourceforge.net/projects/winpenpack" target="_blank" rel="noopener noreffer ">http://sourceforge.net/projects/winpenpack</a></p>
-<p>winPenPack is a project that aims at collecting the most frequently used and most popular open source applications made portable, so that they can be executed without installation from any USB Flash Drive or Hard Disk. The winPenPack suites offer a wide range of portable applications like office tools, internet tools, multimedia tools, development tools, security applications and other frequently used utilities. Everything you need, completely free, open source and portable!</p>]]></description></item><item><title>Docker</title><link>https://blog.emecas.net/posts/2013-12-12-docker/</link><pubDate>Thu, 12 Dec 2013 09:10:38 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-12-12-docker/</guid><description><![CDATA[<p>Docker<br>
+<p>winPenPack is a project that aims at collecting the most frequently used and most popular open source applications made portable, so that they can be executed without installation from any USB Flash Drive or Hard Disk. The winPenPack suites offer a wide range of portable applications like office tools, internet tools, multimedia tools, development tools, security applications and other frequently used utilities. Everything you need, completely free, open source and portable!</p>]]></description>
+</item>
+<item>
+    <title>Docker</title>
+    <link>http://localhost:1313/posts/2013-12-12-docker/</link>
+    <pubDate>Thu, 12 Dec 2013 09:10:38 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2013-12-12-docker/</guid>
+    <description><![CDATA[<p>Docker<br>
 <a href="https://www.docker.io" target="_blank" rel="noopener noreffer ">https://www.docker.io</a><br>
 An open source project to pack, ship and run any application as a lightweight container</p>
 <p>Docker is an open-source project to easily create lightweight, portable, self-sufficient containers from any application. The same container that a developer builds and tests on a laptop can run at scale, in production, on VMs, bare metal, OpenStack clusters, public clouds and more.</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/5140e1ac5b37a1d9d4f9315f366f6a81a0a52025" target="_blank" rel="noopener noreffer "><code>5140e1a</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/5140e1ac5b37a1d9d4f9315f366f6a81a0a52025" target="_blank" rel="noopener noreffer "><code>5140e1a</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

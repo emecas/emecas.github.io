@@ -1,34 +1,85 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Art, Music and Creative - Category - My Notes</title><link>https://blog.emecas.net/categories/art-music-and-creative/</link><description>Art, Music and Creative - Category - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 01 Apr 2026 00:29:28 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/categories/art-music-and-creative/" rel="self" type="application/rss+xml"/><item><title>zai-org/GLM-Image</title><link>https://blog.emecas.net/posts/2026-04-01-zai-org-glm-image/</link><pubDate>Wed, 01 Apr 2026 00:29:28 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-04-01-zai-org-glm-image/</guid><description><![CDATA[<p>zai-org/GLM-Image<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Art, Music and Creative - Category - My Notes</title>
+        <link>http://localhost:1313/categories/art-music-and-creative/</link>
+        <description>Art, Music and Creative - Category - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 01 Apr 2026 00:29:28 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/categories/art-music-and-creative/" rel="self" type="application/rss+xml" /><item>
+    <title>zai-org/GLM-Image</title>
+    <link>http://localhost:1313/posts/2026-04-01-zai-org-glm-image/</link>
+    <pubDate>Wed, 01 Apr 2026 00:29:28 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-04-01-zai-org-glm-image/</guid>
+    <description><![CDATA[<p>zai-org/GLM-Image<br>
 GLM-Image: Auto-regressive for Dense-knowledge and High-fidelity Image Generation.<br>
 Python repository by zai-org, created in 2026, with 1,078 stars and 105 forks. License: Apache-2.0. Starred on 2026-04-01.<br>
 Homepage: <a href="https://z.ai/blog/glm-image" target="_blank" rel="noopener noreffer ">https://z.ai/blog/glm-image</a><br>
 <a href="https://github.com/zai-org/GLM-Image" target="_blank" rel="noopener noreffer ">https://github.com/zai-org/GLM-Image</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-04-01: <a href="https://github.com/zai-org/GLM-Image" target="_blank" rel="noopener noreffer ">zai-org/GLM-Image</a>.</em></p>]]></description></item><item><title>Bit - CLI/TUI ANSI Logo Maker</title><link>https://blog.emecas.net/posts/2025-11-04-bit-cli-tui-ansi-logo-maker/</link><pubDate>Tue, 04 Nov 2025 05:53:46 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2025-11-04-bit-cli-tui-ansi-logo-maker/</guid><description><![CDATA[<p>Bit - CLI/TUI ANSI Logo Maker<br>
+<p><em>Source: starred on GitHub on 2026-04-01: <a href="https://github.com/zai-org/GLM-Image" target="_blank" rel="noopener noreffer ">zai-org/GLM-Image</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Bit - CLI/TUI ANSI Logo Maker</title>
+    <link>http://localhost:1313/posts/2025-11-04-bit-cli-tui-ansi-logo-maker/</link>
+    <pubDate>Tue, 04 Nov 2025 05:53:46 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2025-11-04-bit-cli-tui-ansi-logo-maker/</guid>
+    <description><![CDATA[<p>Bit - CLI/TUI ANSI Logo Maker<br>
 Bit - CLI/TUI ANSI Logo Maker</p>
 <p><a href="https://github.com/superstarryeyes/bit" target="_blank" rel="noopener noreffer ">https://github.com/superstarryeyes/bit</a></p>
 <p><a href="https://www.reddit.com/r/commandline/s/vlYRnC9dge" target="_blank" rel="noopener noreffer ">https://www.reddit.com/r/commandline/s/vlYRnC9dge</a></p>
 <p>Issue #201 in emecas/commitit, open, opened on 2025-11-04.<br>
 <a href="https://github.com/emecas/commitit/issues/201" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/201</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/201" target="_blank" rel="noopener noreffer ">#201</a> in emecas/commitit, opened on 2025-11-04.</em></p>]]></description></item><item><title>[Video][Opinon] This Is What Happens When AI Tries to Be Creative</title><link>https://blog.emecas.net/posts/2025-10-26-video-opinon-this-is-what-happens-when-ai-tries-to-be-creati/</link><pubDate>Sun, 26 Oct 2025 02:23:41 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2025-10-26-video-opinon-this-is-what-happens-when-ai-tries-to-be-creati/</guid><description><![CDATA[<p>[Video][Opinon] This Is What Happens When AI Tries to Be Creative<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/201" target="_blank" rel="noopener noreffer ">#201</a> in emecas/commitit, opened on 2025-11-04.</em></p>]]></description>
+</item>
+<item>
+    <title>[Video][Opinon] This Is What Happens When AI Tries to Be Creative</title>
+    <link>http://localhost:1313/posts/2025-10-26-video-opinon-this-is-what-happens-when-ai-tries-to-be-creati/</link>
+    <pubDate>Sun, 26 Oct 2025 02:23:41 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2025-10-26-video-opinon-this-is-what-happens-when-ai-tries-to-be-creati/</guid>
+    <description><![CDATA[<p>[Video][Opinon] This Is What Happens When AI Tries to Be Creative<br>
 <a href="https://youtube.com/watch?v=L4F9GxYwHdM&amp;si=w0we1TV9G2FrjAPq" target="_blank" rel="noopener noreffer ">https://youtube.com/watch?v=L4F9GxYwHdM&si=w0we1TV9G2FrjAPq</a><span class="embed embed-video" data-yt="L4F9GxYwHdM"><button type="button" class="embed-play">&#x25BA; Play here</button> <span class="embed-title">This Is What Happens When AI Tries to Be Creative</span>
             <span class="embed-meta"> · New Scientist on YouTube · copied 2026-11-20</span>
         </span></p>
 <p>Issue #197 in emecas/commitit, open, opened on 2025-10-26.<br>
 <a href="https://github.com/emecas/commitit/issues/197" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/197</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/197" target="_blank" rel="noopener noreffer ">#197</a> in emecas/commitit, opened on 2025-10-26.</em></p>]]></description></item><item><title>jabiercoding/eclipaint</title><link>https://blog.emecas.net/posts/2024-10-07-jabiercoding-eclipaint/</link><pubDate>Mon, 07 Oct 2024 18:13:30 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-10-07-jabiercoding-eclipaint/</guid><description><![CDATA[<p>jabiercoding/eclipaint<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/197" target="_blank" rel="noopener noreffer ">#197</a> in emecas/commitit, opened on 2025-10-26.</em></p>]]></description>
+</item>
+<item>
+    <title>jabiercoding/eclipaint</title>
+    <link>http://localhost:1313/posts/2024-10-07-jabiercoding-eclipaint/</link>
+    <pubDate>Mon, 07 Oct 2024 18:13:30 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-10-07-jabiercoding-eclipaint/</guid>
+    <description><![CDATA[<p>jabiercoding/eclipaint<br>
 Open and Edit images and icons within Eclipse. Image editor, icon manager and other nice features.<br>
 Java repository by jabiercoding, created in 2016, with 8 stars and 6 forks. Starred on 2024-10-07.<br>
 <a href="https://github.com/jabiercoding/eclipaint" target="_blank" rel="noopener noreffer ">https://github.com/jabiercoding/eclipaint</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2024-10-07: <a href="https://github.com/jabiercoding/eclipaint" target="_blank" rel="noopener noreffer ">jabiercoding/eclipaint</a>.</em></p>]]></description></item><item><title>Krita</title><link>https://blog.emecas.net/posts/2024-09-26-krita/</link><pubDate>Thu, 26 Sep 2024 20:06:20 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-09-26-krita/</guid><description><![CDATA[<p>Krita<br>
+<p><em>Source: starred on GitHub on 2024-10-07: <a href="https://github.com/jabiercoding/eclipaint" target="_blank" rel="noopener noreffer ">jabiercoding/eclipaint</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Krita</title>
+    <link>http://localhost:1313/posts/2024-09-26-krita/</link>
+    <pubDate>Thu, 26 Sep 2024 20:06:20 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-09-26-krita/</guid>
+    <description><![CDATA[<p>Krita<br>
 <a href="https://krita.org/" target="_blank" rel="noopener noreffer ">https://krita.org/</a><br>
 Krita is a free and open source painting program for new and experienced artists. It offers multiple brush types, layers, animation tools, online resources, a supportive community and more.</p>
 <p>Features:</p>
 <p>- Clean and Flexible Interface</p>
-<p>An intuitive user interface that stays out of your way. The dockers and panels can be moved and customized for your specific workflow. Once you have your setup, you can save it as your own workspace. You can also create your own shortcuts for commonly used tools.</p>]]></description></item><item><title>Best Drawing Tablet of 2024 [Updated August 2024]</title><link>https://blog.emecas.net/posts/2024-09-25-best-drawing-tablet-of-2024-updated-august-2024/</link><pubDate>Wed, 25 Sep 2024 23:50:40 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-09-25-best-drawing-tablet-of-2024-updated-august-2024/</guid><description><![CDATA[<p>Best Drawing Tablet of 2024 [Updated August 2024]<br>
+<p>An intuitive user interface that stays out of your way. The dockers and panels can be moved and customized for your specific workflow. Once you have your setup, you can save it as your own workspace. You can also create your own shortcuts for commonly used tools.</p>]]></description>
+</item>
+<item>
+    <title>Best Drawing Tablet of 2024 [Updated August 2024]</title>
+    <link>http://localhost:1313/posts/2024-09-25-best-drawing-tablet-of-2024-updated-august-2024/</link>
+    <pubDate>Wed, 25 Sep 2024 23:50:40 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-09-25-best-drawing-tablet-of-2024-updated-august-2024/</guid>
+    <description><![CDATA[<p>Best Drawing Tablet of 2024 [Updated August 2024]<br>
 <a href="https://reviews.chicagotribune.com/computer/tablets/best-drawing-tablets" target="_blank" rel="noopener noreffer ">https://reviews.chicagotribune.com/computer/tablets/best-drawing-tablets</a></p>
 <p>12 Best Drawing Pads for Gimp and Krita<br>
 <a href="https://pctechtest.com/best-drawing-pads-for-gimp-and-krita/" target="_blank" rel="noopener noreffer ">https://pctechtest.com/best-drawing-pads-for-gimp-and-krita/</a></p>
@@ -36,11 +87,27 @@ Krita is a free and open source painting program for new and experienced artists
 <p>Issue #177 in emecas/commitit, open, opened on 2024-09-25.<br>
 <a href="https://github.com/emecas/commitit/issues/177" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/177</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/177" target="_blank" rel="noopener noreffer ">#177</a> in emecas/commitit, opened on 2024-09-25.</em></p>]]></description></item><item><title>jonfernandes/text-to-image-oreilly</title><link>https://blog.emecas.net/posts/2023-06-12-jonfernandes-text-to-image-oreilly/</link><pubDate>Mon, 12 Jun 2023 17:00:47 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-06-12-jonfernandes-text-to-image-oreilly/</guid><description><![CDATA[<p>jonfernandes/text-to-image-oreilly<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/177" target="_blank" rel="noopener noreffer ">#177</a> in emecas/commitit, opened on 2024-09-25.</em></p>]]></description>
+</item>
+<item>
+    <title>jonfernandes/text-to-image-oreilly</title>
+    <link>http://localhost:1313/posts/2023-06-12-jonfernandes-text-to-image-oreilly/</link>
+    <pubDate>Mon, 12 Jun 2023 17:00:47 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2023-06-12-jonfernandes-text-to-image-oreilly/</guid>
+    <description><![CDATA[<p>jonfernandes/text-to-image-oreilly<br>
 Jupyter Notebook repository by jonfernandes, created in 2023, with 11 stars and 17 forks. Starred on 2023-06-12.<br>
 <a href="https://github.com/jonfernandes/text-to-image-oreilly" target="_blank" rel="noopener noreffer ">https://github.com/jonfernandes/text-to-image-oreilly</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2023-06-12: <a href="https://github.com/jonfernandes/text-to-image-oreilly" target="_blank" rel="noopener noreffer ">jonfernandes/text-to-image-oreilly</a>.</em></p>]]></description></item><item><title>[Research] Chewie II</title><link>https://blog.emecas.net/posts/2022-08-20-research-chewie-ii/</link><pubDate>Sat, 20 Aug 2022 03:04:38 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-08-20-research-chewie-ii/</guid><description><![CDATA[<p>[Research] Chewie II<br>
+<p><em>Source: starred on GitHub on 2023-06-12: <a href="https://github.com/jonfernandes/text-to-image-oreilly" target="_blank" rel="noopener noreffer ">jonfernandes/text-to-image-oreilly</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>[Research] Chewie II</title>
+    <link>http://localhost:1313/posts/2022-08-20-research-chewie-ii/</link>
+    <pubDate>Sat, 20 Aug 2022 03:04:38 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2022-08-20-research-chewie-ii/</guid>
+    <description><![CDATA[<p>[Research] Chewie II<br>
 References:</p>
 <p>Ed Sheeran’s Loop Pedal, Chewie II<br>
 How we helped to create Ed Sheeran’s infamous super loop pedal.<br>
@@ -52,7 +119,15 @@ How we helped to create Ed Sheeran’s infamous super loop pedal.<br>
 <p>The man who taught Ed Sheeran how to use a loop pedal<br>
 <a href="https://www.bbc.com/news/newsbeat-40418376" target="_blank" rel="noopener noreffer ">https://www.bbc.com/news/newsbeat-40418376</a></p>
 <p>Originally Ed Sheeran’s Looper Pedal – The Boss RC-20XL<br>
-<a href="https://www.theguitarjournal.com/ed-sheerans-looper-pedal/" target="_blank" rel="noopener noreffer ">https://www.theguitarjournal.com/ed-sheerans-looper-pedal/</a></p>]]></description></item><item><title>Processing</title><link>https://blog.emecas.net/posts/2022-08-16-processing/</link><pubDate>Tue, 16 Aug 2022 21:08:52 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-08-16-processing/</guid><description><![CDATA[<p>Processing<br>
+<a href="https://www.theguitarjournal.com/ed-sheerans-looper-pedal/" target="_blank" rel="noopener noreffer ">https://www.theguitarjournal.com/ed-sheerans-looper-pedal/</a></p>]]></description>
+</item>
+<item>
+    <title>Processing</title>
+    <link>http://localhost:1313/posts/2022-08-16-processing/</link>
+    <pubDate>Tue, 16 Aug 2022 21:08:52 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2022-08-16-processing/</guid>
+    <description><![CDATA[<p>Processing<br>
 <a href="https://processing.org/" target="_blank" rel="noopener noreffer ">https://processing.org/</a><br>
 Processing is a flexible software sketchbook and a language for learning how to code. Since 2001, Processing has promoted software literacy within the visual arts and visual literacy within technology. There are tens of thousands of students, artists, designers, researchers, and hobbyists who use Processing for learning and prototyping.</p>
 <p>Processing Foundation: <a href="https://processingfoundation.org/" target="_blank" rel="noopener noreffer ">https://processingfoundation.org/</a></p>
@@ -60,8 +135,19 @@ Processing is a flexible software sketchbook and a language for learning how to 
 <p>- Processing {tradicional] : <a href="https://processing.org/" target="_blank" rel="noopener noreffer ">https://processing.org/</a><br>
 - p5.js  : <a href="https://p5js.org/" target="_blank" rel="noopener noreffer ">https://p5js.org/</a><br>
 - Processing Android : <a href="https://android.processing.org/" target="_blank" rel="noopener noreffer ">https://android.processing.org/</a><br>
-- Processing Python : <a href="https://py.processing.org/" target="_blank" rel="noopener noreffer ">https://py.processing.org/</a></p>]]></description></item><item><title>Metacreation: Lab for Creative AI</title><link>https://blog.emecas.net/posts/2022-08-01-metacreation-lab-for-creative-ai/</link><pubDate>Mon, 01 Aug 2022 09:53:17 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-08-01-metacreation-lab-for-creative-ai/</guid><description><![CDATA[<p>Metacreation: Lab for Creative AI<br>
+- Processing Python : <a href="https://py.processing.org/" target="_blank" rel="noopener noreffer ">https://py.processing.org/</a></p>]]></description>
+</item>
+<item>
+    <title>Metacreation: Lab for Creative AI</title>
+    <link>http://localhost:1313/posts/2022-08-01-metacreation-lab-for-creative-ai/</link>
+    <pubDate>Mon, 01 Aug 2022 09:53:17 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2022-08-01-metacreation-lab-for-creative-ai/</guid>
+    <description><![CDATA[<p>Metacreation: Lab for Creative AI<br>
 <a href="https://metacreation.net/" target="_blank" rel="noopener noreffer ">https://metacreation.net/</a></p>
 <p>Driven by collaborations involving scientists, experts in artificial intelligence, cognitive sciences, designers, and artists, the Metacreation Lab for Creative AI is at the forefront of the development of generative systems, whether these are embedded in interactive experiences or automating workflows integrated into cutting-edge creative software.</p>
 <p>Generative Systems</p>
-<p>As automation becomes commonplace in an ever expanding range of fields, the Metacreation Lab goes further by developing systems that are capable of human-level creativity. These are systems capable of autonomous creation, producing original artwork and creative output alongside and beyond their human counterparts.</p>]]></description></item></channel></rss>
+<p>As automation becomes commonplace in an ever expanding range of fields, the Metacreation Lab goes further by developing systems that are capable of human-level creativity. These are systems capable of autonomous creation, producing original artwork and creative output alongside and beyond their human counterparts.</p>]]></description>
+</item>
+</channel>
+</rss>

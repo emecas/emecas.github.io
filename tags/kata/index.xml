@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Kata - Tag - My Notes</title><link>https://blog.emecas.net/tags/kata/</link><description>Kata - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 16 Jun 2023 13:59:20 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/kata/" rel="self" type="application/rss+xml"/><item><title>emilybache/GildedRose-Refactoring-Kata</title><link>https://blog.emecas.net/posts/2023-06-16-emilybache-gildedrose-refactoring-kata/</link><pubDate>Fri, 16 Jun 2023 13:59:20 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-06-16-emilybache-gildedrose-refactoring-kata/</guid><description><![CDATA[<p>emilybache/GildedRose-Refactoring-Kata<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Kata - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/kata/</link>
+        <description>Kata - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 16 Jun 2023 13:59:20 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/kata/" rel="self" type="application/rss+xml" /><item>
+    <title>emilybache/GildedRose-Refactoring-Kata</title>
+    <link>http://localhost:1313/posts/2023-06-16-emilybache-gildedrose-refactoring-kata/</link>
+    <pubDate>Fri, 16 Jun 2023 13:59:20 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2023-06-16-emilybache-gildedrose-refactoring-kata/</guid>
+    <description><![CDATA[<p>emilybache/GildedRose-Refactoring-Kata<br>
 Starting code for the GildedRose Refactoring Kata in many programming languages.<br>
 XSLT repository by emilybache, created in 2013, with 4,322 stars and 6,159 forks. License: MIT. Starred on 2023-06-16.<br>
 Homepage: <a href="https://youtu.be/Mt4XpGxigT4" target="_blank" rel="noopener noreffer ">https://youtu.be/Mt4XpGxigT4</a><span class="embed embed-video" data-yt="Mt4XpGxigT4"><button type="button" class="embed-play">&#x25BA; Play here</button> <span class="embed-title">Why Developers LOVE The Gilded Rose Kata</span>
@@ -6,7 +17,15 @@ Homepage: <a href="https://youtu.be/Mt4XpGxigT4" target="_blank" rel="noopener n
         </span><br>
 <a href="https://github.com/emilybache/GildedRose-Refactoring-Kata" target="_blank" rel="noopener noreffer ">https://github.com/emilybache/GildedRose-Refactoring-Kata</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2023-06-16: <a href="https://github.com/emilybache/GildedRose-Refactoring-Kata" target="_blank" rel="noopener noreffer ">emilybache/GildedRose-Refactoring-Kata</a>.</em></p>]]></description></item><item><title>Architectural Katas</title><link>https://blog.emecas.net/posts/2020-07-22-architectural-katas/</link><pubDate>Wed, 22 Jul 2020 13:59:13 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-07-22-architectural-katas/</guid><description><![CDATA[<p>Architectural Katas<br>
+<p><em>Source: starred on GitHub on 2023-06-16: <a href="https://github.com/emilybache/GildedRose-Refactoring-Kata" target="_blank" rel="noopener noreffer ">emilybache/GildedRose-Refactoring-Kata</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Architectural Katas</title>
+    <link>http://localhost:1313/posts/2020-07-22-architectural-katas/</link>
+    <pubDate>Wed, 22 Jul 2020 13:59:13 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-07-22-architectural-katas/</guid>
+    <description><![CDATA[<p>Architectural Katas<br>
 <a href="http://nealford.com/katas/list.html" target="_blank" rel="noopener noreffer ">http://nealford.com/katas/list.html</a></p>
 <p>Agile Dead Trees<br>
 All Stuff, No Cruft<br>
@@ -29,25 +48,61 @@ Where&rsquo;s Fluffymon?<br>
 World of Webcraft<br>
 You Look Good In Print</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/dbad4e19e379436f156181393aba9ce852e7edb9" target="_blank" rel="noopener noreffer "><code>dbad4e1</code></a> in My-Notes.</em></p>]]></description></item><item><title>mriehl/go-tdd-katas</title><link>https://blog.emecas.net/posts/2019-01-29-mriehl-go-tdd-katas/</link><pubDate>Tue, 29 Jan 2019 03:47:39 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-01-29-mriehl-go-tdd-katas/</guid><description><![CDATA[<p>mriehl/go-tdd-katas<br>
-Go repository by mriehl, created in 2013, with 40 stars and 13 forks. Starred on 2019-01-29.<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/dbad4e19e379436f156181393aba9ce852e7edb9" target="_blank" rel="noopener noreffer "><code>dbad4e1</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>mriehl/go-tdd-katas</title>
+    <link>http://localhost:1313/posts/2019-01-29-mriehl-go-tdd-katas/</link>
+    <pubDate>Tue, 29 Jan 2019 03:47:39 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-01-29-mriehl-go-tdd-katas/</guid>
+    <description><![CDATA[<p>mriehl/go-tdd-katas</p>
+<p>Test-driven code katas in Go by Maximilien Riehl: Mars Rover, FizzBuzz, a Fibonacci closure, picture generation, Roman numbers, slice expansion, square roots and word count, tested with testify and Go&rsquo;s testing package (its README). Testify is another star: <a href="https://github.com/stretchr/testify" target="_blank" rel="noopener noreffer ">https://github.com/stretchr/testify</a> <a class="star-note-link" href="/posts/2019-01-29-stretchr-testify/" title="stretchr/testify: my star note">★&nbsp;star&nbsp;note</a>.</p>
+<p>Go repository by mriehl, created in 2013, with 40 stars and 13 forks. Starred on 2019-01-29.<br>
 <a href="https://github.com/mriehl/go-tdd-katas" target="_blank" rel="noopener noreffer ">https://github.com/mriehl/go-tdd-katas</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2019-01-29: <a href="https://github.com/mriehl/go-tdd-katas" target="_blank" rel="noopener noreffer ">mriehl/go-tdd-katas</a>.</em></p>]]></description></item><item><title>JVM Calendar: 19 Lessons in a Kata</title><link>https://blog.emecas.net/posts/2019-01-28-jvm-calendar-19-lessons-in-a-kata/</link><pubDate>Mon, 28 Jan 2019 18:13:17 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-01-28-jvm-calendar-19-lessons-in-a-kata/</guid><description><![CDATA[<p>JVM Calendar: 19 Lessons in a Kata<br>
+<p><em>Source: starred on GitHub on 2019-01-29: <a href="https://github.com/mriehl/go-tdd-katas" target="_blank" rel="noopener noreffer ">mriehl/go-tdd-katas</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>JVM Calendar: 19 Lessons in a Kata</title>
+    <link>http://localhost:1313/posts/2019-01-28-jvm-calendar-19-lessons-in-a-kata/</link>
+    <pubDate>Mon, 28 Jan 2019 18:13:17 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-01-28-jvm-calendar-19-lessons-in-a-kata/</guid>
+    <description><![CDATA[<p>JVM Calendar: 19 Lessons in a Kata<br>
 <a href="https://dzone.com/articles/jvm-calendar-19-lessons-in-a-kata" target="_blank" rel="noopener noreffer ">https://dzone.com/articles/jvm-calendar-19-lessons-in-a-kata</a><br>
 Here&rsquo;s how you can truly master Kata.</p>
 <p>We Learn Best by Doing:<br>
 In this blog, I will show you how to get started coding the Eclipse Collections Pet Kata.<br>
 If you want to become proficient in Eclipse Collections, you should practice the Kata on your own.<br>
 In order to truly master the Kata, try teaching the Kata to others, teaching results in deeper learning.<br>
-Git repo: <a href="https://github.com/eclipse/eclipse-collections-kata" target="_blank" rel="noopener noreffer ">https://github.com/eclipse/eclipse-collections-kata</a></p>]]></description></item><item><title>eclipse-collections/eclipse-collections-kata</title><link>https://blog.emecas.net/posts/2019-01-28-eclipse-collections-eclipse-collections-kata/</link><pubDate>Mon, 28 Jan 2019 18:51:41 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-01-28-eclipse-collections-eclipse-collections-kata/</guid><description><![CDATA[<p>eclipse-collections/eclipse-collections-kata<br>
-Eclipse Collections Katas<br>
-Java repository by eclipse-collections, created in 2016, with 443 stars and 251 forks. Starred on 2019-01-28.<br>
-<a href="https://github.com/eclipse-collections/eclipse-collections-kata" target="_blank" rel="noopener noreffer ">https://github.com/eclipse-collections/eclipse-collections-kata</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-01-28: <a href="https://github.com/eclipse-collections/eclipse-collections-kata" target="_blank" rel="noopener noreffer ">eclipse-collections/eclipse-collections-kata</a>.</em></p>]]></description></item><item><title>Kotlin Playground &amp; Kotlin Koans</title><link>https://blog.emecas.net/posts/2018-11-29-kotlin-playground-kotlin-koans/</link><pubDate>Thu, 29 Nov 2018 13:58:08 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-11-29-kotlin-playground-kotlin-koans/</guid><description><![CDATA[<p>Kotlin Playground is an online sandbox to explore Kotlin<br>
+Git repo: <a href="https://github.com/eclipse/eclipse-collections-kata" target="_blank" rel="noopener noreffer ">https://github.com/eclipse/eclipse-collections-kata</a></p>]]></description>
+</item>
+<item>
+    <title>eclipse-collections/eclipse-collections-kata</title>
+    <link>http://localhost:1313/posts/2019-01-28-eclipse-collections-eclipse-collections-kata/</link>
+    <pubDate>Mon, 28 Jan 2019 18:51:41 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-01-28-eclipse-collections-eclipse-collections-kata/</guid>
+    <description><![CDATA[<p>eclipse-collections/eclipse-collections-kata</p>
+<p><a class="note-image note-image-logo" href="https://eclipse-collections.github.io/eclipse-collections-kata/" title="https://eclipse-collections.github.io/eclipse-collections-kata/"></a></p>
+<p>Eclipse Collections Katas</p>
+<p>A set of failing unit tests to make pass with Eclipse Collections, to learn to use it the idiomatic way: a Pet kata, a Company kata and a Candy kata, with slides and the solutions in the same repository. It needs JDK 17 and Maven (its README).</p>
+<p>Java repository by eclipse-collections, created in 2016, with 443 stars and 251 forks. Starred on 2019-01-28.<br>
+<a href="https://github.com/eclipse-collections/eclipse-collections-kata" target="_blank" rel="noopener noreffer ">https://github.com/eclipse-collections/eclipse-collections-kata</a></p>]]></description>
+</item>
+<item>
+    <title>Kotlin Playground &amp; Kotlin Koans</title>
+    <link>http://localhost:1313/posts/2018-11-29-kotlin-playground-kotlin-koans/</link>
+    <pubDate>Thu, 29 Nov 2018 13:58:08 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2018-11-29-kotlin-playground-kotlin-koans/</guid>
+    <description><![CDATA[<p>Kotlin Playground is an online sandbox to explore Kotlin<br>
 programming language,browse code samples directly in the browser<br>
 <a href="https://play.kotlinlang.org" target="_blank" rel="noopener noreffer ">https://play.kotlinlang.org</a><br>
 Kotlin Koans<br>
 <a href="https://play.kotlinlang.org/koans/overview" target="_blank" rel="noopener noreffer ">https://play.kotlinlang.org/koans/overview</a><br>
-Kotlin Koans is a series of exercises to get you familiar with the Kotlin syntax and some idioms. Each exercise is created as a failing unit test, and your job is to make it pass. Here you can play with Koans online, but the same version of exercises is also available via JetBrains educational plugin right inside IntelliJ IDEA or Android Studio. Saying nothing of simply cloning the project on GitHub.</p>]]></description></item></channel></rss>
+Kotlin Koans is a series of exercises to get you familiar with the Kotlin syntax and some idioms. Each exercise is created as a failing unit test, and your job is to make it pass. Here you can play with Koans online, but the same version of exercises is also available via JetBrains educational plugin right inside IntelliJ IDEA or Android Studio. Saying nothing of simply cloning the project on GitHub.</p>]]></description>
+</item>
+</channel>
+</rss>

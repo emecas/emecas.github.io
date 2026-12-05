@@ -1,11 +1,33 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Resilient - Tag - My Notes</title><link>https://blog.emecas.net/tags/resilient/</link><description>Resilient - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 25 Sep 2018 22:20:05 -0400</lastBuildDate><atom:link href="https://blog.emecas.net/tags/resilient/" rel="self" type="application/rss+xml"/><item><title>Project Helidon</title><link>https://blog.emecas.net/posts/2018-09-25-project-helidon/</link><pubDate>Tue, 25 Sep 2018 22:20:05 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-09-25-project-helidon/</guid><description><![CDATA[<p>Project Helidon<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Resilient - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/resilient/</link>
+        <description>Resilient - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 25 Sep 2018 22:20:05 -0400</lastBuildDate><atom:link href="http://localhost:1313/tags/resilient/" rel="self" type="application/rss+xml" /><item>
+    <title>Project Helidon</title>
+    <link>http://localhost:1313/posts/2018-09-25-project-helidon/</link>
+    <pubDate>Tue, 25 Sep 2018 22:20:05 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2018-09-25-project-helidon/</guid>
+    <description><![CDATA[<p>Project Helidon<br>
 Lightweight. Fast. Crafted for Microservices.<br>
 <a href="https://helidon.io" target="_blank" rel="noopener noreffer ">https://helidon.io</a><br>
 Helidon is a collection of Java libraries for writing microservices that run on a fast web core powered by Netty.</p>
 <p>Simple and fast<br>
 Helidon is designed to be simple to use, with tooling and examples to get you going quickly. Since Helidon is just a collection of libraries running on a fast Netty core, there is no extra overhead or bloat.<br>
-border_clear</p>]]></description></item><item><title>Netflix/eureka</title><link>https://blog.emecas.net/posts/2017-01-19-netflix-eureka/</link><pubDate>Thu, 19 Jan 2017 13:41:55 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-01-19-netflix-eureka/</guid><description><![CDATA[<p>Netflix/eureka</p>
+border_clear</p>]]></description>
+</item>
+<item>
+    <title>Netflix/eureka</title>
+    <link>http://localhost:1313/posts/2017-01-19-netflix-eureka/</link>
+    <pubDate>Thu, 19 Jan 2017 13:41:55 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-01-19-netflix-eureka/</guid>
+    <description><![CDATA[<p>Netflix/eureka</p>
 <p>AWS Service registry for resilient mid-tier load balancing and failover.</p>
 <p>Eureka is a REST service for service discovery: servers register themselves, and clients look them up to balance load and fail over between instances. Netflix built it for its middle tier on AWS (its README). Spring Cloud Netflix packages it for Spring Boot applications: <a href="https://github.com/spring-cloud/spring-cloud-netflix" target="_blank" rel="noopener noreffer ">https://github.com/spring-cloud/spring-cloud-netflix</a> <a class="star-note-link" href="/posts/2017-05-20-spring-cloud-spring-cloud-netflix/" title="spring-cloud/spring-cloud-netflix: my star note">★&nbsp;star&nbsp;note</a>.</p>
 <p>Java repository by Netflix, created in 2012, with 12,754 stars and 3,756 forks. License: Apache-2.0. Starred on 2017-01-19.<br>
-<a href="https://github.com/Netflix/eureka" target="_blank" rel="noopener noreffer ">https://github.com/Netflix/eureka</a></p>]]></description></item></channel></rss>
+<a href="https://github.com/Netflix/eureka" target="_blank" rel="noopener noreffer ">https://github.com/Netflix/eureka</a></p>]]></description>
+</item>
+</channel>
+</rss>

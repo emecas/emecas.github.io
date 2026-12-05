@@ -1,16 +1,43 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Extensible - Tag - My Notes</title><link>https://blog.emecas.net/tags/extensible/</link><description>Extensible - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 22 Nov 2026 03:42:15 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/extensible/" rel="self" type="application/rss+xml"/><item><title>opensandbox-group/OpenSandbox</title><link>https://blog.emecas.net/posts/2026-11-22-opensandbox-group-opensandbox/</link><pubDate>Sun, 22 Nov 2026 03:42:15 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-22-opensandbox-group-opensandbox/</guid><description><![CDATA[<p>opensandbox-group/OpenSandbox<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Extensible - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/extensible/</link>
+        <description>Extensible - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 22 Nov 2026 03:42:15 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/extensible/" rel="self" type="application/rss+xml" /><item>
+    <title>opensandbox-group/OpenSandbox</title>
+    <link>http://localhost:1313/posts/2026-11-22-opensandbox-group-opensandbox/</link>
+    <pubDate>Sun, 22 Nov 2026 03:42:15 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-11-22-opensandbox-group-opensandbox/</guid>
+    <description><![CDATA[<p>opensandbox-group/OpenSandbox<br>
 Secure, Fast, and Extensible Sandbox runtime for AI agents.<br>
 Go repository by opensandbox-group, created in 2025, with 17,810 stars and 1,720 forks. License: Apache-2.0. Starred on 2026-11-22.<br>
 Homepage: <a href="https://open-sandbox.ai" target="_blank" rel="noopener noreffer ">https://open-sandbox.ai</a><br>
 <a href="https://github.com/opensandbox-group/OpenSandbox" target="_blank" rel="noopener noreffer ">https://github.com/opensandbox-group/OpenSandbox</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-11-22: <a href="https://github.com/opensandbox-group/OpenSandbox" target="_blank" rel="noopener noreffer ">opensandbox-group/OpenSandbox</a>.</em></p>]]></description></item><item><title>aaif-goose/goose</title><link>https://blog.emecas.net/posts/2026-08-31-aaif-goose-goose/</link><pubDate>Mon, 31 Aug 2026 18:55:00 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-08-31-aaif-goose-goose/</guid><description><![CDATA[<p>aaif-goose/goose<br>
+<p><em>Source: starred on GitHub on 2026-11-22: <a href="https://github.com/opensandbox-group/OpenSandbox" target="_blank" rel="noopener noreffer ">opensandbox-group/OpenSandbox</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>aaif-goose/goose</title>
+    <link>http://localhost:1313/posts/2026-08-31-aaif-goose-goose/</link>
+    <pubDate>Mon, 31 Aug 2026 18:55:00 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-08-31-aaif-goose-goose/</guid>
+    <description><![CDATA[<p>aaif-goose/goose<br>
 an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM<br>
 Rust repository by aaif-goose, created in 2024, with 56,440 stars and 6,576 forks. License: Apache-2.0. Starred on 2026-08-31.<br>
 Homepage: <a href="https://goose-docs.ai/" target="_blank" rel="noopener noreffer ">https://goose-docs.ai/</a><br>
 <a href="https://github.com/aaif-goose/goose" target="_blank" rel="noopener noreffer ">https://github.com/aaif-goose/goose</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-08-31: <a href="https://github.com/aaif-goose/goose" target="_blank" rel="noopener noreffer ">aaif-goose/goose</a>.</em></p>]]></description></item><item><title>Eclipse Theia</title><link>https://blog.emecas.net/posts/2021-01-20-eclipse-theia/</link><pubDate>Wed, 20 Jan 2021 23:40:21 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2021-01-20-eclipse-theia/</guid><description><![CDATA[<p>Eclipse Theia<br>
+<p><em>Source: starred on GitHub on 2026-08-31: <a href="https://github.com/aaif-goose/goose" target="_blank" rel="noopener noreffer ">aaif-goose/goose</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Eclipse Theia</title>
+    <link>http://localhost:1313/posts/2021-01-20-eclipse-theia/</link>
+    <pubDate>Wed, 20 Jan 2021 23:40:21 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2021-01-20-eclipse-theia/</guid>
+    <description><![CDATA[<p>Eclipse Theia<br>
 <a href="https://theia-ide.org/" target="_blank" rel="noopener noreffer ">https://theia-ide.org/</a><br>
 Cloud &amp; Desktop IDE Platform<br>
 Eclipse Theia is an extensible platform to develop multi-language Cloud &amp; Desktop IDEs with state-of-the-art web technologies.</p>
@@ -19,19 +46,54 @@ Eclipse Theia is an extensible platform to develop multi-language Cloud &amp; De
 <p>Not sure whether you need a web or desktop version or both?</p>
 <p>With Theia you can develop one IDE and run it in browsers or native desktop application from a single source.</p>
 <p>Vendor Neutral</p>
-<p>The Theia project is hosted at the Eclipse Foundation, a not-for-profit corporation, and is developed by a diverse community.</p>]]></description></item><item><title>termux/termux-app</title><link>https://blog.emecas.net/posts/2020-02-20-termux-termux-app/</link><pubDate>Thu, 20 Feb 2020 12:12:17 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-20-termux-termux-app/</guid><description><![CDATA[<p>termux/termux-app<br>
+<p>The Theia project is hosted at the Eclipse Foundation, a not-for-profit corporation, and is developed by a diverse community.</p>]]></description>
+</item>
+<item>
+    <title>termux/termux-app</title>
+    <link>http://localhost:1313/posts/2020-02-20-termux-termux-app/</link>
+    <pubDate>Thu, 20 Feb 2020 12:12:17 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-02-20-termux-termux-app/</guid>
+    <description><![CDATA[<p>termux/termux-app<br>
 Termux - a terminal emulator application for Android OS extendible by variety of packages.<br>
 Java repository by termux, created in 2015, with 64,580 stars and 8,273 forks. Starred on 2020-02-20.<br>
 Homepage: <a href="https://f-droid.org/en/packages/com.termux" target="_blank" rel="noopener noreffer ">https://f-droid.org/en/packages/com.termux</a><br>
 <a href="https://github.com/termux/termux-app" target="_blank" rel="noopener noreffer ">https://github.com/termux/termux-app</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-02-20: <a href="https://github.com/termux/termux-app" target="_blank" rel="noopener noreffer ">termux/termux-app</a>.</em></p>]]></description></item><item><title>ArchUnit - checking the architecture of your Java code</title><link>https://blog.emecas.net/posts/2019-02-19-archunit-checking-the-architecture-of-your-java-code/</link><pubDate>Tue, 19 Feb 2019 13:37:59 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-02-19-archunit-checking-the-architecture-of-your-java-code/</guid><description><![CDATA[<p>ArchUnit<br>
+<p><em>Source: starred on GitHub on 2020-02-20: <a href="https://github.com/termux/termux-app" target="_blank" rel="noopener noreffer ">termux/termux-app</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>ArchUnit - checking the architecture of your Java code</title>
+    <link>http://localhost:1313/posts/2019-02-19-archunit-checking-the-architecture-of-your-java-code/</link>
+    <pubDate>Tue, 19 Feb 2019 13:37:59 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-02-19-archunit-checking-the-architecture-of-your-java-code/</guid>
+    <description><![CDATA[<p>ArchUnit<br>
 <a href="https://www.archunit.org/" target="_blank" rel="noopener noreffer ">https://www.archunit.org/</a><br>
 ArchUnit is a free, simple and extensible library for checking the architecture of your Java code using any plain Java unit test framework. That is, ArchUnit can check dependencies between packages and classes, layers and slices, check for cyclic dependencies and more. It does so by analyzing given Java bytecode, importing all classes into a Java code structure. You can find examples for the current release at ArchUnit Examples and the sources on GitHub.<br>
-<a href="https://github.com/TNG/ArchUnit" target="_blank" rel="noopener noreffer ">https://github.com/TNG/ArchUnit</a> <a class="star-note-link" href="/posts/2019-02-19-tng-archunit/" title="TNG/ArchUnit: my star note">★&nbsp;star&nbsp;note</a></p>]]></description></item><item><title>Multi-Tenant Benchmarking Tool (MTBT)</title><link>https://blog.emecas.net/posts/2018-02-15-multi-tenant-benchmarking-tool-mtbt/</link><pubDate>Thu, 15 Feb 2018 10:27:11 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-02-15-multi-tenant-benchmarking-tool-mtbt/</guid><description><![CDATA[<p>Multi-Tenant Benchmarking Tool (MTBT)<br>
+<a href="https://github.com/TNG/ArchUnit" target="_blank" rel="noopener noreffer ">https://github.com/TNG/ArchUnit</a> <a class="star-note-link" href="/posts/2019-02-19-tng-archunit/" title="TNG/ArchUnit: my star note">★&nbsp;star&nbsp;note</a></p>]]></description>
+</item>
+<item>
+    <title>Multi-Tenant Benchmarking Tool (MTBT)</title>
+    <link>http://localhost:1313/posts/2018-02-15-multi-tenant-benchmarking-tool-mtbt/</link>
+    <pubDate>Thu, 15 Feb 2018 10:27:11 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2018-02-15-multi-tenant-benchmarking-tool-mtbt/</guid>
+    <description><![CDATA[<p>Multi-Tenant Benchmarking Tool (MTBT)<br>
 <a href="https://github.com/linkedin/MTBT" target="_blank" rel="noopener noreffer ">https://github.com/linkedin/MTBT</a><br>
 Multi-tenant Benchmarking Tool (MTBT) is a Java-based key-value store benchmarking tool. As the name suggests, it is multi-tenant (i.e., you can create multiple jobs with different parameters), and workload-dynamic (i.e., you can issue changes to the workload for a particular job throughout the execution). The most important features of MTBT are:</p>
-<p>Multi-process: Multiple MTBT processes can co-ordinate to execute a given work plan. One of the processes is designated as the master, while the remaining ones are called the slaves. Master coordinates the overall execution by sharing the work plan and synchronizing processes, and combines the final result collected by each MTBT process.</p>]]></description></item><item><title>pmd/pmd</title><link>https://blog.emecas.net/posts/2017-11-23-pmd-pmd/</link><pubDate>Thu, 23 Nov 2017 12:37:33 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-11-23-pmd-pmd/</guid><description><![CDATA[<p>pmd/pmd</p>
+<p>Multi-process: Multiple MTBT processes can co-ordinate to execute a given work plan. One of the processes is designated as the master, while the remaining ones are called the slaves. Master coordinates the overall execution by sharing the work plan and synchronizing processes, and combines the final result collected by each MTBT process.</p>]]></description>
+</item>
+<item>
+    <title>pmd/pmd</title>
+    <link>http://localhost:1313/posts/2017-11-23-pmd-pmd/</link>
+    <pubDate>Thu, 23 Nov 2017 12:37:33 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-11-23-pmd-pmd/</guid>
+    <description><![CDATA[<p>pmd/pmd</p>
 <p><a class="note-image note-image-logo" href="https://pmd.github.io" title="https://pmd.github.io"></a></p>
 <p>An extensible multilanguage static code analyzer.</p>
-<p>PMD reads source code and checks it against rules, reporting problems such as unused variables, empty catch blocks and unnecessary object creation. It is mainly about Java and Apex, and it supports other languages too, among them JavaScript, Kotlin, Swift, PL/SQL, JSP, HTML and XML. It comes with more than 400 built-in rules, and you can write your own in Java or as XPath queries. It also includes CPD, a copy-paste detector that finds duplicated code in many languages. It runs from the command line and has plugins for Maven, Gradle and several IDEs. BSD-style license (PMD&rsquo;s website and README).</p>]]></description></item></channel></rss>
+<p>PMD reads source code and checks it against rules, reporting problems such as unused variables, empty catch blocks and unnecessary object creation. It is mainly about Java and Apex, and it supports other languages too, among them JavaScript, Kotlin, Swift, PL/SQL, JSP, HTML and XML. It comes with more than 400 built-in rules, and you can write your own in Java or as XPath queries. It also includes CPD, a copy-paste detector that finds duplicated code in many languages. It runs from the command line and has plugins for Maven, Gradle and several IDEs. BSD-style license (PMD&rsquo;s website and README).</p>]]></description>
+</item>
+</channel>
+</rss>

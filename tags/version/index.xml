@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Version - Tag - My Notes</title><link>https://blog.emecas.net/tags/version/</link><description>Version - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sat, 21 Nov 2026 14:20:16 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/version/" rel="self" type="application/rss+xml"/><item><title>Universal Tool Calling Protocol (UTCP)</title><link>https://blog.emecas.net/posts/2026-11-21-universal-tool-calling-protocol-utcp/</link><pubDate>Sat, 21 Nov 2026 14:20:16 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-21-universal-tool-calling-protocol-utcp/</guid><description><![CDATA[<p>Universal Tool Calling Protocol (UTCP)<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Version - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/version/</link>
+        <description>Version - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sat, 21 Nov 2026 14:20:16 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/version/" rel="self" type="application/rss+xml" /><item>
+    <title>Universal Tool Calling Protocol (UTCP)</title>
+    <link>http://localhost:1313/posts/2026-11-21-universal-tool-calling-protocol-utcp/</link>
+    <pubDate>Sat, 21 Nov 2026 14:20:16 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-11-21-universal-tool-calling-protocol-utcp/</guid>
+    <description><![CDATA[<p>Universal Tool Calling Protocol (UTCP)<br>
 Universal Tool Calling Protocol (UTCP)<br>
 <a href="https://www.utcp.io/" target="_blank" rel="noopener noreffer ">https://www.utcp.io/</a></p>
 <p>Spec: <a href="https://github.com/universal-tool-calling-protocol/utcp-specification" target="_blank" rel="noopener noreffer ">https://github.com/universal-tool-calling-protocol/utcp-specification</a> <a class="star-note-link" href="/posts/2026-11-21-universal-tool-calling-protocol-utcp-specification/" title="universal-tool-calling-protocol/utcp-specification: my star note">★&nbsp;star&nbsp;note</a></p>
@@ -6,33 +17,81 @@ Universal Tool Calling Protocol (UTCP)<br>
 Universal Tool Calling Protocol (UTCP)<br>
 Language Examples</p>
 <p>UTCP is available in multiple languages - see Python: <a href="https://github.com/universal-tool-calling-protocol/python-utcp" target="_blank" rel="noopener noreffer ">https://github.com/universal-tool-calling-protocol/python-utcp</a>, TypeScript: <a href="https://github.com/universal-tool-calling-protocol/typescript-utcp" target="_blank" rel="noopener noreffer ">https://github.com/universal-tool-calling-protocol/typescript-utcp</a>, Go: <a href="https://github.com/universal-tool-calling-protocol/go-utcp" target="_blank" rel="noopener noreffer ">https://github.com/universal-tool-calling-protocol/go-utcp</a>, and other implementations in the UTCP GitHub organization: <a href="https://github.com/universal-tool-calling-protocol" target="_blank" rel="noopener noreffer ">https://github.com/universal-tool-calling-protocol</a>.</p>
-<p>UTCP is a lightweight, secure, and scalable standard that enables AI agents and applications to discover and call tools directly using their native protocols - no wrapper servers required.</p>]]></description></item><item><title>ClawRunr/JavaClaw</title><link>https://blog.emecas.net/posts/2026-09-15-clawrunr-javaclaw/</link><pubDate>Tue, 15 Sep 2026 17:33:17 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-09-15-clawrunr-javaclaw/</guid><description><![CDATA[<p>ClawRunr/JavaClaw<br>
+<p>UTCP is a lightweight, secure, and scalable standard that enables AI agents and applications to discover and call tools directly using their native protocols - no wrapper servers required.</p>]]></description>
+</item>
+<item>
+    <title>ClawRunr/JavaClaw</title>
+    <link>http://localhost:1313/posts/2026-09-15-clawrunr-javaclaw/</link>
+    <pubDate>Tue, 15 Sep 2026 17:33:17 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-09-15-clawrunr-javaclaw/</guid>
+    <description><![CDATA[<p>ClawRunr/JavaClaw<br>
 JavaClaw, a Java version of OpenClaw built on Spring Boot, Spring AI and JobRunr<br>
 Java repository by ClawRunr, created in 2026, with 759 stars and 169 forks. License: LGPL-3.0. Starred on 2026-09-15.<br>
 Homepage: <a href="https://javaclaw.io/" target="_blank" rel="noopener noreffer ">https://javaclaw.io/</a><br>
 <a href="https://github.com/ClawRunr/JavaClaw" target="_blank" rel="noopener noreffer ">https://github.com/ClawRunr/JavaClaw</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-09-15: <a href="https://github.com/ClawRunr/JavaClaw" target="_blank" rel="noopener noreffer ">ClawRunr/JavaClaw</a>.</em></p>]]></description></item><item><title>About the OMG System Modeling Language Specification Version 2.0 beta 2</title><link>https://blog.emecas.net/posts/2025-02-25-about-the-omg-system-modeling-language-specification-version/</link><pubDate>Tue, 25 Feb 2025 13:55:20 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2025-02-25-about-the-omg-system-modeling-language-specification-version/</guid><description><![CDATA[<p>About the OMG System Modeling Language Specification Version 2.0 beta 2<br>
+<p><em>Source: starred on GitHub on 2026-09-15: <a href="https://github.com/ClawRunr/JavaClaw" target="_blank" rel="noopener noreffer ">ClawRunr/JavaClaw</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>About the OMG System Modeling Language Specification Version 2.0 beta 2</title>
+    <link>http://localhost:1313/posts/2025-02-25-about-the-omg-system-modeling-language-specification-version/</link>
+    <pubDate>Tue, 25 Feb 2025 13:55:20 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2025-02-25-about-the-omg-system-modeling-language-specification-version/</guid>
+    <description><![CDATA[<p>About the OMG System Modeling Language Specification Version 2.0 beta 2<br>
 <a href="https://www.omg.org/spec/SysML" target="_blank" rel="noopener noreffer ">https://www.omg.org/spec/SysML</a></p>
 <p>Issue #190 in emecas/commitit, open, opened on 2025-02-25.<br>
 <a href="https://github.com/emecas/commitit/issues/190" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/190</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/190" target="_blank" rel="noopener noreffer ">#190</a> in emecas/commitit, opened on 2025-02-25.</em></p>]]></description></item><item><title>About the Unified Modeling Language Specification Version 2.5.1</title><link>https://blog.emecas.net/posts/2025-02-25-about-the-unified-modeling-language-specification-version-2/</link><pubDate>Tue, 25 Feb 2025 13:53:27 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2025-02-25-about-the-unified-modeling-language-specification-version-2/</guid><description><![CDATA[<p>About the Unified Modeling Language Specification Version 2.5.1<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/190" target="_blank" rel="noopener noreffer ">#190</a> in emecas/commitit, opened on 2025-02-25.</em></p>]]></description>
+</item>
+<item>
+    <title>About the Unified Modeling Language Specification Version 2.5.1</title>
+    <link>http://localhost:1313/posts/2025-02-25-about-the-unified-modeling-language-specification-version-2/</link>
+    <pubDate>Tue, 25 Feb 2025 13:53:27 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2025-02-25-about-the-unified-modeling-language-specification-version-2/</guid>
+    <description><![CDATA[<p>About the Unified Modeling Language Specification Version 2.5.1<br>
 <a href="https://www.omg.org/spec/UML" target="_blank" rel="noopener noreffer ">https://www.omg.org/spec/UML</a></p>
 <p>Issue #189 in emecas/commitit, open, opened on 2025-02-25.<br>
 <a href="https://github.com/emecas/commitit/issues/189" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/189</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/189" target="_blank" rel="noopener noreffer ">#189</a> in emecas/commitit, opened on 2025-02-25.</em></p>]]></description></item><item><title>joelparkerhenderson/git-commit-message</title><link>https://blog.emecas.net/posts/2024-06-01-joelparkerhenderson-git-commit-message/</link><pubDate>Sat, 01 Jun 2024 15:15:11 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-06-01-joelparkerhenderson-git-commit-message/</guid><description><![CDATA[<p>joelparkerhenderson/git-commit-message<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/189" target="_blank" rel="noopener noreffer ">#189</a> in emecas/commitit, opened on 2025-02-25.</em></p>]]></description>
+</item>
+<item>
+    <title>joelparkerhenderson/git-commit-message</title>
+    <link>http://localhost:1313/posts/2024-06-01-joelparkerhenderson-git-commit-message/</link>
+    <pubDate>Sat, 01 Jun 2024 15:15:11 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-06-01-joelparkerhenderson-git-commit-message/</guid>
+    <description><![CDATA[<p>joelparkerhenderson/git-commit-message<br>
 Git commit message: how to write a great git commit message and commit template for version control<br>
 Repository by joelparkerhenderson, created in 2017, with 1,305 stars and 122 forks. Starred on 2024-06-01.<br>
 <a href="https://github.com/joelparkerhenderson/git-commit-message" target="_blank" rel="noopener noreffer ">https://github.com/joelparkerhenderson/git-commit-message</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2024-06-01: <a href="https://github.com/joelparkerhenderson/git-commit-message" target="_blank" rel="noopener noreffer ">joelparkerhenderson/git-commit-message</a>.</em></p>]]></description></item><item><title>ystyle/jvms</title><link>https://blog.emecas.net/posts/2023-07-26-ystyle-jvms/</link><pubDate>Wed, 26 Jul 2023 15:44:43 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-07-26-ystyle-jvms/</guid><description><![CDATA[<p>ystyle/jvms<br>
+<p><em>Source: starred on GitHub on 2024-06-01: <a href="https://github.com/joelparkerhenderson/git-commit-message" target="_blank" rel="noopener noreffer ">joelparkerhenderson/git-commit-message</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>ystyle/jvms</title>
+    <link>http://localhost:1313/posts/2023-07-26-ystyle-jvms/</link>
+    <pubDate>Wed, 26 Jul 2023 15:44:43 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2023-07-26-ystyle-jvms/</guid>
+    <description><![CDATA[<p>ystyle/jvms<br>
 JDK Version Manager (JVMS) for Windows<br>
 Go repository by ystyle, created in 2015, with 1,040 stars and 108 forks. License: MIT. Starred on 2023-07-26.<br>
 <a href="https://github.com/ystyle/jvms" target="_blank" rel="noopener noreffer ">https://github.com/ystyle/jvms</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2023-07-26: <a href="https://github.com/ystyle/jvms" target="_blank" rel="noopener noreffer ">ystyle/jvms</a>.</em></p>]]></description></item><item><title>jvms</title><link>https://blog.emecas.net/posts/2023-07-20-jvms/</link><pubDate>Thu, 20 Jul 2023 12:29:08 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-07-20-jvms/</guid><description><![CDATA[<p>JVMS : JDK Version Manager (JVMS) for Windows<br>
+<p><em>Source: starred on GitHub on 2023-07-26: <a href="https://github.com/ystyle/jvms" target="_blank" rel="noopener noreffer ">ystyle/jvms</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>jvms</title>
+    <link>http://localhost:1313/posts/2023-07-20-jvms/</link>
+    <pubDate>Thu, 20 Jul 2023 12:29:08 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2023-07-20-jvms/</guid>
+    <description><![CDATA[<p>JVMS : JDK Version Manager (JVMS) for Windows<br>
 <a href="https://github.com/ystyle/jvms" target="_blank" rel="noopener noreffer ">https://github.com/ystyle/jvms</a> <a class="star-note-link" href="/posts/2023-07-26-ystyle-jvms/" title="ystyle/jvms: my star note">★&nbsp;star&nbsp;note</a></p>
 <p>NAME:<br>
 jvms - JDK Version Manager (JVMS) for Windows</p>
@@ -48,7 +107,15 @@ switch, s   Switch to use the specified version.<br>
 remove, rm  Remove a specific version.<br>
 rls         Show a list of versions available for download.<br>
 proxy       Set a proxy to use for downloads.<br>
-help, h     Shows a list of commands or help for one command</p>]]></description></item><item><title>[Complete] Troubleshooting SDKMAN switching java versions and Maven Interaction</title><link>https://blog.emecas.net/posts/2022-08-11-complete-troubleshooting-sdkman-switching-java-versions-and/</link><pubDate>Thu, 11 Aug 2022 01:57:22 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-08-11-complete-troubleshooting-sdkman-switching-java-versions-and/</guid><description><![CDATA[<p>[Complete] Troubleshooting SDKMAN switching java versions and Maven Interaction<br>
+help, h     Shows a list of commands or help for one command</p>]]></description>
+</item>
+<item>
+    <title>[Complete] Troubleshooting SDKMAN switching java versions and Maven Interaction</title>
+    <link>http://localhost:1313/posts/2022-08-11-complete-troubleshooting-sdkman-switching-java-versions-and/</link>
+    <pubDate>Thu, 11 Aug 2022 01:57:22 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2022-08-11-complete-troubleshooting-sdkman-switching-java-versions-and/</guid>
+    <description><![CDATA[<p>[Complete] Troubleshooting SDKMAN switching java versions and Maven Interaction<br>
 ☑ Dependencies -&gt; zip: <a href="https://sourceforge.net/projects/gnuwin32/" target="_blank" rel="noopener noreffer ">https://sourceforge.net/projects/gnuwin32/</a><br>
 ☑ Installation<br>
 ☑ SDKs Installations:  sdk install java 8.0.302-open<br>
@@ -58,14 +125,33 @@ help, h     Shows a list of commands or help for one command</p>]]></description
 <p>Issue #92 in emecas/commitit, open, opened on 2022-08-11. Labels: WIP, P-Medium.<br>
 <a href="https://github.com/emecas/commitit/issues/92" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/92</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/92" target="_blank" rel="noopener noreffer ">#92</a> in emecas/commitit, opened on 2022-08-11.</em></p>]]></description></item><item><title>jeonghopark/SketchSynthVideo-Simple</title><link>https://blog.emecas.net/posts/2020-10-26-jeonghopark-sketchsynthvideo-simple/</link><pubDate>Mon, 26 Oct 2020 21:18:29 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-26-jeonghopark-sketchsynthvideo-simple/</guid><description><![CDATA[<p>jeonghopark/SketchSynthVideo-Simple<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/92" target="_blank" rel="noopener noreffer ">#92</a> in emecas/commitit, opened on 2022-08-11.</em></p>]]></description>
+</item>
+<item>
+    <title>jeonghopark/SketchSynthVideo-Simple</title>
+    <link>http://localhost:1313/posts/2020-10-26-jeonghopark-sketchsynthvideo-simple/</link>
+    <pubDate>Mon, 26 Oct 2020 21:18:29 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-10-26-jeonghopark-sketchsynthvideo-simple/</guid>
+    <description><![CDATA[<p>jeonghopark/SketchSynthVideo-Simple<br>
 A video version of SketchSynth.<br>
 C++ repository by jeonghopark, created in 2020, with 55 stars and 5 forks. License: MIT. Starred on 2020-10-26.<br>
 <a href="https://github.com/jeonghopark/SketchSynthVideo-Simple" target="_blank" rel="noopener noreffer ">https://github.com/jeonghopark/SketchSynthVideo-Simple</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-10-26: <a href="https://github.com/jeonghopark/SketchSynthVideo-Simple" target="_blank" rel="noopener noreffer ">jeonghopark/SketchSynthVideo-Simple</a>.</em></p>]]></description></item><item><title>ninoabbate/docker-morgue</title><link>https://blog.emecas.net/posts/2020-09-16-ninoabbate-docker-morgue/</link><pubDate>Wed, 16 Sep 2020 12:14:53 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-16-ninoabbate-docker-morgue/</guid><description><![CDATA[<p>ninoabbate/docker-morgue<br>
+<p><em>Source: starred on GitHub on 2020-10-26: <a href="https://github.com/jeonghopark/SketchSynthVideo-Simple" target="_blank" rel="noopener noreffer ">jeonghopark/SketchSynthVideo-Simple</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>ninoabbate/docker-morgue</title>
+    <link>http://localhost:1313/posts/2020-09-16-ninoabbate-docker-morgue/</link>
+    <pubDate>Wed, 16 Sep 2020 12:14:53 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-09-16-ninoabbate-docker-morgue/</guid>
+    <description><![CDATA[<p>ninoabbate/docker-morgue<br>
 A dockerized version of Morgue by Etsy<br>
 ApacheConf repository by ninoabbate, created in 2016, with 9 stars and 7 forks. License: GPL-2.0. Starred on 2020-09-16.<br>
 <a href="https://github.com/ninoabbate/docker-morgue" target="_blank" rel="noopener noreffer ">https://github.com/ninoabbate/docker-morgue</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-09-16: <a href="https://github.com/ninoabbate/docker-morgue" target="_blank" rel="noopener noreffer ">ninoabbate/docker-morgue</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2020-09-16: <a href="https://github.com/ninoabbate/docker-morgue" target="_blank" rel="noopener noreffer ">ninoabbate/docker-morgue</a>.</em></p>]]></description>
+</item>
+</channel>
+</rss>

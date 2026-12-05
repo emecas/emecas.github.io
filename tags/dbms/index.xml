@@ -1,12 +1,34 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Dbms - Tag - My Notes</title><link>https://blog.emecas.net/tags/dbms/</link><description>Dbms - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 04 Dec 2026 00:26:15 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/dbms/" rel="self" type="application/rss+xml"/><item><title>ArcadeData/arcadedb</title><link>https://blog.emecas.net/posts/2026-12-04-arcadedata-arcadedb/</link><pubDate>Fri, 04 Dec 2026 00:26:15 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-04-arcadedata-arcadedb/</guid><description><![CDATA[<p>ArcadeData/arcadedb<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Dbms - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/dbms/</link>
+        <description>Dbms - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 04 Dec 2026 00:26:15 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/dbms/" rel="self" type="application/rss+xml" /><item>
+    <title>ArcadeData/arcadedb</title>
+    <link>http://localhost:1313/posts/2026-12-04-arcadedata-arcadedb/</link>
+    <pubDate>Fri, 04 Dec 2026 00:26:15 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-12-04-arcadedata-arcadedb/</guid>
+    <description><![CDATA[<p>ArcadeData/arcadedb<br>
 <a class="note-image note-image-logo" href="https://arcadedb.com/" title="https://arcadedb.com/"></a><br>
 ArcadeDB Multi-Model Database, one DBMS that supports SQL, Cypher, Gremlin, HTTP/JSON, MongoDB and Redis. ArcadeDB is a conceptual fork of OrientDB, the first Multi-Model DBMS. ArcadeDB supports Vector Embeddings.<br>
 Java repository by ArcadeData, created in 2021, with 1,279 stars and 177 forks. License: Apache-2.0. Starred on 2026-12-04.<br>
 Homepage: <a href="https://arcadedb.com" target="_blank" rel="noopener noreffer ">https://arcadedb.com</a><br>
 <a href="https://github.com/ArcadeData/arcadedb" target="_blank" rel="noopener noreffer ">https://github.com/ArcadeData/arcadedb</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-12-04: <a href="https://github.com/ArcadeData/arcadedb" target="_blank" rel="noopener noreffer ">ArcadeData/arcadedb</a>.</em></p>]]></description></item><item><title>JPA Performance Benchmark (JPAB)</title><link>https://blog.emecas.net/posts/2017-02-08-jpa-performance-benchmark-jpab/</link><pubDate>Wed, 08 Feb 2017 11:51:26 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-02-08-jpa-performance-benchmark-jpab/</guid><description><![CDATA[<p>JPA Performance Benchmark (JPAB)<br>
+<p><em>Source: starred on GitHub on 2026-12-04: <a href="https://github.com/ArcadeData/arcadedb" target="_blank" rel="noopener noreffer ">ArcadeData/arcadedb</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>JPA Performance Benchmark (JPAB)</title>
+    <link>http://localhost:1313/posts/2017-02-08-jpa-performance-benchmark-jpab/</link>
+    <pubDate>Wed, 08 Feb 2017 11:51:26 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-02-08-jpa-performance-benchmark-jpab/</guid>
+    <description><![CDATA[<p>JPA Performance Benchmark (JPAB)<br>
 <a href="http://www.jpab.org/" target="_blank" rel="noopener noreffer ">http://www.jpab.org/</a><br>
 About this Benchmark</p>
 <p>This is a comprehensive benchmark that compares the performance of different combinations of JPA providers and Database Management Systems (DBMS). It covers many JPA ORM providers (Hibernate, EclipseLink, OpenJPA and DataNucleus) and DBMS (MySQL, PostgreSQL, Derby, HSQLDB, H2, HSQLite) that are available in Java.</p>
-<p>The benchmark is published by ObjectDB Software Ltd., but it should be useful also for anyone that is interested only in RDBMS and ORM (and not in object databases). Please read the FAQ for more details.</p>]]></description></item></channel></rss>
+<p>The benchmark is published by ObjectDB Software Ltd., but it should be useful also for anyone that is interested only in RDBMS and ORM (and not in object databases). Please read the FAQ for more details.</p>]]></description>
+</item>
+</channel>
+</rss>

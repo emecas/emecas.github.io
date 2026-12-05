@@ -1,55 +1,141 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>JavaScript - Tag - My Notes</title><link>https://blog.emecas.net/tags/javascript/</link><description>JavaScript - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 26 Nov 2026 02:28:22 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/javascript/" rel="self" type="application/rss+xml"/><item><title>dizitart/bcup2kdbx</title><link>https://blog.emecas.net/posts/2026-11-26-dizitart-bcup2kdbx/</link><pubDate>Thu, 26 Nov 2026 02:28:22 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-26-dizitart-bcup2kdbx/</guid><description><![CDATA[<p>dizitart/bcup2kdbx<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>JavaScript - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/javascript/</link>
+        <description>JavaScript - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 26 Nov 2026 02:28:22 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/javascript/" rel="self" type="application/rss+xml" /><item>
+    <title>dizitart/bcup2kdbx</title>
+    <link>http://localhost:1313/posts/2026-11-26-dizitart-bcup2kdbx/</link>
+    <pubDate>Thu, 26 Nov 2026 02:28:22 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-11-26-dizitart-bcup2kdbx/</guid>
+    <description><![CDATA[<p>dizitart/bcup2kdbx<br>
 Convert a Buttercup vault (.bcup) into a KDBX 4 (KeePass) database, preserving groups, fields, attachments and trash<br>
 JavaScript repository by dizitart, created in 2026, with 1 stars and 1 forks. License: Apache-2.0. Starred on 2026-11-26.<br>
 Homepage: <a href="https://www.npmjs.com/package/@dizitart/bcup2kdbx" target="_blank" rel="noopener noreffer ">https://www.npmjs.com/package/@dizitart/bcup2kdbx</a><br>
 <a href="https://github.com/dizitart/bcup2kdbx" target="_blank" rel="noopener noreffer ">https://github.com/dizitart/bcup2kdbx</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-11-26: <a href="https://github.com/dizitart/bcup2kdbx" target="_blank" rel="noopener noreffer ">dizitart/bcup2kdbx</a>.</em></p>]]></description></item><item><title>conorbronsdon/avoid-ai-writing</title><link>https://blog.emecas.net/posts/2026-11-22-conorbronsdon-avoid-ai-writing/</link><pubDate>Sun, 22 Nov 2026 03:42:56 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-22-conorbronsdon-avoid-ai-writing/</guid><description><![CDATA[<p>conorbronsdon/avoid-ai-writing<br>
+<p><em>Source: starred on GitHub on 2026-11-26: <a href="https://github.com/dizitart/bcup2kdbx" target="_blank" rel="noopener noreffer ">dizitart/bcup2kdbx</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>conorbronsdon/avoid-ai-writing</title>
+    <link>http://localhost:1313/posts/2026-11-22-conorbronsdon-avoid-ai-writing/</link>
+    <pubDate>Sun, 22 Nov 2026 03:42:56 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-11-22-conorbronsdon-avoid-ai-writing/</guid>
+    <description><![CDATA[<p>conorbronsdon/avoid-ai-writing<br>
 Skill that audits and rewrites content to remove AI writing patterns. Use it with your favorite agents including Claude Code, OpenClaw, Codex, and Hermes.<br>
 JavaScript repository by conorbronsdon, created in 2026, with 5,997 stars and 496 forks. License: MIT. Starred on 2026-11-22.<br>
 Homepage: <a href="https://chainofthought.show/go/avoid-ai-writing/" target="_blank" rel="noopener noreffer ">https://chainofthought.show/go/avoid-ai-writing/</a><br>
 <a href="https://github.com/conorbronsdon/avoid-ai-writing" target="_blank" rel="noopener noreffer ">https://github.com/conorbronsdon/avoid-ai-writing</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-11-22: <a href="https://github.com/conorbronsdon/avoid-ai-writing" target="_blank" rel="noopener noreffer ">conorbronsdon/avoid-ai-writing</a>.</em></p>]]></description></item><item><title>louislam/uptime-kuma</title><link>https://blog.emecas.net/posts/2026-09-18-louislam-uptime-kuma/</link><pubDate>Fri, 18 Sep 2026 16:09:04 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-09-18-louislam-uptime-kuma/</guid><description><![CDATA[<p>louislam/uptime-kuma<br>
+<p><em>Source: starred on GitHub on 2026-11-22: <a href="https://github.com/conorbronsdon/avoid-ai-writing" target="_blank" rel="noopener noreffer ">conorbronsdon/avoid-ai-writing</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>louislam/uptime-kuma</title>
+    <link>http://localhost:1313/posts/2026-09-18-louislam-uptime-kuma/</link>
+    <pubDate>Fri, 18 Sep 2026 16:09:04 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-09-18-louislam-uptime-kuma/</guid>
+    <description><![CDATA[<p>louislam/uptime-kuma<br>
 A fancy self-hosted monitoring tool<br>
 JavaScript repository by louislam, created in 2021, with 93,475 stars and 8,693 forks. License: MIT. Starred on 2026-09-18.<br>
 Homepage: <a href="https://uptime.kuma.pet" target="_blank" rel="noopener noreffer ">https://uptime.kuma.pet</a><br>
 <a href="https://github.com/louislam/uptime-kuma" target="_blank" rel="noopener noreffer ">https://github.com/louislam/uptime-kuma</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-09-18: <a href="https://github.com/louislam/uptime-kuma" target="_blank" rel="noopener noreffer ">louislam/uptime-kuma</a>.</em></p>]]></description></item><item><title>addyosmani/agent-skills</title><link>https://blog.emecas.net/posts/2026-08-16-addyosmani-agent-skills/</link><pubDate>Sun, 16 Aug 2026 15:50:45 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-08-16-addyosmani-agent-skills/</guid><description><![CDATA[<p>addyosmani/agent-skills<br>
+<p><em>Source: starred on GitHub on 2026-09-18: <a href="https://github.com/louislam/uptime-kuma" target="_blank" rel="noopener noreffer ">louislam/uptime-kuma</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>addyosmani/agent-skills</title>
+    <link>http://localhost:1313/posts/2026-08-16-addyosmani-agent-skills/</link>
+    <pubDate>Sun, 16 Aug 2026 15:50:45 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-08-16-addyosmani-agent-skills/</guid>
+    <description><![CDATA[<p>addyosmani/agent-skills<br>
 Production-grade engineering skills for AI coding agents.<br>
 JavaScript repository by addyosmani, created in 2026, with 115,271 stars and 12,104 forks. License: MIT. Starred on 2026-08-16.<br>
 Homepage: <a href="https://skills.addy.ie" target="_blank" rel="noopener noreffer ">https://skills.addy.ie</a><br>
 <a href="https://github.com/addyosmani/agent-skills" target="_blank" rel="noopener noreffer ">https://github.com/addyosmani/agent-skills</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-08-16: <a href="https://github.com/addyosmani/agent-skills" target="_blank" rel="noopener noreffer ">addyosmani/agent-skills</a>.</em></p>]]></description></item><item><title>BruceTraining/MCP-Oreilly-2</title><link>https://blog.emecas.net/posts/2026-04-14-brucetraining-mcp-oreilly-2/</link><pubDate>Tue, 14 Apr 2026 12:57:25 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-04-14-brucetraining-mcp-oreilly-2/</guid><description><![CDATA[<p>BruceTraining/MCP-Oreilly-2<br>
+<p><em>Source: starred on GitHub on 2026-08-16: <a href="https://github.com/addyosmani/agent-skills" target="_blank" rel="noopener noreffer ">addyosmani/agent-skills</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>BruceTraining/MCP-Oreilly-2</title>
+    <link>http://localhost:1313/posts/2026-04-14-brucetraining-mcp-oreilly-2/</link>
+    <pubDate>Tue, 14 Apr 2026 12:57:25 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-04-14-brucetraining-mcp-oreilly-2/</guid>
+    <description><![CDATA[<p>BruceTraining/MCP-Oreilly-2<br>
 JavaScript repository by BruceTraining, created in 2025, with 27 stars and 22 forks. Starred on 2026-04-14.<br>
 <a href="https://github.com/BruceTraining/MCP-Oreilly-2" target="_blank" rel="noopener noreffer ">https://github.com/BruceTraining/MCP-Oreilly-2</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-04-14: <a href="https://github.com/BruceTraining/MCP-Oreilly-2" target="_blank" rel="noopener noreffer ">BruceTraining/MCP-Oreilly-2</a>.</em></p>]]></description></item><item><title>usebruno/bruno</title><link>https://blog.emecas.net/posts/2025-11-10-usebruno-bruno/</link><pubDate>Mon, 10 Nov 2025 00:22:03 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2025-11-10-usebruno-bruno/</guid><description><![CDATA[<p>usebruno/bruno<br>
+<p><em>Source: starred on GitHub on 2026-04-14: <a href="https://github.com/BruceTraining/MCP-Oreilly-2" target="_blank" rel="noopener noreffer ">BruceTraining/MCP-Oreilly-2</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>usebruno/bruno</title>
+    <link>http://localhost:1313/posts/2025-11-10-usebruno-bruno/</link>
+    <pubDate>Mon, 10 Nov 2025 00:22:03 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2025-11-10-usebruno-bruno/</guid>
+    <description><![CDATA[<p>usebruno/bruno<br>
 Opensource IDE For Exploring and Testing API&rsquo;s (lightweight alternative to Postman/Insomnia)<br>
 JavaScript repository by usebruno, created in 2022, with 48,334 stars and 3,094 forks. License: MIT. Starred on 2025-11-10.<br>
 Homepage: <a href="https://www.usebruno.com/" target="_blank" rel="noopener noreffer ">https://www.usebruno.com/</a><br>
 <a href="https://github.com/usebruno/bruno" target="_blank" rel="noopener noreffer ">https://github.com/usebruno/bruno</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2025-11-10: <a href="https://github.com/usebruno/bruno" target="_blank" rel="noopener noreffer ">usebruno/bruno</a>.</em></p>]]></description></item><item><title>mermaid-js/mermaid-cli</title><link>https://blog.emecas.net/posts/2024-10-05-mermaid-js-mermaid-cli/</link><pubDate>Sat, 05 Oct 2024 00:15:57 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-10-05-mermaid-js-mermaid-cli/</guid><description><![CDATA[<p>mermaid-js/mermaid-cli<br>
+<p><em>Source: starred on GitHub on 2025-11-10: <a href="https://github.com/usebruno/bruno" target="_blank" rel="noopener noreffer ">usebruno/bruno</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>mermaid-js/mermaid-cli</title>
+    <link>http://localhost:1313/posts/2024-10-05-mermaid-js-mermaid-cli/</link>
+    <pubDate>Sat, 05 Oct 2024 00:15:57 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-10-05-mermaid-js-mermaid-cli/</guid>
+    <description><![CDATA[<p>mermaid-js/mermaid-cli<br>
 Command line tool for the Mermaid library<br>
 JavaScript repository by mermaid-js, created in 2020, with 5,161 stars and 396 forks. License: MIT. Starred on 2024-10-05.<br>
 <a href="https://github.com/mermaid-js/mermaid-cli" target="_blank" rel="noopener noreffer ">https://github.com/mermaid-js/mermaid-cli</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2024-10-05: <a href="https://github.com/mermaid-js/mermaid-cli" target="_blank" rel="noopener noreffer ">mermaid-js/mermaid-cli</a>.</em></p>]]></description></item><item><title>DemocracyLab/CivicTechExchange</title><link>https://blog.emecas.net/posts/2024-05-16-democracylab-civictechexchange/</link><pubDate>Thu, 16 May 2024 00:06:18 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-05-16-democracylab-civictechexchange/</guid><description><![CDATA[<p>DemocracyLab/CivicTechExchange<br>
+<p><em>Source: starred on GitHub on 2024-10-05: <a href="https://github.com/mermaid-js/mermaid-cli" target="_blank" rel="noopener noreffer ">mermaid-js/mermaid-cli</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>DemocracyLab/CivicTechExchange</title>
+    <link>http://localhost:1313/posts/2024-05-16-democracylab-civictechexchange/</link>
+    <pubDate>Thu, 16 May 2024 00:06:18 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-05-16-democracylab-civictechexchange/</guid>
+    <description><![CDATA[<p>DemocracyLab/CivicTechExchange<br>
 JavaScript repository by DemocracyLab, created in 2017, with 104 stars and 70 forks. License: MIT. Starred on 2024-05-16.<br>
 Homepage: <a href="https://www.democracylab.org" target="_blank" rel="noopener noreffer ">https://www.democracylab.org</a><br>
 <a href="https://github.com/DemocracyLab/CivicTechExchange" target="_blank" rel="noopener noreffer ">https://github.com/DemocracyLab/CivicTechExchange</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2024-05-16: <a href="https://github.com/DemocracyLab/CivicTechExchange" target="_blank" rel="noopener noreffer ">DemocracyLab/CivicTechExchange</a>.</em></p>]]></description></item><item><title>johanjanssen/JavaHiddenGems</title><link>https://blog.emecas.net/posts/2023-04-05-johanjanssen-javahiddengems/</link><pubDate>Wed, 05 Apr 2023 14:48:59 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-04-05-johanjanssen-javahiddengems/</guid><description><![CDATA[<p>johanjanssen/JavaHiddenGems<br>
+<p><em>Source: starred on GitHub on 2024-05-16: <a href="https://github.com/DemocracyLab/CivicTechExchange" target="_blank" rel="noopener noreffer ">DemocracyLab/CivicTechExchange</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>johanjanssen/JavaHiddenGems</title>
+    <link>http://localhost:1313/posts/2023-04-05-johanjanssen-javahiddengems/</link>
+    <pubDate>Wed, 05 Apr 2023 14:48:59 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2023-04-05-johanjanssen-javahiddengems/</guid>
+    <description><![CDATA[<p>johanjanssen/JavaHiddenGems<br>
 JavaScript repository by johanjanssen, created in 2022, with 549 stars and 97 forks. Starred on 2023-04-05.<br>
 <a href="https://github.com/johanjanssen/JavaHiddenGems" target="_blank" rel="noopener noreffer ">https://github.com/johanjanssen/JavaHiddenGems</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2023-04-05: <a href="https://github.com/johanjanssen/JavaHiddenGems" target="_blank" rel="noopener noreffer ">johanjanssen/JavaHiddenGems</a>.</em></p>]]></description></item><item><title>thevahidal/soul</title><link>https://blog.emecas.net/posts/2022-11-02-thevahidal-soul/</link><pubDate>Wed, 02 Nov 2022 18:05:29 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-11-02-thevahidal-soul/</guid><description><![CDATA[<p>thevahidal/soul<br>
+<p><em>Source: starred on GitHub on 2023-04-05: <a href="https://github.com/johanjanssen/JavaHiddenGems" target="_blank" rel="noopener noreffer ">johanjanssen/JavaHiddenGems</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>thevahidal/soul</title>
+    <link>http://localhost:1313/posts/2022-11-02-thevahidal-soul/</link>
+    <pubDate>Wed, 02 Nov 2022 18:05:29 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2022-11-02-thevahidal-soul/</guid>
+    <description><![CDATA[<p>thevahidal/soul<br>
 🕉 Soul | Automatic SQLite RESTful and realtime API server | Build CRUD APIs in minutes!<br>
 JavaScript repository by thevahidal, created in 2022, with 1,676 stars and 59 forks. License: MIT. Starred on 2022-11-02.<br>
 Homepage: <a href="https://thevahidal.github.io/soul/" target="_blank" rel="noopener noreffer ">https://thevahidal.github.io/soul/</a><br>
 <a href="https://github.com/thevahidal/soul" target="_blank" rel="noopener noreffer ">https://github.com/thevahidal/soul</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2022-11-02: <a href="https://github.com/thevahidal/soul" target="_blank" rel="noopener noreffer ">thevahidal/soul</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2022-11-02: <a href="https://github.com/thevahidal/soul" target="_blank" rel="noopener noreffer ">thevahidal/soul</a>.</em></p>]]></description>
+</item>
+</channel>
+</rss>

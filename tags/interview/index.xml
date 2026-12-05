@@ -1,10 +1,29 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Interview - Tag - My Notes</title><link>https://blog.emecas.net/tags/interview/</link><description>Interview - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 11 Aug 2026 23:10:40 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/interview/" rel="self" type="application/rss+xml"/><item><title>liquidslr/system-design-notes</title><link>https://blog.emecas.net/posts/2026-08-11-liquidslr-system-design-notes/</link><pubDate>Tue, 11 Aug 2026 23:10:40 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-08-11-liquidslr-system-design-notes/</guid><description><![CDATA[<p>liquidslr/system-design-notes<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Interview - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/interview/</link>
+        <description>Interview - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 11 Aug 2026 23:10:40 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/interview/" rel="self" type="application/rss+xml" /><item>
+    <title>liquidslr/system-design-notes</title>
+    <link>http://localhost:1313/posts/2026-08-11-liquidslr-system-design-notes/</link>
+    <pubDate>Tue, 11 Aug 2026 23:10:40 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-08-11-liquidslr-system-design-notes/</guid>
+    <description><![CDATA[<p>liquidslr/system-design-notes<br>
 Notes of the book System Desgin Interview - An Insider&rsquo;s Guide<br>
 Repository by liquidslr, created in 2024, with 28,159 stars and 5,267 forks. Starred on 2026-08-11.<br>
 Homepage: <a href="https://pagefy-blush.vercel.app/system-design/system-design-interview-by-alex-xu" target="_blank" rel="noopener noreffer ">https://pagefy-blush.vercel.app/system-design/system-design-interview-by-alex-xu</a><br>
 <a href="https://github.com/liquidslr/system-design-notes" target="_blank" rel="noopener noreffer ">https://github.com/liquidslr/system-design-notes</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-08-11: <a href="https://github.com/liquidslr/system-design-notes" target="_blank" rel="noopener noreffer ">liquidslr/system-design-notes</a>.</em></p>]]></description></item><item><title>[Video] Watch "Become a Senior Software Engineer - Interview with the Java Champion Rustam Mehmandarov" on YouTube</title><link>https://blog.emecas.net/posts/2022-07-31-video-watch-become-a-senior-software-engineer-interview-with/</link><pubDate>Sun, 31 Jul 2022 16:46:06 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-07-31-video-watch-become-a-senior-software-engineer-interview-with/</guid><description><![CDATA[<p>[Video] Watch &ldquo;Become a Senior Software Engineer - Interview with the Java Champion Rustam Mehmandarov&rdquo; on YouTube<br>
+<p><em>Source: starred on GitHub on 2026-08-11: <a href="https://github.com/liquidslr/system-design-notes" target="_blank" rel="noopener noreffer ">liquidslr/system-design-notes</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>[Video] Watch &#34;Become a Senior Software Engineer - Interview with the Java Champion Rustam Mehmandarov&#34; on YouTube</title>
+    <link>http://localhost:1313/posts/2022-07-31-video-watch-become-a-senior-software-engineer-interview-with/</link>
+    <pubDate>Sun, 31 Jul 2022 16:46:06 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2022-07-31-video-watch-become-a-senior-software-engineer-interview-with/</guid>
+    <description><![CDATA[<p>[Video] Watch &ldquo;Become a Senior Software Engineer - Interview with the Java Champion Rustam Mehmandarov&rdquo; on YouTube<br>
 <a href="https://youtu.be/49M2_A_MriI" target="_blank" rel="noopener noreffer ">https://youtu.be/49M2_A_MriI</a><span class="embed embed-video" data-yt="49M2_A_MriI"><button type="button" class="embed-play">&#x25BA; Play here</button> <span class="embed-title">Become a Senior Software Engineer - Interview with the Java Champion Rustam Mehmandarov</span>
             <span class="embed-meta"> · Java Challengers on YouTube · copied 2026-11-20</span>
         </span></p>
@@ -14,20 +33,52 @@ Homepage: <a href="https://pagefy-blush.vercel.app/system-design/system-design-i
 <p>Issue #81 in emecas/commitit, open, opened on 2022-07-31. Labels: TODO.<br>
 <a href="https://github.com/emecas/commitit/issues/81" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/81</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/81" target="_blank" rel="noopener noreffer ">#81</a> in emecas/commitit, opened on 2022-07-31.</em></p>]]></description></item><item><title>Big-O Cheat Sheet</title><link>https://blog.emecas.net/posts/2020-11-17-big-o-cheat-sheet/</link><pubDate>Tue, 17 Nov 2020 20:46:04 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-11-17-big-o-cheat-sheet/</guid><description><![CDATA[<p>Big-O Cheat Sheet<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/81" target="_blank" rel="noopener noreffer ">#81</a> in emecas/commitit, opened on 2022-07-31.</em></p>]]></description>
+</item>
+<item>
+    <title>Big-O Cheat Sheet</title>
+    <link>http://localhost:1313/posts/2020-11-17-big-o-cheat-sheet/</link>
+    <pubDate>Tue, 17 Nov 2020 20:46:04 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-11-17-big-o-cheat-sheet/</guid>
+    <description><![CDATA[<p>Big-O Cheat Sheet<br>
 <a href="https://www.bigocheatsheet.com/Know" target="_blank" rel="noopener noreffer ">https://www.bigocheatsheet.com/Know</a> Thy Complexities!</p>
-<p>Hi there!  This webpage covers the space and time Big-O complexities of common algorithms used in Computer Science.  When preparing for technical interviews in the past, I found myself spending hours crawling the internet putting together the best, average, and worst case complexities for search and sorting algorithms so that I wouldn&rsquo;t be stumped when asked about them.  Over the last few years, I&rsquo;ve interviewed at several Silicon Valley startups, and also some bigger companies, like Google, Facebook, Yahoo, LinkedIn, and Uber, and each time that I prepared for an interview, I thought to myself &ldquo;Why hasn&rsquo;t someone created a nice Big-O cheat sheet?&rdquo;.  So, to save all of you fine folks a ton of time, I went ahead and created one.  Enjoy! - Eric</p>]]></description></item><item><title>DopplerHQ/awesome-interview-questions</title><link>https://blog.emecas.net/posts/2020-09-06-dopplerhq-awesome-interview-questions/</link><pubDate>Sun, 06 Sep 2020 19:42:06 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-06-dopplerhq-awesome-interview-questions/</guid><description><![CDATA[<p>DopplerHQ/awesome-interview-questions<br>
+<p>Hi there!  This webpage covers the space and time Big-O complexities of common algorithms used in Computer Science.  When preparing for technical interviews in the past, I found myself spending hours crawling the internet putting together the best, average, and worst case complexities for search and sorting algorithms so that I wouldn&rsquo;t be stumped when asked about them.  Over the last few years, I&rsquo;ve interviewed at several Silicon Valley startups, and also some bigger companies, like Google, Facebook, Yahoo, LinkedIn, and Uber, and each time that I prepared for an interview, I thought to myself &ldquo;Why hasn&rsquo;t someone created a nice Big-O cheat sheet?&rdquo;.  So, to save all of you fine folks a ton of time, I went ahead and created one.  Enjoy! - Eric</p>]]></description>
+</item>
+<item>
+    <title>DopplerHQ/awesome-interview-questions</title>
+    <link>http://localhost:1313/posts/2020-09-06-dopplerhq-awesome-interview-questions/</link>
+    <pubDate>Sun, 06 Sep 2020 19:42:06 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-09-06-dopplerhq-awesome-interview-questions/</guid>
+    <description><![CDATA[<p>DopplerHQ/awesome-interview-questions<br>
 :octocat: A curated awesome list of lists of interview questions. Feel free to contribute! :mortar_board:<br>
 Repository by DopplerHQ, created in 2015, with 85,500 stars and 9,609 forks. Archived by its owner. Starred on 2020-09-06.<br>
 Homepage: <a href="https://doppler.com" target="_blank" rel="noopener noreffer ">https://doppler.com</a><br>
 <a href="https://github.com/DopplerHQ/awesome-interview-questions" target="_blank" rel="noopener noreffer ">https://github.com/DopplerHQ/awesome-interview-questions</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-09-06: <a href="https://github.com/DopplerHQ/awesome-interview-questions" target="_blank" rel="noopener noreffer ">DopplerHQ/awesome-interview-questions</a>.</em></p>]]></description></item><item><title>donnemartin/system-design-primer</title><link>https://blog.emecas.net/posts/2020-06-14-donnemartin-system-design-primer/</link><pubDate>Sun, 14 Jun 2020 15:36:21 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-06-14-donnemartin-system-design-primer/</guid><description><![CDATA[<p>donnemartin/system-design-primer<br>
+<p><em>Source: starred on GitHub on 2020-09-06: <a href="https://github.com/DopplerHQ/awesome-interview-questions" target="_blank" rel="noopener noreffer ">DopplerHQ/awesome-interview-questions</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>donnemartin/system-design-primer</title>
+    <link>http://localhost:1313/posts/2020-06-14-donnemartin-system-design-primer/</link>
+    <pubDate>Sun, 14 Jun 2020 15:36:21 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-06-14-donnemartin-system-design-primer/</guid>
+    <description><![CDATA[<p>donnemartin/system-design-primer<br>
 Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards.<br>
 Python repository by donnemartin, created in 2017, with 377,596 stars and 59,264 forks. Starred on 2020-06-14.<br>
 <a href="https://github.com/donnemartin/system-design-primer" target="_blank" rel="noopener noreffer ">https://github.com/donnemartin/system-design-primer</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-06-14: <a href="https://github.com/donnemartin/system-design-primer" target="_blank" rel="noopener noreffer ">donnemartin/system-design-primer</a>.</em></p>]]></description></item><item><title>Can Machines And Artificial Intelligence Be Creative</title><link>https://blog.emecas.net/posts/2020-03-02-can-machines-and-artificial-intelligence-be-creative/</link><pubDate>Mon, 02 Mar 2020 12:16:21 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-03-02-can-machines-and-artificial-intelligence-be-creative/</guid><description><![CDATA[<p>Can Machines And Artificial Intelligence Be Creative?<br>
+<p><em>Source: starred on GitHub on 2020-06-14: <a href="https://github.com/donnemartin/system-design-primer" target="_blank" rel="noopener noreffer ">donnemartin/system-design-primer</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Can Machines And Artificial Intelligence Be Creative</title>
+    <link>http://localhost:1313/posts/2020-03-02-can-machines-and-artificial-intelligence-be-creative/</link>
+    <pubDate>Mon, 02 Mar 2020 12:16:21 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-03-02-can-machines-and-artificial-intelligence-be-creative/</guid>
+    <description><![CDATA[<p>Can Machines And Artificial Intelligence Be Creative?<br>
 <a href="https://www.forbes.com/sites/bernardmarr/2020/02/28/can-machines-and-artificial-intelligence-be-creative/#781c16a44580" target="_blank" rel="noopener noreffer ">https://www.forbes.com/sites/bernardmarr/2020/02/28/can-machines-and-artificial-intelligence-be-creative/#781c16a44580</a></p>
 <p>interview: Marcus du Sautoy<br>
 <a href="https://www.youtube.com/watch?v=7tHIHCQccjg" target="_blank" rel="noopener noreffer ">https://www.youtube.com/watch?v=7tHIHCQccjg</a><span class="embed embed-video" data-yt="7tHIHCQccjg"><button type="button" class="embed-play">&#x25BA; Play here</button> <span class="embed-title">Can Machines And Artificial Intelligence Be Creative? - with Oxford Professor Marcus du Satoy</span>
@@ -38,25 +89,54 @@ The Creativity Code: Art and Innovation in the Age of AI Hardcover<br>
 April 15, 2019<br>
 <a href="https://www.amazon.com/Creativity-Code-Art-Innovation-Age/dp/0674988132/" target="_blank" rel="noopener noreffer ">https://www.amazon.com/Creativity-Code-Art-Innovation-Age/dp/0674988132/</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/9b5e55d1cbbf27c8fa19e5d16799c8702d8707d1" target="_blank" rel="noopener noreffer "><code>9b5e55d</code></a> in My-Notes.</em></p>]]></description></item><item><title>alex/what-happens-when</title><link>https://blog.emecas.net/posts/2019-04-05-alex-what-happens-when/</link><pubDate>Fri, 05 Apr 2019 21:36:05 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-04-05-alex-what-happens-when/</guid><description><![CDATA[<p>alex/what-happens-when<br>
-An attempt to answer the age old interview question &ldquo;What happens when you type google.com into your browser and press enter?&rdquo;<br>
-Repository by alex, created in 2013, with 43,456 stars and 5,727 forks. Starred on 2019-04-05.<br>
-<a href="https://github.com/alex/what-happens-when" target="_blank" rel="noopener noreffer ">https://github.com/alex/what-happens-when</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-04-05: <a href="https://github.com/alex/what-happens-when" target="_blank" rel="noopener noreffer ">alex/what-happens-when</a>.</em></p>]]></description></item><item><title>Testing In The Pub</title><link>https://blog.emecas.net/posts/2019-02-21-testing-in-the-pub/</link><pubDate>Thu, 21 Feb 2019 15:14:06 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-02-21-testing-in-the-pub/</guid><description><![CDATA[<p>Testing In The Pub<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/9b5e55d1cbbf27c8fa19e5d16799c8702d8707d1" target="_blank" rel="noopener noreffer "><code>9b5e55d</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>alex/what-happens-when</title>
+    <link>http://localhost:1313/posts/2019-04-05-alex-what-happens-when/</link>
+    <pubDate>Fri, 05 Apr 2019 21:36:05 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-04-05-alex-what-happens-when/</guid>
+    <description><![CDATA[<p>alex/what-happens-when</p>
+<p>An attempt to answer the age old interview question &ldquo;What happens when you type google.com into your browser and press enter?&rdquo;</p>
+<p>Unlike the usual answer, it tries to tell the story in as much detail as possible, from the moment the &ldquo;g&rdquo; key is pressed, and anyone can add missing details with a pull request. It is under Creative Commons Zero, with community translations into Chinese, Japanese, Korean and Spanish (its README).</p>]]></description>
+</item>
+<item>
+    <title>Testing In The Pub</title>
+    <link>http://localhost:1313/posts/2019-02-21-testing-in-the-pub/</link>
+    <pubDate>Thu, 21 Feb 2019 15:14:06 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-02-21-testing-in-the-pub/</guid>
+    <description><![CDATA[<p>Testing In The Pub<br>
 <a href="http://testinginthepub.co.uk/testinginthepub/" target="_blank" rel="noopener noreffer ">http://testinginthepub.co.uk/testinginthepub/</a><br>
 A podcast all about software, team and quality</p>
 <p>Testing In The Pub – Your Regular Podcast All About Software Quality<br>
 Welcome to Testing In The Pub!<br>
 Listen to Steve and Dan talk about topics of interest, and sometimes interview leading members of the software community too.<br>
 You can subscribe via RSS or iTunes, or stream or download directly from this site. You can also find us on YouTube.<br>
-We appreciate your comments so please let us know what sort of topics you&rsquo;d like to hear about.</p>]]></description></item><item><title>Geeks for Geeks</title><link>https://blog.emecas.net/posts/2018-12-17-geeks-for-geeks/</link><pubDate>Mon, 17 Dec 2018 13:59:13 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-12-17-geeks-for-geeks/</guid><description><![CDATA[<p>Geeks for Geeks<br>
+We appreciate your comments so please let us know what sort of topics you&rsquo;d like to hear about.</p>]]></description>
+</item>
+<item>
+    <title>Geeks for Geeks</title>
+    <link>http://localhost:1313/posts/2018-12-17-geeks-for-geeks/</link>
+    <pubDate>Mon, 17 Dec 2018 13:59:13 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2018-12-17-geeks-for-geeks/</guid>
+    <description><![CDATA[<p>Geeks for Geeks<br>
 A Computer Science Portar for Geeks<br>
 <a href="https://www.geeksforgeeks.org/" target="_blank" rel="noopener noreffer ">https://www.geeksforgeeks.org/</a><br>
 Welcome to the world of Geeks!!</p>
 <p>How many times were you frustrated while looking out for a good collection of programming/algorithm/interview questions? What did you expect and what did you get? This portal has been created to provide well written, well thought and well explained solutions for selected questions.</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/1c2706ae044856c4b89fb3af46bbf5f50175aa7a" target="_blank" rel="noopener noreffer "><code>1c2706a</code></a> in My-Notes.</em></p>]]></description></item><item><title>Program Creek</title><link>https://blog.emecas.net/posts/2017-02-09-program-creek/</link><pubDate>Thu, 09 Feb 2017 15:42:07 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-02-09-program-creek/</guid><description><![CDATA[<p>Program Creek<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/1c2706ae044856c4b89fb3af46bbf5f50175aa7a" target="_blank" rel="noopener noreffer "><code>1c2706a</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>Program Creek</title>
+    <link>http://localhost:1313/posts/2017-02-09-program-creek/</link>
+    <pubDate>Thu, 09 Feb 2017 15:42:07 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-02-09-program-creek/</guid>
+    <description><![CDATA[<p>Program Creek<br>
 <a href="http://www.programcreek.com/" target="_blank" rel="noopener noreffer ">http://www.programcreek.com/</a><br>
 A place to submit articles</p>
 <p>Articles about:<br>
@@ -86,4 +166,7 @@ RCP<br>
 JDT<br>
 Python Examples</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/3465d5af2132f0d924c705aacdcebaac20643c68" target="_blank" rel="noopener noreffer "><code>3465d5a</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/3465d5af2132f0d924c705aacdcebaac20643c68" target="_blank" rel="noopener noreffer "><code>3465d5a</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

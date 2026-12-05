@@ -1,7 +1,21 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Assertj - Tag - My Notes</title><link>https://blog.emecas.net/tags/assertj/</link><description>Assertj - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 03 Jul 2018 12:48:03 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/assertj/" rel="self" type="application/rss+xml"/><item><title>assertj/assertj-examples</title><link>https://blog.emecas.net/posts/2018-07-03-assertj-assertj-examples/</link><pubDate>Tue, 03 Jul 2018 12:48:03 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-07-03-assertj-assertj-examples/</guid><description><![CDATA[<p>assertj/assertj-examples</p>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Assertj - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/assertj/</link>
+        <description>Assertj - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 03 Jul 2018 12:48:03 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/assertj/" rel="self" type="application/rss+xml" /><item>
+    <title>assertj/assertj-examples</title>
+    <link>http://localhost:1313/posts/2018-07-03-assertj-assertj-examples/</link>
+    <pubDate>Tue, 03 Jul 2018 12:48:03 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2018-07-03-assertj-assertj-examples/</guid>
+    <description><![CDATA[<p>assertj/assertj-examples</p>
 <p>Examples illustrating AssertJ assertions</p>
 <p>Runnable examples of AssertJ assertions, written as JUnit tests: the core, Guava and Joda assertions and the Swing module, with branches that follow AssertJ versions still in development (its README). The Swing module is another star: <a href="https://github.com/assertj/assertj-swing" target="_blank" rel="noopener noreffer ">https://github.com/assertj/assertj-swing</a> <a class="star-note-link" href="/posts/2017-12-07-assertj-assertj-swing/" title="assertj/assertj-swing: my star note">★&nbsp;star&nbsp;note</a>.</p>
 <p>Java repository by assertj, created in 2013, with 401 stars and 176 forks. Starred on 2018-07-03.<br>
 <a href="https://github.com/assertj/assertj-examples" target="_blank" rel="noopener noreffer ">https://github.com/assertj/assertj-examples</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2018-07-03: <a href="https://github.com/assertj/assertj-examples" target="_blank" rel="noopener noreffer ">assertj/assertj-examples</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2018-07-03: <a href="https://github.com/assertj/assertj-examples" target="_blank" rel="noopener noreffer ">assertj/assertj-examples</a>.</em></p>]]></description>
+</item>
+</channel>
+</rss>

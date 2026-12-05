@@ -1,5 +1,19 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Sqlcl - Tag - My Notes</title><link>https://blog.emecas.net/tags/sqlcl/</link><description>Sqlcl - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 27 Jul 2017 18:14:49 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/sqlcl/" rel="self" type="application/rss+xml"/><item><title>krisrice/docker-ords-sqlcl-apex</title><link>https://blog.emecas.net/posts/2017-07-27-krisrice-docker-ords-sqlcl-apex/</link><pubDate>Thu, 27 Jul 2017 18:14:49 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-07-27-krisrice-docker-ords-sqlcl-apex/</guid><description><![CDATA[<p>krisrice/docker-ords-sqlcl-apex</p>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Sqlcl - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/sqlcl/</link>
+        <description>Sqlcl - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 27 Jul 2017 18:14:49 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/sqlcl/" rel="self" type="application/rss+xml" /><item>
+    <title>krisrice/docker-ords-sqlcl-apex</title>
+    <link>http://localhost:1313/posts/2017-07-27-krisrice-docker-ords-sqlcl-apex/</link>
+    <pubDate>Thu, 27 Jul 2017 18:14:49 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-07-27-krisrice-docker-ords-sqlcl-apex/</guid>
+    <description><![CDATA[<p>krisrice/docker-ords-sqlcl-apex</p>
 <p>Build scripts to make a docker image with Oracle REST Data Services, Oracle SQLcl, and Oracle Application Express</p>
 <p>By Kris Rice, of Oracle. APEX is optional, and the database can be anywhere: its host, service and port are build parameters (its README). Related star: <a href="https://github.com/araczkowski/docker-oracle-apex-ords" target="_blank" rel="noopener noreffer ">https://github.com/araczkowski/docker-oracle-apex-ords</a> <a class="star-note-link" href="/posts/2017-07-27-araczkowski-docker-oracle-apex-ords/" title="araczkowski/docker-oracle-apex-ords: my star note">★&nbsp;star&nbsp;note</a></p>
 <p>Shell repository by krisrice, created in 2017, with 20 stars and 9 forks. License: MIT. Starred on 2017-07-27.<br>
-<a href="https://github.com/krisrice/docker-ords-sqlcl-apex" target="_blank" rel="noopener noreffer ">https://github.com/krisrice/docker-ords-sqlcl-apex</a></p>]]></description></item></channel></rss>
+<a href="https://github.com/krisrice/docker-ords-sqlcl-apex" target="_blank" rel="noopener noreffer ">https://github.com/krisrice/docker-ords-sqlcl-apex</a></p>]]></description>
+</item>
+</channel>
+</rss>

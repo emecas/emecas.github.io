@@ -1,16 +1,43 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Distributed Systems and Networking - Category - My Notes</title><link>https://blog.emecas.net/categories/distributed-systems-and-networking/</link><description>Distributed Systems and Networking - Category - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 01 Dec 2026 18:51:11 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/categories/distributed-systems-and-networking/" rel="self" type="application/rss+xml"/><item><title>apache/seatunnel</title><link>https://blog.emecas.net/posts/2026-12-01-apache-seatunnel/</link><pubDate>Tue, 01 Dec 2026 18:51:11 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-01-apache-seatunnel/</guid><description><![CDATA[<p>apache/seatunnel<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Distributed Systems and Networking - Category - My Notes</title>
+        <link>http://localhost:1313/categories/distributed-systems-and-networking/</link>
+        <description>Distributed Systems and Networking - Category - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 01 Dec 2026 18:51:11 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/categories/distributed-systems-and-networking/" rel="self" type="application/rss+xml" /><item>
+    <title>apache/seatunnel</title>
+    <link>http://localhost:1313/posts/2026-12-01-apache-seatunnel/</link>
+    <pubDate>Tue, 01 Dec 2026 18:51:11 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-12-01-apache-seatunnel/</guid>
+    <description><![CDATA[<p>apache/seatunnel<br>
 SeaTunnel is a multimodal, high-performance, distributed, massive data integration tool.<br>
 Java repository by apache, created in 2017, with 9,846 stars and 2,479 forks. License: Apache-2.0. Starred on 2026-12-01.<br>
 Homepage: <a href="https://seatunnel.apache.org/" target="_blank" rel="noopener noreffer ">https://seatunnel.apache.org/</a><br>
 <a href="https://github.com/apache/seatunnel" target="_blank" rel="noopener noreffer ">https://github.com/apache/seatunnel</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-12-01: <a href="https://github.com/apache/seatunnel" target="_blank" rel="noopener noreffer ">apache/seatunnel</a>.</em></p>]]></description></item><item><title>aeron-io/aeron</title><link>https://blog.emecas.net/posts/2026-08-24-aeron-io-aeron/</link><pubDate>Mon, 24 Aug 2026 19:55:20 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-08-24-aeron-io-aeron/</guid><description><![CDATA[<p>aeron-io/aeron<br>
+<p><em>Source: starred on GitHub on 2026-12-01: <a href="https://github.com/apache/seatunnel" target="_blank" rel="noopener noreffer ">apache/seatunnel</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>aeron-io/aeron</title>
+    <link>http://localhost:1313/posts/2026-08-24-aeron-io-aeron/</link>
+    <pubDate>Mon, 24 Aug 2026 19:55:20 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-08-24-aeron-io-aeron/</guid>
+    <description><![CDATA[<p>aeron-io/aeron<br>
 Efficient reliable UDP unicast, UDP multicast, and IPC message transport<br>
 Java repository by aeron-io, created in 2014, with 8,961 stars and 1,116 forks. License: Apache-2.0. Starred on 2026-08-24.<br>
 Homepage: <a href="https://aeron.io" target="_blank" rel="noopener noreffer ">https://aeron.io</a><br>
 <a href="https://github.com/aeron-io/aeron" target="_blank" rel="noopener noreffer ">https://github.com/aeron-io/aeron</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-08-24: <a href="https://github.com/aeron-io/aeron" target="_blank" rel="noopener noreffer ">aeron-io/aeron</a>.</em></p>]]></description></item><item><title>OpenTelemetri</title><link>https://blog.emecas.net/posts/2026-03-03-opentelemetri/</link><pubDate>Tue, 03 Mar 2026 14:24:49 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-03-03-opentelemetri/</guid><description><![CDATA[<p>OpenTelemetry<br>
+<p><em>Source: starred on GitHub on 2026-08-24: <a href="https://github.com/aeron-io/aeron" target="_blank" rel="noopener noreffer ">aeron-io/aeron</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>OpenTelemetri</title>
+    <link>http://localhost:1313/posts/2026-03-03-opentelemetri/</link>
+    <pubDate>Tue, 03 Mar 2026 14:24:49 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-03-03-opentelemetri/</guid>
+    <description><![CDATA[<p>OpenTelemetry<br>
 <a href="https://opentelemetry.io/" target="_blank" rel="noopener noreffer ">https://opentelemetry.io/</a><br>
 The open standard for telemetry</p>
 <p>OpenTelemetry (OTel) is a leading open-source framework designed to help developers monitor and understand the performance of complex, cloud-native applications. It was created by merging two major projects, **OpenTracing** and **OpenCensus**, under the Cloud Native Computing Foundation (CNCF).</p>
@@ -18,7 +45,15 @@ The open standard for telemetry</p>
 <p>### Core Benefits</p>
 <p>* **Vendor Neutrality:** You can instrument your code once and send your data to any backend (like Prometheus, Jaeger, or commercial tools). This prevents &ldquo;vendor lock-in,&rdquo; allowing you to switch providers without rewriting your application code.<br>
 * **Unified Signals:** It brings together **Traces** (the journey of a request), **Metrics** (performance data over time), and **Logs** (timestamped events) into a single, correlated view.<br>
-* **Broad Support:** It offers native SDKs for over 12 programming languages and features more than 900 integrations.</p>]]></description></item><item><title>Apache Shenyu</title><link>https://blog.emecas.net/posts/2025-02-24-apache-shenyu/</link><pubDate>Mon, 24 Feb 2025 23:49:33 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2025-02-24-apache-shenyu/</guid><description><![CDATA[<p>Apache Shenyu<br>
+* **Broad Support:** It offers native SDKs for over 12 programming languages and features more than 900 integrations.</p>]]></description>
+</item>
+<item>
+    <title>Apache Shenyu</title>
+    <link>http://localhost:1313/posts/2025-02-24-apache-shenyu/</link>
+    <pubDate>Mon, 24 Feb 2025 23:49:33 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2025-02-24-apache-shenyu/</guid>
+    <description><![CDATA[<p>Apache Shenyu<br>
 Java native API Gateway for service proxy, protocol conversion and API governance.<br>
 <a href="https://shenyu.apache.org/" target="_blank" rel="noopener noreffer ">https://shenyu.apache.org/</a></p>
 <p><a href="https://github.com/apache/shenyu" target="_blank" rel="noopener noreffer ">https://github.com/apache/shenyu</a> <a class="star-note-link" href="/posts/2021-01-16-apache-shenyu/" title="apache/shenyu: my star note">★&nbsp;star&nbsp;note</a></p>
@@ -30,22 +65,54 @@ Java native API Gateway for service proxy, protocol conversion and API governanc
 - Observability: Tracing, metrics, logging plugin<br>
 - Extensions: Plugin hot-swapping, dynamic loading<br>
 - Dashboard: Dynamic traffic control, visual backend for user menu permissions<br>
-- Cluster: NGINX, Docker, Kubernetes</p>]]></description></item><item><title>rohitbhardwaj/MicroservicesAPIsBootcamp</title><link>https://blog.emecas.net/posts/2024-05-20-rohitbhardwaj-microservicesapisbootcamp/</link><pubDate>Mon, 20 May 2024 10:55:53 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-05-20-rohitbhardwaj-microservicesapisbootcamp/</guid><description><![CDATA[<p>rohitbhardwaj/MicroservicesAPIsBootcamp<br>
+- Cluster: NGINX, Docker, Kubernetes</p>]]></description>
+</item>
+<item>
+    <title>rohitbhardwaj/MicroservicesAPIsBootcamp</title>
+    <link>http://localhost:1313/posts/2024-05-20-rohitbhardwaj-microservicesapisbootcamp/</link>
+    <pubDate>Mon, 20 May 2024 10:55:53 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-05-20-rohitbhardwaj-microservicesapisbootcamp/</guid>
+    <description><![CDATA[<p>rohitbhardwaj/MicroservicesAPIsBootcamp<br>
 RESTFul Microservices APIs Bootcamp<br>
 HTML repository by rohitbhardwaj, created in 2023, with 21 stars and 33 forks. Starred on 2024-05-20.<br>
 <a href="https://github.com/rohitbhardwaj/MicroservicesAPIsBootcamp" target="_blank" rel="noopener noreffer ">https://github.com/rohitbhardwaj/MicroservicesAPIsBootcamp</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2024-05-20: <a href="https://github.com/rohitbhardwaj/MicroservicesAPIsBootcamp" target="_blank" rel="noopener noreffer ">rohitbhardwaj/MicroservicesAPIsBootcamp</a>.</em></p>]]></description></item><item><title>Does microprofile still an important thing? - Reddit - /java</title><link>https://blog.emecas.net/posts/2024-04-11-does-microprofile-still-an-important-thing-reddit-java/</link><pubDate>Thu, 11 Apr 2024 01:54:20 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-04-11-does-microprofile-still-an-important-thing-reddit-java/</guid><description><![CDATA[<p>Does microprofile still an important thing? - Reddit - /java<br>
+<p><em>Source: starred on GitHub on 2024-05-20: <a href="https://github.com/rohitbhardwaj/MicroservicesAPIsBootcamp" target="_blank" rel="noopener noreffer ">rohitbhardwaj/MicroservicesAPIsBootcamp</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Does microprofile still an important thing? - Reddit - /java</title>
+    <link>http://localhost:1313/posts/2024-04-11-does-microprofile-still-an-important-thing-reddit-java/</link>
+    <pubDate>Thu, 11 Apr 2024 01:54:20 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-04-11-does-microprofile-still-an-important-thing-reddit-java/</guid>
+    <description><![CDATA[<p>Does microprofile still an important thing? - Reddit - /java<br>
 <a href="https://www.reddit.com/r/java/s/u8S2u8sCDe" target="_blank" rel="noopener noreffer ">https://www.reddit.com/r/java/s/u8S2u8sCDe</a></p>
 <p>Issue #161 in emecas/commitit, open, opened on 2024-04-11.<br>
 <a href="https://github.com/emecas/commitit/issues/161" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/161</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/161" target="_blank" rel="noopener noreffer ">#161</a> in emecas/commitit, opened on 2024-04-11.</em></p>]]></description></item><item><title>Zuplo - API GATEWAY</title><link>https://blog.emecas.net/posts/2024-03-30-zuplo-api-gateway/</link><pubDate>Sat, 30 Mar 2024 00:58:49 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-03-30-zuplo-api-gateway/</guid><description><![CDATA[<p>Zuplo - API GATEWAY<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/161" target="_blank" rel="noopener noreffer ">#161</a> in emecas/commitit, opened on 2024-04-11.</em></p>]]></description>
+</item>
+<item>
+    <title>Zuplo - API GATEWAY</title>
+    <link>http://localhost:1313/posts/2024-03-30-zuplo-api-gateway/</link>
+    <pubDate>Sat, 30 Mar 2024 00:58:49 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-03-30-zuplo-api-gateway/</guid>
+    <description><![CDATA[<p>Zuplo - API GATEWAY<br>
 <a href="https://zuplo.com/?s=09" target="_blank" rel="noopener noreffer ">https://zuplo.com/?s=09</a></p>
 <p>Issue #153 in emecas/commitit, open, opened on 2024-03-30.<br>
 <a href="https://github.com/emecas/commitit/issues/153" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/153</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/153" target="_blank" rel="noopener noreffer ">#153</a> in emecas/commitit, opened on 2024-03-30.</em></p>]]></description></item><item><title>Top Network Security Cheatsheet</title><link>https://blog.emecas.net/posts/2024-03-11-top-network-security-cheatsheet/</link><pubDate>Mon, 11 Mar 2024 11:48:55 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-03-11-top-network-security-cheatsheet/</guid><description><![CDATA[<p>Top Network Security Cheatsheet<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/153" target="_blank" rel="noopener noreffer ">#153</a> in emecas/commitit, opened on 2024-03-30.</em></p>]]></description>
+</item>
+<item>
+    <title>Top Network Security Cheatsheet</title>
+    <link>http://localhost:1313/posts/2024-03-11-top-network-security-cheatsheet/</link>
+    <pubDate>Mon, 11 Mar 2024 11:48:55 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-03-11-top-network-security-cheatsheet/</guid>
+    <description><![CDATA[<p>Top Network Security Cheatsheet<br>
 7 Layers</p>
 <p><a href="https://x.com/LetsDefendIO/status/1766765991822873005?t=5V16JBaQZ912Wg9EFYAsUg&amp;s=09" target="_blank" rel="noopener noreffer ">https://x.com/LetsDefendIO/status/1766765991822873005?t=5V16JBaQZ912Wg9EFYAsUg&s=09</a><span class="embed embed-x">
             <span class="embed-text">Top Network Security Cheatsheet pic.twitter.com/AqBf6HtGS0</span>
@@ -54,16 +121,35 @@ HTML repository by rohitbhardwaj, created in 2023, with 21 stars and 33 forks. S
 <p>Issue #143 in emecas/commitit, open, opened on 2024-03-11.<br>
 <a href="https://github.com/emecas/commitit/issues/143" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/143</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/143" target="_blank" rel="noopener noreffer ">#143</a> in emecas/commitit, opened on 2024-03-11.</em></p>]]></description></item><item><title>apache/shenyu</title><link>https://blog.emecas.net/posts/2021-01-16-apache-shenyu/</link><pubDate>Sat, 16 Jan 2021 05:42:48 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2021-01-16-apache-shenyu/</guid><description><![CDATA[<p>apache/shenyu<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/143" target="_blank" rel="noopener noreffer ">#143</a> in emecas/commitit, opened on 2024-03-11.</em></p>]]></description>
+</item>
+<item>
+    <title>apache/shenyu</title>
+    <link>http://localhost:1313/posts/2021-01-16-apache-shenyu/</link>
+    <pubDate>Sat, 16 Jan 2021 05:42:48 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2021-01-16-apache-shenyu/</guid>
+    <description><![CDATA[<p>apache/shenyu<br>
 Apache ShenYu is a Java native API Gateway for service proxy, protocol conversion and API governance.<br>
 Java repository by apache, created in 2018, with 8,919 stars and 3,111 forks. License: Apache-2.0. Starred on 2021-01-16.<br>
 Homepage: <a href="https://shenyu.apache.org/" target="_blank" rel="noopener noreffer ">https://shenyu.apache.org/</a><br>
 <a href="https://github.com/apache/shenyu" target="_blank" rel="noopener noreffer ">https://github.com/apache/shenyu</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2021-01-16: <a href="https://github.com/apache/shenyu" target="_blank" rel="noopener noreffer ">apache/shenyu</a>.</em></p>]]></description></item><item><title>dapr/dapr</title><link>https://blog.emecas.net/posts/2020-10-14-dapr-dapr/</link><pubDate>Wed, 14 Oct 2020 13:24:16 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-14-dapr-dapr/</guid><description><![CDATA[<p>dapr/dapr<br>
+<p><em>Source: starred on GitHub on 2021-01-16: <a href="https://github.com/apache/shenyu" target="_blank" rel="noopener noreffer ">apache/shenyu</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>dapr/dapr</title>
+    <link>http://localhost:1313/posts/2020-10-14-dapr-dapr/</link>
+    <pubDate>Wed, 14 Oct 2020 13:24:16 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-10-14-dapr-dapr/</guid>
+    <description><![CDATA[<p>dapr/dapr<br>
 Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.<br>
 Go repository by dapr, created in 2019, with 26,183 stars and 2,178 forks. License: Apache-2.0. Starred on 2020-10-14.<br>
 Homepage: <a href="https://dapr.io" target="_blank" rel="noopener noreffer ">https://dapr.io</a><br>
 <a href="https://github.com/dapr/dapr" target="_blank" rel="noopener noreffer ">https://github.com/dapr/dapr</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-10-14: <a href="https://github.com/dapr/dapr" target="_blank" rel="noopener noreffer ">dapr/dapr</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2020-10-14: <a href="https://github.com/dapr/dapr" target="_blank" rel="noopener noreffer ">dapr/dapr</a>.</em></p>]]></description>
+</item>
+</channel>
+</rss>

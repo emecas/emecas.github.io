@@ -1,21 +1,56 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Jekyll - Tag - My Notes</title><link>https://blog.emecas.net/tags/jekyll/</link><description>Jekyll - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 22 Nov 2023 01:02:31 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/jekyll/" rel="self" type="application/rss+xml"/><item><title>Jekyll vs Hugo vs Gatsby vs Next vs Zola vs Eleventy</title><link>https://blog.emecas.net/posts/2023-11-22-jekyll-vs-hugo-vs-gatsby-vs-next-vs-zola-vs-eleventy/</link><pubDate>Wed, 22 Nov 2023 01:02:31 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-11-22-jekyll-vs-hugo-vs-gatsby-vs-next-vs-zola-vs-eleventy/</guid><description><![CDATA[<p>Jekyll vs Hugo vs Gatsby vs Next vs Zola vs Eleventy<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Jekyll - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/jekyll/</link>
+        <description>Jekyll - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 22 Nov 2023 01:02:31 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/jekyll/" rel="self" type="application/rss+xml" /><item>
+    <title>Jekyll vs Hugo vs Gatsby vs Next vs Zola vs Eleventy</title>
+    <link>http://localhost:1313/posts/2023-11-22-jekyll-vs-hugo-vs-gatsby-vs-next-vs-zola-vs-eleventy/</link>
+    <pubDate>Wed, 22 Nov 2023 01:02:31 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2023-11-22-jekyll-vs-hugo-vs-gatsby-vs-next-vs-zola-vs-eleventy/</guid>
+    <description><![CDATA[<p>Jekyll vs Hugo vs Gatsby vs Next vs Zola vs Eleventy<br>
 <a href="https://mtm.dev/static" target="_blank" rel="noopener noreffer ">https://mtm.dev/static</a></p>
 <p>Issue #134 in emecas/commitit, open, opened on 2023-11-22.<br>
 <a href="https://github.com/emecas/commitit/issues/134" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/134</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/134" target="_blank" rel="noopener noreffer ">#134</a> in emecas/commitit, opened on 2023-11-22.</em></p>]]></description></item><item><title>jekyll/jekyll</title><link>https://blog.emecas.net/posts/2022-07-24-jekyll-jekyll/</link><pubDate>Sun, 24 Jul 2022 00:10:30 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-07-24-jekyll-jekyll/</guid><description><![CDATA[<p>jekyll/jekyll<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/134" target="_blank" rel="noopener noreffer ">#134</a> in emecas/commitit, opened on 2023-11-22.</em></p>]]></description>
+</item>
+<item>
+    <title>jekyll/jekyll</title>
+    <link>http://localhost:1313/posts/2022-07-24-jekyll-jekyll/</link>
+    <pubDate>Sun, 24 Jul 2022 00:10:30 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2022-07-24-jekyll-jekyll/</guid>
+    <description><![CDATA[<p>jekyll/jekyll<br>
 :globe_with_meridians: Jekyll is a blog-aware static site generator in Ruby<br>
 Ruby repository by jekyll, created in 2008, with 51,762 stars and 10,299 forks. License: MIT. Starred on 2022-07-24.<br>
 Homepage: <a href="https://jekyllrb.com" target="_blank" rel="noopener noreffer ">https://jekyllrb.com</a><br>
 <a href="https://github.com/jekyll/jekyll" target="_blank" rel="noopener noreffer ">https://github.com/jekyll/jekyll</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2022-07-24: <a href="https://github.com/jekyll/jekyll" target="_blank" rel="noopener noreffer ">jekyll/jekyll</a>.</em></p>]]></description></item><item><title>pages-themes/minimal</title><link>https://blog.emecas.net/posts/2020-05-06-pages-themes-minimal/</link><pubDate>Wed, 06 May 2020 20:50:40 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-05-06-pages-themes-minimal/</guid><description><![CDATA[<p>pages-themes/minimal<br>
+<p><em>Source: starred on GitHub on 2022-07-24: <a href="https://github.com/jekyll/jekyll" target="_blank" rel="noopener noreffer ">jekyll/jekyll</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>pages-themes/minimal</title>
+    <link>http://localhost:1313/posts/2020-05-06-pages-themes-minimal/</link>
+    <pubDate>Wed, 06 May 2020 20:50:40 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-05-06-pages-themes-minimal/</guid>
+    <description><![CDATA[<p>pages-themes/minimal<br>
 Minimal is a Jekyll theme for GitHub Pages<br>
 SCSS repository by pages-themes, created in 2016, with 1,815 stars and 6,400 forks. License: CC0-1.0. Starred on 2020-05-06.<br>
 Homepage: <a href="https://pages-themes.github.io/minimal/" target="_blank" rel="noopener noreffer ">https://pages-themes.github.io/minimal/</a><br>
 <a href="https://github.com/pages-themes/minimal" target="_blank" rel="noopener noreffer ">https://github.com/pages-themes/minimal</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-05-06: <a href="https://github.com/pages-themes/minimal" target="_blank" rel="noopener noreffer ">pages-themes/minimal</a>.</em></p>]]></description></item><item><title>Running Git-Jekyll website locally with Docker</title><link>https://blog.emecas.net/posts/2017-03-09-running-git-jekyll-website-locally-with-docker/</link><pubDate>Thu, 09 Mar 2017 17:20:46 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-03-09-running-git-jekyll-website-locally-with-docker/</guid><description><![CDATA[<p>Running Git-Jekyll website locally with Docker</p>
+<p><em>Source: starred on GitHub on 2020-05-06: <a href="https://github.com/pages-themes/minimal" target="_blank" rel="noopener noreffer ">pages-themes/minimal</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Running Git-Jekyll website locally with Docker</title>
+    <link>http://localhost:1313/posts/2017-03-09-running-git-jekyll-website-locally-with-docker/</link>
+    <pubDate>Thu, 09 Mar 2017 17:20:46 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-03-09-running-git-jekyll-website-locally-with-docker/</guid>
+    <description><![CDATA[<p>Running Git-Jekyll website locally with Docker</p>
 <p>Clone the repo and run the following docker container: docker run --rm --label=jekyll --volume=$(pwd):/srv/jekyll -it -p 4000:4000 jekyll/jekyll jekyll serve<br>
 Browser the site by visiting <a href="http://localhost:4000" target="_blank" rel="noopener noreffer ">http://localhost:4000</a></p>
 <p>Repo:</p>
@@ -25,4 +60,7 @@ remote: Counting objects: 586, done.<br>
 remote: Compressing objects: 100% (59/59), done.<br>
 remote: Total 586 (delta 26), reused 0 (delta 0), pack-reused 526<br>
 Receiving objects: 100% (586/586), 18.52 MiB | 1.12 MiB/s, done.<br>
-Resolving deltas: 100% (277/277), done.</p>]]></description></item></channel></rss>
+Resolving deltas: 100% (277/277), done.</p>]]></description>
+</item>
+</channel>
+</rss>

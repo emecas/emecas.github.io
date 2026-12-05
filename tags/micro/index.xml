@@ -1,9 +1,28 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Micro - Tag - My Notes</title><link>https://blog.emecas.net/tags/micro/</link><description>Micro - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 17 Feb 2021 20:44:03 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/micro/" rel="self" type="application/rss+xml"/><item><title>fturizo/ConferenceDemo</title><link>https://blog.emecas.net/posts/2021-02-17-fturizo-conferencedemo/</link><pubDate>Wed, 17 Feb 2021 20:44:03 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2021-02-17-fturizo-conferencedemo/</guid><description><![CDATA[<p>fturizo/ConferenceDemo<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Micro - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/micro/</link>
+        <description>Micro - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 17 Feb 2021 20:44:03 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/micro/" rel="self" type="application/rss+xml" /><item>
+    <title>fturizo/ConferenceDemo</title>
+    <link>http://localhost:1313/posts/2021-02-17-fturizo-conferencedemo/</link>
+    <pubDate>Wed, 17 Feb 2021 20:44:03 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2021-02-17-fturizo-conferencedemo/</guid>
+    <description><![CDATA[<p>fturizo/ConferenceDemo<br>
 Sample demo project to showcase use of Jakarta EE and Eclipse MicroProfile using Payara Micro and Testcontainers for testing<br>
 Java repository by fturizo, created in 2018, with 6 stars and 6 forks. Starred on 2021-02-17.<br>
 <a href="https://github.com/fturizo/ConferenceDemo" target="_blank" rel="noopener noreffer ">https://github.com/fturizo/ConferenceDemo</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2021-02-17: <a href="https://github.com/fturizo/ConferenceDemo" target="_blank" rel="noopener noreffer ">fturizo/ConferenceDemo</a>.</em></p>]]></description></item><item><title>Spark_java 2020</title><link>https://blog.emecas.net/posts/2020-06-18-spark-java-2020/</link><pubDate>Thu, 18 Jun 2020 18:26:45 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-06-18-spark-java-2020/</guid><description><![CDATA[<p>spark 2020<br>
+<p><em>Source: starred on GitHub on 2021-02-17: <a href="https://github.com/fturizo/ConferenceDemo" target="_blank" rel="noopener noreffer ">fturizo/ConferenceDemo</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Spark_java 2020</title>
+    <link>http://localhost:1313/posts/2020-06-18-spark-java-2020/</link>
+    <pubDate>Thu, 18 Jun 2020 18:26:45 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-06-18-spark-java-2020/</guid>
+    <description><![CDATA[<p>spark 2020<br>
 Spark - A micro framework for creating web applications in Kotlin and Java 8 with minimal effort</p>
 <p><a href="http://sparkjava.com/tutorials/" target="_blank" rel="noopener noreffer ">http://sparkjava.com/tutorials/</a></p>
 <p>Java</p>
@@ -21,4 +40,7 @@ Spark - A micro framework for creating web applications in Kotlin and Java 8 wit
 <p>Gradle : compile &ldquo;com.sparkjava:spark-core:2.8.0&rdquo; // add to build.gradle (for Java users)<br>
 Gradle : compile &ldquo;com.sparkjava:spark-kotlin:1.0.0-alpha&rdquo; // add to build.gradle (for Kotlin users)<br>
 Ivy : &lt;dependency org=&ldquo;com.sparkjava&rdquo; name=&ldquo;spark-core&rdquo; rev=&ldquo;2.8.0&rdquo; conf=&ldquo;build&rdquo; /&gt; // ivy.xml<br>
-SBT : libraryDependencies += &ldquo;com.sparkjava&rdquo; % &ldquo;spark-core&rdquo; % &ldquo;2.8.0&rdquo; // build.sbt</p>]]></description></item></channel></rss>
+SBT : libraryDependencies += &ldquo;com.sparkjava&rdquo; % &ldquo;spark-core&rdquo; % &ldquo;2.8.0&rdquo; // build.sbt</p>]]></description>
+</item>
+</channel>
+</rss>

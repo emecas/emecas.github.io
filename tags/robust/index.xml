@@ -1,11 +1,33 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Robust - Tag - My Notes</title><link>https://blog.emecas.net/tags/robust/</link><description>Robust - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 18 Oct 2023 16:48:05 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/robust/" rel="self" type="application/rss+xml"/><item><title>openai/whisper</title><link>https://blog.emecas.net/posts/2023-10-18-openai-whisper/</link><pubDate>Wed, 18 Oct 2023 16:48:05 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-10-18-openai-whisper/</guid><description><![CDATA[<p>openai/whisper<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Robust - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/robust/</link>
+        <description>Robust - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 18 Oct 2023 16:48:05 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/robust/" rel="self" type="application/rss+xml" /><item>
+    <title>openai/whisper</title>
+    <link>http://localhost:1313/posts/2023-10-18-openai-whisper/</link>
+    <pubDate>Wed, 18 Oct 2023 16:48:05 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2023-10-18-openai-whisper/</guid>
+    <description><![CDATA[<p>openai/whisper<br>
 Robust Speech Recognition via Large-Scale Weak Supervision<br>
 Python repository by openai, created in 2022, with 112,383 stars and 13,605 forks. License: MIT. Starred on 2023-10-18.<br>
 <a href="https://github.com/openai/whisper" target="_blank" rel="noopener noreffer ">https://github.com/openai/whisper</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2023-10-18: <a href="https://github.com/openai/whisper" target="_blank" rel="noopener noreffer ">openai/whisper</a>.</em></p>]]></description></item><item><title>[Review] Spring Batch (4.3.6)</title><link>https://blog.emecas.net/posts/2022-08-17-review-spring-batch-4-3-6/</link><pubDate>Wed, 17 Aug 2022 12:08:38 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-08-17-review-spring-batch-4-3-6/</guid><description><![CDATA[<p>[Review] Spring Batch (4.3.6)<br>
+<p><em>Source: starred on GitHub on 2023-10-18: <a href="https://github.com/openai/whisper" target="_blank" rel="noopener noreffer ">openai/whisper</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>[Review] Spring Batch (4.3.6)</title>
+    <link>http://localhost:1313/posts/2022-08-17-review-spring-batch-4-3-6/</link>
+    <pubDate>Wed, 17 Aug 2022 12:08:38 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2022-08-17-review-spring-batch-4-3-6/</guid>
+    <description><![CDATA[<p>[Review] Spring Batch (4.3.6)<br>
 Link: <a href="https://spring.io/projects/spring-batch" target="_blank" rel="noopener noreffer ">https://spring.io/projects/spring-batch</a></p>
 <p>Spring Batch 4.3.6</p>
 <p>A lightweight, comprehensive batch framework designed to enable the development of robust batch applications vital for the daily operations of enterprise systems.</p>
 <p>Spring Batch provides reusable functions that are essential in processing large volumes of records, including logging/tracing, transaction management, job processing statistics, job restart, skip, and resource management. It also provides more advanced technical services and features that will enable extremely high-volume and high performance batch jobs through optimization and partitioning techniques. Simple as well as complex, high-volume batch jobs can leverage the framework in a highly scalable manner to process significant volumes of information.<br>
-Features</p>]]></description></item></channel></rss>
+Features</p>]]></description>
+</item>
+</channel>
+</rss>

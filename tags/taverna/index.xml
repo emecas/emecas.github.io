@@ -1,6 +1,19 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Taverna - Tag - My Notes</title><link>https://blog.emecas.net/tags/taverna/</link><description>Taverna - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 23 May 2019 19:39:36 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/taverna/" rel="self" type="application/rss+xml"/><item><title>apache/incubator-taverna-language</title><link>https://blog.emecas.net/posts/2019-05-23-apache-incubator-taverna-language/</link><pubDate>Thu, 23 May 2019 19:39:36 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-05-23-apache-incubator-taverna-language/</guid><description><![CDATA[<p>apache/incubator-taverna-language<br>
-Mirror of Apache Taverna Language (incubating)<br>
-Java repository by apache, created in 2015, with 22 stars and 24 forks. License: Apache-2.0. Archived by its owner. Starred on 2019-05-23.<br>
-<a href="https://github.com/apache/incubator-taverna-language" target="_blank" rel="noopener noreffer ">https://github.com/apache/incubator-taverna-language</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-05-23: <a href="https://github.com/apache/incubator-taverna-language" target="_blank" rel="noopener noreffer ">apache/incubator-taverna-language</a>.</em></p>]]></description></item></channel></rss>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Taverna - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/taverna/</link>
+        <description>Taverna - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 23 May 2019 19:39:36 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/taverna/" rel="self" type="application/rss+xml" /><item>
+    <title>apache/incubator-taverna-language</title>
+    <link>http://localhost:1313/posts/2019-05-23-apache-incubator-taverna-language/</link>
+    <pubDate>Thu, 23 May 2019 19:39:36 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-05-23-apache-incubator-taverna-language/</guid>
+    <description><![CDATA[<p>apache/incubator-taverna-language</p>
+<p>Mirror of Apache Taverna Language (incubating)</p>
+<p>Taverna Language is a set of APIs for the workflow definitions (SCUFL2), Research Object bundles and workflow data of the Taverna workflow system (its README). Taverna is retired: its community voted in 2020 to withdraw it from the Apache Software Foundation, and the code is no longer maintained.</p>
+<p>Java repository by apache, created in 2015, with 22 stars and 24 forks. License: Apache-2.0. Archived by its owner. Starred on 2019-05-23.<br>
+<a href="https://github.com/apache/incubator-taverna-language" target="_blank" rel="noopener noreffer ">https://github.com/apache/incubator-taverna-language</a></p>]]></description>
+</item>
+</channel>
+</rss>

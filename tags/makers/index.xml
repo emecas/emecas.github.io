@@ -1,20 +1,49 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Makers - Tag - My Notes</title><link>https://blog.emecas.net/tags/makers/</link><description>Makers - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 04 Nov 2025 05:53:46 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/makers/" rel="self" type="application/rss+xml"/><item><title>Bit - CLI/TUI ANSI Logo Maker</title><link>https://blog.emecas.net/posts/2025-11-04-bit-cli-tui-ansi-logo-maker/</link><pubDate>Tue, 04 Nov 2025 05:53:46 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2025-11-04-bit-cli-tui-ansi-logo-maker/</guid><description><![CDATA[<p>Bit - CLI/TUI ANSI Logo Maker<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Makers - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/makers/</link>
+        <description>Makers - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 04 Nov 2025 05:53:46 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/makers/" rel="self" type="application/rss+xml" /><item>
+    <title>Bit - CLI/TUI ANSI Logo Maker</title>
+    <link>http://localhost:1313/posts/2025-11-04-bit-cli-tui-ansi-logo-maker/</link>
+    <pubDate>Tue, 04 Nov 2025 05:53:46 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2025-11-04-bit-cli-tui-ansi-logo-maker/</guid>
+    <description><![CDATA[<p>Bit - CLI/TUI ANSI Logo Maker<br>
 Bit - CLI/TUI ANSI Logo Maker</p>
 <p><a href="https://github.com/superstarryeyes/bit" target="_blank" rel="noopener noreffer ">https://github.com/superstarryeyes/bit</a></p>
 <p><a href="https://www.reddit.com/r/commandline/s/vlYRnC9dge" target="_blank" rel="noopener noreffer ">https://www.reddit.com/r/commandline/s/vlYRnC9dge</a></p>
 <p>Issue #201 in emecas/commitit, open, opened on 2025-11-04.<br>
 <a href="https://github.com/emecas/commitit/issues/201" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/201</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/201" target="_blank" rel="noopener noreffer ">#201</a> in emecas/commitit, opened on 2025-11-04.</em></p>]]></description></item><item><title>csvconf/csvconf.com</title><link>https://blog.emecas.net/posts/2021-03-08-csvconf-csvconf-com/</link><pubDate>Mon, 08 Mar 2021 23:47:57 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2021-03-08-csvconf-csvconf-com/</guid><description><![CDATA[<p>csvconf/csvconf.com<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/201" target="_blank" rel="noopener noreffer ">#201</a> in emecas/commitit, opened on 2025-11-04.</em></p>]]></description>
+</item>
+<item>
+    <title>csvconf/csvconf.com</title>
+    <link>http://localhost:1313/posts/2021-03-08-csvconf-csvconf-com/</link>
+    <pubDate>Mon, 08 Mar 2021 23:47:57 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2021-03-08-csvconf-csvconf-com/</guid>
+    <description><![CDATA[<p>csvconf/csvconf.com<br>
 A community conference for data makers everywhere, again!<br>
 JavaScript repository by csvconf, created in 2013, with 93 stars and 48 forks. License: MIT. Starred on 2021-03-08.<br>
 Homepage: <a href="https://csvconf.com" target="_blank" rel="noopener noreffer ">https://csvconf.com</a><br>
 <a href="https://github.com/csvconf/csvconf.com" target="_blank" rel="noopener noreffer ">https://github.com/csvconf/csvconf.com</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2021-03-08: <a href="https://github.com/csvconf/csvconf.com" target="_blank" rel="noopener noreffer ">csvconf/csvconf.com</a>.</em></p>]]></description></item><item><title>mozilla/send</title><link>https://blog.emecas.net/posts/2019-03-14-mozilla-send/</link><pubDate>Thu, 14 Mar 2019 12:00:03 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-03-14-mozilla-send/</guid><description><![CDATA[<p>mozilla/send<br>
-Simple, private file sharing from the makers of Firefox<br>
-FreeMarker repository by mozilla, created in 2017, with 13,239 stars and 1,624 forks. License: MPL-2.0. Archived by its owner. Starred on 2019-03-14.<br>
+<p><em>Source: starred on GitHub on 2021-03-08: <a href="https://github.com/csvconf/csvconf.com" target="_blank" rel="noopener noreffer ">csvconf/csvconf.com</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>mozilla/send</title>
+    <link>http://localhost:1313/posts/2019-03-14-mozilla-send/</link>
+    <pubDate>Thu, 14 Mar 2019 12:00:03 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-03-14-mozilla-send/</guid>
+    <description><![CDATA[<p>mozilla/send</p>
+<p>Simple, private file sharing from the makers of Firefox</p>
+<p>Firefox Send was a file sharing experiment for sending encrypted files to other people. Mozilla discontinued the service in September 2021; the repository is archived, and Mozilla took its trademarks out of some files so the code can be reused under the MPL 2.0 (its README).</p>
+<p>FreeMarker repository by mozilla, created in 2017, with 13,239 stars and 1,624 forks. License: MPL-2.0. Archived by its owner. Starred on 2019-03-14.<br>
 Homepage: <a href="https://send.firefox.com" target="_blank" rel="noopener noreffer ">https://send.firefox.com</a><br>
-<a href="https://github.com/mozilla/send" target="_blank" rel="noopener noreffer ">https://github.com/mozilla/send</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-03-14: <a href="https://github.com/mozilla/send" target="_blank" rel="noopener noreffer ">mozilla/send</a>.</em></p>]]></description></item></channel></rss>
+<a href="https://github.com/mozilla/send" target="_blank" rel="noopener noreffer ">https://github.com/mozilla/send</a></p>]]></description>
+</item>
+</channel>
+</rss>

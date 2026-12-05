@@ -1,22 +1,55 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Neural - Tag - My Notes</title><link>https://blog.emecas.net/tags/neural/</link><description>Neural - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 24 Feb 2020 18:14:05 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/tags/neural/" rel="self" type="application/rss+xml"/><item><title>Electronic Proceedings of the NIPS</title><link>https://blog.emecas.net/posts/2020-02-24-electronic-proceedings-of-the-nips/</link><pubDate>Mon, 24 Feb 2020 18:14:05 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-24-electronic-proceedings-of-the-nips/</guid><description><![CDATA[<p>Electronic Proceedings of the Neural Information Processing Systems Conference<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Neural - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/neural/</link>
+        <description>Neural - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 24 Feb 2020 18:14:05 -0500</lastBuildDate><atom:link href="http://localhost:1313/tags/neural/" rel="self" type="application/rss+xml" /><item>
+    <title>Electronic Proceedings of the NIPS</title>
+    <link>http://localhost:1313/posts/2020-02-24-electronic-proceedings-of-the-nips/</link>
+    <pubDate>Mon, 24 Feb 2020 18:14:05 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-02-24-electronic-proceedings-of-the-nips/</guid>
+    <description><![CDATA[<p>Electronic Proceedings of the Neural Information Processing Systems Conference<br>
 <a href="https://papers.nips.cc/" target="_blank" rel="noopener noreffer ">https://papers.nips.cc/</a><br>
 Neural Ordinary Differential Equations<br>
 Ref: <a href="https://papers.nips.cc/paper/7892-neural-ordinary-differential-equations" target="_blank" rel="noopener noreffer ">https://papers.nips.cc/paper/7892-neural-ordinary-differential-equations</a><br>
 github: <a href="https://github.com/rtqichen/torchdiffeq" target="_blank" rel="noopener noreffer ">https://github.com/rtqichen/torchdiffeq</a> <a class="star-note-link" href="/posts/2018-12-17-rtqichen-torchdiffeq/" title="rtqichen/torchdiffeq: my star note">★&nbsp;star&nbsp;note</a><br>
 application: <a href="https://github.com/YuliaRubanova/latent_ode" target="_blank" rel="noopener noreffer ">https://github.com/YuliaRubanova/latent_ode</a> <a class="star-note-link" href="/posts/2020-02-24-yuliarubanova-latent-ode/" title="YuliaRubanova/latent_ode: my star note">★&nbsp;star&nbsp;note</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/a6f67e241a42b2d825491af2aa17c57fe02d853c" target="_blank" rel="noopener noreffer "><code>a6f67e2</code></a> in My-Notes.</em></p>]]></description></item><item><title>pjreddie/darknet</title><link>https://blog.emecas.net/posts/2019-08-11-pjreddie-darknet/</link><pubDate>Sun, 11 Aug 2019 19:26:51 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-08-11-pjreddie-darknet/</guid><description><![CDATA[<p>pjreddie/darknet<br>
-Convolutional Neural Networks<br>
-C repository by pjreddie, created in 2014, with 26,513 stars and 20,952 forks. Starred on 2019-08-11.<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/a6f67e241a42b2d825491af2aa17c57fe02d853c" target="_blank" rel="noopener noreffer "><code>a6f67e2</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>pjreddie/darknet</title>
+    <link>http://localhost:1313/posts/2019-08-11-pjreddie-darknet/</link>
+    <pubDate>Sun, 11 Aug 2019 19:26:51 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-08-11-pjreddie-darknet/</guid>
+    <description><![CDATA[<p>pjreddie/darknet</p>
+<p>Convolutional Neural Networks</p>
+<p>Darknet is a neural network framework written in C and CUDA, fast and easy to install, for CPU and GPU; its README now points to YOLOv7, its paper and its code (its README). A Windows and Linux version for YOLO v3 and v2 is another star: <a href="https://github.com/buptdbj/darknet-windows-linux" target="_blank" rel="noopener noreffer ">https://github.com/buptdbj/darknet-windows-linux</a> <a class="star-note-link" href="/posts/2019-08-18-buptdbj-darknet-windows-linux/" title="buptdbj/darknet-windows-linux: my star note">★&nbsp;star&nbsp;note</a>.</p>
+<p>C repository by pjreddie, created in 2014, with 26,513 stars and 20,952 forks. Starred on 2019-08-11.<br>
 Homepage: <a href="http://pjreddie.com/darknet/" target="_blank" rel="noopener noreffer ">http://pjreddie.com/darknet/</a><br>
-<a href="https://github.com/pjreddie/darknet" target="_blank" rel="noopener noreffer ">https://github.com/pjreddie/darknet</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-08-11: <a href="https://github.com/pjreddie/darknet" target="_blank" rel="noopener noreffer ">pjreddie/darknet</a>.</em></p>]]></description></item><item><title>awslabs/multi-model-server</title><link>https://blog.emecas.net/posts/2019-03-05-awslabs-multi-model-server/</link><pubDate>Tue, 05 Mar 2019 16:25:22 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-03-05-awslabs-multi-model-server/</guid><description><![CDATA[<p>awslabs/multi-model-server<br>
-Multi Model Server is a tool for serving neural net models for inference<br>
-Java repository by awslabs, created in 2017, with 1,024 stars and 230 forks. License: Apache-2.0. Archived by its owner. Starred on 2019-03-05.<br>
-<a href="https://github.com/awslabs/multi-model-server" target="_blank" rel="noopener noreffer ">https://github.com/awslabs/multi-model-server</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-03-05: <a href="https://github.com/awslabs/multi-model-server" target="_blank" rel="noopener noreffer ">awslabs/multi-model-server</a>.</em></p>]]></description></item><item><title>Neural Ordinary Differential Equations</title><link>https://blog.emecas.net/posts/2018-12-21-neural-ordinary-differential-equations/</link><pubDate>Fri, 21 Dec 2018 10:48:53 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-12-21-neural-ordinary-differential-equations/</guid><description><![CDATA[<p>Neural Ordinary Differential Equations<br>
+<a href="https://github.com/pjreddie/darknet" target="_blank" rel="noopener noreffer ">https://github.com/pjreddie/darknet</a></p>]]></description>
+</item>
+<item>
+    <title>awslabs/multi-model-server</title>
+    <link>http://localhost:1313/posts/2019-03-05-awslabs-multi-model-server/</link>
+    <pubDate>Tue, 05 Mar 2019 16:25:22 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-03-05-awslabs-multi-model-server/</guid>
+    <description><![CDATA[<p>awslabs/multi-model-server</p>
+<p>Multi Model Server is a tool for serving neural net models for inference</p>
+<p>Multi Model Server serves deep learning models trained with any framework: its command line or ready-made Docker images start a service with HTTP endpoints for inference, and its model archiver packs a model&rsquo;s files into one archive to share and deploy (its README).</p>
+<p>Java repository by awslabs, created in 2017, with 1,024 stars and 230 forks. License: Apache-2.0. Archived by its owner. Starred on 2019-03-05.<br>
+<a href="https://github.com/awslabs/multi-model-server" target="_blank" rel="noopener noreffer ">https://github.com/awslabs/multi-model-server</a></p>]]></description>
+</item>
+<item>
+    <title>Neural Ordinary Differential Equations</title>
+    <link>http://localhost:1313/posts/2018-12-21-neural-ordinary-differential-equations/</link>
+    <pubDate>Fri, 21 Dec 2018 10:48:53 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2018-12-21-neural-ordinary-differential-equations/</guid>
+    <description><![CDATA[<p>Neural Ordinary Differential Equations<br>
 Paper <a href="https://arxiv.org/abs/1806.07366" target="_blank" rel="noopener noreffer ">https://arxiv.org/abs/1806.07366</a><br>
 Ricky T. Q. Chen, Yulia Rubanova, Jesse Bettencourt, David Duvenaud<br>
 (Submitted on 19 Jun 2018 (v1), last revised 22 Oct 2018 (this version, v3))<br>
@@ -26,4 +59,7 @@ reddit comments: <a href="https://reddit.com/comments/a65v5r" target="_blank" re
 And we&rsquo;ve written a follow-up paper applying this to generative density modeling:<br>
 Paper: <a href="https://arxiv.org/abs/1810.01367" target="_blank" rel="noopener noreffer ">https://arxiv.org/abs/1810.01367</a> Code: <a href="https://github.com/rtqichen/ffjord" target="_blank" rel="noopener noreffer ">https://github.com/rtqichen/ffjord</a> <a class="star-note-link" href="/posts/2018-12-17-rtqichen-ffjord/" title="rtqichen/ffjord: my star note">★&nbsp;star&nbsp;note</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/cff11f0fcc7ddd107baf966c239282637af7a684" target="_blank" rel="noopener noreffer "><code>cff11f0</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/cff11f0fcc7ddd107baf966c239282637af7a684" target="_blank" rel="noopener noreffer "><code>cff11f0</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

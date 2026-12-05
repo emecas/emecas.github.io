@@ -1,11 +1,32 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>WebSocket - Tag - My Notes</title><link>https://blog.emecas.net/tags/websocket/</link><description>WebSocket - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 09 Jul 2019 22:55:24 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/websocket/" rel="self" type="application/rss+xml"/><item><title>Kong/insomnia</title><link>https://blog.emecas.net/posts/2019-07-09-kong-insomnia/</link><pubDate>Tue, 09 Jul 2019 22:55:24 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-07-09-kong-insomnia/</guid><description><![CDATA[<p>Kong/insomnia<br>
-The open-source, cross-platform API client for GraphQL, REST, WebSockets, SSE and gRPC. With Cloud, Local and Git storage.<br>
-TypeScript repository by Kong, created in 2016, with 40,139 stars and 2,393 forks. License: Apache-2.0. Starred on 2019-07-09.<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>WebSocket - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/websocket/</link>
+        <description>WebSocket - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 09 Jul 2019 22:55:24 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/websocket/" rel="self" type="application/rss+xml" /><item>
+    <title>Kong/insomnia</title>
+    <link>http://localhost:1313/posts/2019-07-09-kong-insomnia/</link>
+    <pubDate>Tue, 09 Jul 2019 22:55:24 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-07-09-kong-insomnia/</guid>
+    <description><![CDATA[<p>Kong/insomnia</p>
+<p>The open-source, cross-platform API client for GraphQL, REST, WebSockets, SSE and gRPC. With Cloud, Local and Git storage.</p>
+<p>With Insomnia you debug, design, test and mock APIs: a native OpenAPI editor with a visual preview, test suites and a collection runner, a cloud or self-hosted mock server, a CLI for CI/CD pipelines, collaboration and third-party plugins (its README).</p>
+<p>TypeScript repository by Kong, created in 2016, with 40,139 stars and 2,393 forks. License: Apache-2.0. Starred on 2019-07-09.<br>
 Homepage: <a href="https://insomnia.rest" target="_blank" rel="noopener noreffer ">https://insomnia.rest</a><br>
-<a href="https://github.com/Kong/insomnia" target="_blank" rel="noopener noreffer ">https://github.com/Kong/insomnia</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-07-09: <a href="https://github.com/Kong/insomnia" target="_blank" rel="noopener noreffer ">Kong/insomnia</a>.</em></p>]]></description></item><item><title>Grizzly</title><link>https://blog.emecas.net/posts/2018-02-15-grizzly/</link><pubDate>Thu, 15 Feb 2018 11:02:21 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-02-15-grizzly/</guid><description><![CDATA[<p>Project Grizzly<br>
+<a href="https://github.com/Kong/insomnia" target="_blank" rel="noopener noreffer ">https://github.com/Kong/insomnia</a></p>]]></description>
+</item>
+<item>
+    <title>Grizzly</title>
+    <link>http://localhost:1313/posts/2018-02-15-grizzly/</link>
+    <pubDate>Thu, 15 Feb 2018 11:02:21 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2018-02-15-grizzly/</guid>
+    <description><![CDATA[<p>Project Grizzly<br>
 NIO Event Development Simplified<br>
 <a href="https://javaee.github.io/grizzly/" target="_blank" rel="noopener noreffer ">https://javaee.github.io/grizzly/</a><br>
 repo: <a href="https://github.com/javaee/grizzly" target="_blank" rel="noopener noreffer ">https://github.com/javaee/grizzly</a></p>
-<p>Writing scalable server applications in the Java™ programming language has always been difficult. Before the advent of the Java New I/O API (NIO), thread management issues made it impossible for a server to scale to thousands of users. The Grizzly NIO framework has been designed to help developers to take advantage of the Java™ NIO API. Grizzly’s goal is to help developers to build scalable and robust servers using NIO as well as offering extended framework components: Web Framework (HTTP/S), WebSocket, Comet, and more!</p>]]></description></item></channel></rss>
+<p>Writing scalable server applications in the Java™ programming language has always been difficult. Before the advent of the Java New I/O API (NIO), thread management issues made it impossible for a server to scale to thousands of users. The Grizzly NIO framework has been designed to help developers to take advantage of the Java™ NIO API. Grizzly’s goal is to help developers to build scalable and robust servers using NIO as well as offering extended framework components: Web Framework (HTTP/S), WebSocket, Comet, and more!</p>]]></description>
+</item>
+</channel>
+</rss>

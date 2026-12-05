@@ -1,18 +1,53 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Book - Tag - My Notes</title><link>https://blog.emecas.net/tags/book/</link><description>Book - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 11 Aug 2026 23:10:40 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/book/" rel="self" type="application/rss+xml"/><item><title>liquidslr/system-design-notes</title><link>https://blog.emecas.net/posts/2026-08-11-liquidslr-system-design-notes/</link><pubDate>Tue, 11 Aug 2026 23:10:40 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-08-11-liquidslr-system-design-notes/</guid><description><![CDATA[<p>liquidslr/system-design-notes<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Book - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/book/</link>
+        <description>Book - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 11 Aug 2026 23:10:40 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/book/" rel="self" type="application/rss+xml" /><item>
+    <title>liquidslr/system-design-notes</title>
+    <link>http://localhost:1313/posts/2026-08-11-liquidslr-system-design-notes/</link>
+    <pubDate>Tue, 11 Aug 2026 23:10:40 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-08-11-liquidslr-system-design-notes/</guid>
+    <description><![CDATA[<p>liquidslr/system-design-notes<br>
 Notes of the book System Desgin Interview - An Insider&rsquo;s Guide<br>
 Repository by liquidslr, created in 2024, with 28,159 stars and 5,267 forks. Starred on 2026-08-11.<br>
 Homepage: <a href="https://pagefy-blush.vercel.app/system-design/system-design-interview-by-alex-xu" target="_blank" rel="noopener noreffer ">https://pagefy-blush.vercel.app/system-design/system-design-interview-by-alex-xu</a><br>
 <a href="https://github.com/liquidslr/system-design-notes" target="_blank" rel="noopener noreffer ">https://github.com/liquidslr/system-design-notes</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-08-11: <a href="https://github.com/liquidslr/system-design-notes" target="_blank" rel="noopener noreffer ">liquidslr/system-design-notes</a>.</em></p>]]></description></item><item><title>Angeles Wolder Books</title><link>https://blog.emecas.net/posts/2022-12-15-angeles-wolder-books/</link><pubDate>Thu, 15 Dec 2022 21:54:39 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-12-15-angeles-wolder-books/</guid><description><![CDATA[<p>Angeles Wolder Books<br>
+<p><em>Source: starred on GitHub on 2026-08-11: <a href="https://github.com/liquidslr/system-design-notes" target="_blank" rel="noopener noreffer ">liquidslr/system-design-notes</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Angeles Wolder Books</title>
+    <link>http://localhost:1313/posts/2022-12-15-angeles-wolder-books/</link>
+    <pubDate>Thu, 15 Dec 2022 21:54:39 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2022-12-15-angeles-wolder-books/</guid>
+    <description><![CDATA[<p>Angeles Wolder Books<br>
 <a href="https://www.angeleswolderinstitute.com/books/" target="_blank" rel="noopener noreffer ">https://www.angeleswolderinstitute.com/books/</a></p>
 <p>Issue #113 in emecas/commitit, open, opened on 2022-12-15.<br>
 <a href="https://github.com/emecas/commitit/issues/113" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/113</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/113" target="_blank" rel="noopener noreffer ">#113</a> in emecas/commitit, opened on 2022-12-15.</em></p>]]></description></item><item><title>The Mikado Method</title><link>https://blog.emecas.net/posts/2020-05-15-the-mikado-method/</link><pubDate>Fri, 15 May 2020 22:13:55 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-05-15-the-mikado-method/</guid><description><![CDATA[<p>The Mikado Method<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/113" target="_blank" rel="noopener noreffer ">#113</a> in emecas/commitit, opened on 2022-12-15.</em></p>]]></description>
+</item>
+<item>
+    <title>The Mikado Method</title>
+    <link>http://localhost:1313/posts/2020-05-15-the-mikado-method/</link>
+    <pubDate>Fri, 15 May 2020 22:13:55 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-05-15-the-mikado-method/</guid>
+    <description><![CDATA[<p>The Mikado Method<br>
 The Mikado Method is a book written by the creators of this process. It describes a pragmatic, straightforward, and empirical method to plan and perform non-trivial technical improvements on an existing software system. The method has simple rules, but the applicability is vast. As you read, you&rsquo;ll practice a step-by-step system for identifying the scope and nature of your technical debt &hellip;</p>
 <p><a href="https://www.manning.com/books/the-mikado-method" target="_blank" rel="noopener noreffer ">https://www.manning.com/books/the-mikado-method</a></p>
-<p><a href="http://www.methodsandtools.com/archive/mikado.php" target="_blank" rel="noopener noreffer ">http://www.methodsandtools.com/archive/mikado.php</a></p>]]></description></item><item><title>The Art of Computer Programming</title><link>https://blog.emecas.net/posts/2020-04-20-the-art-of-computer-programming/</link><pubDate>Mon, 20 Apr 2020 09:24:33 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-04-20-the-art-of-computer-programming/</guid><description><![CDATA[<p>The Art of Computer Programming<br>
+<p><a href="http://www.methodsandtools.com/archive/mikado.php" target="_blank" rel="noopener noreffer ">http://www.methodsandtools.com/archive/mikado.php</a></p>]]></description>
+</item>
+<item>
+    <title>The Art of Computer Programming</title>
+    <link>http://localhost:1313/posts/2020-04-20-the-art-of-computer-programming/</link>
+    <pubDate>Mon, 20 Apr 2020 09:24:33 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-04-20-the-art-of-computer-programming/</guid>
+    <description><![CDATA[<p>The Art of Computer Programming<br>
 <a href="https://www-cs-faculty.stanford.edu/~knuth/taocp.html" target="_blank" rel="noopener noreffer ">https://www-cs-faculty.stanford.edu/~knuth/taocp.html</a></p>
 <p>&gt;&gt; The bible of all fundamental algorithms and the work that taught many of today’s software developers<br>
 &gt;&gt; most of what they know about computer programming.<br>
@@ -20,7 +55,15 @@ The Mikado Method is a book written by the creators of this process. It descr
 <p>ISBN-13: 978-0321751041<br>
 ISBN-10: 0321751043</p>
 <p>Ref: <a href="https://www.quantamagazine.org/computer-scientist-donald-knuth-cant-stop-telling-stories-20200416/#comments" target="_blank" rel="noopener noreffer ">https://www.quantamagazine.org/computer-scientist-donald-knuth-cant-stop-telling-stories-20200416/#comments</a></p>
-<p>Knuth eventually merged his dual loves of discrete digital problems and large collections of information in his magnum opus, The Art of Computer Programming — a book series he began writing as a graduate student in 1962 and has yet to complete. He published volume 1 in 1968, and the current version is in its 42nd printing. Volume 2 followed in 1969 and volume 3 in 1973. By then he was a computer science professor at Stanford University, but he worried that his work would prevent him from completing his books. So he took a leave of absence in 1990 and then retired in 1993 to spend the rest of his life completing the seven-volume set. Now 82, he’s hard at work on part B of volume 4, and he anticipates that the book will have at least parts A through F.</p>]]></description></item><item><title>Can Machines And Artificial Intelligence Be Creative</title><link>https://blog.emecas.net/posts/2020-03-02-can-machines-and-artificial-intelligence-be-creative/</link><pubDate>Mon, 02 Mar 2020 12:16:21 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-03-02-can-machines-and-artificial-intelligence-be-creative/</guid><description><![CDATA[<p>Can Machines And Artificial Intelligence Be Creative?<br>
+<p>Knuth eventually merged his dual loves of discrete digital problems and large collections of information in his magnum opus, The Art of Computer Programming — a book series he began writing as a graduate student in 1962 and has yet to complete. He published volume 1 in 1968, and the current version is in its 42nd printing. Volume 2 followed in 1969 and volume 3 in 1973. By then he was a computer science professor at Stanford University, but he worried that his work would prevent him from completing his books. So he took a leave of absence in 1990 and then retired in 1993 to spend the rest of his life completing the seven-volume set. Now 82, he’s hard at work on part B of volume 4, and he anticipates that the book will have at least parts A through F.</p>]]></description>
+</item>
+<item>
+    <title>Can Machines And Artificial Intelligence Be Creative</title>
+    <link>http://localhost:1313/posts/2020-03-02-can-machines-and-artificial-intelligence-be-creative/</link>
+    <pubDate>Mon, 02 Mar 2020 12:16:21 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-03-02-can-machines-and-artificial-intelligence-be-creative/</guid>
+    <description><![CDATA[<p>Can Machines And Artificial Intelligence Be Creative?<br>
 <a href="https://www.forbes.com/sites/bernardmarr/2020/02/28/can-machines-and-artificial-intelligence-be-creative/#781c16a44580" target="_blank" rel="noopener noreffer ">https://www.forbes.com/sites/bernardmarr/2020/02/28/can-machines-and-artificial-intelligence-be-creative/#781c16a44580</a></p>
 <p>interview: Marcus du Sautoy<br>
 <a href="https://www.youtube.com/watch?v=7tHIHCQccjg" target="_blank" rel="noopener noreffer ">https://www.youtube.com/watch?v=7tHIHCQccjg</a><span class="embed embed-video" data-yt="7tHIHCQccjg"><button type="button" class="embed-play">&#x25BA; Play here</button> <span class="embed-title">Can Machines And Artificial Intelligence Be Creative? - with Oxford Professor Marcus du Satoy</span>
@@ -31,7 +74,15 @@ The Creativity Code: Art and Innovation in the Age of AI Hardcover<br>
 April 15, 2019<br>
 <a href="https://www.amazon.com/Creativity-Code-Art-Innovation-Age/dp/0674988132/" target="_blank" rel="noopener noreffer ">https://www.amazon.com/Creativity-Code-Art-Innovation-Age/dp/0674988132/</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/9b5e55d1cbbf27c8fa19e5d16799c8702d8707d1" target="_blank" rel="noopener noreffer "><code>9b5e55d</code></a> in My-Notes.</em></p>]]></description></item><item><title>Virginia Satir - An Interaction Model</title><link>https://blog.emecas.net/posts/2020-02-24-virginia-satir-an-interaction-model/</link><pubDate>Mon, 24 Feb 2020 12:12:55 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-24-virginia-satir-an-interaction-model/</guid><description><![CDATA[<p>Virginia Satir - An Interaction Model<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/9b5e55d1cbbf27c8fa19e5d16799c8702d8707d1" target="_blank" rel="noopener noreffer "><code>9b5e55d</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>Virginia Satir - An Interaction Model</title>
+    <link>http://localhost:1313/posts/2020-02-24-virginia-satir-an-interaction-model/</link>
+    <pubDate>Mon, 24 Feb 2020 12:12:55 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-02-24-virginia-satir-an-interaction-model/</guid>
+    <description><![CDATA[<p>Virginia Satir - An Interaction Model<br>
 <a href="https://en.m.wikipedia.org/wiki/Virginia_Satir" target="_blank" rel="noopener noreffer ">https://en.m.wikipedia.org/wiki/Virginia_Satir</a></p>
 <p>Books:<br>
 - Cojoint Family Therapy 1983<br>
@@ -39,28 +90,65 @@ April 15, 2019<br>
 <p>Issue #16 in emecas/commitit, open, opened on 2020-02-24.<br>
 <a href="https://github.com/emecas/commitit/issues/16" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/16</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/16" target="_blank" rel="noopener noreffer ">#16</a> in emecas/commitit, opened on 2020-02-24.</em></p>]]></description></item><item><title>Marco Bettocchi Book: el cliente feliz</title><link>https://blog.emecas.net/posts/2020-01-16-marco-bettocchi-book-el-cliente-feliz/</link><pubDate>Thu, 16 Jan 2020 03:05:55 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-01-16-marco-bettocchi-book-el-cliente-feliz/</guid><description><![CDATA[<p>Marco Bettocchi Book: el cliente feliz<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/16" target="_blank" rel="noopener noreffer ">#16</a> in emecas/commitit, opened on 2020-02-24.</em></p>]]></description>
+</item>
+<item>
+    <title>Marco Bettocchi Book: el cliente feliz</title>
+    <link>http://localhost:1313/posts/2020-01-16-marco-bettocchi-book-el-cliente-feliz/</link>
+    <pubDate>Thu, 16 Jan 2020 03:05:55 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-01-16-marco-bettocchi-book-el-cliente-feliz/</guid>
+    <description><![CDATA[<p>Marco Bettocchi Book: el cliente feliz<br>
 Traductor de Emociones<br>
 Ref: CNN<br>
 #CAMILOLenguaje</p>
 <p>Issue #1 in emecas/commitit, open, opened on 2020-01-16.<br>
 <a href="https://github.com/emecas/commitit/issues/1" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/1</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/1" target="_blank" rel="noopener noreffer ">#1</a> in emecas/commitit, opened on 2020-01-16.</em></p>]]></description></item><item><title>Becoming a Technical Leader</title><link>https://blog.emecas.net/posts/2020-01-10-becoming-a-technical-leader/</link><pubDate>Fri, 10 Jan 2020 17:38:58 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-01-10-becoming-a-technical-leader/</guid><description><![CDATA[<p>Becoming a Technical Leader: An Organic Problem-Solving Approach (Paperback)<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/1" target="_blank" rel="noopener noreffer ">#1</a> in emecas/commitit, opened on 2020-01-16.</em></p>]]></description>
+</item>
+<item>
+    <title>Becoming a Technical Leader</title>
+    <link>http://localhost:1313/posts/2020-01-10-becoming-a-technical-leader/</link>
+    <pubDate>Fri, 10 Jan 2020 17:38:58 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-01-10-becoming-a-technical-leader/</guid>
+    <description><![CDATA[<p>Becoming a Technical Leader: An Organic Problem-Solving Approach (Paperback)<br>
 by Gerald M. Weinberg (Author), Ken Orr (Foreword)<br>
 ISBN-13: 978-0932633026<br>
 ISBN-10: 9780932633026<br>
 Ref: from <a href="https://www.se-radio.net/2016/08/se-radio-episode-265-pat-kua-on-becoming-a-tech-lead/" target="_blank" rel="noopener noreffer ">https://www.se-radio.net/2016/08/se-radio-episode-265-pat-kua-on-becoming-a-tech-lead/</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/2cdfec637e467e3a4c5fdee03382c935508a23a0" target="_blank" rel="noopener noreffer "><code>2cdfec6</code></a> in My-Notes.</em></p>]]></description></item><item><title>kousen/kotlin-cookbook</title><link>https://blog.emecas.net/posts/2019-11-03-kousen-kotlin-cookbook/</link><pubDate>Sun, 03 Nov 2019 14:04:18 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-11-03-kousen-kotlin-cookbook/</guid><description><![CDATA[<p>kousen/kotlin-cookbook<br>
-Code from the book _Kotlin Cookbook_, published by O&rsquo;Reilly Media in 2019, <a href="http://shop.oreilly.com/product/0636920224327.do" target="_blank" rel="noopener noreffer ">http://shop.oreilly.com/product/0636920224327.do</a><br>
-Kotlin repository by kousen, created in 2018, with 227 stars and 86 forks. Starred on 2019-11-03.<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/2cdfec637e467e3a4c5fdee03382c935508a23a0" target="_blank" rel="noopener noreffer "><code>2cdfec6</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>kousen/kotlin-cookbook</title>
+    <link>http://localhost:1313/posts/2019-11-03-kousen-kotlin-cookbook/</link>
+    <pubDate>Sun, 03 Nov 2019 14:04:18 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-11-03-kousen-kotlin-cookbook/</guid>
+    <description><![CDATA[<p>kousen/kotlin-cookbook</p>
+<p>Code from the book _Kotlin Cookbook_, published by O&rsquo;Reilly Media in 2019, <a href="http://shop.oreilly.com/product/0636920224327.do" target="_blank" rel="noopener noreffer ">http://shop.oreilly.com/product/0636920224327.do</a></p>
+<p>Ken Kousen&rsquo;s code for the book, one package per subject: collections, conversions, coroutines, dates, delegates, functional programming, Java integration, lambdas, operators, scope functions, sequences, serialization and more (the repository).</p>
+<p>Kotlin repository by kousen, created in 2018, with 227 stars and 86 forks. Starred on 2019-11-03.<br>
 <a href="https://github.com/kousen/kotlin-cookbook" target="_blank" rel="noopener noreffer ">https://github.com/kousen/kotlin-cookbook</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2019-11-03: <a href="https://github.com/kousen/kotlin-cookbook" target="_blank" rel="noopener noreffer ">kousen/kotlin-cookbook</a>.</em></p>]]></description></item><item><title>kousen/java_8_recipes</title><link>https://blog.emecas.net/posts/2019-04-11-kousen-java-8-recipes/</link><pubDate>Thu, 11 Apr 2019 14:19:49 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-04-11-kousen-java-8-recipes/</guid><description><![CDATA[<p>kousen/java_8_recipes<br>
-Source code for Modern Java Recipes book from O&rsquo;Reilly<br>
-Java repository by kousen, created in 2016, with 394 stars and 286 forks. Starred on 2019-04-11.<br>
+<p><em>Source: starred on GitHub on 2019-11-03: <a href="https://github.com/kousen/kotlin-cookbook" target="_blank" rel="noopener noreffer ">kousen/kotlin-cookbook</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>kousen/java_8_recipes</title>
+    <link>http://localhost:1313/posts/2019-04-11-kousen-java-8-recipes/</link>
+    <pubDate>Thu, 11 Apr 2019 14:19:49 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-04-11-kousen-java-8-recipes/</guid>
+    <description><![CDATA[<p>kousen/java_8_recipes</p>
+<p>Source code for Modern Java Recipes book from O&rsquo;Reilly</p>
+<p>The source code of Ken Kousen&rsquo;s book Modern Java Recipes (O&rsquo;Reilly, 2017), since brought up to date: Java 17, Gradle 8 and JUnit 5 instead of JUnit 4 (its README).</p>
+<p>Java repository by kousen, created in 2016, with 394 stars and 286 forks. Starred on 2019-04-11.<br>
 Homepage: <a href="http://shop.oreilly.com/product/0636920056669.do" target="_blank" rel="noopener noreffer ">http://shop.oreilly.com/product/0636920056669.do</a><br>
 <a href="https://github.com/kousen/java_8_recipes" target="_blank" rel="noopener noreffer ">https://github.com/kousen/java_8_recipes</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2019-04-11: <a href="https://github.com/kousen/java_8_recipes" target="_blank" rel="noopener noreffer ">kousen/java_8_recipes</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2019-04-11: <a href="https://github.com/kousen/java_8_recipes" target="_blank" rel="noopener noreffer ">kousen/java_8_recipes</a>.</em></p>]]></description>
+</item>
+</channel>
+</rss>

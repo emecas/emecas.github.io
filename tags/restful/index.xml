@@ -1,30 +1,81 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>RESTful - Tag - My Notes</title><link>https://blog.emecas.net/tags/restful/</link><description>RESTful - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 04 Dec 2026 00:37:47 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/restful/" rel="self" type="application/rss+xml"/><item><title>opensearch-project/OpenSearch</title><link>https://blog.emecas.net/posts/2026-12-04-opensearch-project-opensearch/</link><pubDate>Fri, 04 Dec 2026 00:37:47 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-04-opensearch-project-opensearch/</guid><description><![CDATA[<p>opensearch-project/OpenSearch<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>RESTful - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/restful/</link>
+        <description>RESTful - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 04 Dec 2026 00:37:47 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/restful/" rel="self" type="application/rss+xml" /><item>
+    <title>opensearch-project/OpenSearch</title>
+    <link>http://localhost:1313/posts/2026-12-04-opensearch-project-opensearch/</link>
+    <pubDate>Fri, 04 Dec 2026 00:37:47 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-12-04-opensearch-project-opensearch/</guid>
+    <description><![CDATA[<p>opensearch-project/OpenSearch<br>
 <a class="note-image note-image-logo" href="https://opensearch.org/" title="https://opensearch.org/"></a><br>
 🔎 Open source distributed and RESTful search engine.<br>
 Java repository by opensearch-project, created in 2021, with 14,113 stars and 3,035 forks. License: Apache-2.0. Starred on 2026-12-04.<br>
 Homepage: <a href="https://opensearch.org/docs/latest/opensearch/index/" target="_blank" rel="noopener noreffer ">https://opensearch.org/docs/latest/opensearch/index/</a><br>
 <a href="https://github.com/opensearch-project/OpenSearch" target="_blank" rel="noopener noreffer ">https://github.com/opensearch-project/OpenSearch</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-12-04: <a href="https://github.com/opensearch-project/OpenSearch" target="_blank" rel="noopener noreffer ">opensearch-project/OpenSearch</a>.</em></p>]]></description></item><item><title>rohitbhardwaj/MicroservicesAPIsBootcamp</title><link>https://blog.emecas.net/posts/2024-05-20-rohitbhardwaj-microservicesapisbootcamp/</link><pubDate>Mon, 20 May 2024 10:55:53 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-05-20-rohitbhardwaj-microservicesapisbootcamp/</guid><description><![CDATA[<p>rohitbhardwaj/MicroservicesAPIsBootcamp<br>
+<p><em>Source: starred on GitHub on 2026-12-04: <a href="https://github.com/opensearch-project/OpenSearch" target="_blank" rel="noopener noreffer ">opensearch-project/OpenSearch</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>rohitbhardwaj/MicroservicesAPIsBootcamp</title>
+    <link>http://localhost:1313/posts/2024-05-20-rohitbhardwaj-microservicesapisbootcamp/</link>
+    <pubDate>Mon, 20 May 2024 10:55:53 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-05-20-rohitbhardwaj-microservicesapisbootcamp/</guid>
+    <description><![CDATA[<p>rohitbhardwaj/MicroservicesAPIsBootcamp<br>
 RESTFul Microservices APIs Bootcamp<br>
 HTML repository by rohitbhardwaj, created in 2023, with 21 stars and 33 forks. Starred on 2024-05-20.<br>
 <a href="https://github.com/rohitbhardwaj/MicroservicesAPIsBootcamp" target="_blank" rel="noopener noreffer ">https://github.com/rohitbhardwaj/MicroservicesAPIsBootcamp</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2024-05-20: <a href="https://github.com/rohitbhardwaj/MicroservicesAPIsBootcamp" target="_blank" rel="noopener noreffer ">rohitbhardwaj/MicroservicesAPIsBootcamp</a>.</em></p>]]></description></item><item><title>thevahidal/soul</title><link>https://blog.emecas.net/posts/2022-11-02-thevahidal-soul/</link><pubDate>Wed, 02 Nov 2022 18:05:29 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-11-02-thevahidal-soul/</guid><description><![CDATA[<p>thevahidal/soul<br>
+<p><em>Source: starred on GitHub on 2024-05-20: <a href="https://github.com/rohitbhardwaj/MicroservicesAPIsBootcamp" target="_blank" rel="noopener noreffer ">rohitbhardwaj/MicroservicesAPIsBootcamp</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>thevahidal/soul</title>
+    <link>http://localhost:1313/posts/2022-11-02-thevahidal-soul/</link>
+    <pubDate>Wed, 02 Nov 2022 18:05:29 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2022-11-02-thevahidal-soul/</guid>
+    <description><![CDATA[<p>thevahidal/soul<br>
 🕉 Soul | Automatic SQLite RESTful and realtime API server | Build CRUD APIs in minutes!<br>
 JavaScript repository by thevahidal, created in 2022, with 1,676 stars and 59 forks. License: MIT. Starred on 2022-11-02.<br>
 Homepage: <a href="https://thevahidal.github.io/soul/" target="_blank" rel="noopener noreffer ">https://thevahidal.github.io/soul/</a><br>
 <a href="https://github.com/thevahidal/soul" target="_blank" rel="noopener noreffer ">https://github.com/thevahidal/soul</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2022-11-02: <a href="https://github.com/thevahidal/soul" target="_blank" rel="noopener noreffer ">thevahidal/soul</a>.</em></p>]]></description></item><item><title>Clean URL (slug)</title><link>https://blog.emecas.net/posts/2020-05-17-clean-url-slug/</link><pubDate>Sun, 17 May 2020 17:28:49 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-05-17-clean-url-slug/</guid><description><![CDATA[<p>Clean URL (slug)<br>
+<p><em>Source: starred on GitHub on 2022-11-02: <a href="https://github.com/thevahidal/soul" target="_blank" rel="noopener noreffer ">thevahidal/soul</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Clean URL (slug)</title>
+    <link>http://localhost:1313/posts/2020-05-17-clean-url-slug/</link>
+    <pubDate>Sun, 17 May 2020 17:28:49 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-05-17-clean-url-slug/</guid>
+    <description><![CDATA[<p>Clean URL (slug)<br>
 <a href="https://en.wikipedia.org/wiki/Clean_URL#Slug" target="_blank" rel="noopener noreffer ">https://en.wikipedia.org/wiki/Clean_URL#Slug</a><br>
-Clean URLs, also sometimes referred to as RESTful URLs, user-friendly URLs, or search engine-friendly URLs, are Uniform Resource Locators (URLs) intended to improve the usability and accessibility of a website or web service by being immediately and intuitively meaningful to non-expert users. Such URL schemes tend to reflect the conceptual structure of a collection of information and decouple the user interface from a server&rsquo;s internal representation of information. Other reasons for using clean URLs include search engine optimization (SEO),[1] conforming to the representational state transfer (REST) style of software architecture, and ensuring that individual web resources remain consistently at the same URL. This makes the World Wide Web a more stable and useful system, and allows more durable and reliable bookmarking of web resources</p>]]></description></item><item><title>dropwizard/dropwizard</title><link>https://blog.emecas.net/posts/2020-01-24-dropwizard-dropwizard/</link><pubDate>Fri, 24 Jan 2020 18:11:45 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-01-24-dropwizard-dropwizard/</guid><description><![CDATA[<p>dropwizard/dropwizard<br>
+Clean URLs, also sometimes referred to as RESTful URLs, user-friendly URLs, or search engine-friendly URLs, are Uniform Resource Locators (URLs) intended to improve the usability and accessibility of a website or web service by being immediately and intuitively meaningful to non-expert users. Such URL schemes tend to reflect the conceptual structure of a collection of information and decouple the user interface from a server&rsquo;s internal representation of information. Other reasons for using clean URLs include search engine optimization (SEO),[1] conforming to the representational state transfer (REST) style of software architecture, and ensuring that individual web resources remain consistently at the same URL. This makes the World Wide Web a more stable and useful system, and allows more durable and reliable bookmarking of web resources</p>]]></description>
+</item>
+<item>
+    <title>dropwizard/dropwizard</title>
+    <link>http://localhost:1313/posts/2020-01-24-dropwizard-dropwizard/</link>
+    <pubDate>Fri, 24 Jan 2020 18:11:45 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-01-24-dropwizard-dropwizard/</guid>
+    <description><![CDATA[<p>dropwizard/dropwizard<br>
 A damn simple library for building production-ready RESTful web services.<br>
 Java repository by dropwizard, created in 2011, with 8,582 stars and 3,398 forks. License: Apache-2.0. Starred on 2020-01-24.<br>
 Homepage: <a href="https://www.dropwizard.io" target="_blank" rel="noopener noreffer ">https://www.dropwizard.io</a><br>
 <a href="https://github.com/dropwizard/dropwizard" target="_blank" rel="noopener noreffer ">https://github.com/dropwizard/dropwizard</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-01-24: <a href="https://github.com/dropwizard/dropwizard" target="_blank" rel="noopener noreffer ">dropwizard/dropwizard</a>.</em></p>]]></description></item><item><title>Reactive Spring</title><link>https://blog.emecas.net/posts/2020-01-14-reactive-spring/</link><pubDate>Tue, 14 Jan 2020 18:01:58 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-01-14-reactive-spring/</guid><description><![CDATA[<p>Reactive Spring</p>
+<p><em>Source: starred on GitHub on 2020-01-24: <a href="https://github.com/dropwizard/dropwizard" target="_blank" rel="noopener noreffer ">dropwizard/dropwizard</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Reactive Spring</title>
+    <link>http://localhost:1313/posts/2020-01-14-reactive-spring/</link>
+    <pubDate>Tue, 14 Jan 2020 18:01:58 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-01-14-reactive-spring/</guid>
+    <description><![CDATA[<p>Reactive Spring</p>
 <p>news: <a href="https://spring.io/blog/2016/02/09/reactive-spring" target="_blank" rel="noopener noreffer ">https://spring.io/blog/2016/02/09/reactive-spring</a><br>
 guide: <a href="https://spring.io/guides/gs/reactive-rest-service/" target="_blank" rel="noopener noreffer ">https://spring.io/guides/gs/reactive-rest-service/</a></p>
 <p>GIT: <a href="https://github.com/spring-guides/gs-reactive-rest-service" target="_blank" rel="noopener noreffer ">https://github.com/spring-guides/gs-reactive-rest-service</a> <a class="star-note-link" href="/posts/2020-01-14-spring-guides-gs-reactive-rest-service/" title="spring-guides/gs-reactive-rest-service: my star note">★&nbsp;star&nbsp;note</a><br>
@@ -33,18 +84,41 @@ Building a Reactive RESTful Web Service :: Learn how to create a RESTful web ser
 slides: <a href="https://www.slideshare.net/poutsma/reactive-programming-in-spring-5" target="_blank" rel="noopener noreffer ">https://www.slideshare.net/poutsma/reactive-programming-in-spring-5</a><br>
 other: <a href="https://springframework.guru/spring-web-reactive/" target="_blank" rel="noopener noreffer ">https://springframework.guru/spring-web-reactive/</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/0256c31ced0834085769440bf9ddcc5ff44030bd" target="_blank" rel="noopener noreffer "><code>0256c31</code></a> in My-Notes.</em></p>]]></description></item><item><title>spring-guides/gs-reactive-rest-service</title><link>https://blog.emecas.net/posts/2020-01-14-spring-guides-gs-reactive-rest-service/</link><pubDate>Tue, 14 Jan 2020 18:26:21 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-01-14-spring-guides-gs-reactive-rest-service/</guid><description><![CDATA[<p>spring-guides/gs-reactive-rest-service<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/0256c31ced0834085769440bf9ddcc5ff44030bd" target="_blank" rel="noopener noreffer "><code>0256c31</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>spring-guides/gs-reactive-rest-service</title>
+    <link>http://localhost:1313/posts/2020-01-14-spring-guides-gs-reactive-rest-service/</link>
+    <pubDate>Tue, 14 Jan 2020 18:26:21 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-01-14-spring-guides-gs-reactive-rest-service/</guid>
+    <description><![CDATA[<p>spring-guides/gs-reactive-rest-service<br>
 Building a Reactive RESTful Web Service :: Learn how to create a RESTful web service with Reactive Spring and consume it with WebClient.<br>
 Java repository by spring-guides, created in 2017, with 165 stars and 139 forks. License: Apache-2.0. Starred on 2020-01-14.<br>
 Homepage: <a href="https://spring.io/guides/gs/reactive-rest-service" target="_blank" rel="noopener noreffer ">https://spring.io/guides/gs/reactive-rest-service</a><br>
 <a href="https://github.com/spring-guides/gs-reactive-rest-service" target="_blank" rel="noopener noreffer ">https://github.com/spring-guides/gs-reactive-rest-service</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-01-14: <a href="https://github.com/spring-guides/gs-reactive-rest-service" target="_blank" rel="noopener noreffer ">spring-guides/gs-reactive-rest-service</a>.</em></p>]]></description></item><item><title>bmuschko/todo-web-service-exercise</title><link>https://blog.emecas.net/posts/2019-03-25-bmuschko-todo-web-service-exercise/</link><pubDate>Mon, 25 Mar 2019 16:18:00 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-03-25-bmuschko-todo-web-service-exercise/</guid><description><![CDATA[<p>bmuschko/todo-web-service-exercise<br>
-A RESTful web service to managing ToDo items.<br>
-Java repository by bmuschko, created in 2019, with 18 stars and 67 forks. Starred on 2019-03-25.<br>
-<a href="https://github.com/bmuschko/todo-web-service-exercise" target="_blank" rel="noopener noreffer ">https://github.com/bmuschko/todo-web-service-exercise</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-03-25: <a href="https://github.com/bmuschko/todo-web-service-exercise" target="_blank" rel="noopener noreffer ">bmuschko/todo-web-service-exercise</a>.</em></p>]]></description></item><item><title>Learn REST: A RESTful Tutorial</title><link>https://blog.emecas.net/posts/2019-03-06-learn-rest-a-restful-tutorial/</link><pubDate>Wed, 06 Mar 2019 15:58:13 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-03-06-learn-rest-a-restful-tutorial/</guid><description><![CDATA[<p>Learn REST: A RESTful Tutorial<br>
+<p><em>Source: starred on GitHub on 2020-01-14: <a href="https://github.com/spring-guides/gs-reactive-rest-service" target="_blank" rel="noopener noreffer ">spring-guides/gs-reactive-rest-service</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>bmuschko/todo-web-service-exercise</title>
+    <link>http://localhost:1313/posts/2019-03-25-bmuschko-todo-web-service-exercise/</link>
+    <pubDate>Mon, 25 Mar 2019 16:18:00 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-03-25-bmuschko-todo-web-service-exercise/</guid>
+    <description><![CDATA[<p>bmuschko/todo-web-service-exercise</p>
+<p>A RESTful web service to managing ToDo items.</p>
+<p>The example project of Benjamin Muschko&rsquo;s training &ldquo;Docker for JVM projects&rdquo;, not meant for real-world use: a Spring Boot service, built with Maven or Gradle, that keeps its to-do items in H2, or in another database with its prod profile (its README). The training is another star: <a href="https://github.com/bmuschko/docker-for-jvm-projects" target="_blank" rel="noopener noreffer ">https://github.com/bmuschko/docker-for-jvm-projects</a> <a class="star-note-link" href="/posts/2019-03-25-bmuschko-docker-for-jvm-projects/" title="bmuschko/docker-for-jvm-projects: my star note">★&nbsp;star&nbsp;note</a>.</p>
+<p>Java repository by bmuschko, created in 2019, with 18 stars and 67 forks. Starred on 2019-03-25.<br>
+<a href="https://github.com/bmuschko/todo-web-service-exercise" target="_blank" rel="noopener noreffer ">https://github.com/bmuschko/todo-web-service-exercise</a></p>]]></description>
+</item>
+<item>
+    <title>Learn REST: A RESTful Tutorial</title>
+    <link>http://localhost:1313/posts/2019-03-06-learn-rest-a-restful-tutorial/</link>
+    <pubDate>Wed, 06 Mar 2019 15:58:13 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-03-06-learn-rest-a-restful-tutorial/</guid>
+    <description><![CDATA[<p>Learn REST: A RESTful Tutorial<br>
 <a href="https://www.restapitutorial.com/" target="_blank" rel="noopener noreffer ">https://www.restapitutorial.com/</a></p>
 <p>RestApiTutorial.com is dedicated to tracking REST API best practices and making resources available<br>
 to enable quick reference and self education for the development crafts-person.<br>
@@ -53,7 +127,15 @@ We&rsquo;ll discuss both the art and science of creating REST Web services.</p>
 <a href="https://www.restapitutorial.com/httpstatuscodes.html" target="_blank" rel="noopener noreffer ">https://www.restapitutorial.com/httpstatuscodes.html</a><br>
 <a href="https://github.com/tfredrich/RestApiTutorial.com" target="_blank" rel="noopener noreffer ">https://github.com/tfredrich/RestApiTutorial.com</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/595205110477886c2d9c02324c48f6bf2b3e6c31" target="_blank" rel="noopener noreffer "><code>5952051</code></a> in My-Notes.</em></p>]]></description></item><item><title>Why You Should Turn Your Oracle Databases into RESTful API Service</title><link>https://blog.emecas.net/posts/2019-03-01-why-you-should-turn-your-oracle-databases-into-restful-api-s/</link><pubDate>Fri, 01 Mar 2019 14:19:01 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-03-01-why-you-should-turn-your-oracle-databases-into-restful-api-s/</guid><description><![CDATA[<p>Why You Should Turn Your Oracle Databases into RESTful API Services<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/595205110477886c2d9c02324c48f6bf2b3e6c31" target="_blank" rel="noopener noreffer "><code>5952051</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>Why You Should Turn Your Oracle Databases into RESTful API Service</title>
+    <link>http://localhost:1313/posts/2019-03-01-why-you-should-turn-your-oracle-databases-into-restful-api-s/</link>
+    <pubDate>Fri, 01 Mar 2019 14:19:01 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-03-01-why-you-should-turn-your-oracle-databases-into-restful-api-s/</guid>
+    <description><![CDATA[<p>Why You Should Turn Your Oracle Databases into RESTful API Services<br>
 <del>https://blogs.oracle.com/newgendbaccess/why-use-rest</del><sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup><br>
 Archived copy (2016): <a href="https://web.archive.org/web/20160310004404/https://blogs.oracle.com/newgendbaccess/entry/why_you_should_turn_your" target="_blank" rel="noopener noreffer ">https://web.archive.org/web/20160310004404/https://blogs.oracle.com/newgendbaccess/entry/why_you_should_turn_your</a><br>
 &ldquo;Why Use REST?&rdquo;, by Gordon Smith (Oracle), 2015-12-09:</p>
@@ -62,4 +144,7 @@ Archived copy (2016): <a href="https://web.archive.org/web/20160310004404/https:
 <p>Oracle REST Data Services (ORDS) is a free tool that enables users to turn their Oracle databases into RESTful API Services that are highly scalable, manageable, and secure.</p>
 <p>With ORDS, users can use the data management skills they possess, such as writing SQL and PL/SQL, and tools they are comfortable with, such as Oracle SQL Developer and PL/SQL, to define RESTful API services for their database.</p>
 <p>No Java programming skills are needed to develop RESTful services or to run ORDS.</p>
-</blockquote>]]></description></item></channel></rss>
+</blockquote>]]></description>
+</item>
+</channel>
+</rss>

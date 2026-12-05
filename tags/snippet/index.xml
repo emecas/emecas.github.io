@@ -1,11 +1,33 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Snippet - Tag - My Notes</title><link>https://blog.emecas.net/tags/snippet/</link><description>Snippet - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 15 Jan 2020 11:16:38 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/tags/snippet/" rel="self" type="application/rss+xml"/><item><title>ScrapBook Pages</title><link>https://blog.emecas.net/posts/2020-01-15-scrapbook-pages/</link><pubDate>Wed, 15 Jan 2020 11:16:38 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-01-15-scrapbook-pages/</guid><description><![CDATA[<p>ScrapBook Pages<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Snippet - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/snippet/</link>
+        <description>Snippet - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 15 Jan 2020 11:16:38 -0500</lastBuildDate><atom:link href="http://localhost:1313/tags/snippet/" rel="self" type="application/rss+xml" /><item>
+    <title>ScrapBook Pages</title>
+    <link>http://localhost:1313/posts/2020-01-15-scrapbook-pages/</link>
+    <pubDate>Wed, 15 Jan 2020 11:16:38 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-01-15-scrapbook-pages/</guid>
+    <description><![CDATA[<p>ScrapBook Pages<br>
 <a href="https://veerasundar.com/blog/2009/10/eclipse-tip-how-to-use-scrapbook-pages-in-eclipse/" target="_blank" rel="noopener noreffer ">https://veerasundar.com/blog/2009/10/eclipse-tip-how-to-use-scrapbook-pages-in-eclipse/</a></p>
 <p>So, what is Scrapbook Page? To put it simply,<br>
 it’s just a file where you can place your Java code snippet and execute it directly from the Scrapbook.<br>
 No need to create any temperory classes (like I did in the previous para).<br>
 You can even put one line of Java statement like System.out.println(‘Hello’) in the Scrapbook and execute it.<br>
-You’ll get the ‘Hello’ printed on your console. Cool, Isn’t it?</p>]]></description></item><item><title>JPAD - Java Scratchpad - Instantly write java snippets and see nicely formatted results</title><link>https://blog.emecas.net/posts/2017-03-02-jpad-java-scratchpad-instantly-write-java-snippets-and-see-n/</link><pubDate>Thu, 02 Mar 2017 17:35:24 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-03-02-jpad-java-scratchpad-instantly-write-java-snippets-and-see-n/</guid><description><![CDATA[<p>JPad<br>
+You’ll get the ‘Hello’ printed on your console. Cool, Isn’t it?</p>]]></description>
+</item>
+<item>
+    <title>JPAD - Java Scratchpad - Instantly write java snippets and see nicely formatted results</title>
+    <link>http://localhost:1313/posts/2017-03-02-jpad-java-scratchpad-instantly-write-java-snippets-and-see-n/</link>
+    <pubDate>Thu, 02 Mar 2017 17:35:24 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-03-02-jpad-java-scratchpad-instantly-write-java-snippets-and-see-n/</guid>
+    <description><![CDATA[<p>JPad<br>
 <a href="http://jpad.io/" target="_blank" rel="noopener noreffer ">http://jpad.io/</a><br>
 Java Scratchpad - Instantly write java snippets and see nicely formatted results.</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/3d0a140a7d665d042fe420f9ef56558027ed6625" target="_blank" rel="noopener noreffer "><code>3d0a140</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/3d0a140a7d665d042fe420f9ef56558027ed6625" target="_blank" rel="noopener noreffer "><code>3d0a140</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

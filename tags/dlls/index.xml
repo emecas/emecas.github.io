@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Dlls - Tag - My Notes</title><link>https://blog.emecas.net/tags/dlls/</link><description>Dlls - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 19 Mar 2013 21:20:09 +0100</lastBuildDate><atom:link href="https://blog.emecas.net/tags/dlls/" rel="self" type="application/rss+xml"/><item><title>Sublime editor y Java+dlls</title><link>https://blog.emecas.net/posts/2013-03-19-sublime-editor-y-java-dlls/</link><pubDate>Tue, 19 Mar 2013 21:20:09 +0100</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-03-19-sublime-editor-y-java-dlls/</guid><description><![CDATA[<p>JAVA + DLLs sample (ActiveXComponent)<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Dlls - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/dlls/</link>
+        <description>Dlls - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 19 Mar 2013 21:20:09 &#43;0100</lastBuildDate><atom:link href="http://localhost:1313/tags/dlls/" rel="self" type="application/rss+xml" /><item>
+    <title>Sublime editor y Java&#43;dlls</title>
+    <link>http://localhost:1313/posts/2013-03-19-sublime-editor-y-java-dlls/</link>
+    <pubDate>Tue, 19 Mar 2013 21:20:09 &#43;0100</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2013-03-19-sublime-editor-y-java-dlls/</guid>
+    <description><![CDATA[<p>JAVA + DLLs sample (ActiveXComponent)<br>
 Using iMacros with JAVA via JACOB (64bit support)<br>
 <a href="http://forum.iopus.com/viewtopic.php?f=6&amp;t=10899" target="_blank" rel="noopener noreffer ">http://forum.iopus.com/viewtopic.php?f=6&t=10899</a><br>
 <a href="http://stackoverflow.com/questions/14530840/java-and-imacros" target="_blank" rel="noopener noreffer ">http://stackoverflow.com/questions/14530840/java-and-imacros</a></p>
@@ -8,4 +19,7 @@ You&rsquo;ll love the slick user interface, extraordinary features and amazing p
 <a href="http://www.sublimetext.com/" target="_blank" rel="noopener noreffer ">http://www.sublimetext.com/</a><br>
 <a href="http://stackoverflow.com/questions/692885/cross-platform-c-ides" target="_blank" rel="noopener noreffer ">http://stackoverflow.com/questions/692885/cross-platform-c-ides</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/c2495a2ccffcf282404fd5b9de398e0cf7b49031" target="_blank" rel="noopener noreffer "><code>c2495a2</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/c2495a2ccffcf282404fd5b9de398e0cf7b49031" target="_blank" rel="noopener noreffer "><code>c2495a2</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

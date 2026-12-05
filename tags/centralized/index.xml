@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Centralized - Tag - My Notes</title><link>https://blog.emecas.net/tags/centralized/</link><description>Centralized - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 07 Mar 2019 14:22:51 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/tags/centralized/" rel="self" type="application/rss+xml"/><item><title>Centralized configuration with Spring Cloud Config</title><link>https://blog.emecas.net/posts/2019-03-07-centralized-configuration-with-spring-cloud-config/</link><pubDate>Thu, 07 Mar 2019 14:22:51 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-03-07-centralized-configuration-with-spring-cloud-config/</guid><description><![CDATA[<p>Centralized configuration with Spring Cloud Config<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Centralized - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/centralized/</link>
+        <description>Centralized - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 07 Mar 2019 14:22:51 -0500</lastBuildDate><atom:link href="http://localhost:1313/tags/centralized/" rel="self" type="application/rss+xml" /><item>
+    <title>Centralized configuration with Spring Cloud Config</title>
+    <link>http://localhost:1313/posts/2019-03-07-centralized-configuration-with-spring-cloud-config/</link>
+    <pubDate>Thu, 07 Mar 2019 14:22:51 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-03-07-centralized-configuration-with-spring-cloud-config/</guid>
+    <description><![CDATA[<p>Centralized configuration with Spring Cloud Config<br>
 <a href="https://zoltanaltfatter.com/2016/06/30/centralized-configuration-with-spring-cloud-config/" target="_blank" rel="noopener noreffer ">https://zoltanaltfatter.com/2016/06/30/centralized-configuration-with-spring-cloud-config/</a><br>
 By<br>
 Zoltan Altfatter</p>
@@ -7,4 +18,7 @@ configuration management in a microservice environment. I have prepared a simple
 which you can find on my github account. It contains a config-service leveraging Spring Cloud<br>
 Config Server and three little services using Spring Cloud Config Client.</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/b5a44d6b83ee5ba7249995bfdc95fc1e28f2948d" target="_blank" rel="noopener noreffer "><code>b5a44d6</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/b5a44d6b83ee5ba7249995bfdc95fc1e28f2948d" target="_blank" rel="noopener noreffer "><code>b5a44d6</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

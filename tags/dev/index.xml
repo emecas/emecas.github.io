@@ -1,18 +1,48 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Dev - Tag - My Notes</title><link>https://blog.emecas.net/tags/dev/</link><description>Dev - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 23 Nov 2023 11:15:44 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/dev/" rel="self" type="application/rss+xml"/><item><title>OpenBMB/ChatDev</title><link>https://blog.emecas.net/posts/2023-11-23-openbmb-chatdev/</link><pubDate>Thu, 23 Nov 2023 11:15:44 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-11-23-openbmb-chatdev/</guid><description><![CDATA[<p>OpenBMB/ChatDev<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Dev - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/dev/</link>
+        <description>Dev - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 23 Nov 2023 11:15:44 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/dev/" rel="self" type="application/rss+xml" /><item>
+    <title>OpenBMB/ChatDev</title>
+    <link>http://localhost:1313/posts/2023-11-23-openbmb-chatdev/</link>
+    <pubDate>Thu, 23 Nov 2023 11:15:44 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2023-11-23-openbmb-chatdev/</guid>
+    <description><![CDATA[<p>OpenBMB/ChatDev<br>
 ChatDev 2.0: Dev All through LLM-powered Multi-Agent Collaboration<br>
 Python repository by OpenBMB, created in 2023, with 34,720 stars and 4,343 forks. License: Apache-2.0. Starred on 2023-11-23.<br>
 Homepage: <a href="https://arxiv.org/abs/2307.07924" target="_blank" rel="noopener noreffer ">https://arxiv.org/abs/2307.07924</a><br>
 <a href="https://github.com/OpenBMB/ChatDev" target="_blank" rel="noopener noreffer ">https://github.com/OpenBMB/ChatDev</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2023-11-23: <a href="https://github.com/OpenBMB/ChatDev" target="_blank" rel="noopener noreffer ">OpenBMB/ChatDev</a>.</em></p>]]></description></item><item><title>Inside Java</title><link>https://blog.emecas.net/posts/2022-09-21-inside-java/</link><pubDate>Wed, 21 Sep 2022 18:54:15 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-09-21-inside-java/</guid><description><![CDATA[<p>Inside Java<br>
+<p><em>Source: starred on GitHub on 2023-11-23: <a href="https://github.com/OpenBMB/ChatDev" target="_blank" rel="noopener noreffer ">OpenBMB/ChatDev</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Inside Java</title>
+    <link>http://localhost:1313/posts/2022-09-21-inside-java/</link>
+    <pubDate>Wed, 21 Sep 2022 18:54:15 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2022-09-21-inside-java/</guid>
+    <description><![CDATA[<p>Inside Java<br>
 <a href="https://inside.java/" target="_blank" rel="noopener noreffer ">https://inside.java/</a><br>
 News and views from members of the Java team at Oracle<br>
 Shows: Podcast |  Newscast |  JEP Café |  Sip Of Java<br>
 dev.java |  About |  Jobs</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/6aabf652f3a52eb7c7da90983b8d06e3af251669" target="_blank" rel="noopener noreffer "><code>6aabf65</code></a> in My-Notes.</em></p>]]></description></item><item><title>Android Dev Podcast</title><link>https://blog.emecas.net/posts/2019-02-08-android-dev-podcast/</link><pubDate>Fri, 08 Feb 2019 15:01:54 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-02-08-android-dev-podcast/</guid><description><![CDATA[<p>Android Dev Podcast<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/6aabf652f3a52eb7c7da90983b8d06e3af251669" target="_blank" rel="noopener noreffer "><code>6aabf65</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>Android Dev Podcast</title>
+    <link>http://localhost:1313/posts/2019-02-08-android-dev-podcast/</link>
+    <pubDate>Fri, 08 Feb 2019 15:01:54 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-02-08-android-dev-podcast/</guid>
+    <description><![CDATA[<p>Android Dev Podcast<br>
 <a href="https://androiddevpodcast.com/" target="_blank" rel="noopener noreffer ">https://androiddevpodcast.com/</a><br>
 Podcast sobre Android en Español 🇲🇽🇵🇪🇨🇱🇬🇹🇸🇻🇩🇴🇨🇷 🇦🇷🇧🇴🇨🇴🇪🇸<br>
 <a href="https://twitter.com/androiddevlat" target="_blank" rel="noopener noreffer ">https://twitter.com/androiddevlat</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/8fc7404c0790572d56daa23dd2c1bb3fafa4518f" target="_blank" rel="noopener noreffer "><code>8fc7404</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/8fc7404c0790572d56daa23dd2c1bb3fafa4518f" target="_blank" rel="noopener noreffer "><code>8fc7404</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

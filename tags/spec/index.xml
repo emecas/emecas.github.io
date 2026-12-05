@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Spec - Tag - My Notes</title><link>https://blog.emecas.net/tags/spec/</link><description>Spec - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sat, 21 Nov 2026 14:20:16 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/spec/" rel="self" type="application/rss+xml"/><item><title>Universal Tool Calling Protocol (UTCP)</title><link>https://blog.emecas.net/posts/2026-11-21-universal-tool-calling-protocol-utcp/</link><pubDate>Sat, 21 Nov 2026 14:20:16 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-21-universal-tool-calling-protocol-utcp/</guid><description><![CDATA[<p>Universal Tool Calling Protocol (UTCP)<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Spec - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/spec/</link>
+        <description>Spec - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sat, 21 Nov 2026 14:20:16 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/spec/" rel="self" type="application/rss+xml" /><item>
+    <title>Universal Tool Calling Protocol (UTCP)</title>
+    <link>http://localhost:1313/posts/2026-11-21-universal-tool-calling-protocol-utcp/</link>
+    <pubDate>Sat, 21 Nov 2026 14:20:16 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-11-21-universal-tool-calling-protocol-utcp/</guid>
+    <description><![CDATA[<p>Universal Tool Calling Protocol (UTCP)<br>
 Universal Tool Calling Protocol (UTCP)<br>
 <a href="https://www.utcp.io/" target="_blank" rel="noopener noreffer ">https://www.utcp.io/</a></p>
 <p>Spec: <a href="https://github.com/universal-tool-calling-protocol/utcp-specification" target="_blank" rel="noopener noreffer ">https://github.com/universal-tool-calling-protocol/utcp-specification</a> <a class="star-note-link" href="/posts/2026-11-21-universal-tool-calling-protocol-utcp-specification/" title="universal-tool-calling-protocol/utcp-specification: my star note">★&nbsp;star&nbsp;note</a></p>
@@ -6,7 +17,15 @@ Universal Tool Calling Protocol (UTCP)<br>
 Universal Tool Calling Protocol (UTCP)<br>
 Language Examples</p>
 <p>UTCP is available in multiple languages - see Python: <a href="https://github.com/universal-tool-calling-protocol/python-utcp" target="_blank" rel="noopener noreffer ">https://github.com/universal-tool-calling-protocol/python-utcp</a>, TypeScript: <a href="https://github.com/universal-tool-calling-protocol/typescript-utcp" target="_blank" rel="noopener noreffer ">https://github.com/universal-tool-calling-protocol/typescript-utcp</a>, Go: <a href="https://github.com/universal-tool-calling-protocol/go-utcp" target="_blank" rel="noopener noreffer ">https://github.com/universal-tool-calling-protocol/go-utcp</a>, and other implementations in the UTCP GitHub organization: <a href="https://github.com/universal-tool-calling-protocol" target="_blank" rel="noopener noreffer ">https://github.com/universal-tool-calling-protocol</a>.</p>
-<p>UTCP is a lightweight, secure, and scalable standard that enables AI agents and applications to discover and call tools directly using their native protocols - no wrapper servers required.</p>]]></description></item><item><title>JSR-377 Desktop\|Embedded Application API</title><link>https://blog.emecas.net/posts/2020-05-27-jsr-377-desktop-embedded-application-api/</link><pubDate>Wed, 27 May 2020 17:57:12 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-05-27-jsr-377-desktop-embedded-application-api/</guid><description><![CDATA[<p>JSR-377 Desktop|Embedded Application API<br>
+<p>UTCP is a lightweight, secure, and scalable standard that enables AI agents and applications to discover and call tools directly using their native protocols - no wrapper servers required.</p>]]></description>
+</item>
+<item>
+    <title>JSR-377 Desktop\|Embedded Application API</title>
+    <link>http://localhost:1313/posts/2020-05-27-jsr-377-desktop-embedded-application-api/</link>
+    <pubDate>Wed, 27 May 2020 17:57:12 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-05-27-jsr-377-desktop-embedded-application-api/</guid>
+    <description><![CDATA[<p>JSR-377 Desktop|Embedded Application API<br>
 <a href="https://jcp.org/en/jsr/detail?id=377" target="_blank" rel="noopener noreffer ">https://jcp.org/en/jsr/detail?id=377</a><br>
 <a href="http://jsr377.github.io/site/" target="_blank" rel="noopener noreffer ">http://jsr377.github.io/site/</a></p>
 <p>The goal of this specification is to define an API for common behavior shared by many desktop applications. Most applications require the following features</p>
@@ -22,9 +41,21 @@ action management.<br>
 component life-cycle.<br>
 light-weight event bus.<br>
 honor threading concerns (specific to UI toolkit).<br>
-application extensibility via plugins (implies modularity).</p>]]></description></item><item><title>1EdTech/openbadges-specification</title><link>https://blog.emecas.net/posts/2019-02-11-1edtech-openbadges-specification/</link><pubDate>Mon, 11 Feb 2019 21:06:03 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-02-11-1edtech-openbadges-specification/</guid><description><![CDATA[<p>1EdTech/openbadges-specification<br>
-Specs related to Open Badges<br>
-HTML repository by 1EdTech, created in 2013, with 205 stars and 76 forks. Starred on 2019-02-11.<br>
+application extensibility via plugins (implies modularity).</p>]]></description>
+</item>
+<item>
+    <title>1EdTech/openbadges-specification</title>
+    <link>http://localhost:1313/posts/2019-02-11-1edtech-openbadges-specification/</link>
+    <pubDate>Mon, 11 Feb 2019 21:06:03 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-02-11-1edtech-openbadges-specification/</guid>
+    <description><![CDATA[<p>1EdTech/openbadges-specification</p>
+<p>Specs related to Open Badges</p>
+<p>The documents of Open Badges 3.0, the published version, and of versions 2.0 and 2.1, kept by 1EdTech; a change starts as an issue, and a new feature as a proposal (its README).</p>
+<p>HTML repository by 1EdTech, created in 2013, with 205 stars and 76 forks. Starred on 2019-02-11.<br>
 <a href="https://github.com/1EdTech/openbadges-specification" target="_blank" rel="noopener noreffer ">https://github.com/1EdTech/openbadges-specification</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2019-02-11: <a href="https://github.com/1EdTech/openbadges-specification" target="_blank" rel="noopener noreffer ">1EdTech/openbadges-specification</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2019-02-11: <a href="https://github.com/1EdTech/openbadges-specification" target="_blank" rel="noopener noreffer ">1EdTech/openbadges-specification</a>.</em></p>]]></description>
+</item>
+</channel>
+</rss>

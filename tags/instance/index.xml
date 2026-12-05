@@ -1,5 +1,19 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Instance - Tag - My Notes</title><link>https://blog.emecas.net/tags/instance/</link><description>Instance - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 14 Dec 2018 03:12:31 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/instance/" rel="self" type="application/rss+xml"/><item><title>antkorwin/xsync</title><link>https://blog.emecas.net/posts/2018-12-14-antkorwin-xsync/</link><pubDate>Fri, 14 Dec 2018 03:12:31 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-12-14-antkorwin-xsync/</guid><description><![CDATA[<p>antkorwin/xsync</p>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Instance - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/instance/</link>
+        <description>Instance - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 14 Dec 2018 03:12:31 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/instance/" rel="self" type="application/rss+xml" /><item>
+    <title>antkorwin/xsync</title>
+    <link>http://localhost:1313/posts/2018-12-14-antkorwin-xsync/</link>
+    <pubDate>Fri, 14 Dec 2018 03:12:31 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2018-12-14-antkorwin-xsync/</guid>
+    <description><![CDATA[<p>antkorwin/xsync</p>
 <p>Tools for the synchronization on the instance of key.</p>
 <p>XSync gives you a lock for a value rather than for an object: threads that synchronize on equal keys wait for each other even when the key objects are different instances. It is a small Java library that fits in as a Spring bean (its README).</p>
 <p>Java repository by antkorwin, created in 2018, with 81 stars and 25 forks. License: Apache-2.0. Starred on 2018-12-14.<br>
-<a href="https://github.com/antkorwin/xsync" target="_blank" rel="noopener noreffer ">https://github.com/antkorwin/xsync</a></p>]]></description></item></channel></rss>
+<a href="https://github.com/antkorwin/xsync" target="_blank" rel="noopener noreffer ">https://github.com/antkorwin/xsync</a></p>]]></description>
+</item>
+</channel>
+</rss>

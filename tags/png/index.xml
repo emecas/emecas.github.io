@@ -1,3 +1,17 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Png - Tag - My Notes</title><link>https://blog.emecas.net/tags/png/</link><description>Png - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 07 Mar 2013 09:27:49 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/png/" rel="self" type="application/rss+xml"/><item><title>tegansnyder/Leaflet-Save-Map-to-PNG</title><link>https://blog.emecas.net/posts/2013-03-07-tegansnyder-leaflet-save-map-to-png/</link><pubDate>Thu, 07 Mar 2013 09:27:49 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-03-07-tegansnyder-leaflet-save-map-to-png/</guid><description><![CDATA[<p>tegansnyder/Leaflet-Save-Map-to-PNG</p>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Png - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/png/</link>
+        <description>Png - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 07 Mar 2013 09:27:49 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/png/" rel="self" type="application/rss+xml" /><item>
+    <title>tegansnyder/Leaflet-Save-Map-to-PNG</title>
+    <link>http://localhost:1313/posts/2013-03-07-tegansnyder-leaflet-save-map-to-png/</link>
+    <pubDate>Thu, 07 Mar 2013 09:27:49 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2013-03-07-tegansnyder-leaflet-save-map-to-png/</guid>
+    <description><![CDATA[<p>tegansnyder/Leaflet-Save-Map-to-PNG</p>
 <p>This shows how you can use html2canvas to produce a PNG image of your Leaflet map</p>
-<p>An example by Tegan Snyder, in JavaScript and PHP, to unzip on a web server: click &ldquo;Save to PNG&rdquo; and, a few seconds later, the map is saved as an image in its savedMaps folder. It thanks html2canvas, by Niklas von Hertzen, and a 2011 post by Jamund Ferguson on saving a base64 canvas image as a PNG (its README).</p>]]></description></item></channel></rss>
+<p>An example by Tegan Snyder, in JavaScript and PHP, to unzip on a web server: click &ldquo;Save to PNG&rdquo; and, a few seconds later, the map is saved as an image in its savedMaps folder. It thanks html2canvas, by Niklas von Hertzen, and a 2011 post by Jamund Ferguson on saving a base64 canvas image as a PNG (its README).</p>]]></description>
+</item>
+</channel>
+</rss>

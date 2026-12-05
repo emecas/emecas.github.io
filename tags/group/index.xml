@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Group - Tag - My Notes</title><link>https://blog.emecas.net/tags/group/</link><description>Group - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 12 Dec 2025 13:49:06 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/group/" rel="self" type="application/rss+xml"/><item><title>ICICLE and Higher Education Market Interest Group | IEEE</title><link>https://blog.emecas.net/posts/2025-12-12-icicle-and-higher-education-market-interest-group-ieee/</link><pubDate>Fri, 12 Dec 2025 13:49:06 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2025-12-12-icicle-and-higher-education-market-interest-group-ieee/</guid><description><![CDATA[<p>ICICLE and Higher Education Market Interest Group | IEEE<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Group - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/group/</link>
+        <description>Group - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 12 Dec 2025 13:49:06 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/group/" rel="self" type="application/rss+xml" /><item>
+    <title>ICICLE and Higher Education Market Interest Group | IEEE</title>
+    <link>http://localhost:1313/posts/2025-12-12-icicle-and-higher-education-market-interest-group-ieee/</link>
+    <pubDate>Fri, 12 Dec 2025 13:49:06 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2025-12-12-icicle-and-higher-education-market-interest-group-ieee/</guid>
+    <description><![CDATA[<p>ICICLE and Higher Education Market Interest Group | IEEE<br>
 You can learn about ICICLE here:</p>
 <p><a href="https://sagroups.ieee.org/icicle/" target="_blank" rel="noopener noreffer ">https://sagroups.ieee.org/icicle/</a></p>
 <p>You can learn about the Higher Education Market Interest Group by looking through the notes from their meetings:</p>
@@ -6,7 +17,15 @@ You can learn about ICICLE here:</p>
 <p>and watching a seminar, the Higher Ed MIG:</p>
 <p><a href="https://youtu.be/GlHn8SoyXwM" target="_blank" rel="noopener noreffer ">https://youtu.be/GlHn8SoyXwM</a><span class="embed embed-video" data-yt="GlHn8SoyXwM"><button type="button" class="embed-play">&#x25BA; Play here</button> <span class="embed-title">An Invitation to Learning Engineering: Higher Education Use Cases 26 March 2025</span>
             <span class="embed-meta"> · IEEE ICICLE on YouTube · copied 2026-11-20</span>
-        </span></p>]]></description></item><item><title>[LU] Cultural Change and Inspiring Leadership</title><link>https://blog.emecas.net/posts/2024-04-22-lu-cultural-change-and-inspiring-leadership/</link><pubDate>Mon, 22 Apr 2024 14:52:22 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-04-22-lu-cultural-change-and-inspiring-leadership/</guid><description><![CDATA[<p>[LU] Cultural Change and Inspiring Leadership<br>
+        </span></p>]]></description>
+</item>
+<item>
+    <title>[LU] Cultural Change and Inspiring Leadership</title>
+    <link>http://localhost:1313/posts/2024-04-22-lu-cultural-change-and-inspiring-leadership/</link>
+    <pubDate>Mon, 22 Apr 2024 14:52:22 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-04-22-lu-cultural-change-and-inspiring-leadership/</guid>
+    <description><![CDATA[<p>[LU] Cultural Change and Inspiring Leadership<br>
 - Focus Groups</p>
 <p>- key themes</p>
 <p>Decision/goal transparency<br>
@@ -28,9 +47,20 @@ Lifelong Learning<br>
 Authentic Cristian Culture<br>
 Mission-driven Excellence<br>
 Engaged Community<br>
-Stewardship and Service</p>]]></description></item><item><title>docker issue fix</title><link>https://blog.emecas.net/posts/2020-01-28-docker-issue-fix/</link><pubDate>Tue, 28 Jan 2020 19:10:25 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-01-28-docker-issue-fix/</guid><description><![CDATA[<p>docker sudo issue fix<br>
+Stewardship and Service</p>]]></description>
+</item>
+<item>
+    <title>docker issue fix</title>
+    <link>http://localhost:1313/posts/2020-01-28-docker-issue-fix/</link>
+    <pubDate>Tue, 28 Jan 2020 19:10:25 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-01-28-docker-issue-fix/</guid>
+    <description><![CDATA[<p>docker sudo issue fix<br>
 Got permission denied while trying to connect to the Docker daemon socket at unix:///var/run/docker.sock: Get http://%2Fvar%2Frun%2Fdocker.sock/v1.39/containers/json: dial unix /var/run/docker.sock: connect: permission denied<br>
 Solution: <a href="https://techoverflow.net/2017/03/01/solving-docker-permission-denied-while-trying-to-connect-to-the-docker-daemon-socket/" target="_blank" rel="noopener noreffer ">https://techoverflow.net/2017/03/01/solving-docker-permission-denied-while-trying-to-connect-to-the-docker-daemon-socket/</a><br>
 &gt; sudo usermod -a -G docker $USER</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/e34b4b6ff79eb4af0a2f631cda4f6b51157fa6b4" target="_blank" rel="noopener noreffer "><code>e34b4b6</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/e34b4b6ff79eb4af0a2f631cda4f6b51157fa6b4" target="_blank" rel="noopener noreffer "><code>e34b4b6</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

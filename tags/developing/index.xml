@@ -1,11 +1,33 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Developing - Tag - My Notes</title><link>https://blog.emecas.net/tags/developing/</link><description>Developing - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 05 Feb 2019 12:27:59 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/tags/developing/" rel="self" type="application/rss+xml"/><item><title>Developing and Deploying with Branches</title><link>https://blog.emecas.net/posts/2019-02-05-developing-and-deploying-with-branches/</link><pubDate>Tue, 05 Feb 2019 12:27:59 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-02-05-developing-and-deploying-with-branches/</guid><description><![CDATA[<p>Developing and Deploying with Branches<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Developing - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/developing/</link>
+        <description>Developing - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 05 Feb 2019 12:27:59 -0500</lastBuildDate><atom:link href="http://localhost:1313/tags/developing/" rel="self" type="application/rss+xml" /><item>
+    <title>Developing and Deploying with Branches</title>
+    <link>http://localhost:1313/posts/2019-02-05-developing-and-deploying-with-branches/</link>
+    <pubDate>Tue, 05 Feb 2019 12:27:59 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-02-05-developing-and-deploying-with-branches/</guid>
+    <description><![CDATA[<p>Developing and Deploying with Branches<br>
 <a href="http://guides.beanstalkapp.com/version-control/branching-best-practices.html" target="_blank" rel="noopener noreffer ">http://guides.beanstalkapp.com/version-control/branching-best-practices.html</a><br>
 By beanstalk<br>
 See too: <a href="http://guides.beanstalkapp.com/" target="_blank" rel="noopener noreffer ">http://guides.beanstalkapp.com/</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/e2a401f8926b760934761baf6f09824efe91b0ae" target="_blank" rel="noopener noreffer "><code>e2a401f</code></a> in My-Notes.</em></p>]]></description></item><item><title>openai/gym</title><link>https://blog.emecas.net/posts/2018-12-06-openai-gym/</link><pubDate>Thu, 06 Dec 2018 14:47:19 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-12-06-openai-gym/</guid><description><![CDATA[<p>openai/gym</p>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/e2a401f8926b760934761baf6f09824efe91b0ae" target="_blank" rel="noopener noreffer "><code>e2a401f</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>openai/gym</title>
+    <link>http://localhost:1313/posts/2018-12-06-openai-gym/</link>
+    <pubDate>Thu, 06 Dec 2018 14:47:19 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2018-12-06-openai-gym/</guid>
+    <description><![CDATA[<p>openai/gym</p>
 <p>A toolkit for developing and comparing reinforcement learning algorithms.</p>
 <p>Gym gave reinforcement learning a standard API between learning algorithms and environments, with a standard set of environments, and that API became the field&rsquo;s standard. It is no longer updated: the team that kept it from 2021 moved all work to Gymnasium, a drop-in replacement (its README): <a href="https://github.com/Farama-Foundation/Gymnasium" target="_blank" rel="noopener noreffer ">https://github.com/Farama-Foundation/Gymnasium</a>. Its documentation site, gymlibrary.dev, no longer answers.</p>
 <p>Python repository by openai, created in 2016, with 37,235 stars and 8,663 forks. Archived by its owner. Starred on 2018-12-06.<br>
 Homepage: <a href="https://www.gymlibrary.dev" target="_blank" rel="noopener noreffer ">https://www.gymlibrary.dev</a><br>
-<a href="https://github.com/openai/gym" target="_blank" rel="noopener noreffer ">https://github.com/openai/gym</a></p>]]></description></item></channel></rss>
+<a href="https://github.com/openai/gym" target="_blank" rel="noopener noreffer ">https://github.com/openai/gym</a></p>]]></description>
+</item>
+</channel>
+</rss>

@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Durability - Tag - My Notes</title><link>https://blog.emecas.net/tags/durability/</link><description>Durability - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 03 Feb 2020 11:17:23 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/tags/durability/" rel="self" type="application/rss+xml"/><item><title>RAMCloud</title><link>https://blog.emecas.net/posts/2020-02-03-ramcloud/</link><pubDate>Mon, 03 Feb 2020 11:17:23 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-03-ramcloud/</guid><description><![CDATA[<p>RAMCloud<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Durability - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/durability/</link>
+        <description>Durability - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 03 Feb 2020 11:17:23 -0500</lastBuildDate><atom:link href="http://localhost:1313/tags/durability/" rel="self" type="application/rss+xml" /><item>
+    <title>RAMCloud</title>
+    <link>http://localhost:1313/posts/2020-02-03-ramcloud/</link>
+    <pubDate>Mon, 03 Feb 2020 11:17:23 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-02-03-ramcloud/</guid>
+    <description><![CDATA[<p>RAMCloud<br>
 <a href="https://github.com/PlatformLab/RAMCloud" target="_blank" rel="noopener noreffer ">https://github.com/PlatformLab/RAMCloud</a></p>
 <p>What is RAMCloud?</p>
 <p>RAMCloud is a new class of super-high-speed storage for large-scale datacenter applications.<br>
@@ -12,4 +23,7 @@ Multiple tables, each with its own key space.<br>
 Transactional updates that span multiple objects in different tables.<br>
 Secondary indices.<br>
 Strong consistency: unlike other NoSQL storage systems, all updates in RAMCloud are consistent, immediately visible, and durable.<br>
-Easy deployment: RAMCloud is a software package that runs on commodity Intel servers with the Linux operating system. RAMCloud is available freely in open source form.</p>]]></description></item></channel></rss>
+Easy deployment: RAMCloud is a software package that runs on commodity Intel servers with the Linux operating system. RAMCloud is available freely in open source form.</p>]]></description>
+</item>
+</channel>
+</rss>

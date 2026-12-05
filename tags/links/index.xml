@@ -1,14 +1,41 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Links - Tag - My Notes</title><link>https://blog.emecas.net/tags/links/</link><description>Links - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 28 Jul 2026 03:36:03 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/links/" rel="self" type="application/rss+xml"/><item><title>sdmg15/Best-websites-a-programmer-should-visit</title><link>https://blog.emecas.net/posts/2026-07-28-sdmg15-best-websites-a-programmer-should-visit/</link><pubDate>Tue, 28 Jul 2026 03:36:03 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-07-28-sdmg15-best-websites-a-programmer-should-visit/</guid><description><![CDATA[<p>sdmg15/Best-websites-a-programmer-should-visit<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Links - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/links/</link>
+        <description>Links - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 28 Jul 2026 03:36:03 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/links/" rel="self" type="application/rss+xml" /><item>
+    <title>sdmg15/Best-websites-a-programmer-should-visit</title>
+    <link>http://localhost:1313/posts/2026-07-28-sdmg15-best-websites-a-programmer-should-visit/</link>
+    <pubDate>Tue, 28 Jul 2026 03:36:03 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-07-28-sdmg15-best-websites-a-programmer-should-visit/</guid>
+    <description><![CDATA[<p>sdmg15/Best-websites-a-programmer-should-visit<br>
 &#x1f517; Some useful websites for programmers.<br>
 Repository by sdmg15, created in 2017, with 76,169 stars and 8,635 forks. License: MIT. Archived by its owner. Starred on 2026-07-28.<br>
 <a href="https://github.com/sdmg15/Best-websites-a-programmer-should-visit" target="_blank" rel="noopener noreffer ">https://github.com/sdmg15/Best-websites-a-programmer-should-visit</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-07-28: <a href="https://github.com/sdmg15/Best-websites-a-programmer-should-visit" target="_blank" rel="noopener noreffer ">sdmg15/Best-websites-a-programmer-should-visit</a>.</em></p>]]></description></item><item><title>nickjj/docker-community-all-hands</title><link>https://blog.emecas.net/posts/2021-03-11-nickjj-docker-community-all-hands/</link><pubDate>Thu, 11 Mar 2021 18:08:40 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2021-03-11-nickjj-docker-community-all-hands/</guid><description><![CDATA[<p>nickjj/docker-community-all-hands<br>
+<p><em>Source: starred on GitHub on 2026-07-28: <a href="https://github.com/sdmg15/Best-websites-a-programmer-should-visit" target="_blank" rel="noopener noreffer ">sdmg15/Best-websites-a-programmer-should-visit</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>nickjj/docker-community-all-hands</title>
+    <link>http://localhost:1313/posts/2021-03-11-nickjj-docker-community-all-hands/</link>
+    <pubDate>Thu, 11 Mar 2021 18:08:40 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2021-03-11-nickjj-docker-community-all-hands/</guid>
+    <description><![CDATA[<p>nickjj/docker-community-all-hands<br>
 Reference links to every talk I&rsquo;ve given for the Docker Community All-Hands events.<br>
 Repository by nickjj, created in 2021, with 15 stars and 3 forks. Starred on 2021-03-11.<br>
 <a href="https://github.com/nickjj/docker-community-all-hands" target="_blank" rel="noopener noreffer ">https://github.com/nickjj/docker-community-all-hands</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2021-03-11: <a href="https://github.com/nickjj/docker-community-all-hands" target="_blank" rel="noopener noreffer ">nickjj/docker-community-all-hands</a>.</em></p>]]></description></item><item><title>Microprofile and JPA</title><link>https://blog.emecas.net/posts/2019-04-25-microprofile-and-jpa/</link><pubDate>Thu, 25 Apr 2019 17:34:10 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-04-25-microprofile-and-jpa/</guid><description><![CDATA[<p>Microprofile and JPA Links</p>
+<p><em>Source: starred on GitHub on 2021-03-11: <a href="https://github.com/nickjj/docker-community-all-hands" target="_blank" rel="noopener noreffer ">nickjj/docker-community-all-hands</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Microprofile and JPA</title>
+    <link>http://localhost:1313/posts/2019-04-25-microprofile-and-jpa/</link>
+    <pubDate>Thu, 25 Apr 2019 17:34:10 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-04-25-microprofile-and-jpa/</guid>
+    <description><![CDATA[<p>Microprofile and JPA Links</p>
 <p><a href="https://stackoverflow.com/questions/52117613/microprofile-config-custom-configsource-using-jpa" target="_blank" rel="noopener noreffer ">https://stackoverflow.com/questions/52117613/microprofile-config-custom-configsource-using-jpa</a><br>
 <a href="https://thorntail.io/downloads/" target="_blank" rel="noopener noreffer ">https://thorntail.io/downloads/</a><br>
 <a href="https://readlearncode.com/java-ee/eclipse-microprofile-5-things-you-need-to-know/" target="_blank" rel="noopener noreffer ">https://readlearncode.com/java-ee/eclipse-microprofile-5-things-you-need-to-know/</a><br>
@@ -19,11 +46,30 @@ Repository by nickjj, created in 2021, with 15 stars and 3 forks. Starred on 202
 <a href="https://github.com/payara/Payara/issues/1283" target="_blank" rel="noopener noreffer ">https://github.com/payara/Payara/issues/1283</a><br>
 <a href="https://github.com/oracle/helidon/issues/205" target="_blank" rel="noopener noreffer ">https://github.com/oracle/helidon/issues/205</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/d9ad9773e17e4f816b8a43c15949ea5f999c62f8" target="_blank" rel="noopener noreffer "><code>d9ad977</code></a> in My-Notes.</em></p>]]></description></item><item><title>Docker Containers on the Desktop</title><link>https://blog.emecas.net/posts/2017-03-24-docker-containers-on-the-desktop/</link><pubDate>Fri, 24 Mar 2017 15:19:05 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-03-24-docker-containers-on-the-desktop/</guid><description><![CDATA[<p>Docker Containers on the Desktop<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/d9ad9773e17e4f816b8a43c15949ea5f999c62f8" target="_blank" rel="noopener noreffer "><code>d9ad977</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>Docker Containers on the Desktop</title>
+    <link>http://localhost:1313/posts/2017-03-24-docker-containers-on-the-desktop/</link>
+    <pubDate>Fri, 24 Mar 2017 15:19:05 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-03-24-docker-containers-on-the-desktop/</guid>
+    <description><![CDATA[<p>Docker Containers on the Desktop<br>
 By  Jessie Frazelle<br>
 <a href="https://blog.jessfraz.com/post/docker-containers-on-the-desktop/" target="_blank" rel="noopener noreffer ">https://blog.jessfraz.com/post/docker-containers-on-the-desktop/</a></p>
-<p>Main idea: &ldquo;I hate installing things on my host and the files getting everywhere. I wanted the ability to delete an app and know it is gone fully without some random file hanging around. This gave me that. Not only that, I can control how much CPU and Memory the app uses. Yes, the cpu/memory hungry chrome is now perfectly contained!</p>]]></description></item><item><title>Windows Symbolic Links - MKLINK</title><link>https://blog.emecas.net/posts/2017-03-07-windows-symbolic-links-mklink/</link><pubDate>Tue, 07 Mar 2017 15:54:05 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-03-07-windows-symbolic-links-mklink/</guid><description><![CDATA[<p>Windows Symbolic Links<br>
+<p>Main idea: &ldquo;I hate installing things on my host and the files getting everywhere. I wanted the ability to delete an app and know it is gone fully without some random file hanging around. This gave me that. Not only that, I can control how much CPU and Memory the app uses. Yes, the cpu/memory hungry chrome is now perfectly contained!</p>]]></description>
+</item>
+<item>
+    <title>Windows Symbolic Links - MKLINK</title>
+    <link>http://localhost:1313/posts/2017-03-07-windows-symbolic-links-mklink/</link>
+    <pubDate>Tue, 07 Mar 2017 15:54:05 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-03-07-windows-symbolic-links-mklink/</guid>
+    <description><![CDATA[<p>Windows Symbolic Links<br>
 Using &ldquo;MKLINK&rdquo;:<br>
 <a href="http://www.howtogeek.com/howto/windows-vista/using-symlinks-in-windows-vista/" target="_blank" rel="noopener noreffer ">http://www.howtogeek.com/howto/windows-vista/using-symlinks-in-windows-vista/</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/08c1128c00ba61ac30d536d78a753e4644472ab0" target="_blank" rel="noopener noreffer "><code>08c1128</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/08c1128c00ba61ac30d536d78a753e4644472ab0" target="_blank" rel="noopener noreffer "><code>08c1128</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

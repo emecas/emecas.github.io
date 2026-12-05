@@ -1,6 +1,20 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Torodb - Tag - My Notes</title><link>https://blog.emecas.net/tags/torodb/</link><description>Torodb - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 18 Nov 2014 15:16:48 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/torodb/" rel="self" type="application/rss+xml"/><item><title>torodb/stampede</title><link>https://blog.emecas.net/posts/2014-11-18-torodb-stampede/</link><pubDate>Tue, 18 Nov 2014 15:16:48 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2014-11-18-torodb-stampede/</guid><description><![CDATA[<p>torodb/stampede</p>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Torodb - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/torodb/</link>
+        <description>Torodb - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 18 Nov 2014 15:16:48 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/torodb/" rel="self" type="application/rss+xml" /><item>
+    <title>torodb/stampede</title>
+    <link>http://localhost:1313/posts/2014-11-18-torodb-stampede/</link>
+    <pubDate>Tue, 18 Nov 2014 15:16:48 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2014-11-18-torodb-stampede/</guid>
+    <description><![CDATA[<p>torodb/stampede</p>
 <p>The ToroDB solution to provide better analytics on top of MongoDB and make it easier to migrate from MongoDB to SQL</p>
 <p>Stampede replicates a MongoDB replica set into PostgreSQL, turning each document&rsquo;s structure into relational tables and its data into rows, so aggregate queries run in SQL with a noticeable gain in time. Version 1.0.0 came out in October 2018 (its README).</p>
 <p>Java repository by torodb, created in 2014, with 1,755 stars and 116 forks. License: AGPL-3.0. Starred on 2014-11-18.<br>
 Homepage: <a href="https://www.torodb.com/stampede/" target="_blank" rel="noopener noreffer ">https://www.torodb.com/stampede/</a><br>
-<a href="https://github.com/torodb/stampede" target="_blank" rel="noopener noreffer ">https://github.com/torodb/stampede</a></p>]]></description></item></channel></rss>
+<a href="https://github.com/torodb/stampede" target="_blank" rel="noopener noreffer ">https://github.com/torodb/stampede</a></p>]]></description>
+</item>
+</channel>
+</rss>

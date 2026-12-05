@@ -1,19 +1,54 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Secure - Tag - My Notes</title><link>https://blog.emecas.net/tags/secure/</link><description>Secure - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 22 Nov 2026 03:42:15 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/secure/" rel="self" type="application/rss+xml"/><item><title>opensandbox-group/OpenSandbox</title><link>https://blog.emecas.net/posts/2026-11-22-opensandbox-group-opensandbox/</link><pubDate>Sun, 22 Nov 2026 03:42:15 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-22-opensandbox-group-opensandbox/</guid><description><![CDATA[<p>opensandbox-group/OpenSandbox<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Secure - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/secure/</link>
+        <description>Secure - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 22 Nov 2026 03:42:15 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/secure/" rel="self" type="application/rss+xml" /><item>
+    <title>opensandbox-group/OpenSandbox</title>
+    <link>http://localhost:1313/posts/2026-11-22-opensandbox-group-opensandbox/</link>
+    <pubDate>Sun, 22 Nov 2026 03:42:15 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-11-22-opensandbox-group-opensandbox/</guid>
+    <description><![CDATA[<p>opensandbox-group/OpenSandbox<br>
 Secure, Fast, and Extensible Sandbox runtime for AI agents.<br>
 Go repository by opensandbox-group, created in 2025, with 17,810 stars and 1,720 forks. License: Apache-2.0. Starred on 2026-11-22.<br>
 Homepage: <a href="https://open-sandbox.ai" target="_blank" rel="noopener noreffer ">https://open-sandbox.ai</a><br>
 <a href="https://github.com/opensandbox-group/OpenSandbox" target="_blank" rel="noopener noreffer ">https://github.com/opensandbox-group/OpenSandbox</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-11-22: <a href="https://github.com/opensandbox-group/OpenSandbox" target="_blank" rel="noopener noreffer ">opensandbox-group/OpenSandbox</a>.</em></p>]]></description></item><item><title>FabOS</title><link>https://blog.emecas.net/posts/2020-10-20-fabos/</link><pubDate>Tue, 20 Oct 2020 13:41:18 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-20-fabos/</guid><description><![CDATA[<p>FabOS<br>
+<p><em>Source: starred on GitHub on 2026-11-22: <a href="https://github.com/opensandbox-group/OpenSandbox" target="_blank" rel="noopener noreffer ">opensandbox-group/OpenSandbox</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>FabOS</title>
+    <link>http://localhost:1313/posts/2020-10-20-fabos/</link>
+    <pubDate>Tue, 20 Oct 2020 13:41:18 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-10-20-fabos/</guid>
+    <description><![CDATA[<p>FabOS<br>
 <a href="https://www.fab-os.org/en/" target="_blank" rel="noopener noreffer ">https://www.fab-os.org/en/</a><br>
 open, distributed, real-time capable and secure operating system for production.</p>
 <p>FabOS is the IT backbone for the versatile automation of the factory of the future and the foundation of an ecosystem for data-driven services and AI applications.<br>
 German companies can benefit from their deep domain knowledge and experience of industrial products, complex and high-quality manufacturing processes, and versatile and highly networked production systems (Internet of Things, Industry 4.0).<br>
-This strong industrial competence is essential to develop AI solutions for industrial applications and to drive AI technology beyond the state of the art.</p>]]></description></item><item><title>The Serverless Framework</title><link>https://blog.emecas.net/posts/2020-04-14-the-serverless-framework/</link><pubDate>Tue, 14 Apr 2020 19:13:42 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-04-14-the-serverless-framework/</guid><description><![CDATA[<p>The Serverless Framework<br>
+This strong industrial competence is essential to develop AI solutions for industrial applications and to drive AI technology beyond the state of the art.</p>]]></description>
+</item>
+<item>
+    <title>The Serverless Framework</title>
+    <link>http://localhost:1313/posts/2020-04-14-the-serverless-framework/</link>
+    <pubDate>Tue, 14 Apr 2020 19:13:42 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-04-14-the-serverless-framework/</guid>
+    <description><![CDATA[<p>The Serverless Framework<br>
 <a href="https://serverless.com/" target="_blank" rel="noopener noreffer ">https://serverless.com/</a><br>
 The Serverless Framework gives you everything you need to develop, deploy, monitor and secure serverless applications on any cloud.</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/faaaf68cb502a4d48c580683d4af06d02290aee4" target="_blank" rel="noopener noreffer "><code>faaaf68</code></a> in My-Notes.</em></p>]]></description></item><item><title>Apache NiFi</title><link>https://blog.emecas.net/posts/2019-08-02-apache-nifi/</link><pubDate>Fri, 02 Aug 2019 16:59:57 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-08-02-apache-nifi/</guid><description><![CDATA[<p>Apache NiFi<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/faaaf68cb502a4d48c580683d4af06d02290aee4" target="_blank" rel="noopener noreffer "><code>faaaf68</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>Apache NiFi</title>
+    <link>http://localhost:1313/posts/2019-08-02-apache-nifi/</link>
+    <pubDate>Fri, 02 Aug 2019 16:59:57 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-08-02-apache-nifi/</guid>
+    <description><![CDATA[<p>Apache NiFi<br>
 <a href="https://nifi.apache.org/index.html" target="_blank" rel="noopener noreffer ">https://nifi.apache.org/index.html</a><br>
 <a href="https://gitbox.apache.org/repos/asf?p=nifi.git" target="_blank" rel="noopener noreffer ">https://gitbox.apache.org/repos/asf?p=nifi.git</a></p>
 <p>An easy to use, powerful, and reliable system to process and distribute data.</p>
@@ -34,17 +69,41 @@ Build your own processors and more<br>
 Enables rapid development and effective testing<br>
 Secure<br>
 SSL, SSH, HTTPS, encrypted content, etc&hellip;<br>
-Multi-tenant authorization and internal authorization/policy management</p>]]></description></item><item><title>MattCaleb165/monero</title><link>https://blog.emecas.net/posts/2019-07-09-mattcaleb165-monero/</link><pubDate>Tue, 09 Jul 2019 21:32:39 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-07-09-mattcaleb165-monero/</guid><description><![CDATA[<p>MattCaleb165/monero<br>
-Monero: the secure, private, untraceable cryptocurrency<br>
-C++ repository by MattCaleb165, created in 2019, with 1 stars and 0 forks. Starred on 2019-07-09.<br>
+Multi-tenant authorization and internal authorization/policy management</p>]]></description>
+</item>
+<item>
+    <title>MattCaleb165/monero</title>
+    <link>http://localhost:1313/posts/2019-07-09-mattcaleb165-monero/</link>
+    <pubDate>Tue, 09 Jul 2019 21:32:39 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-07-09-mattcaleb165-monero/</guid>
+    <description><![CDATA[<p>MattCaleb165/monero</p>
+<p><a class="note-image note-image-logo" href="https://getmonero.org" title="https://getmonero.org"></a></p>
+<p>Monero: the secure, private, untraceable cryptocurrency</p>
+<p>A fork of the Monero project&rsquo;s repository, <a href="https://github.com/monero-project/monero" target="_blank" rel="noopener noreffer ">https://github.com/monero-project/monero</a>. Monero is a private, decentralised digital currency: transactions are not easily revealed on the blockchain, and each wallet has a 25-word seed, shown once, to back it up (its README).</p>
+<p>C++ repository by MattCaleb165, created in 2019, with 1 stars and 0 forks. Starred on 2019-07-09.<br>
 Homepage: <a href="https://getmonero.org" target="_blank" rel="noopener noreffer ">https://getmonero.org</a><br>
-<a href="https://github.com/MattCaleb165/monero" target="_blank" rel="noopener noreffer ">https://github.com/MattCaleb165/monero</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-07-09: <a href="https://github.com/MattCaleb165/monero" target="_blank" rel="noopener noreffer ">MattCaleb165/monero</a>.</em></p>]]></description></item><item><title>linuxkit/linuxkit</title><link>https://blog.emecas.net/posts/2017-04-18-linuxkit-linuxkit/</link><pubDate>Tue, 18 Apr 2017 15:20:56 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-04-18-linuxkit-linuxkit/</guid><description><![CDATA[<p>linuxkit/linuxkit</p>
+<a href="https://github.com/MattCaleb165/monero" target="_blank" rel="noopener noreffer ">https://github.com/MattCaleb165/monero</a></p>]]></description>
+</item>
+<item>
+    <title>linuxkit/linuxkit</title>
+    <link>http://localhost:1313/posts/2017-04-18-linuxkit-linuxkit/</link>
+    <pubDate>Tue, 18 Apr 2017 15:20:56 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-04-18-linuxkit-linuxkit/</guid>
+    <description><![CDATA[<p>linuxkit/linuxkit</p>
 <p>A toolkit for building secure, portable and lean operating systems for containers</p>
 <p>LinuxKit builds small, immutable Linux systems made of containers, with secure defaults and every part replaceable. Docker built it from its experience with Docker Editions (Docker for Mac, Windows and the clouds), and it is still maintained (its README).</p>
 <p>Go repository by linuxkit, created in 2015, with 8,672 stars and 1,023 forks. License: Apache-2.0. Starred on 2017-04-18.<br>
-<a href="https://github.com/linuxkit/linuxkit" target="_blank" rel="noopener noreffer ">https://github.com/linuxkit/linuxkit</a></p>]]></description></item><item><title>Openpaths</title><link>https://blog.emecas.net/posts/2013-06-27-openpaths/</link><pubDate>Thu, 27 Jun 2013 19:03:24 +0200</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-06-27-openpaths/</guid><description><![CDATA[<p>Openpaths<br>
+<a href="https://github.com/linuxkit/linuxkit" target="_blank" rel="noopener noreffer ">https://github.com/linuxkit/linuxkit</a></p>]]></description>
+</item>
+<item>
+    <title>Openpaths</title>
+    <link>http://localhost:1313/posts/2013-06-27-openpaths/</link>
+    <pubDate>Thu, 27 Jun 2013 19:03:24 &#43;0200</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2013-06-27-openpaths/</guid>
+    <description><![CDATA[<p>Openpaths<br>
 <a href="https://openpaths.cc/" target="_blank" rel="noopener noreffer ">https://openpaths.cc/</a><br>
 OpenPaths is a private, secure data locker for personal location information.</p>
 <blockquote>
@@ -53,4 +112,7 @@ OpenPaths is a private, secure data locker for personal location information.</p
 </blockquote>
 <p><a href="https://twitter.com/daviottenheimer/statuses/350296741570031616" target="_blank" rel="noopener noreffer ">https://twitter.com/daviottenheimer/statuses/350296741570031616</a><span class="embed-gone"> · no longer on X (seen 2026-11-20)</span></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/5fd780efe37f56da364e64c71f9207a1a1911277" target="_blank" rel="noopener noreffer "><code>5fd780e</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/5fd780efe37f56da364e64c71f9207a1a1911277" target="_blank" rel="noopener noreffer "><code>5fd780e</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

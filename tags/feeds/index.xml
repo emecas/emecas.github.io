@@ -1,7 +1,22 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Feeds - Tag - My Notes</title><link>https://blog.emecas.net/tags/feeds/</link><description>Feeds - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 13 May 2019 23:20:34 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/feeds/" rel="self" type="application/rss+xml"/><item><title>rometools/rome</title><link>https://blog.emecas.net/posts/2019-05-13-rometools-rome/</link><pubDate>Mon, 13 May 2019 23:20:34 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-05-13-rometools-rome/</guid><description><![CDATA[<p>rometools/rome<br>
-Java library for RSS and Atom feeds<br>
-Java repository by rometools, created in 2013, with 955 stars and 169 forks. License: Apache-2.0. Starred on 2019-05-13.<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Feeds - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/feeds/</link>
+        <description>Feeds - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 13 May 2019 23:20:34 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/feeds/" rel="self" type="application/rss+xml" /><item>
+    <title>rometools/rome</title>
+    <link>http://localhost:1313/posts/2019-05-13-rometools-rome/</link>
+    <pubDate>Mon, 13 May 2019 23:20:34 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-05-13-rometools-rome/</guid>
+    <description><![CDATA[<p>rometools/rome</p>
+<p>Java library for RSS and Atom feeds</p>
+<p>ROME parses and generates RSS and Atom feeds, with modules for extensions such as MediaRSS and GeoRSS, and for OPML; version 2 needs Java 8 or later (its README).</p>
+<p>Java repository by rometools, created in 2013, with 955 stars and 169 forks. License: Apache-2.0. Starred on 2019-05-13.<br>
 Homepage: <a href="https://rometools.github.io/rome" target="_blank" rel="noopener noreffer ">https://rometools.github.io/rome</a><br>
 <a href="https://github.com/rometools/rome" target="_blank" rel="noopener noreffer ">https://github.com/rometools/rome</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2019-05-13: <a href="https://github.com/rometools/rome" target="_blank" rel="noopener noreffer ">rometools/rome</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2019-05-13: <a href="https://github.com/rometools/rome" target="_blank" rel="noopener noreffer ">rometools/rome</a>.</em></p>]]></description>
+</item>
+</channel>
+</rss>

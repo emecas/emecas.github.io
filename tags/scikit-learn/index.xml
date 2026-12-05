@@ -1,13 +1,35 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Scikit-Learn - Tag - My Notes</title><link>https://blog.emecas.net/tags/scikit-learn/</link><description>Scikit-Learn - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 25 Apr 2017 21:22:40 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/scikit-learn/" rel="self" type="application/rss+xml"/><item><title>natbusa/geo-services.scikit-learn</title><link>https://blog.emecas.net/posts/2017-04-25-natbusa-geo-services-scikit-learn/</link><pubDate>Tue, 25 Apr 2017 21:22:40 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-04-25-natbusa-geo-services-scikit-learn/</guid><description><![CDATA[<p>natbusa/geo-services.scikit-learn</p>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Scikit-Learn - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/scikit-learn/</link>
+        <description>Scikit-Learn - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 25 Apr 2017 21:22:40 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/scikit-learn/" rel="self" type="application/rss+xml" /><item>
+    <title>natbusa/geo-services.scikit-learn</title>
+    <link>http://localhost:1313/posts/2017-04-25-natbusa-geo-services-scikit-learn/</link>
+    <pubDate>Tue, 25 Apr 2017 21:22:40 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-04-25-natbusa-geo-services-scikit-learn/</guid>
+    <description><![CDATA[<p>natbusa/geo-services.scikit-learn</p>
 <p>Geo-Located Data: Extracting Patterns from Mobile Data using Scikit-Learn and Cassandra</p>
 <p>Natalino Busa&rsquo;s tutorial on finding patterns in geo-located mobile data with scikit-learn and Cassandra (its README). It moved to <a href="https://github.com/natbusa/geo-services-tutorial" target="_blank" rel="noopener noreffer ">https://github.com/natbusa/geo-services-tutorial</a>, and this repository is archived.</p>
 <p>Repository by natbusa, created in 2016, with 29 stars and 18 forks. Archived by its owner. Starred on 2017-04-25.<br>
 <a href="https://github.com/natbusa/geo-services.scikit-learn" target="_blank" rel="noopener noreffer ">https://github.com/natbusa/geo-services.scikit-learn</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2017-04-25: <a href="https://github.com/natbusa/geo-services.scikit-learn" target="_blank" rel="noopener noreffer ">natbusa/geo-services.scikit-learn</a>.</em></p>]]></description></item><item><title>scikit-learn/scikit-learn</title><link>https://blog.emecas.net/posts/2016-07-05-scikit-learn-scikit-learn/</link><pubDate>Tue, 05 Jul 2016 20:02:12 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2016-07-05-scikit-learn-scikit-learn/</guid><description><![CDATA[<p>scikit-learn/scikit-learn</p>
+<p><em>Source: starred on GitHub on 2017-04-25: <a href="https://github.com/natbusa/geo-services.scikit-learn" target="_blank" rel="noopener noreffer ">natbusa/geo-services.scikit-learn</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>scikit-learn/scikit-learn</title>
+    <link>http://localhost:1313/posts/2016-07-05-scikit-learn-scikit-learn/</link>
+    <pubDate>Tue, 05 Jul 2016 20:02:12 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2016-07-05-scikit-learn-scikit-learn/</guid>
+    <description><![CDATA[<p>scikit-learn/scikit-learn</p>
 <p><a class="note-image note-image-logo" href="https://scikit-learn.org" title="https://scikit-learn.org"></a></p>
 <p>scikit-learn: machine learning in Python</p>
 <p>Started in 2007 by David Cournapeau as a Google Summer of Code project, scikit-learn is built on SciPy, under the 3-Clause BSD license, and is maintained by a community of volunteers, with support from several organizations (its README).</p>
 <p>Python repository by scikit-learn, created in 2010, with 68,139 stars and 27,668 forks. License: BSD-3-Clause. Starred on 2016-07-05.<br>
 Homepage: <a href="https://scikit-learn.org" target="_blank" rel="noopener noreffer ">https://scikit-learn.org</a><br>
-<a href="https://github.com/scikit-learn/scikit-learn" target="_blank" rel="noopener noreffer ">https://github.com/scikit-learn/scikit-learn</a></p>]]></description></item></channel></rss>
+<a href="https://github.com/scikit-learn/scikit-learn" target="_blank" rel="noopener noreffer ">https://github.com/scikit-learn/scikit-learn</a></p>]]></description>
+</item>
+</channel>
+</rss>

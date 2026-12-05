@@ -1,7 +1,21 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Rewritten - Tag - My Notes</title><link>https://blog.emecas.net/tags/rewritten/</link><description>Rewritten - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 31 Dec 2017 21:43:27 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/rewritten/" rel="self" type="application/rss+xml"/><item><title>Bumblebee-Project/Bumblebee</title><link>https://blog.emecas.net/posts/2017-12-31-bumblebee-project-bumblebee/</link><pubDate>Sun, 31 Dec 2017 21:43:27 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-12-31-bumblebee-project-bumblebee/</guid><description><![CDATA[<p>Bumblebee-Project/Bumblebee</p>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Rewritten - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/rewritten/</link>
+        <description>Rewritten - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 31 Dec 2017 21:43:27 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/rewritten/" rel="self" type="application/rss+xml" /><item>
+    <title>Bumblebee-Project/Bumblebee</title>
+    <link>http://localhost:1313/posts/2017-12-31-bumblebee-project-bumblebee/</link>
+    <pubDate>Sun, 31 Dec 2017 21:43:27 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-12-31-bumblebee-project-bumblebee/</guid>
+    <description><![CDATA[<p>Bumblebee-Project/Bumblebee</p>
 <p><a class="note-image note-image-logo" href="http://www.bumblebee-project.org/" title="http://www.bumblebee-project.org/"></a></p>
 <p>Bumblebee daemon and client rewritten in C</p>
 <p>Bumblebee manages NVIDIA Optimus hybrid graphics on Linux laptops: it runs programs on the discrete GPU when asked, and powers that GPU off when it is not in use. This daemon is a rewrite in C of the first Bumblebee. It was last updated in 2022 (its README).</p>
 <p>C repository by Bumblebee-Project, created in 2011, with 1,296 stars and 140 forks. License: GPL-3.0. Starred on 2017-12-31.<br>
 Homepage: <a href="http://www.bumblebee-project.org/" target="_blank" rel="noopener noreffer ">http://www.bumblebee-project.org/</a><br>
-<a href="https://github.com/Bumblebee-Project/Bumblebee" target="_blank" rel="noopener noreffer ">https://github.com/Bumblebee-Project/Bumblebee</a></p>]]></description></item></channel></rss>
+<a href="https://github.com/Bumblebee-Project/Bumblebee" target="_blank" rel="noopener noreffer ">https://github.com/Bumblebee-Project/Bumblebee</a></p>]]></description>
+</item>
+</channel>
+</rss>

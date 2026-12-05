@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Guarantees - Tag - My Notes</title><link>https://blog.emecas.net/tags/guarantees/</link><description>Guarantees - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 04 Dec 2020 13:52:37 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/guarantees/" rel="self" type="application/rss+xml"/><item><title>Contract First</title><link>https://blog.emecas.net/posts/2020-12-04-contract-first/</link><pubDate>Fri, 04 Dec 2020 13:52:37 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-12-04-contract-first/</guid><description><![CDATA[<p>Contract First<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Guarantees - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/guarantees/</link>
+        <description>Guarantees - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 04 Dec 2020 13:52:37 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/guarantees/" rel="self" type="application/rss+xml" /><item>
+    <title>Contract First</title>
+    <link>http://localhost:1313/posts/2020-12-04-contract-first/</link>
+    <pubDate>Fri, 04 Dec 2020 13:52:37 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-12-04-contract-first/</guid>
+    <description><![CDATA[<p>Contract First<br>
 Why?</p>
 <p>Unambiguous requirements<br>
 Strong Guarantees<br>
@@ -23,4 +34,7 @@ Build OpenApi spec and fake it</p>
 - Get feedback from users<br>
 - Generate Server Code<br>
 - Generated code is disposable, you don&rsquo;t even need to commit it , since it is generated on building time<br>
-- publish client libraries , your clients will not have to worry about how to connect to your api, instead they will love you</p>]]></description></item></channel></rss>
+- publish client libraries , your clients will not have to worry about how to connect to your api, instead they will love you</p>]]></description>
+</item>
+</channel>
+</rss>

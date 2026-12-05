@@ -1,21 +1,59 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>NoSQL - Tag - My Notes</title><link>https://blog.emecas.net/tags/nosql/</link><description>NoSQL - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 18 Aug 2022 19:52:26 -0400</lastBuildDate><atom:link href="https://blog.emecas.net/tags/nosql/" rel="self" type="application/rss+xml"/><item><title>Azure Cosmos DB</title><link>https://blog.emecas.net/posts/2022-08-18-azure-cosmos-db/</link><pubDate>Thu, 18 Aug 2022 19:52:26 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-08-18-azure-cosmos-db/</guid><description><![CDATA[<p>Azure Cosmos DB<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>NoSQL - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/nosql/</link>
+        <description>NoSQL - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 18 Aug 2022 19:52:26 -0400</lastBuildDate><atom:link href="http://localhost:1313/tags/nosql/" rel="self" type="application/rss+xml" /><item>
+    <title>Azure Cosmos DB</title>
+    <link>http://localhost:1313/posts/2022-08-18-azure-cosmos-db/</link>
+    <pubDate>Thu, 18 Aug 2022 19:52:26 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2022-08-18-azure-cosmos-db/</guid>
+    <description><![CDATA[<p>Azure Cosmos DB<br>
 <a href="https://azure.microsoft.com/en-us/services/cosmos-db/#overview" target="_blank" rel="noopener noreffer ">https://azure.microsoft.com/en-us/services/cosmos-db/#overview</a><br>
 Build or modernize scalable, high-performance apps</p>
-<p>Azure Cosmos DB is a fully managed, serverless NoSQL database for high-performance applications of any size or scale. Get guaranteed single-digit millisecond performance and 99.999-percent availability, backed by SLAs, automatic and instant scalability, enterprise-grade security, and open-source APIs for NoSQL databases including MongoDB and Cassandra. Enjoy fast writes and reads anywhere in the world with multi-region writes and data replication. Gain insight over real-time data with no-ETL (extract, transform, load) analytics using Azure Synapse Link for Azure Cosmos DB.</p>]]></description></item><item><title>agrest</title><link>https://blog.emecas.net/posts/2019-01-30-agrest/</link><pubDate>Wed, 30 Jan 2019 21:25:55 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-01-30-agrest/</guid><description><![CDATA[<p>agrest<br>
+<p>Azure Cosmos DB is a fully managed, serverless NoSQL database for high-performance applications of any size or scale. Get guaranteed single-digit millisecond performance and 99.999-percent availability, backed by SLAs, automatic and instant scalability, enterprise-grade security, and open-source APIs for NoSQL databases including MongoDB and Cassandra. Enjoy fast writes and reads anywhere in the world with multi-region writes and data replication. Gain insight over real-time data with no-ETL (extract, transform, load) analytics using Azure Synapse Link for Azure Cosmos DB.</p>]]></description>
+</item>
+<item>
+    <title>agrest</title>
+    <link>http://localhost:1313/posts/2019-01-30-agrest/</link>
+    <pubDate>Wed, 30 Jan 2019 21:25:55 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-01-30-agrest/</guid>
+    <description><![CDATA[<p>agrest<br>
 <a href="https://agrest.io/" target="_blank" rel="noopener noreffer ">https://agrest.io/</a><br>
 An open-source protocol and framework for REST data services<br>
 Optimize REST interactions. Avoid excessive requests to server when navigating backend data graphs.<br>
 Repo: <a href="https://github.com/agrestio/agrest" target="_blank" rel="noopener noreffer ">https://github.com/agrestio/agrest</a> <a class="star-note-link" href="/posts/2019-01-31-agrestio-agrest/" title="agrestio/agrest: my star note">★&nbsp;star&nbsp;note</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/788ef1f38045cc652b3182706eaae9dd69d9ff0b" target="_blank" rel="noopener noreffer "><code>788ef1f</code></a> in My-Notes.</em></p>]]></description></item><item><title>NoSQL Index</title><link>https://blog.emecas.net/posts/2013-04-24-nosql-index/</link><pubDate>Wed, 24 Apr 2013 22:51:33 +0200</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-04-24-nosql-index/</guid><description><![CDATA[<p>NoSQL Index<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/788ef1f38045cc652b3182706eaae9dd69d9ff0b" target="_blank" rel="noopener noreffer "><code>788ef1f</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>NoSQL Index</title>
+    <link>http://localhost:1313/posts/2013-04-24-nosql-index/</link>
+    <pubDate>Wed, 24 Apr 2013 22:51:33 &#43;0200</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2013-04-24-nosql-index/</guid>
+    <description><![CDATA[<p>NoSQL Index<br>
 <a href="http://nosql-database.org/" target="_blank" rel="noopener noreffer ">http://nosql-database.org/</a><br>
 Your Ultimate Guide to the<br>
 Non - Relational Universe!</p>
 <p>A bookmark from April 2013 to the &ldquo;NoSQL Archive&rdquo; at nosql-database.org: one long page that tried to put every non-relational database on a single map, kept by Prof. Dr. Stefan Edlich in Berlin. The two lines above are its tagline, copied from the page. The address still answers, but today it belongs to a different site.</p>
 <h2 id="a-tour-of-the-non-relational-universe-april-2013">A tour of the Non-Relational Universe, April 2013</h2>
 <p>Archived copy (2013-04-24, the day of the note): <a href="http://web.archive.org/web/20130424130413/http://nosql-database.org/" target="_blank" rel="noopener noreffer ">http://web.archive.org/web/20130424130413/http://nosql-database.org/</a><br>
-The page opened with a definition:</p>]]></description></item><item><title>MongoDB Vs SQL</title><link>https://blog.emecas.net/posts/2013-04-01-mongodb-vs-sql/</link><pubDate>Mon, 01 Apr 2013 02:17:09 +0200</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-04-01-mongodb-vs-sql/</guid><description><![CDATA[<p>MongoDB Vs SQL<br>
+The page opened with a definition:</p>]]></description>
+</item>
+<item>
+    <title>MongoDB Vs SQL</title>
+    <link>http://localhost:1313/posts/2013-04-01-mongodb-vs-sql/</link>
+    <pubDate>Mon, 01 Apr 2013 02:17:09 &#43;0200</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2013-04-01-mongodb-vs-sql/</guid>
+    <description><![CDATA[<p>MongoDB Vs SQL<br>
 SQL to Aggregation Framework Mapping Chart<br>
 MongoDB&rsquo;s chart of SQL aggregation terms and the aggregation pipeline stages that do the same job: WHERE and HAVING are $match, GROUP BY is $group, SELECT is $project, ORDER BY is $sort, LIMIT is $limit, and SUM() and COUNT() are $sum. In 2013 (MongoDB 2.4) a join had no stage of its own; today it is $lookup.<br>
 <a href="https://www.mongodb.com/docs/manual/reference/sql-aggregation-comparison/" target="_blank" rel="noopener noreffer ">https://www.mongodb.com/docs/manual/reference/sql-aggregation-comparison/</a><sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup><br>
-Archived copy (2013-03-20, MongoDB Manual 2.4.0): <a href="http://web.archive.org/web/20130320045142/http://docs.mongodb.org:80/manual/reference/sql-aggregation-comparison/" target="_blank" rel="noopener noreffer ">http://web.archive.org/web/20130320045142/http://docs.mongodb.org:80/manual/reference/sql-aggregation-comparison/</a></p>]]></description></item></channel></rss>
+Archived copy (2013-03-20, MongoDB Manual 2.4.0): <a href="http://web.archive.org/web/20130320045142/http://docs.mongodb.org:80/manual/reference/sql-aggregation-comparison/" target="_blank" rel="noopener noreffer ">http://web.archive.org/web/20130320045142/http://docs.mongodb.org:80/manual/reference/sql-aggregation-comparison/</a></p>]]></description>
+</item>
+</channel>
+</rss>

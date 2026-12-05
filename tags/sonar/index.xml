@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Sonar - Tag - My Notes</title><link>https://blog.emecas.net/tags/sonar/</link><description>Sonar - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 08 Jul 2015 12:49:09 +0200</lastBuildDate><atom:link href="https://blog.emecas.net/tags/sonar/" rel="self" type="application/rss+xml"/><item><title>SonarQube - “Sonar”</title><link>https://blog.emecas.net/posts/2015-07-08-sonarqube-sonar/</link><pubDate>Wed, 08 Jul 2015 12:49:09 +0200</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2015-07-08-sonarqube-sonar/</guid><description><![CDATA[<p>Web Framework Benchmarks<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Sonar - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/sonar/</link>
+        <description>Sonar - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 08 Jul 2015 12:49:09 &#43;0200</lastBuildDate><atom:link href="http://localhost:1313/tags/sonar/" rel="self" type="application/rss+xml" /><item>
+    <title>SonarQube - “Sonar”</title>
+    <link>http://localhost:1313/posts/2015-07-08-sonarqube-sonar/</link>
+    <pubDate>Wed, 08 Jul 2015 12:49:09 &#43;0200</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2015-07-08-sonarqube-sonar/</guid>
+    <description><![CDATA[<p>Web Framework Benchmarks<br>
 Introduction<br>
 This is a performance comparison of many web application frameworks executing fundamental tasks such as JSON serialization, database access, and server-side template composition. Each framework is operating in a realistic production configuration. Results are captured on Amazon EC2 and on physical hardware. The test implementations are largely community-contributed and all source is available at the GitHub repository.<br>
 <a href="http://www.techempower.com/benchmarks/#section=intro&amp;hw=peak&amp;test=plaintext" target="_blank" rel="noopener noreffer ">http://www.techempower.com/benchmarks/#section=intro&hw=peak&test=plaintext</a><br>
@@ -8,4 +19,7 @@ Download and install your own copy. Version: 5.1.1 (Jun 5, 2015) distributed und
 All in one<br>
 SonarQube is an open platform to manage code quality. As such, it covers the 7 axes of code quality:<br>
 Comments, Coding Rules, Architecture &amp; Design, Duplications, Unit Tests, Potential Bug, Complexity<br>
-<a href="http://www.sonarqube.org/" target="_blank" rel="noopener noreffer ">http://www.sonarqube.org/</a></p>]]></description></item></channel></rss>
+<a href="http://www.sonarqube.org/" target="_blank" rel="noopener noreffer ">http://www.sonarqube.org/</a></p>]]></description>
+</item>
+</channel>
+</rss>

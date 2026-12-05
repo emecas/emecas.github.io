@@ -1,10 +1,29 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>End-to-End - Tag - My Notes</title><link>https://blog.emecas.net/tags/end-to-end/</link><description>End-to-End - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 20 May 2025 03:41:35 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/end-to-end/" rel="self" type="application/rss+xml"/><item><title>alumnium-hq/alumnium</title><link>https://blog.emecas.net/posts/2025-05-20-alumnium-hq-alumnium/</link><pubDate>Tue, 20 May 2025 03:41:35 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2025-05-20-alumnium-hq-alumnium/</guid><description><![CDATA[<p>alumnium-hq/alumnium<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>End-to-End - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/end-to-end/</link>
+        <description>End-to-End - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 20 May 2025 03:41:35 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/end-to-end/" rel="self" type="application/rss+xml" /><item>
+    <title>alumnium-hq/alumnium</title>
+    <link>http://localhost:1313/posts/2025-05-20-alumnium-hq-alumnium/</link>
+    <pubDate>Tue, 20 May 2025 03:41:35 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2025-05-20-alumnium-hq-alumnium/</guid>
+    <description><![CDATA[<p>alumnium-hq/alumnium<br>
 End-to-End Testing Harness<br>
 TypeScript repository by alumnium-hq, created in 2024, with 1,022 stars and 103 forks. License: MIT. Starred on 2025-05-20.<br>
 Homepage: <a href="https://alumnium.ai" target="_blank" rel="noopener noreffer ">https://alumnium.ai</a><br>
 <a href="https://github.com/alumnium-hq/alumnium" target="_blank" rel="noopener noreffer ">https://github.com/alumnium-hq/alumnium</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2025-05-20: <a href="https://github.com/alumnium-hq/alumnium" target="_blank" rel="noopener noreffer ">alumnium-hq/alumnium</a>.</em></p>]]></description></item><item><title>Playwright</title><link>https://blog.emecas.net/posts/2021-06-10-playwright/</link><pubDate>Thu, 10 Jun 2021 20:11:49 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2021-06-10-playwright/</guid><description><![CDATA[<p>Playwright<br>
+<p><em>Source: starred on GitHub on 2025-05-20: <a href="https://github.com/alumnium-hq/alumnium" target="_blank" rel="noopener noreffer ">alumnium-hq/alumnium</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Playwright</title>
+    <link>http://localhost:1313/posts/2021-06-10-playwright/</link>
+    <pubDate>Thu, 10 Jun 2021 20:11:49 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2021-06-10-playwright/</guid>
+    <description><![CDATA[<p>Playwright<br>
 Playwright enables reliable end-to-end testing for modern web apps.<br>
 <a href="https://playwright.dev" target="_blank" rel="noopener noreffer ">https://playwright.dev</a></p>
 <p><a href="https://github.com/microsoft/playwright" target="_blank" rel="noopener noreffer ">https://github.com/microsoft/playwright</a></p>
@@ -12,9 +31,20 @@ Playwright enables reliable end-to-end testing for modern web apps.<br>
 <p>Test on Chromium, Firefox and WebKit. Playwright has full API coverage for all modern browsers, including Google Chrome and Microsoft Edge (with Chromium), Apple Safari (with WebKit) and Mozilla Firefox.<br>
 Cross-platform WebKit testing. With Playwright, test how your app behaves in Apple Safari with WebKit builds for Windows, Linux and macOS. Test locally and on CI.<br>
 Test for mobile. Use device emulation to test your responsive web apps in mobile web browsers.<br>
-Headless and headed. Playwright supports headless (without browser UI) and headed (with browser UI) modes for all browsers and all platforms. Headed is great for debugging, and headless is faster and suited for CI/cloud executions.</p>]]></description></item><item><title>Protractor</title><link>https://blog.emecas.net/posts/2017-06-26-protractor/</link><pubDate>Mon, 26 Jun 2017 09:57:17 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-06-26-protractor/</guid><description><![CDATA[<p>Protractor<br>
+Headless and headed. Playwright supports headless (without browser UI) and headed (with browser UI) modes for all browsers and all platforms. Headed is great for debugging, and headless is faster and suited for CI/cloud executions.</p>]]></description>
+</item>
+<item>
+    <title>Protractor</title>
+    <link>http://localhost:1313/posts/2017-06-26-protractor/</link>
+    <pubDate>Mon, 26 Jun 2017 09:57:17 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-06-26-protractor/</guid>
+    <description><![CDATA[<p>Protractor<br>
 <a href="http://www.protractortest.org/" target="_blank" rel="noopener noreffer ">http://www.protractortest.org/</a><br>
 Protractor is an end-to-end test framework for Angular and AngularJS applications. Protractor runs tests against your application running in a real browser, interacting with it as a user would.</p>
 <p>repo: <a href="https://github.com/angular/protractor" target="_blank" rel="noopener noreffer ">https://github.com/angular/protractor</a> <a class="star-note-link" href="/posts/2019-04-09-angular-protractor/" title="angular/protractor: my star note">★&nbsp;star&nbsp;note</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/a305ec8d19b3396be643e8390337dbd5c127f59d" target="_blank" rel="noopener noreffer "><code>a305ec8</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/a305ec8d19b3396be643e8390337dbd5c127f59d" target="_blank" rel="noopener noreffer "><code>a305ec8</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

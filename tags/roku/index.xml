@@ -1,6 +1,20 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Roku - Tag - My Notes</title><link>https://blog.emecas.net/tags/roku/</link><description>Roku - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 30 Nov 2016 16:09:22 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/roku/" rel="self" type="application/rss+xml"/><item><title>jcarbaugh/python-roku</title><link>https://blog.emecas.net/posts/2016-11-30-jcarbaugh-python-roku/</link><pubDate>Wed, 30 Nov 2016 16:09:22 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2016-11-30-jcarbaugh-python-roku/</guid><description><![CDATA[<p>jcarbaugh/python-roku</p>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Roku - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/roku/</link>
+        <description>Roku - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 30 Nov 2016 16:09:22 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/roku/" rel="self" type="application/rss+xml" /><item>
+    <title>jcarbaugh/python-roku</title>
+    <link>http://localhost:1313/posts/2016-11-30-jcarbaugh-python-roku/</link>
+    <pubDate>Wed, 30 Nov 2016 16:09:22 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2016-11-30-jcarbaugh-python-roku/</guid>
+    <description><![CDATA[<p>jcarbaugh/python-roku</p>
 <p>Screw remotes. Control your Roku with Python.</p>
 <p>A Python library, with an async client and a command line, for Python 3.10 to 3.14: the Roku object has a method for each button of the remote, and it lists the apps on the device and launches them (its README).</p>
 <p>Python repository by jcarbaugh, created in 2014, with 352 stars and 102 forks. License: BSD-3-Clause. Starred on 2016-11-30.<br>
 Homepage: <a href="https://pypi.python.org/pypi/roku" target="_blank" rel="noopener noreffer ">https://pypi.python.org/pypi/roku</a><br>
-<a href="https://github.com/jcarbaugh/python-roku" target="_blank" rel="noopener noreffer ">https://github.com/jcarbaugh/python-roku</a></p>]]></description></item></channel></rss>
+<a href="https://github.com/jcarbaugh/python-roku" target="_blank" rel="noopener noreffer ">https://github.com/jcarbaugh/python-roku</a></p>]]></description>
+</item>
+</channel>
+</rss>

@@ -1,16 +1,43 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Zookeeper - Tag - My Notes</title><link>https://blog.emecas.net/tags/zookeeper/</link><description>Zookeeper - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 20 Apr 2020 16:35:17 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/zookeeper/" rel="self" type="application/rss+xml"/><item><title>Review Apache Curator on top of ZooKeeper/Chubby Model</title><link>https://blog.emecas.net/posts/2020-04-20-review-apache-curator-on-top-of-zookeeper-chubby-model/</link><pubDate>Mon, 20 Apr 2020 16:35:17 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-04-20-review-apache-curator-on-top-of-zookeeper-chubby-model/</guid><description><![CDATA[<p>Review Apache Curator on top of ZooKeeper/Chubby Model<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Zookeeper - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/zookeeper/</link>
+        <description>Zookeeper - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 20 Apr 2020 16:35:17 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/zookeeper/" rel="self" type="application/rss+xml" /><item>
+    <title>Review Apache Curator on top of ZooKeeper/Chubby Model</title>
+    <link>http://localhost:1313/posts/2020-04-20-review-apache-curator-on-top-of-zookeeper-chubby-model/</link>
+    <pubDate>Mon, 20 Apr 2020 16:35:17 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-04-20-review-apache-curator-on-top-of-zookeeper-chubby-model/</guid>
+    <description><![CDATA[<p>Review Apache Curator on top of ZooKeeper/Chubby Model<br>
 <a href="http://curator.apache.org" target="_blank" rel="noopener noreffer ">http://curator.apache.org</a></p>
 <p>Allocating work to nodes</p>
 <p>Issue #48 in emecas/commitit, open, opened on 2020-04-20.<br>
 <a href="https://github.com/emecas/commitit/issues/48" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/48</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/48" target="_blank" rel="noopener noreffer ">#48</a> in emecas/commitit, opened on 2020-04-20.</em></p>]]></description></item><item><title>apache/zookeeper</title><link>https://blog.emecas.net/posts/2020-02-25-apache-zookeeper/</link><pubDate>Tue, 25 Feb 2020 01:03:57 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-25-apache-zookeeper/</guid><description><![CDATA[<p>apache/zookeeper<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/48" target="_blank" rel="noopener noreffer ">#48</a> in emecas/commitit, opened on 2020-04-20.</em></p>]]></description>
+</item>
+<item>
+    <title>apache/zookeeper</title>
+    <link>http://localhost:1313/posts/2020-02-25-apache-zookeeper/</link>
+    <pubDate>Tue, 25 Feb 2020 01:03:57 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-02-25-apache-zookeeper/</guid>
+    <description><![CDATA[<p>apache/zookeeper<br>
 Apache ZooKeeper<br>
 Java repository by apache, created in 2009, with 12,832 stars and 7,326 forks. License: Apache-2.0. Starred on 2020-02-25.<br>
 Homepage: <a href="https://zookeeper.apache.org" target="_blank" rel="noopener noreffer ">https://zookeeper.apache.org</a><br>
 <a href="https://github.com/apache/zookeeper" target="_blank" rel="noopener noreffer ">https://github.com/apache/zookeeper</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-02-25: <a href="https://github.com/apache/zookeeper" target="_blank" rel="noopener noreffer ">apache/zookeeper</a>.</em></p>]]></description></item><item><title>Discovery Services Consul vs. Eureka vs. Zookeeper vs. Zuul</title><link>https://blog.emecas.net/posts/2019-08-11-discovery-services-consul-vs-eureka-vs-zookeeper-vs-zuul/</link><pubDate>Sun, 11 Aug 2019 14:29:00 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-08-11-discovery-services-consul-vs-eureka-vs-zookeeper-vs-zuul/</guid><description><![CDATA[<p>Discovery Services Consul vs. Eureka vs. Zookeeper vs. Zuul</p>
+<p><em>Source: starred on GitHub on 2020-02-25: <a href="https://github.com/apache/zookeeper" target="_blank" rel="noopener noreffer ">apache/zookeeper</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Discovery Services Consul vs. Eureka vs. Zookeeper vs. Zuul</title>
+    <link>http://localhost:1313/posts/2019-08-11-discovery-services-consul-vs-eureka-vs-zookeeper-vs-zuul/</link>
+    <pubDate>Sun, 11 Aug 2019 14:29:00 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-08-11-discovery-services-consul-vs-eureka-vs-zookeeper-vs-zuul/</guid>
+    <description><![CDATA[<p>Discovery Services Consul vs. Eureka vs. Zookeeper vs. Zuul</p>
 <p>Consul vs. Eureka<br>
 <a href="https://www.consul.io/intro/vs/eureka.html" target="_blank" rel="noopener noreffer ">https://www.consul.io/intro/vs/eureka.html</a></p>
 <p>Comparison of Spring Cloud with Eureka vs. Consul.io<br>
@@ -26,4 +53,7 @@ Homepage: <a href="https://zookeeper.apache.org" target="_blank" rel="noopener n
 <p>What is the role of Zookeeper vs Eureka for microservices?<br>
 <a href="https://stackoverflow.com/questions/48635782/what-is-the-role-of-zookeeper-vs-eureka-for-microservices" target="_blank" rel="noopener noreffer ">https://stackoverflow.com/questions/48635782/what-is-the-role-of-zookeeper-vs-eureka-for-microservices</a></p>
 <p>Spring Cloud: use consul instead of eureka for service discovery with zuul<br>
-<a href="https://stackoverflow.com/questions/36859433/spring-cloud-use-consul-instead-of-eureka-for-service-discovery-with-zuul" target="_blank" rel="noopener noreffer ">https://stackoverflow.com/questions/36859433/spring-cloud-use-consul-instead-of-eureka-for-service-discovery-with-zuul</a></p>]]></description></item></channel></rss>
+<a href="https://stackoverflow.com/questions/36859433/spring-cloud-use-consul-instead-of-eureka-for-service-discovery-with-zuul" target="_blank" rel="noopener noreffer ">https://stackoverflow.com/questions/36859433/spring-cloud-use-consul-instead-of-eureka-for-service-discovery-with-zuul</a></p>]]></description>
+</item>
+</channel>
+</rss>

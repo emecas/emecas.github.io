@@ -1,7 +1,21 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Usage - Tag - My Notes</title><link>https://blog.emecas.net/tags/usage/</link><description>Usage - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 07 Dec 2016 20:05:25 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/usage/" rel="self" type="application/rss+xml"/><item><title>danielkummer/git-flow-cheatsheet</title><link>https://blog.emecas.net/posts/2016-12-07-danielkummer-git-flow-cheatsheet/</link><pubDate>Wed, 07 Dec 2016 20:05:25 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2016-12-07-danielkummer-git-flow-cheatsheet/</guid><description><![CDATA[<p>danielkummer/git-flow-cheatsheet</p>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Usage - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/usage/</link>
+        <description>Usage - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 07 Dec 2016 20:05:25 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/usage/" rel="self" type="application/rss+xml" /><item>
+    <title>danielkummer/git-flow-cheatsheet</title>
+    <link>http://localhost:1313/posts/2016-12-07-danielkummer-git-flow-cheatsheet/</link>
+    <pubDate>Wed, 07 Dec 2016 20:05:25 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2016-12-07-danielkummer-git-flow-cheatsheet/</guid>
+    <description><![CDATA[<p>danielkummer/git-flow-cheatsheet</p>
 <p>A cheatsheet on the usage of git flow</p>
 <p>The cheatsheet is a web page, <a href="https://danielkummer.github.io/git-flow-cheatsheet/" target="_blank" rel="noopener noreffer ">https://danielkummer.github.io/git-flow-cheatsheet/</a>, on the git-flow extensions for Vincent Driessen&rsquo;s branching model: how to start and finish features, releases and hotfixes, with each command&rsquo;s options (its README). It is translated into more than 25 languages (the repository).</p>
 <p>HTML repository by danielkummer, created in 2012, with 2,515 stars and 615 forks. Starred on 2016-12-07.<br>
 <a href="https://github.com/danielkummer/git-flow-cheatsheet" target="_blank" rel="noopener noreffer ">https://github.com/danielkummer/git-flow-cheatsheet</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2016-12-07: <a href="https://github.com/danielkummer/git-flow-cheatsheet" target="_blank" rel="noopener noreffer ">danielkummer/git-flow-cheatsheet</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2016-12-07: <a href="https://github.com/danielkummer/git-flow-cheatsheet" target="_blank" rel="noopener noreffer ">danielkummer/git-flow-cheatsheet</a>.</em></p>]]></description>
+</item>
+</channel>
+</rss>

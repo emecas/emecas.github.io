@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Token - Tag - My Notes</title><link>https://blog.emecas.net/tags/token/</link><description>Token - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 22 Apr 2020 22:17:21 -0400</lastBuildDate><atom:link href="https://blog.emecas.net/tags/token/" rel="self" type="application/rss+xml"/><item><title>trello-cli</title><link>https://blog.emecas.net/posts/2020-04-22-trello-cli/</link><pubDate>Wed, 22 Apr 2020 22:17:21 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-04-22-trello-cli/</guid><description><![CDATA[<p>trello-cli<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Token - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/token/</link>
+        <description>Token - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 22 Apr 2020 22:17:21 -0400</lastBuildDate><atom:link href="http://localhost:1313/tags/token/" rel="self" type="application/rss+xml" /><item>
+    <title>trello-cli</title>
+    <link>http://localhost:1313/posts/2020-04-22-trello-cli/</link>
+    <pubDate>Wed, 22 Apr 2020 22:17:21 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-04-22-trello-cli/</guid>
+    <description><![CDATA[<p>trello-cli<br>
 Command line client for Trello<br>
 <a href="https://github.com/mheap/trello-cli" target="_blank" rel="noopener noreffer ">https://github.com/mheap/trello-cli</a></p>
 <p>Supported API commands</p>
@@ -15,21 +26,47 @@ show-boards        Show the list of cached boards<br>
 show-cards         Show the cards on a list<br>
 show-labels        Show labels defined on a board<br>
 show-list          DEPRECATED.  Show cards on a list (use &lsquo;show-cards&rsquo; instead; command retained for backwards compatibility)<br>
-show-lists         Show the list of cached lists</p>]]></description></item><item><title>jwtk/jjwt</title><link>https://blog.emecas.net/posts/2019-05-19-jwtk-jjwt/</link><pubDate>Sun, 19 May 2019 00:10:28 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-05-19-jwtk-jjwt/</guid><description><![CDATA[<p>jwtk/jjwt<br>
-Java JWT: JSON Web Token for Java and Android<br>
-Java repository by jwtk, created in 2014, with 11,147 stars and 1,403 forks. License: Apache-2.0. Starred on 2019-05-19.<br>
-<a href="https://github.com/jwtk/jjwt" target="_blank" rel="noopener noreffer ">https://github.com/jwtk/jjwt</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-05-19: <a href="https://github.com/jwtk/jjwt" target="_blank" rel="noopener noreffer ">jwtk/jjwt</a>.</em></p>]]></description></item><item><title>kids-first/kf-key-management</title><link>https://blog.emecas.net/posts/2019-03-14-kids-first-kf-key-management/</link><pubDate>Thu, 14 Mar 2019 12:14:50 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-03-14-kids-first-kf-key-management/</guid><description><![CDATA[<p>kids-first/kf-key-management<br>
-&#x1f3ed; Application for storing user api tokens from third party services.<br>
-Java repository by kids-first, created in 2018, with 3 stars and 4 forks. License: Apache-2.0. Starred on 2019-03-14.<br>
-<a href="https://github.com/kids-first/kf-key-management" target="_blank" rel="noopener noreffer ">https://github.com/kids-first/kf-key-management</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-03-14: <a href="https://github.com/kids-first/kf-key-management" target="_blank" rel="noopener noreffer ">kids-first/kf-key-management</a>.</em></p>]]></description></item><item><title>JWT - JSON Web Tokens</title><link>https://blog.emecas.net/posts/2017-03-27-jwt-json-web-tokens/</link><pubDate>Mon, 27 Mar 2017 13:23:50 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-03-27-jwt-json-web-tokens/</guid><description><![CDATA[<p>JWT - JSON Web Tokens<br>
+show-lists         Show the list of cached lists</p>]]></description>
+</item>
+<item>
+    <title>jwtk/jjwt</title>
+    <link>http://localhost:1313/posts/2019-05-19-jwtk-jjwt/</link>
+    <pubDate>Sun, 19 May 2019 00:10:28 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-05-19-jwtk-jjwt/</guid>
+    <description><![CDATA[<p>jwtk/jjwt</p>
+<p>Java JWT: JSON Web Token for Java and Android</p>
+<p>JJWT aims to be the easiest library to use and understand for creating and verifying JSON Web Tokens and JSON Web Keys, on the JVM and Android, a pure Java implementation built only on the JOSE Working Group&rsquo;s RFC specifications (its README).</p>
+<p>Java repository by jwtk, created in 2014, with 11,147 stars and 1,403 forks. License: Apache-2.0. Starred on 2019-05-19.<br>
+<a href="https://github.com/jwtk/jjwt" target="_blank" rel="noopener noreffer ">https://github.com/jwtk/jjwt</a></p>]]></description>
+</item>
+<item>
+    <title>kids-first/kf-key-management</title>
+    <link>http://localhost:1313/posts/2019-03-14-kids-first-kf-key-management/</link>
+    <pubDate>Thu, 14 Mar 2019 12:14:50 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-03-14-kids-first-kf-key-management/</guid>
+    <description><![CDATA[<p>kids-first/kf-key-management</p>
+<p><a class="note-image note-image-logo" href="https://github.com/kids-first/kf-key-management" title="https://github.com/kids-first/kf-key-management"></a></p>
+<p>&#x1f3ed; Application for storing user api tokens from third party services.</p>
+<p>A Spring Boot app of the Gabriella Miller Kids First Pediatric Research Program; to run it locally, Docker Compose starts it with Keycloak, for signing in, and DynamoDB Local (its README). Keycloak is another star: <a href="https://github.com/keycloak/keycloak" target="_blank" rel="noopener noreffer ">https://github.com/keycloak/keycloak</a> <a class="star-note-link" href="/posts/2019-03-14-keycloak-keycloak/" title="keycloak/keycloak: my star note">★&nbsp;star&nbsp;note</a>.</p>
+<p>Java repository by kids-first, created in 2018, with 3 stars and 4 forks. License: Apache-2.0. Starred on 2019-03-14.<br>
+<a href="https://github.com/kids-first/kf-key-management" target="_blank" rel="noopener noreffer ">https://github.com/kids-first/kf-key-management</a></p>]]></description>
+</item>
+<item>
+    <title>JWT - JSON Web Tokens</title>
+    <link>http://localhost:1313/posts/2017-03-27-jwt-json-web-tokens/</link>
+    <pubDate>Mon, 27 Mar 2017 13:23:50 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-03-27-jwt-json-web-tokens/</guid>
+    <description><![CDATA[<p>JWT - JSON Web Tokens<br>
 <a href="https://jwt.io/" target="_blank" rel="noopener noreffer ">https://jwt.io/</a><br>
 JSON Web Tokens are an open, industry standard RFC 7519 method for representing claims securely between two parties.</p>
 <p>JWT.IO allows you to decode, verify and generate JWT.</p>
 <p>JSON Web Token (JWT)<br>
 REF:  <a href="https://tools.ietf.org/html/rfc7519" target="_blank" rel="noopener noreffer ">https://tools.ietf.org/html/rfc7519</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/33584e71a4061470c2071f48ded3339ac599c4eb" target="_blank" rel="noopener noreffer "><code>33584e7</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/33584e71a4061470c2071f48ded3339ac599c4eb" target="_blank" rel="noopener noreffer "><code>33584e7</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

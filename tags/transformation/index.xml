@@ -1,14 +1,40 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Transformation - Tag - My Notes</title><link>https://blog.emecas.net/tags/transformation/</link><description>Transformation - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 21 Apr 2024 14:57:00 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/transformation/" rel="self" type="application/rss+xml"/><item><title>Elastic change in transformation</title><link>https://blog.emecas.net/posts/2024-04-21-elastic-change-in-transformation/</link><pubDate>Sun, 21 Apr 2024 14:57:00 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-04-21-elastic-change-in-transformation/</guid><description><![CDATA[<p>Elastic change in transformation</p>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Transformation - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/transformation/</link>
+        <description>Transformation - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 21 Apr 2024 14:57:00 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/transformation/" rel="self" type="application/rss+xml" /><item>
+    <title>Elastic change in transformation</title>
+    <link>http://localhost:1313/posts/2024-04-21-elastic-change-in-transformation/</link>
+    <pubDate>Sun, 21 Apr 2024 14:57:00 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-04-21-elastic-change-in-transformation/</guid>
+    <description><![CDATA[<p>Elastic change in transformation</p>
 <p>Issue #165 in emecas/commitit, open, opened on 2024-04-21.<br>
 <a href="https://github.com/emecas/commitit/issues/165" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/165</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/165" target="_blank" rel="noopener noreffer ">#165</a> in emecas/commitit, opened on 2024-04-21.</em></p>]]></description></item><item><title>SpoonLabs/spoon-examples</title><link>https://blog.emecas.net/posts/2019-10-08-spoonlabs-spoon-examples/</link><pubDate>Tue, 08 Oct 2019 15:51:08 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-10-08-spoonlabs-spoon-examples/</guid><description><![CDATA[<p>SpoonLabs/spoon-examples<br>
-Examples on how to use the Spoon Java source code transformation library<br>
-Java repository by SpoonLabs, created in 2015, with 92 stars and 44 forks. License: GPL-2.0. Starred on 2019-10-08.<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/165" target="_blank" rel="noopener noreffer ">#165</a> in emecas/commitit, opened on 2024-04-21.</em></p>]]></description>
+</item>
+<item>
+    <title>SpoonLabs/spoon-examples</title>
+    <link>http://localhost:1313/posts/2019-10-08-spoonlabs-spoon-examples/</link>
+    <pubDate>Tue, 08 Oct 2019 15:51:08 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-10-08-spoonlabs-spoon-examples/</guid>
+    <description><![CDATA[<p>SpoonLabs/spoon-examples</p>
+<p>Examples on how to use the Spoon Java source code transformation library</p>
+<p>Analysis and transformation processors that show how Spoon is used, such as notnullcheck, which adds null checks to improve reliability (its README). Spoon is another star: <a href="https://github.com/INRIA/spoon" target="_blank" rel="noopener noreffer ">https://github.com/INRIA/spoon</a> <a class="star-note-link" href="/posts/2019-10-07-inria-spoon/" title="INRIA/spoon: my star note">★&nbsp;star&nbsp;note</a>.</p>
+<p>Java repository by SpoonLabs, created in 2015, with 92 stars and 44 forks. License: GPL-2.0. Starred on 2019-10-08.<br>
 Homepage: <a href="https://github.com/INRIA/spoon" target="_blank" rel="noopener noreffer ">https://github.com/INRIA/spoon</a> <a class="star-note-link" href="/posts/2019-10-07-inria-spoon/" title="INRIA/spoon: my star note">★&nbsp;star&nbsp;note</a><br>
-<a href="https://github.com/SpoonLabs/spoon-examples" target="_blank" rel="noopener noreffer ">https://github.com/SpoonLabs/spoon-examples</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-10-08: <a href="https://github.com/SpoonLabs/spoon-examples" target="_blank" rel="noopener noreffer ">SpoonLabs/spoon-examples</a>.</em></p>]]></description></item><item><title>Apache NiFi</title><link>https://blog.emecas.net/posts/2019-08-02-apache-nifi/</link><pubDate>Fri, 02 Aug 2019 16:59:57 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-08-02-apache-nifi/</guid><description><![CDATA[<p>Apache NiFi<br>
+<a href="https://github.com/SpoonLabs/spoon-examples" target="_blank" rel="noopener noreffer ">https://github.com/SpoonLabs/spoon-examples</a></p>]]></description>
+</item>
+<item>
+    <title>Apache NiFi</title>
+    <link>http://localhost:1313/posts/2019-08-02-apache-nifi/</link>
+    <pubDate>Fri, 02 Aug 2019 16:59:57 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-08-02-apache-nifi/</guid>
+    <description><![CDATA[<p>Apache NiFi<br>
 <a href="https://nifi.apache.org/index.html" target="_blank" rel="noopener noreffer ">https://nifi.apache.org/index.html</a><br>
 <a href="https://gitbox.apache.org/repos/asf?p=nifi.git" target="_blank" rel="noopener noreffer ">https://gitbox.apache.org/repos/asf?p=nifi.git</a></p>
 <p>An easy to use, powerful, and reliable system to process and distribute data.</p>
@@ -29,4 +55,7 @@ Build your own processors and more<br>
 Enables rapid development and effective testing<br>
 Secure<br>
 SSL, SSH, HTTPS, encrypted content, etc&hellip;<br>
-Multi-tenant authorization and internal authorization/policy management</p>]]></description></item></channel></rss>
+Multi-tenant authorization and internal authorization/policy management</p>]]></description>
+</item>
+</channel>
+</rss>

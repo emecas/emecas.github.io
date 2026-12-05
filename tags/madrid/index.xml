@@ -1,5 +1,19 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Madrid - Tag - My Notes</title><link>https://blog.emecas.net/tags/madrid/</link><description>Madrid - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 09 Jun 2015 17:53:05 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/madrid/" rel="self" type="application/rss+xml"/><item><title>rydnr/codemotion-2014</title><link>https://blog.emecas.net/posts/2015-06-09-rydnr-codemotion-2014/</link><pubDate>Tue, 09 Jun 2015 17:53:05 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2015-06-09-rydnr-codemotion-2014/</guid><description><![CDATA[<p>rydnr/codemotion-2014</p>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Madrid - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/madrid/</link>
+        <description>Madrid - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 09 Jun 2015 17:53:05 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/madrid/" rel="self" type="application/rss+xml" /><item>
+    <title>rydnr/codemotion-2014</title>
+    <link>http://localhost:1313/posts/2015-06-09-rydnr-codemotion-2014/</link>
+    <pubDate>Tue, 09 Jun 2015 17:53:05 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2015-06-09-rydnr-codemotion-2014/</guid>
+    <description><![CDATA[<p>rydnr/codemotion-2014</p>
 <p>Content for my talk at Codemotion 2014 (Madrid)</p>
 <p>The slides of Jose San Leandro&rsquo;s talk on continuous delivery with Maven, Jenkins, Docker, Puppet, Shipyard and MCollective, given on 2014-11-22, in Org mode and as PDF, with a meetup version and a Beamer theme made for Codemotion Madrid 2014 (the repository).</p>
 <p>TeX repository by rydnr, created in 2014, with 2 stars and 0 forks. License: GPL-3.0. Starred on 2015-06-09.<br>
-<a href="https://github.com/rydnr/codemotion-2014" target="_blank" rel="noopener noreffer ">https://github.com/rydnr/codemotion-2014</a></p>]]></description></item></channel></rss>
+<a href="https://github.com/rydnr/codemotion-2014" target="_blank" rel="noopener noreffer ">https://github.com/rydnr/codemotion-2014</a></p>]]></description>
+</item>
+</channel>
+</rss>

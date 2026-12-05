@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Hand - Tag - My Notes</title><link>https://blog.emecas.net/tags/hand/</link><description>Hand - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 01 Sep 2022 17:22:30 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/hand/" rel="self" type="application/rss+xml"/><item><title>[Follow] Docker Open Source initiatives from Docker Community All Hand # 6</title><link>https://blog.emecas.net/posts/2022-09-01-follow-docker-open-source-initiatives-from-docker-community/</link><pubDate>Thu, 01 Sep 2022 17:22:30 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-09-01-follow-docker-open-source-initiatives-from-docker-community/</guid><description><![CDATA[<p>[Follow] Docker Open Source initiatives from Docker Community All Hand # 6<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Hand - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/hand/</link>
+        <description>Hand - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 01 Sep 2022 17:22:30 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/hand/" rel="self" type="application/rss+xml" /><item>
+    <title>[Follow] Docker Open Source initiatives from Docker Community All Hand # 6</title>
+    <link>http://localhost:1313/posts/2022-09-01-follow-docker-open-source-initiatives-from-docker-community/</link>
+    <pubDate>Thu, 01 Sep 2022 17:22:30 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2022-09-01-follow-docker-open-source-initiatives-from-docker-community/</guid>
+    <description><![CDATA[<p>[Follow] Docker Open Source initiatives from Docker Community All Hand # 6<br>
 Image: <a href="https://user-images.githubusercontent.com/849502/187975000-665babc1-74ad-4e41-a9b9-b250581e31a0.png" target="_blank" rel="noopener noreffer ">https://user-images.githubusercontent.com/849502/187975000-665babc1-74ad-4e41-a9b9-b250581e31a0.png</a><br>
 <a href="https://cdn-1.tulu.la/media/prod/images/9814d03481d902c2593a516630bad19cc20311c3620b705c2f7623682f9bfd2a.png" target="_blank" rel="noopener noreffer ">https://cdn-1.tulu.la/media/prod/images/9814d03481d902c2593a516630bad19cc20311c3620b705c2f7623682f9bfd2a.png</a></p>
 <p><a href="https://cdn-1.tulu.la/media/prod/images/f246fc20ca75e2b74ce272411be75c69cfad23db1617c3a090232ca7b4016c1d.png" target="_blank" rel="noopener noreffer ">https://cdn-1.tulu.la/media/prod/images/f246fc20ca75e2b74ce272411be75c69cfad23db1617c3a090232ca7b4016c1d.png</a><br>
@@ -10,9 +21,20 @@ Docker-Sponsored Open Source Program<br>
 <p>Issue #106 in emecas/commitit, open, opened on 2022-09-01. Labels: TODO, P-High.<br>
 <a href="https://github.com/emecas/commitit/issues/106" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/106</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/106" target="_blank" rel="noopener noreffer ">#106</a> in emecas/commitit, opened on 2022-09-01.</em></p>]]></description></item><item><title>3D Model T-rex (T. rex) chicken hands</title><link>https://blog.emecas.net/posts/2020-11-21-3d-model-t-rex-t-rex-chicken-hands/</link><pubDate>Sat, 21 Nov 2020 20:14:42 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-11-21-3d-model-t-rex-t-rex-chicken-hands/</guid><description><![CDATA[<p>3D Model T-rex (T. rex) chicken hands<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/106" target="_blank" rel="noopener noreffer ">#106</a> in emecas/commitit, opened on 2022-09-01.</em></p>]]></description>
+</item>
+<item>
+    <title>3D Model T-rex (T. rex) chicken hands</title>
+    <link>http://localhost:1313/posts/2020-11-21-3d-model-t-rex-t-rex-chicken-hands/</link>
+    <pubDate>Sat, 21 Nov 2020 20:14:42 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-11-21-3d-model-t-rex-t-rex-chicken-hands/</guid>
+    <description><![CDATA[<p>3D Model T-rex (T. rex) chicken hands<br>
 <a href="https://www.thingiverse.com/thing:4614774" target="_blank" rel="noopener noreffer ">https://www.thingiverse.com/thing:4614774</a></p>
 <p>Issue #68 in emecas/commitit, open, opened on 2020-11-21.<br>
 <a href="https://github.com/emecas/commitit/issues/68" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/68</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/68" target="_blank" rel="noopener noreffer ">#68</a> in emecas/commitit, opened on 2020-11-21.</em></p>]]></description></item></channel></rss>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/68" target="_blank" rel="noopener noreffer ">#68</a> in emecas/commitit, opened on 2020-11-21.</em></p>]]></description>
+</item>
+</channel>
+</rss>

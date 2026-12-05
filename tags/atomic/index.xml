@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Atomic - Tag - My Notes</title><link>https://blog.emecas.net/tags/atomic/</link><description>Atomic - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 06 Aug 2020 13:26:27 -0400</lastBuildDate><atom:link href="https://blog.emecas.net/tags/atomic/" rel="self" type="application/rss+xml"/><item><title>Microdnf</title><link>https://blog.emecas.net/posts/2020-08-06-microdnf/</link><pubDate>Thu, 06 Aug 2020 13:26:27 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-08-06-microdnf/</guid><description><![CDATA[<p>Microdnf<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Atomic - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/atomic/</link>
+        <description>Atomic - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 06 Aug 2020 13:26:27 -0400</lastBuildDate><atom:link href="http://localhost:1313/tags/atomic/" rel="self" type="application/rss+xml" /><item>
+    <title>Microdnf</title>
+    <link>http://localhost:1313/posts/2020-08-06-microdnf/</link>
+    <pubDate>Thu, 06 Aug 2020 13:26:27 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-08-06-microdnf/</guid>
+    <description><![CDATA[<p>Microdnf<br>
 <a href="https://www.redhat.com/en/blog/introducing-red-hat-enterprise-linux-atomic-base-image" target="_blank" rel="noopener noreffer ">https://www.redhat.com/en/blog/introducing-red-hat-enterprise-linux-atomic-base-image</a><br>
 Introducing the Red Hat Enterprise Linux Atomic Base Image</p>
 <p>With YUM (Before)</p>
@@ -12,14 +23,33 @@ RUN microdnf --enablerepo=rhel-7-server-rpms \\
 install java-1.8.0-openjdk-headless --nodocs ;\\
 microdnf clean all</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/02fa883c413b61cb71baa6480b32669b38d8aa46" target="_blank" rel="noopener noreffer "><code>02fa883</code></a> in My-Notes.</em></p>]]></description></item><item><title>Review: an atomic rant</title><link>https://blog.emecas.net/posts/2020-02-22-review-an-atomic-rant/</link><pubDate>Sat, 22 Feb 2020 16:45:05 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-22-review-an-atomic-rant/</guid><description><![CDATA[<p>Review: an atomic rant<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/02fa883c413b61cb71baa6480b32669b38d8aa46" target="_blank" rel="noopener noreffer "><code>02fa883</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>Review: an atomic rant</title>
+    <link>http://localhost:1313/posts/2020-02-22-review-an-atomic-rant/</link>
+    <pubDate>Sat, 22 Feb 2020 16:45:05 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-02-22-review-an-atomic-rant/</guid>
+    <description><![CDATA[<p>Review: an atomic rant<br>
 <a href="https://nateware.com/2010/02/18/an-atomic-rant/" target="_blank" rel="noopener noreffer ">https://nateware.com/2010/02/18/an-atomic-rant/</a></p>
 <p>Issue #12 in emecas/commitit, open, opened on 2020-02-22.<br>
 <a href="https://github.com/emecas/commitit/issues/12" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/12</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/12" target="_blank" rel="noopener noreffer ">#12</a> in emecas/commitit, opened on 2020-02-22.</em></p>]]></description></item><item><title>Java 9 Variable Handles</title><link>https://blog.emecas.net/posts/2018-12-18-java-9-variable-handles/</link><pubDate>Tue, 18 Dec 2018 14:02:25 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-12-18-java-9-variable-handles/</guid><description><![CDATA[<p>Java 9 Variable Handles Demystified<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/12" target="_blank" rel="noopener noreffer ">#12</a> in emecas/commitit, opened on 2020-02-22.</em></p>]]></description>
+</item>
+<item>
+    <title>Java 9 Variable Handles</title>
+    <link>http://localhost:1313/posts/2018-12-18-java-9-variable-handles/</link>
+    <pubDate>Tue, 18 Dec 2018 14:02:25 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2018-12-18-java-9-variable-handles/</guid>
+    <description><![CDATA[<p>Java 9 Variable Handles Demystified<br>
 <a href="https://www.baeldung.com/java-variable-handles" target="_blank" rel="noopener noreffer ">https://www.baeldung.com/java-variable-handles</a><br>
 Java 9 brought a number of new useful features for developers.</p>
 <p>One of those is the java.lang.invoke.VarHandle API – representing variable handles – which we’re going to explore in this article.</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/1e0c00b216938abc5d0c92decdf86cc8e56b64aa" target="_blank" rel="noopener noreffer "><code>1e0c00b</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/1e0c00b216938abc5d0c92decdf86cc8e56b64aa" target="_blank" rel="noopener noreffer "><code>1e0c00b</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

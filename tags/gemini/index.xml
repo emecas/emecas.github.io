@@ -1,18 +1,48 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Gemini - Tag - My Notes</title><link>https://blog.emecas.net/tags/gemini/</link><description>Gemini - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 23 Nov 2026 19:40:58 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/gemini/" rel="self" type="application/rss+xml"/><item><title>VoltAgent/awesome-agent-skills</title><link>https://blog.emecas.net/posts/2026-11-23-voltagent-awesome-agent-skills/</link><pubDate>Mon, 23 Nov 2026 19:40:58 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-23-voltagent-awesome-agent-skills/</guid><description><![CDATA[<p>VoltAgent/awesome-agent-skills<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Gemini - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/gemini/</link>
+        <description>Gemini - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 23 Nov 2026 19:40:58 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/gemini/" rel="self" type="application/rss+xml" /><item>
+    <title>VoltAgent/awesome-agent-skills</title>
+    <link>http://localhost:1313/posts/2026-11-23-voltagent-awesome-agent-skills/</link>
+    <pubDate>Mon, 23 Nov 2026 19:40:58 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-11-23-voltagent-awesome-agent-skills/</guid>
+    <description><![CDATA[<p>VoltAgent/awesome-agent-skills<br>
 A curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.<br>
 Repository by VoltAgent, created in 2025, with 37,517 stars and 4,221 forks. License: MIT. Starred on 2026-11-23.<br>
 Homepage: <a href="https://mobile-starterkit.getdesign.md/" target="_blank" rel="noopener noreffer ">https://mobile-starterkit.getdesign.md/</a><br>
 <a href="https://github.com/VoltAgent/awesome-agent-skills" target="_blank" rel="noopener noreffer ">https://github.com/VoltAgent/awesome-agent-skills</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-11-23: <a href="https://github.com/VoltAgent/awesome-agent-skills" target="_blank" rel="noopener noreffer ">VoltAgent/awesome-agent-skills</a>.</em></p>]]></description></item><item><title>haruiz/geminiworkshop</title><link>https://blog.emecas.net/posts/2024-09-22-haruiz-geminiworkshop/</link><pubDate>Sun, 22 Sep 2024 01:25:46 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-09-22-haruiz-geminiworkshop/</guid><description><![CDATA[<p>haruiz/geminiworkshop<br>
+<p><em>Source: starred on GitHub on 2026-11-23: <a href="https://github.com/VoltAgent/awesome-agent-skills" target="_blank" rel="noopener noreffer ">VoltAgent/awesome-agent-skills</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>haruiz/geminiworkshop</title>
+    <link>http://localhost:1313/posts/2024-09-22-haruiz-geminiworkshop/</link>
+    <pubDate>Sun, 22 Sep 2024 01:25:46 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-09-22-haruiz-geminiworkshop/</guid>
+    <description><![CDATA[<p>haruiz/geminiworkshop<br>
 This repository contains the code for a workshop on Generative AI using Gemini.<br>
 Jupyter Notebook repository by haruiz, created in 2024, with 11 stars and 3 forks. Starred on 2024-09-22.<br>
 <a href="https://github.com/haruiz/geminiworkshop" target="_blank" rel="noopener noreffer ">https://github.com/haruiz/geminiworkshop</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2024-09-22: <a href="https://github.com/haruiz/geminiworkshop" target="_blank" rel="noopener noreffer ">haruiz/geminiworkshop</a>.</em></p>]]></description></item><item><title>ChatGPT and Gemini are cool, but they're not where the future of AI is heading</title><link>https://blog.emecas.net/posts/2024-03-12-chatgpt-and-gemini-are-cool-but-they-re-not-where-the-future/</link><pubDate>Tue, 12 Mar 2024 00:50:49 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-03-12-chatgpt-and-gemini-are-cool-but-they-re-not-where-the-future/</guid><description><![CDATA[<p>ChatGPT and Gemini are cool, but they&rsquo;re not where the future of AI is heading<br>
+<p><em>Source: starred on GitHub on 2024-09-22: <a href="https://github.com/haruiz/geminiworkshop" target="_blank" rel="noopener noreffer ">haruiz/geminiworkshop</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>ChatGPT and Gemini are cool, but they&#39;re not where the future of AI is heading</title>
+    <link>http://localhost:1313/posts/2024-03-12-chatgpt-and-gemini-are-cool-but-they-re-not-where-the-future/</link>
+    <pubDate>Tue, 12 Mar 2024 00:50:49 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-03-12-chatgpt-and-gemini-are-cool-but-they-re-not-where-the-future/</guid>
+    <description><![CDATA[<p>ChatGPT and Gemini are cool, but they&rsquo;re not where the future of AI is heading<br>
 <a href="https://www.xda-developers.com/chatgpt-gemini-future-of-ai/" target="_blank" rel="noopener noreffer ">https://www.xda-developers.com/chatgpt-gemini-future-of-ai/</a></p>
 <p>The future of AI is almost certainly going to be models trained for specific tasks, rather than general-purpose LLMs</p>
 <p>Issue #145 in emecas/commitit, open, opened on 2024-03-12.<br>
 <a href="https://github.com/emecas/commitit/issues/145" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/145</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/145" target="_blank" rel="noopener noreffer ">#145</a> in emecas/commitit, opened on 2024-03-12.</em></p>]]></description></item></channel></rss>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/145" target="_blank" rel="noopener noreffer ">#145</a> in emecas/commitit, opened on 2024-03-12.</em></p>]]></description>
+</item>
+</channel>
+</rss>

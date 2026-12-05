@@ -1,6 +1,20 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Inspiron - Tag - My Notes</title><link>https://blog.emecas.net/tags/inspiron/</link><description>Inspiron - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sat, 02 Feb 2019 17:08:29 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/inspiron/" rel="self" type="application/rss+xml"/><item><title>RaitaroH/DELL-Inspiron-Gaming-7567</title><link>https://blog.emecas.net/posts/2019-02-02-raitaroh-dell-inspiron-gaming-7567/</link><pubDate>Sat, 02 Feb 2019 17:08:29 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-02-02-raitaroh-dell-inspiron-gaming-7567/</guid><description><![CDATA[<p>RaitaroH/DELL-Inspiron-Gaming-7567<br>
-How does DELL Inspiron Gaming 7567 perform with Linux on it.<br>
-Repository by RaitaroH, created in 2018, with 10 stars and 2 forks. License: GPL-3.0. Starred on 2019-02-02.<br>
-<a href="https://github.com/RaitaroH/DELL-Inspiron-Gaming-7567" target="_blank" rel="noopener noreffer ">https://github.com/RaitaroH/DELL-Inspiron-Gaming-7567</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-02-02: <a href="https://github.com/RaitaroH/DELL-Inspiron-Gaming-7567" target="_blank" rel="noopener noreffer ">RaitaroH/DELL-Inspiron-Gaming-7567</a>.</em></p>]]></description></item></channel></rss>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Inspiron - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/inspiron/</link>
+        <description>Inspiron - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sat, 02 Feb 2019 17:08:29 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/inspiron/" rel="self" type="application/rss+xml" /><item>
+    <title>RaitaroH/DELL-Inspiron-Gaming-7567</title>
+    <link>http://localhost:1313/posts/2019-02-02-raitaroh-dell-inspiron-gaming-7567/</link>
+    <pubDate>Sat, 02 Feb 2019 17:08:29 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-02-02-raitaroh-dell-inspiron-gaming-7567/</guid>
+    <description><![CDATA[<p>RaitaroH/DELL-Inspiron-Gaming-7567</p>
+<p><a class="note-image note-image-logo" href="https://www.notebookcheck.net/fileadmin/Notebooks/Dell/Inspiron_15_7000_7567_Gaming_i57300HQ_GTX1050/pic3.jpg" title="https://www.notebookcheck.net/fileadmin/Notebooks/Dell/Inspiron_15_7000_7567_Gaming_i57300HQ_GTX1050/pic3.jpg"></a></p>
+<p>How does DELL Inspiron Gaming 7567 perform with Linux on it.</p>
+<p>RaitaroH&rsquo;s account of the laptop (Core i7-7700HQ, GeForce GTX 1050 Ti, 1080p IPS screen) running Linux: it runs well, with a few surprises, such as an added NVMe SSD the laptop doesn&rsquo;t support, and a hinge that opens with one hand (its README).</p>
+<p>Repository by RaitaroH, created in 2018, with 10 stars and 2 forks. License: GPL-3.0. Starred on 2019-02-02.<br>
+<a href="https://github.com/RaitaroH/DELL-Inspiron-Gaming-7567" target="_blank" rel="noopener noreffer ">https://github.com/RaitaroH/DELL-Inspiron-Gaming-7567</a></p>]]></description>
+</item>
+</channel>
+</rss>

@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Speech - Tag - My Notes</title><link>https://blog.emecas.net/tags/speech/</link><description>Speech - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 18 Oct 2023 12:52:42 -0400</lastBuildDate><atom:link href="https://blog.emecas.net/tags/speech/" rel="self" type="application/rss+xml"/><item><title>Whisper</title><link>https://blog.emecas.net/posts/2023-10-18-whisper/</link><pubDate>Wed, 18 Oct 2023 12:52:42 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-10-18-whisper/</guid><description><![CDATA[<p>Whisper: Robust Speech Recognition via Large-Scale Weak Supervision<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Speech - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/speech/</link>
+        <description>Speech - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 18 Oct 2023 12:52:42 -0400</lastBuildDate><atom:link href="http://localhost:1313/tags/speech/" rel="self" type="application/rss+xml" /><item>
+    <title>Whisper</title>
+    <link>http://localhost:1313/posts/2023-10-18-whisper/</link>
+    <pubDate>Wed, 18 Oct 2023 12:52:42 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2023-10-18-whisper/</guid>
+    <description><![CDATA[<p>Whisper: Robust Speech Recognition via Large-Scale Weak Supervision<br>
 <a href="https://github.com/openai/whisper" target="_blank" rel="noopener noreffer ">https://github.com/openai/whisper</a> <a class="star-note-link" href="/posts/2023-10-18-openai-whisper/" title="openai/whisper: my star note">★&nbsp;star&nbsp;note</a></p>
 <p>[Blog] : <a href="https://openai.com/blog/whisper" target="_blank" rel="noopener noreffer ">https://openai.com/blog/whisper</a></p>
 <p>[Paper] : <a href="https://arxiv.org/abs/2212.04356" target="_blank" rel="noopener noreffer ">https://arxiv.org/abs/2212.04356</a></p>
@@ -6,19 +17,46 @@
 <p>[Colab example] : <a href="https://colab.research.google.com/github/openai/whisper/blob/master/notebooks/LibriSpeech.ipynb" target="_blank" rel="noopener noreffer ">https://colab.research.google.com/github/openai/whisper/blob/master/notebooks/LibriSpeech.ipynb</a></p>
 <p>Whisper is a general-purpose speech recognition model. It is trained on a large dataset of diverse audio and is also a multitasking model that can perform multilingual speech recognition, speech translation, and language identification.</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/2adf5fabcdf8ce3614c5a196e38ffbdb9422617d" target="_blank" rel="noopener noreffer "><code>2adf5fa</code></a> in My-Notes.</em></p>]]></description></item><item><title>openai/whisper</title><link>https://blog.emecas.net/posts/2023-10-18-openai-whisper/</link><pubDate>Wed, 18 Oct 2023 16:48:05 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-10-18-openai-whisper/</guid><description><![CDATA[<p>openai/whisper<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/2adf5fabcdf8ce3614c5a196e38ffbdb9422617d" target="_blank" rel="noopener noreffer "><code>2adf5fa</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>openai/whisper</title>
+    <link>http://localhost:1313/posts/2023-10-18-openai-whisper/</link>
+    <pubDate>Wed, 18 Oct 2023 16:48:05 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2023-10-18-openai-whisper/</guid>
+    <description><![CDATA[<p>openai/whisper<br>
 Robust Speech Recognition via Large-Scale Weak Supervision<br>
 Python repository by openai, created in 2022, with 112,383 stars and 13,605 forks. License: MIT. Starred on 2023-10-18.<br>
 <a href="https://github.com/openai/whisper" target="_blank" rel="noopener noreffer ">https://github.com/openai/whisper</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2023-10-18: <a href="https://github.com/openai/whisper" target="_blank" rel="noopener noreffer ">openai/whisper</a>.</em></p>]]></description></item><item><title>OptiKey : Full computer control and speech with your eyes</title><link>https://blog.emecas.net/posts/2017-06-23-optikey-full-computer-control-and-speech-with-your-eyes/</link><pubDate>Fri, 23 Jun 2017 08:58:32 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-06-23-optikey-full-computer-control-and-speech-with-your-eyes/</guid><description><![CDATA[<p>OptiKey<br>
+<p><em>Source: starred on GitHub on 2023-10-18: <a href="https://github.com/openai/whisper" target="_blank" rel="noopener noreffer ">openai/whisper</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>OptiKey : Full computer control and speech with your eyes</title>
+    <link>http://localhost:1313/posts/2017-06-23-optikey-full-computer-control-and-speech-with-your-eyes/</link>
+    <pubDate>Fri, 23 Jun 2017 08:58:32 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-06-23-optikey-full-computer-control-and-speech-with-your-eyes/</guid>
+    <description><![CDATA[<p>OptiKey<br>
 <a href="https://github.com/OptiKey/OptiKey/wiki" target="_blank" rel="noopener noreffer ">https://github.com/OptiKey/OptiKey/wiki</a><br>
 Full computer control and speech with your eyes <a href="http://www.optikey.org" target="_blank" rel="noopener noreffer ">http://www.optikey.org</a></p>
 <p>OptiKey is an assistive on-screen keyboard which runs on Windows. It is designed to be used with a low cost eye-tracking device to bring keyboard control, mouse control and speech to people with motor and speech limitations, such as people living with Amyotrophic Lateral Sclerosis (ALS) / Motor Neuron Disease (MND).</p>
-<p>OptiKey was written to challenge the outrageously expensive, unreliable and difficult to use AAC (alternative and augmentative communication) products on the market. It is, therefore, fully open-source and free. Forever.</p>]]></description></item><item><title>OptiKey/OptiKey</title><link>https://blog.emecas.net/posts/2017-06-20-optikey-optikey/</link><pubDate>Tue, 20 Jun 2017 13:16:55 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-06-20-optikey-optikey/</guid><description><![CDATA[<p>OptiKey/OptiKey</p>
+<p>OptiKey was written to challenge the outrageously expensive, unreliable and difficult to use AAC (alternative and augmentative communication) products on the market. It is, therefore, fully open-source and free. Forever.</p>]]></description>
+</item>
+<item>
+    <title>OptiKey/OptiKey</title>
+    <link>http://localhost:1313/posts/2017-06-20-optikey-optikey/</link>
+    <pubDate>Tue, 20 Jun 2017 13:16:55 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-06-20-optikey-optikey/</guid>
+    <description><![CDATA[<p>OptiKey/OptiKey</p>
 <p><a class="note-image note-image-logo" href="http://www.optikey.org" title="http://www.optikey.org"></a></p>
 <p>OptiKey - Full computer control and speech with your eyes</p>
 <p>OptiKey is a free on-screen keyboard for Windows, made for people with Motor Neuron Disease: with an eye tracker they can type, speak and control the computer with their eyes alone. It also works with a mouse or a webcam (its README). Related star: <a href="https://github.com/cmauri/eviacam" target="_blank" rel="noopener noreffer ">https://github.com/cmauri/eviacam</a> <a class="star-note-link" href="/posts/2017-06-20-cmauri-eviacam/" title="cmauri/eviacam: my star note">★&nbsp;star&nbsp;note</a>.</p>
 <p>C# repository by OptiKey, created in 2014, with 4,429 stars and 512 forks. License: GPL-3.0. Starred on 2017-06-20.<br>
 Homepage: <a href="http://www.optikey.org" target="_blank" rel="noopener noreffer ">http://www.optikey.org</a><br>
-<a href="https://github.com/OptiKey/OptiKey" target="_blank" rel="noopener noreffer ">https://github.com/OptiKey/OptiKey</a></p>]]></description></item></channel></rss>
+<a href="https://github.com/OptiKey/OptiKey" target="_blank" rel="noopener noreffer ">https://github.com/OptiKey/OptiKey</a></p>]]></description>
+</item>
+</channel>
+</rss>

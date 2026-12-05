@@ -1,3 +1,17 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Acquire - Tag - My Notes</title><link>https://blog.emecas.net/tags/acquire/</link><description>Acquire - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 15 Jun 2015 09:50:57 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/acquire/" rel="self" type="application/rss+xml"/><item><title>nhl/link-move</title><link>https://blog.emecas.net/posts/2015-06-15-nhl-link-move/</link><pubDate>Mon, 15 Jun 2015 09:50:57 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2015-06-15-nhl-link-move/</guid><description><![CDATA[<p>nhl/link-move</p>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Acquire - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/acquire/</link>
+        <description>Acquire - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 15 Jun 2015 09:50:57 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/acquire/" rel="self" type="application/rss+xml" /><item>
+    <title>nhl/link-move</title>
+    <link>http://localhost:1313/posts/2015-06-15-nhl-link-move/</link>
+    <pubDate>Mon, 15 Jun 2015 09:50:57 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2015-06-15-nhl-link-move/</guid>
+    <description><![CDATA[<p>nhl/link-move</p>
 <p>A model-driven dynamically-configurable framework to acquire data from external sources and save it to your database.</p>
-<p>Its main use is in domain-driven design, keeping related models of different bounded contexts in sync, though it also works as a general ETL framework. It reuses your Apache Cayenne mapping for the target database, so you only describe the source, and reads JDBC, XML, JSON and CSV sources (its README). Cayenne is another star: <a href="https://github.com/apache/cayenne" target="_blank" rel="noopener noreffer ">https://github.com/apache/cayenne</a> <a class="star-note-link" href="/posts/2017-10-11-apache-cayenne/" title="apache/cayenne: my star note">★&nbsp;star&nbsp;note</a>.</p>]]></description></item></channel></rss>
+<p>Its main use is in domain-driven design, keeping related models of different bounded contexts in sync, though it also works as a general ETL framework. It reuses your Apache Cayenne mapping for the target database, so you only describe the source, and reads JDBC, XML, JSON and CSV sources (its README). Cayenne is another star: <a href="https://github.com/apache/cayenne" target="_blank" rel="noopener noreffer ">https://github.com/apache/cayenne</a> <a class="star-note-link" href="/posts/2017-10-11-apache-cayenne/" title="apache/cayenne: my star note">★&nbsp;star&nbsp;note</a>.</p>]]></description>
+</item>
+</channel>
+</rss>

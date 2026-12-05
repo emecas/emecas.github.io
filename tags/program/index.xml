@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Program - Tag - My Notes</title><link>https://blog.emecas.net/tags/program/</link><description>Program - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 17 Oct 2024 14:14:06 -0400</lastBuildDate><atom:link href="https://blog.emecas.net/tags/program/" rel="self" type="application/rss+xml"/><item><title>Hey</title><link>https://blog.emecas.net/posts/2024-10-17-hey/</link><pubDate>Thu, 17 Oct 2024 14:14:06 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-10-17-hey/</guid><description><![CDATA[<p>Hey<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Program - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/program/</link>
+        <description>Program - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 17 Oct 2024 14:14:06 -0400</lastBuildDate><atom:link href="http://localhost:1313/tags/program/" rel="self" type="application/rss+xml" /><item>
+    <title>Hey</title>
+    <link>http://localhost:1313/posts/2024-10-17-hey/</link>
+    <pubDate>Thu, 17 Oct 2024 14:14:06 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-10-17-hey/</guid>
+    <description><![CDATA[<p>Hey<br>
 <a href="https://github.com/rakyll/hey" target="_blank" rel="noopener noreffer ">https://github.com/rakyll/hey</a> <a class="star-note-link" href="/posts/2024-10-17-rakyll-hey/" title="rakyll/hey: my star note">★&nbsp;star&nbsp;note</a></p>
 <p>hey is a tiny program that sends some load to a web application.</p>
 <p>hey was originally called boom and was influenced from Tarek Ziade&rsquo;s tool at tarekziade/boom.</p>
@@ -6,11 +17,27 @@
 To preserve the name for its original owner, we renamed this project to hey.</p>
 <p>Previously known as github.com/rakyll/boom.</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/a637379bba8aa1cbe9af900c9e049c7e6517c7fa" target="_blank" rel="noopener noreffer "><code>a637379</code></a> in My-Notes.</em></p>]]></description></item><item><title>[Review] Compass Volunteer Program</title><link>https://blog.emecas.net/posts/2022-10-11-review-compass-volunteer-program/</link><pubDate>Tue, 11 Oct 2022 17:52:39 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-10-11-review-compass-volunteer-program/</guid><description><![CDATA[<p>[Review] Compass Volunteer Program<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/a637379bba8aa1cbe9af900c9e049c7e6517c7fa" target="_blank" rel="noopener noreffer "><code>a637379</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>[Review] Compass Volunteer Program</title>
+    <link>http://localhost:1313/posts/2022-10-11-review-compass-volunteer-program/</link>
+    <pubDate>Tue, 11 Oct 2022 17:52:39 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2022-10-11-review-compass-volunteer-program/</guid>
+    <description><![CDATA[<p>[Review] Compass Volunteer Program<br>
 Link:  <a href="https://compassprobono.org/join-us/volunteer/" target="_blank" rel="noopener noreffer ">https://compassprobono.org/join-us/volunteer/</a></p>
 <p>Text:</p>
 <p>A unique opportunity to use your experience and business skills to address the biggest issues facing local nonprofit leaders</p>
-<p>Compass volunteers are professionals first, representing a uniquely high-caliber set of socially engaged people. We actively recruit talent from a variety of backgrounds and experience levels. At Compass, we take particular pride in the diversity of our community of volunteers, which includes proven consultants and business professionals, top-tier MBAs, lawyers, and professionals with advanced degrees – of all ages and from various career tracks. And, our clients value the diversity of our perspective as well.</p>]]></description></item><item><title>[Follow] Docker Community Leders and Captains Programs</title><link>https://blog.emecas.net/posts/2022-09-01-follow-docker-community-leders-and-captains-programs/</link><pubDate>Thu, 01 Sep 2022 16:14:24 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-09-01-follow-docker-community-leders-and-captains-programs/</guid><description><![CDATA[<p>[Follow] Docker Community Leders and Captains Programs<br>
+<p>Compass volunteers are professionals first, representing a uniquely high-caliber set of socially engaged people. We actively recruit talent from a variety of backgrounds and experience levels. At Compass, we take particular pride in the diversity of our community of volunteers, which includes proven consultants and business professionals, top-tier MBAs, lawyers, and professionals with advanced degrees – of all ages and from various career tracks. And, our clients value the diversity of our perspective as well.</p>]]></description>
+</item>
+<item>
+    <title>[Follow] Docker Community Leders and Captains Programs</title>
+    <link>http://localhost:1313/posts/2022-09-01-follow-docker-community-leders-and-captains-programs/</link>
+    <pubDate>Thu, 01 Sep 2022 16:14:24 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2022-09-01-follow-docker-community-leders-and-captains-programs/</guid>
+    <description><![CDATA[<p>[Follow] Docker Community Leders and Captains Programs<br>
 Aurélien Suarez 🐳<br>
 12:09 PM</p>
 <p>Join the Docker Community Leaders Program : <a href="https://dockr.ly/3R4Bz2W" target="_blank" rel="noopener noreffer ">https://dockr.ly/3R4Bz2W</a></p>
@@ -24,24 +51,56 @@ Awards</p>
 12:14 PM</p>
 <p>@Mohammad-Ali A&rsquo;râbi: <a href="https://tulu.la/chat/docker-000014/u/mohammad-ali-a-rabi-000p2i" target="_blank" rel="noopener noreffer ">https://tulu.la/chat/docker-000014/u/mohammad-ali-a-rabi-000p2i</a> &amp; @Camilla Martins: <a href="https://tulu.la/chat/docker-000014/u/camilla-martins-000hhi" target="_blank" rel="noopener noreffer ">https://tulu.la/chat/docker-000014/u/camilla-martins-000hhi</a> congrats!!</p>
 <p>Issue #105 in emecas/commitit, open, opened on 2022-09-01. Labels: WIP, P-High.<br>
-<a href="https://github.com/emecas/commitit/issues/105" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/105</a></p>]]></description></item><item><title>Involvement in IEEE Mentoring Program</title><link>https://blog.emecas.net/posts/2022-07-28-involvement-in-ieee-mentoring-program/</link><pubDate>Thu, 28 Jul 2022 20:06:23 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-07-28-involvement-in-ieee-mentoring-program/</guid><description><![CDATA[<p>Involvement in IEEE Mentoring Program<br>
+<a href="https://github.com/emecas/commitit/issues/105" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/105</a></p>]]></description>
+</item>
+<item>
+    <title>Involvement in IEEE Mentoring Program</title>
+    <link>http://localhost:1313/posts/2022-07-28-involvement-in-ieee-mentoring-program/</link>
+    <pubDate>Thu, 28 Jul 2022 20:06:23 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2022-07-28-involvement-in-ieee-mentoring-program/</guid>
+    <description><![CDATA[<p>Involvement in IEEE Mentoring Program<br>
 References:</p>
 <p>- WEB - Home Membership : <a href="https://www.ieee.org/membership.htmlMentoring" target="_blank" rel="noopener noreffer ">https://www.ieee.org/membership.htmlMentoring</a><br>
 <a href="https://www.ieee.org/membership/mentoring.html" target="_blank" rel="noopener noreffer ">https://www.ieee.org/membership/mentoring.html</a></p>
 <p>- Definition<br>
-The IEEE Mentoring Program is an online program that facilitates the matching of IEEE members for the purpose of establishing a mentoring partnership. Participation in the program is completely voluntary and open to all IEEE members (all grades) and Society Affiliates. To participate in the IEEE Mentoring Program, visit IEEE Collabratec: <a href="https://ieee-collabratec.ieee.org/?utm_source=MGA&amp;utm_medium=Website&amp;utm_campaign=MentorProgram_41215&amp;utm_content=Link&amp;utm_term=Organic&amp;WT.mc_id=MGA_Website_Link_Organic_MentorProgram_41215%c2%ae" target="_blank" rel="noopener noreffer ">https://ieee-collabratec.ieee.org/?utm_source=MGA&utm_medium=Website&utm_campaign=MentorProgram_41215&utm_content=Link&utm_term=Organic&WT.mc_id=MGA_Website_Link_Organic_MentorProgram_41215®</a> and sign in with your IEEE Account.</p>]]></description></item><item><title>ytdl-org/youtube-dl</title><link>https://blog.emecas.net/posts/2021-01-19-ytdl-org-youtube-dl/</link><pubDate>Tue, 19 Jan 2021 03:44:30 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2021-01-19-ytdl-org-youtube-dl/</guid><description><![CDATA[<p>ytdl-org/youtube-dl<br>
+The IEEE Mentoring Program is an online program that facilitates the matching of IEEE members for the purpose of establishing a mentoring partnership. Participation in the program is completely voluntary and open to all IEEE members (all grades) and Society Affiliates. To participate in the IEEE Mentoring Program, visit IEEE Collabratec: <a href="https://ieee-collabratec.ieee.org/?utm_source=MGA&amp;utm_medium=Website&amp;utm_campaign=MentorProgram_41215&amp;utm_content=Link&amp;utm_term=Organic&amp;WT.mc_id=MGA_Website_Link_Organic_MentorProgram_41215%c2%ae" target="_blank" rel="noopener noreffer ">https://ieee-collabratec.ieee.org/?utm_source=MGA&utm_medium=Website&utm_campaign=MentorProgram_41215&utm_content=Link&utm_term=Organic&WT.mc_id=MGA_Website_Link_Organic_MentorProgram_41215®</a> and sign in with your IEEE Account.</p>]]></description>
+</item>
+<item>
+    <title>ytdl-org/youtube-dl</title>
+    <link>http://localhost:1313/posts/2021-01-19-ytdl-org-youtube-dl/</link>
+    <pubDate>Tue, 19 Jan 2021 03:44:30 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2021-01-19-ytdl-org-youtube-dl/</guid>
+    <description><![CDATA[<p>ytdl-org/youtube-dl<br>
 Command-line program to download videos from YouTube.com and other video sites<br>
 Python repository by ytdl-org, created in 2010, with 141,526 stars and 10,685 forks. License: Unlicense. Starred on 2021-01-19.<br>
 Homepage: <a href="http://ytdl-org.github.io/youtube-dl/" target="_blank" rel="noopener noreffer ">http://ytdl-org.github.io/youtube-dl/</a><br>
 <a href="https://github.com/ytdl-org/youtube-dl" target="_blank" rel="noopener noreffer ">https://github.com/ytdl-org/youtube-dl</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2021-01-19: <a href="https://github.com/ytdl-org/youtube-dl" target="_blank" rel="noopener noreffer ">ytdl-org/youtube-dl</a>.</em></p>]]></description></item><item><title>docker-library/official-images</title><link>https://blog.emecas.net/posts/2020-02-15-docker-library-official-images/</link><pubDate>Sat, 15 Feb 2020 10:51:20 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-15-docker-library-official-images/</guid><description><![CDATA[<p>docker-library/official-images<br>
+<p><em>Source: starred on GitHub on 2021-01-19: <a href="https://github.com/ytdl-org/youtube-dl" target="_blank" rel="noopener noreffer ">ytdl-org/youtube-dl</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>docker-library/official-images</title>
+    <link>http://localhost:1313/posts/2020-02-15-docker-library-official-images/</link>
+    <pubDate>Sat, 15 Feb 2020 10:51:20 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-02-15-docker-library-official-images/</guid>
+    <description><![CDATA[<p>docker-library/official-images<br>
 Primary source of truth for the Docker &ldquo;Official Images&rdquo; program<br>
 Shell repository by docker-library, created in 2013, with 7,040 stars and 2,544 forks. License: Apache-2.0. Starred on 2020-02-15.<br>
 Homepage: <a href="https://hub.docker.com/u/library" target="_blank" rel="noopener noreffer ">https://hub.docker.com/u/library</a><br>
 <a href="https://github.com/docker-library/official-images" target="_blank" rel="noopener noreffer ">https://github.com/docker-library/official-images</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-02-15: <a href="https://github.com/docker-library/official-images" target="_blank" rel="noopener noreffer ">docker-library/official-images</a>.</em></p>]]></description></item><item><title>Telework VA</title><link>https://blog.emecas.net/posts/2017-02-28-telework-va/</link><pubDate>Tue, 28 Feb 2017 17:18:38 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-02-28-telework-va/</guid><description><![CDATA[<p>Telework VA<br>
+<p><em>Source: starred on GitHub on 2020-02-15: <a href="https://github.com/docker-library/official-images" target="_blank" rel="noopener noreffer ">docker-library/official-images</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Telework VA</title>
+    <link>http://localhost:1313/posts/2017-02-28-telework-va/</link>
+    <pubDate>Tue, 28 Feb 2017 17:18:38 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-02-28-telework-va/</guid>
+    <description><![CDATA[<p>Telework VA<br>
 <a href="http://www.teleworkva.org/" target="_blank" rel="noopener noreffer ">http://www.teleworkva.org/</a><br>
 The most productive workers aren&rsquo;t always at work</p>
 <p>For Teleworkers</p>
@@ -54,4 +113,7 @@ How to Telework Successfully<br>
 Frequently Asked Questions<br>
 <a href="http://teleworkva.org/forTeleworkers/faq.aspx" target="_blank" rel="noopener noreffer ">http://teleworkva.org/forTeleworkers/faq.aspx</a></p>
 <p>Think you might like to become a teleworker? You&rsquo;re about to find out everything you need to know to get started.</p>
-<p>Telework!VA offers tips and guidelines to help you launch a new teleworking program at your company. Or if you&rsquo;re already teleworking, this is the place to find ideas about how you can benefit even more from your experience.</p>]]></description></item></channel></rss>
+<p>Telework!VA offers tips and guidelines to help you launch a new teleworking program at your company. Or if you&rsquo;re already teleworking, this is the place to find ideas about how you can benefit even more from your experience.</p>]]></description>
+</item>
+</channel>
+</rss>

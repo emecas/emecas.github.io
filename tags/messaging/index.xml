@@ -1,15 +1,42 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Messaging - Tag - My Notes</title><link>https://blog.emecas.net/tags/messaging/</link><description>Messaging - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 11 Jun 2019 20:11:39 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/messaging/" rel="self" type="application/rss+xml"/><item><title>nats-io/nats-server</title><link>https://blog.emecas.net/posts/2019-06-11-nats-io-nats-server/</link><pubDate>Tue, 11 Jun 2019 20:11:39 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-06-11-nats-io-nats-server/</guid><description><![CDATA[<p>nats-io/nats-server<br>
-High-Performance server for NATS.io, the cloud and edge native messaging system.<br>
-Go repository by nats-io, created in 2012, with 21,030 stars and 2,034 forks. License: Apache-2.0. Starred on 2019-06-11.<br>
-Homepage: <a href="https://nats.io" target="_blank" rel="noopener noreffer ">https://nats.io</a><br>
-<a href="https://github.com/nats-io/nats-server" target="_blank" rel="noopener noreffer ">https://github.com/nats-io/nats-server</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-06-11: <a href="https://github.com/nats-io/nats-server" target="_blank" rel="noopener noreffer ">nats-io/nats-server</a>.</em></p>]]></description></item><item><title>NATS</title><link>https://blog.emecas.net/posts/2019-06-11-nats/</link><pubDate>Tue, 11 Jun 2019 15:50:04 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-06-11-nats/</guid><description><![CDATA[<p>NATS<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Messaging - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/messaging/</link>
+        <description>Messaging - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 11 Jun 2019 20:11:39 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/messaging/" rel="self" type="application/rss+xml" /><item>
+    <title>nats-io/nats-server</title>
+    <link>http://localhost:1313/posts/2019-06-11-nats-io-nats-server/</link>
+    <pubDate>Tue, 11 Jun 2019 20:11:39 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-06-11-nats-io-nats-server/</guid>
+    <description><![CDATA[<p>nats-io/nats-server</p>
+<p><a class="note-image note-image-logo" href="https://nats.io" title="https://nats.io"></a></p>
+<p>High-Performance server for NATS.io, the cloud and edge native messaging system.</p>
+<p>NATS is a communications system for digital systems, services and devices, part of the Cloud Native Computing Foundation, with clients in over 40 languages; its server runs on premises, in the cloud, at the edge and even on a Raspberry Pi (its README). Its Java client and its website are other stars: <a href="https://github.com/nats-io/nats.java" target="_blank" rel="noopener noreffer ">https://github.com/nats-io/nats.java</a> <a class="star-note-link" href="/posts/2019-06-11-nats-io-nats-java/" title="nats-io/nats.java: my star note">★&nbsp;star&nbsp;note</a> and <a href="https://github.com/nats-io/nats-site" target="_blank" rel="noopener noreffer ">https://github.com/nats-io/nats-site</a> <a class="star-note-link" href="/posts/2019-06-11-nats-io-nats-site/" title="nats-io/nats-site: my star note">★&nbsp;star&nbsp;note</a>.</p>]]></description>
+</item>
+<item>
+    <title>NATS</title>
+    <link>http://localhost:1313/posts/2019-06-11-nats/</link>
+    <pubDate>Tue, 11 Jun 2019 15:50:04 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-06-11-nats/</guid>
+    <description><![CDATA[<p>NATS<br>
 <a href="https://nats.io/" target="_blank" rel="noopener noreffer ">https://nats.io/</a><br>
 NATS is a family of open source products that are tightly integrated but can be deployed independently. NATS is being deployed globally by thousands of companies, spanning innovative use-cases including: Mobile apps, Microservices and Cloud Native, and IoT.</p>
 <p>NATS is also available as a global communications system called NGS. Get Started today for free at NGS Signup.</p>
-<p>The core NATS Server acts as a central nervous system for building distributed applications. There are dozens of clients ranging from Java, .NET, to GO. NATS Streaming extends the platform to provide for real-time streaming &amp; big data use-cases.</p>]]></description></item><item><title>Restcomm is the Open Source Cloud Communications platform</title><link>https://blog.emecas.net/posts/2017-03-17-restcomm-is-the-open-source-cloud-communications-platform/</link><pubDate>Fri, 17 Mar 2017 14:08:16 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-03-17-restcomm-is-the-open-source-cloud-communications-platform/</guid><description><![CDATA[<p>Restcomm is the Open Source Cloud Communications platform<br>
+<p>The core NATS Server acts as a central nervous system for building distributed applications. There are dozens of clients ranging from Java, .NET, to GO. NATS Streaming extends the platform to provide for real-time streaming &amp; big data use-cases.</p>]]></description>
+</item>
+<item>
+    <title>Restcomm is the Open Source Cloud Communications platform</title>
+    <link>http://localhost:1313/posts/2017-03-17-restcomm-is-the-open-source-cloud-communications-platform/</link>
+    <pubDate>Fri, 17 Mar 2017 14:08:16 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-03-17-restcomm-is-the-open-source-cloud-communications-platform/</guid>
+    <description><![CDATA[<p>Restcomm is the Open Source Cloud Communications platform<br>
 <a href="https://www.restcomm.com/product/" target="_blank" rel="noopener noreffer ">https://www.restcomm.com/product/</a></p>
 <p>Restcomm is a next generation Cloud Communications Platform to rapidly build voice and text messaging applications, using mainstream web development skills. Restcomm is a turnkey Cloud Communications solution from Telestax, Inc.</p>
 <p>Restcomm is the Open Source Cloud Communications platform.</p>
-<p>Developers: Build, test and sell your next telephony app on the Restcomm App Store in a matter of hours. Focus on creating, not babysitting. Let service providers be your sales force.</p>]]></description></item></channel></rss>
+<p>Developers: Build, test and sell your next telephony app on the Restcomm App Store in a matter of hours. Focus on creating, not babysitting. Let service providers be your sales force.</p>]]></description>
+</item>
+</channel>
+</rss>

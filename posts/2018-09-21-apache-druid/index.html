@@ -1,14 +1,259 @@
-<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name=robots content="noodp"><title>Apache Druid - My Notes</title><meta name=Description content="Apache Druid (incubating) Apache Druid (incubating) is a high performance analytics data store for event-driven data. Overview Druid is primarily used to…"><meta property="og:url" content="https://blog.emecas.net/posts/2018-09-21-apache-druid/"><meta property="og:site_name" content="My Notes"><meta property="og:title" content="Apache Druid"><meta property="og:description" content="Apache Druid (incubating) Apache Druid (incubating) is a high performance analytics data store for event-driven data. Overview Druid is primarily used to…"><meta property="og:locale" content="en"><meta property="og:type" content="article"><meta property="article:section" content="posts"><meta property="article:published_time" content="2018-09-21T13:01:08-04:00"><meta property="article:modified_time" content="2026-12-03T16:26:41-05:00"><meta property="article:tag" content="Data"><meta property="article:tag" content="Store"><meta property="article:tag" content="Event-Driven"><meta property="article:tag" content="Analytics"><meta property="article:tag" content="Apache"><meta property="article:tag" content="Apache-Druid"><meta property="og:image" content="https://blog.emecas.net/cards/commit_hu_38d8993e798e9be4.png"><meta name=twitter:card content="summary_large_image"><meta name=twitter:image content="https://blog.emecas.net/cards/commit_hu_38d8993e798e9be4.png"><meta name=twitter:title content="Apache Druid"><meta name=twitter:description content="Apache Druid (incubating) Apache Druid (incubating) is a high performance analytics data store for event-driven data. Overview Druid is primarily used to…"><meta name=application-name content="My Notes"><meta name=apple-mobile-web-app-title content="My Notes"><meta name=referrer content="no-referrer"><meta name=theme-color content="#ffffff"><meta name=msapplication-TileColor content="#ffffff"><link rel="shortcut icon" type=image/x-icon href=/favicon.ico><link rel=icon type=image/png sizes=32x32 href=/favicon-32x32.png><link rel=icon type=image/png sizes=16x16 href=/favicon-16x16.png><link rel=apple-touch-icon sizes=180x180 href=/apple-touch-icon.png><link rel=manifest href=/site.webmanifest><link rel=canonical href=https://blog.emecas.net/posts/2018-09-21-apache-druid/><link rel=prev href=https://blog.emecas.net/posts/2018-09-20-quicktheories-quicktheories/><link rel=next href=https://blog.emecas.net/posts/2018-09-22-apache-casbin-jcasbin/><link rel=stylesheet href=/css/style.min.css><link rel=preload href=https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css as=style onload='this.onload=null,this.rel="stylesheet"'><noscript><link rel=stylesheet href=https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css></noscript><link rel=preload href=https://cdn.jsdelivr.net/npm/animate.css@4.1.1/animate.min.css as=style onload='this.onload=null,this.rel="stylesheet"'><noscript><link rel=stylesheet href=https://cdn.jsdelivr.net/npm/animate.css@4.1.1/animate.min.css></noscript><script type=application/ld+json>{"@context":"http://schema.org","@type":"BlogPosting","headline":"Apache Druid","inLanguage":"en","mainEntityOfPage":{"@type":"WebPage","@id":"https:\/\/blog.emecas.net\/posts\/2018-09-21-apache-druid\/"},"image":["https:\/\/blog.emecas.net\/images\/social-card.png"],"genre":"posts","keywords":"data, store, event-driven, analytics, apache, apache-druid, stream, query, repo, druid, olap, real-time, database","wordcount":569,"url":"https:\/\/blog.emecas.net\/posts\/2018-09-21-apache-druid\/","datePublished":"2018-09-21T13:01:08-04:00","dateModified":"2026-12-03T16:26:41-05:00","publisher":{"@type":"Organization","name":"emecas","logo":"https:\/\/blog.emecas.net\/images\/avatar.jpg"},"author":{"@type":"Person","name":"emecas"},"description":"Apache Druid (incubating) Apache Druid (incubating) is a high performance analytics data store for event-driven data. Overview Druid is primarily used to…"}</script></head><body data-header-desktop=fixed data-header-mobile=auto><script>const query=window.matchMedia("(prefers-color-scheme: dark)");function applyTheme(){let e=window.localStorage?.getItem("theme")||"auto",t=e==="dark"||e==="auto"&&query.matches;document.body.setAttribute("theme",t?"dark":"light"),document.body.setAttribute("cfg-theme",e)}applyTheme(),query.addEventListener("change",applyTheme)</script><div id=mask></div><div class=wrapper><header class=desktop id=header-desktop><div class=header-wrapper><div class=header-title><a href=/ title="My Notes">My Notes</a></div><div class=menu><div class=menu-inner><a class=menu-item href=/posts/>Posts </a><a class=menu-item href=/tags/>Tags </a><a class=menu-item href=/categories/>Categories </a><a class=menu-item href=/stats/>Stats </a><a class=menu-item href=/changelog/>Changelog </a><span class="menu-item delimiter"></span><span class="menu-item search" id=search-desktop>
-<input type=text placeholder="Search titles or contents..." id=search-input-desktop>
-<a href=javascript:void(0); class="search-button search-toggle" id=search-toggle-desktop title=Search><i class="fas fa-search" aria-hidden=true></i>
-</a><a href=javascript:void(0); class="search-button search-clear" id=search-clear-desktop title=Clear><i class="fas fa-times-circle" aria-hidden=true></i>
-</a><span class="search-button search-loading" id=search-loading-desktop><i class="fas fa-spinner fa-spin" aria-hidden=true></i>
-</span></span><a href=javascript:void(0); class="menu-item theme-switch" title="Switch Theme"><i class="fas fa-adjust" aria-hidden=true></i></a></div></div></div></header><header class=mobile id=header-mobile><div class=header-container><div class=header-wrapper><div class=header-title><a href=/ title="My Notes">My Notes</a></div><div class=menu-toggle id=menu-toggle-mobile><span></span><span></span><span></span></div></div><div class=menu id=menu-mobile><div class=search-wrapper><div class="search mobile" id=search-mobile><input type=text placeholder="Search titles or contents..." id=search-input-mobile>
-<a href=javascript:void(0); class="search-button search-toggle" id=search-toggle-mobile title=Search><i class="fas fa-search" aria-hidden=true></i>
-</a><a href=javascript:void(0); class="search-button search-clear" id=search-clear-mobile title=Clear><i class="fas fa-times-circle" aria-hidden=true></i>
-</a><span class="search-button search-loading" id=search-loading-mobile><i class="fas fa-spinner fa-spin" aria-hidden=true></i></span></div><a href=javascript:void(0); class=search-cancel id=search-cancel-mobile>Cancel</a></div><a class=menu-item href=/posts/ title>Posts</a><a class=menu-item href=/tags/ title>Tags</a><a class=menu-item href=/categories/ title>Categories</a><a class=menu-item href=/stats/ title>Stats</a><a class=menu-item href=/changelog/ title>Changelog</a><a href=javascript:void(0); class="menu-item theme-switch" title="Switch Theme">
-<i class="fas fa-adjust" aria-hidden=true></i></a></div></div></header><div class="search-dropdown desktop"><div id=search-dropdown-desktop></div></div><div class="search-dropdown mobile"><div id=search-dropdown-mobile></div></div><main class=main><div class=container><div class=toc id=toc-auto><h2 class=toc-title>Contents</h2><div class=toc-content id=toc-content-auto></div></div><article class="page single" data-pagefind-body><h1 class="single-title animate__animated animate__flipInX" data-pagefind-meta=title[data-title] data-title="Apache Druid">Apache Druid</h1><div class=post-meta data-pagefind-ignore><div class=post-meta-line><span class=post-author><a href=https://github.com/emecas title=Author target=_blank rel="noopener noreffer author" class=author><i class="fas fa-user-circle" aria-hidden=true></i>emecas</a></span>&nbsp;<span class=post-category>included in <a href=/categories/big-data-and-data-processing/><i class="far fa-folder" aria-hidden=true></i>Big Data and Data Processing</a>&nbsp;<a href=/categories/databases/><i class="far fa-folder" aria-hidden=true></i>Databases</a></span></div><div class=post-meta-line><i class="far fa-calendar-alt" aria-hidden=true></i>&nbsp;<time datetime=2018-09-21>2018-09-21</time>&nbsp;<i class="fas fa-pencil-alt" aria-hidden=true></i>&nbsp;569 words&nbsp;
-<i class="far fa-clock" aria-hidden=true></i>&nbsp;3 minutes&nbsp;</div></div><div class="details toc" id=toc-static data-pagefind-ignore data-kept><div class="details-summary toc-title"><span>Contents</span>
-<span><i class="details-icon fas fa-angle-right" aria-hidden=true></i></span></div><div class="details-content toc-content" id=toc-content-static><nav id=TableOfContents><ul><li><a href=#the-home-page-then>The home page then</a></li><li><a href=#the-project-now>The project now</a></li><li><a href=#the-repository>The repository</a></li></ul></nav></div></div><div class=content id=content><p>Apache Druid (incubating)<br><a href=http://druid.io/ target=_blank rel="noopener noreffer">http://druid.io/</a><br>Apache Druid (incubating) is a high performance analytics data store for event-driven data.<br>GIT: <a href=https://github.com/apache/incubator-druid target=_blank rel="noopener noreffer">https://github.com/apache/incubator-druid</a></p><p>Overview</p><p>Druid is primarily used to store, query, and analyze large event streams. Examples of event streams include user generated data such as clickstreams, application generated data such as performance metrics, and machine generated data such as network flows and server metrics. Druid is optimized for sub-second queries to slice-and-dice, drill down, search, filter, and aggregate this data. Druid is commonly used to power interactive applications where performance, concurrency, and uptime are important.</p><p>Druid was initially created to power a scalable, visual, multi-tenant application where users could not only rapidly slice and dice data to create ad-hoc reports, but also interactively explore data to quickly determine the root cause of patterns and anomalies. Druid is designed from the ground up for sub-second queries, which are critical in interactive applications as usability studies have shown that humans get distracted and lose their train of thought if responses take longer than a second.</p><p>Apache Druid is a database for analytics on event data (clickstreams, application metrics, network flows), built for queries that answer in under a second. The lines above are its home page as it was in September 2018, word for word, when the project was new at the Apache Software Foundation: it had entered the Apache Incubator in February 2018, hence &ldquo;(incubating)&rdquo;. druid.io now leads to the project&rsquo;s Apache site, and the repository&rsquo;s address to apache/druid.</p><h2 id=the-home-page-then>The home page then</h2><p>Archived copy (2018-09-20): <a href=http://web.archive.org/web/20180920221307/http://druid.io/ target=_blank rel="noopener noreffer">http://web.archive.org/web/20180920221307/http://druid.io/</a><br>After the two paragraphs above, the page went on with the design:</p><blockquote><p>Druid’s core design combines ideas from OLAP/analytic databases, timeseries databases, and search systems to create a unified system for operational analytics.</p></blockquote><p>Its core ideas, as listed there: column-oriented storage, native search indexes, streaming and batch ingest, flexible schemas, time-optimized partitioning, SQL support, horizontal scaling, and easy operation. Then the use cases (analyze performance, diagnose problems, find commonalities, increase efficiency) and the latest releases, the newest being Druid 0.12.3 (Sep 18 2018), three days before this note. Its footer read:</p><blockquote><p>Disclaimer: Apache Druid is an effort undergoing incubation at The Apache Software Foundation (ASF), sponsored by the Apache Incubator.</p></blockquote><h2 id=the-project-now>The project now</h2><p><a class="note-image note-image-logo" href=https://druid.apache.org/ title=https://druid.apache.org/><img src=/note-images/c645a0b55885.png width=300 height=105 loading=lazy alt="Apache Druid logo"></a><br>Druid graduated from the Incubator on 2019-12-18 and is now a top-level Apache project. The Incubator&rsquo;s page on Druid: <a href=https://incubator.apache.org/projects/druid.html target=_blank rel="noopener noreffer">https://incubator.apache.org/projects/druid.html</a><br>Archived copy (2026-05-20): <a href=http://web.archive.org/web/20260520135349/https://incubator.apache.org/projects/druid.html target=_blank rel="noopener noreffer">http://web.archive.org/web/20260520135349/https://incubator.apache.org/projects/druid.html</a><br>Its last release with &ldquo;incubating&rdquo; in the name was 0.16.0 (2019-09-25). The numbering went on from 0.17.0 to 0.23.0, then jumped to 24.0.0 (2022-09-16).<br>The home page today: <a href=https://druid.apache.org/ target=_blank rel="noopener noreffer">https://druid.apache.org/</a><br>Archived copy (2026-12-01): <a href=http://web.archive.org/web/20261201163051/https://druid.apache.org/ target=_blank rel="noopener noreffer">http://web.archive.org/web/20261201163051/https://druid.apache.org/</a><br>Today (2026-12-03) it calls Druid</p><blockquote><p>A high performance, real-time analytics database that delivers sub-second queries on streaming and batch data at scale and under load.</p></blockquote><p>Its overview promises sub-second queries at any scale, high concurrency, and real-time and historical insights through native integration with Apache Kafka and Amazon Kinesis. The newest release it lists is 39.0.0, dated Nov 19 2026.</p><h2 id=the-repository>The repository</h2><p>Archived copy (2019-03-29): <a href=http://web.archive.org/web/20190329134945/https://github.com/apache/incubator-druid target=_blank rel="noopener noreffer">http://web.archive.org/web/20190329134945/https://github.com/apache/incubator-druid</a><br>The code had moved to that address in July 2018, two months before the note (the Incubator&rsquo;s page above). The address now leads to <a href=https://github.com/apache/druid target=_blank rel="noopener noreffer">https://github.com/apache/druid</a> <a class=star-note-link href=/posts/2018-09-20-apache-druid/ title="apache/druid: my star note">★&nbsp;star&nbsp;note</a><br>Archived copy (2026-06-24): <a href=http://web.archive.org/web/20260624071035/https://github.com/apache/druid target=_blank rel="noopener noreffer">http://web.archive.org/web/20260624071035/https://github.com/apache/druid</a><br>The repository itself dates from 2012-10-23, years before Druid came to Apache. Today (2026-12-03) it describes the project as &ldquo;Apache Druid: a high performance real-time analytics database.&rdquo;, has 14,101 stars, and its latest release on GitHub is Druid 39.0.0, published 2026-12-02.</p><hr><p><em>Source: commit <a href=https://github.com/emecas/My-Notes/commit/c4cdf163cee933f29a32b438b98d53941339ae65 target=_blank rel="noopener noreffer"><code>c4cdf16</code></a> in My-Notes, improved in <a href=https://github.com/emecas/My-Notes/commit/44a149b9e7e690f08caed1c3b4e9d4926e576a95 target=_blank rel="noopener noreffer"><code>44a149b</code></a> (2026-12-03).</em></p></div><div data-pagefind-ignore><section class=note-links id=note-links><details class=toc open><summary class=nl-title>Connected notes · 1</summary><div class=toc-content><ul><li><a href=/posts/2018-09-20-apache-druid/>★ apache/druid</a>
-<span class=nl-meta>Star Note · starred 2018-09-20</span></li></ul></div></details></section><script>(function(){var e=document.getElementById("note-links"),t=window.matchMedia("(min-width: 961px)"),n=document.getElementById("TableOfContents"),o=!!(n&&n.querySelector("li"));function s(){var s=document.getElementById("toc-auto"),n=document.getElementById("toc-static");t.matches&&s?(s.appendChild(e),e.className="note-links in-toc"+(o?" with-contents":"")):n&&(n.parentNode.insertBefore(e,n.nextSibling),e.className="note-links in-top",e.querySelector("details").open=!1)}s(),t.addEventListener("change",s)})()</script><style>.note-links{margin:2rem 0 1rem}.note-links summary{cursor:pointer;list-style:none}.note-links summary::-webkit-details-marker{display:none}.note-links summary::after{content:" ▾";font-weight:400}.note-links details:not([open]) summary::after{content:" ▸"}.note-links .toc-content{font-size:.9rem}.note-links .toc-content ul{list-style:none;padding-left:.8rem;text-indent:-.85rem;margin:.5rem 0}.note-links .nl-meta{display:block;opacity:.7;font-size:.85em;text-indent:0}.note-links .nl-title{font-size:.9rem;font-weight:600;opacity:.75}.note-links .nl-more summary{font-size:.85rem;opacity:.7;margin:.2rem 0 0 .8rem}.note-links.in-toc{margin:.8rem 0}.note-links.in-toc.with-contents{border-top:1px solid rgba(127,127,127,.25);padding-top:.6rem}.note-links.in-top{margin:.5rem 0 1rem}</style><div class=post-footer id=post-footer><div class=post-info><div class=post-info-line><div class=post-info-mod><span>Updated on 2026-12-03</span></div></div><div class=post-info-line><div class=post-info-md></div><div class=post-info-share><span><a href=javascript:void(0); title="Share on X" data-sharer=x data-url=https://blog.emecas.net/posts/2018-09-21-apache-druid/ data-title="Apache Druid" data-hashtags=data,store,event-driven,analytics,apache,apache-druid,stream,query,repo,druid,olap,real-time,database><i class="fab fa-x-twitter" aria-hidden=true></i></a><a href=javascript:void(0); title="Share on Threads" data-sharer=threads data-url=https://blog.emecas.net/posts/2018-09-21-apache-druid/ data-title="Apache Druid"><i class="fab fa-threads" aria-hidden=true></i></a><a href=javascript:void(0); title="Share on Facebook" data-sharer=facebook data-url=https://blog.emecas.net/posts/2018-09-21-apache-druid/ data-hashtag=data><i class="fab fa-facebook-square" aria-hidden=true></i></a><a href=javascript:void(0); title="Share on Hacker News" data-sharer=hackernews data-url=https://blog.emecas.net/posts/2018-09-21-apache-druid/ data-title="Apache Druid"><i class="fab fa-hacker-news" aria-hidden=true></i></a><a href=javascript:void(0); title="Share on Line" data-sharer=line data-url=https://blog.emecas.net/posts/2018-09-21-apache-druid/ data-title="Apache Druid"><i data-svg-src=https://cdn.jsdelivr.net/npm/simple-icons@16.9.0/icons/line.svg aria-hidden=true></i></a><a href=javascript:void(0); title="Share on 微博" data-sharer=weibo data-url=https://blog.emecas.net/posts/2018-09-21-apache-druid/ data-title="Apache Druid"><i class="fab fa-weibo" aria-hidden=true></i></a><a href=javascript:void(0); title="Share on Diaspora" data-sharer=diaspora data-url=https://blog.emecas.net/posts/2018-09-21-apache-druid/ data-title="Apache Druid" data-description="Apache Druid (incubating) Apache Druid (incubating) is a high performance analytics data store for event-driven data. Overview Druid is primarily used to…"><i class="fab fa-diaspora" aria-hidden=true></i></a><a href="https://t.me/share/url?url=https%3a%2f%2fblog.emecas.net%2fposts%2f2018-09-21-apache-druid%2f&amp;text=Apache%20Druid" target=_blank title="Share on Telegram"><i class="fab fa-telegram" aria-hidden=true></i></a></span></div></div></div><div class=post-info-more><section class=post-tags><i class="fas fa-tags" aria-hidden=true></i>&nbsp;<a href=/tags/data/>Data</a>,&nbsp;<a href=/tags/store/>Store</a>,&nbsp;<a href=/tags/event-driven/>Event-Driven</a>,&nbsp;<a href=/tags/analytics/>Analytics</a>,&nbsp;<a href=/tags/apache/>Apache</a>,&nbsp;<a href=/tags/apache-druid/>Apache-Druid</a>,&nbsp;<a href=/tags/stream/>Stream</a>,&nbsp;<a href=/tags/query/>Query</a>,&nbsp;<a href=/tags/repo/>Repo</a>,&nbsp;<a href=/tags/druid/>Druid</a>,&nbsp;<a href=/tags/olap/>Olap</a>,&nbsp;<a href=/tags/real-time/>Real-Time</a>,&nbsp;<a href=/tags/database/>Database</a></section><section><span><a href=javascript:void(0); onclick=window.history.back()>Back</a></span>&nbsp;|&nbsp;<span><a href=/>Home</a></span></section></div><div class=post-nav><a href=/posts/2018-09-20-quicktheories-quicktheories/ class=prev rel=prev title=quicktheories/QuickTheories><i class="fas fa-angle-left" aria-hidden=true></i>quicktheories/QuickTheories</a>
-<a href=/posts/2018-09-22-apache-casbin-jcasbin/ class=next rel=next title=apache/casbin-jcasbin>apache/casbin-jcasbin<i class="fas fa-angle-right" aria-hidden=true></i></a></div></div></div><div data-pagefind-ignore><div id=comments><div class=giscus></div><script>(function(){var t,s,n=function(){return document.body.getAttribute("theme")==="dark"?"dark":"light"},e=document.createElement("script");e.src="https://giscus.app/client.js",t={"data-category":"Comments","data-category-id":"DIC_kwDOA7bJIc4DLAIt","data-emit-metadata":"0","data-input-position":"top","data-lang":"en","data-loading":"lazy","data-mapping":"specific","data-reactions-enabled":"1","data-repo":"emecas/emecas.github.io","data-repo-id":"MDEwOlJlcG9zaXRvcnk2MjMxMDY4OQ==","data-strict":"1","data-term":"note-c4cdf163cee933f29a32b438b98d53941339ae65"};for(s in t)e.setAttribute(s,t[s]);e.setAttribute("data-theme",n()),e.crossOrigin="anonymous",e.async=!0,document.currentScript.parentNode.appendChild(e),new MutationObserver(function(){var e=document.querySelector("iframe.giscus-frame");e&&e.contentWindow.postMessage({giscus:{setConfig:{theme:n()}}},"https://giscus.app")}).observe(document.body,{attributes:!0,attributeFilter:["theme"]})})()</script><noscript>Comments need JavaScript; they are powered by <a href=https://giscus.app>giscus</a>.</noscript></div></div></article></div></main><footer class=footer><div class=footer-container><div class=footer-line>Powered by <a href=https://gohugo.io/ target=_blank rel="noopener noreffer" title="Hugo 0.169.0">Hugo</a> | Theme - <a href=https://github.com/dillonzq/LoveIt target=_blank rel="noopener noreffer" title="LoveIt 1.0.0"><i class="far fa-kiss-wink-heart" aria-hidden=true></i> LoveIt</a></div><div class=footer-line itemscope itemtype=http://schema.org/CreativeWork><i class="far fa-copyright" aria-hidden=true></i><span itemprop=copyrightYear>2013 - 2026</span><span class=author itemprop=copyrightHolder>&nbsp;<a href=https://github.com/emecas target=_blank>emecas</a></span></div></div></footer></div><div id=fixed-buttons><a href=# id=back-to-top class=fixed-button title="Back to Top"><i class="fas fa-arrow-up" aria-hidden=true></i></a></div><div id=fixed-buttons-hidden><a href=# id=view-comments class=fixed-button title="View Comments"><i class="fas fa-comment" aria-hidden=true></i></a></div><script src=https://cdn.jsdelivr.net/npm/autocomplete.js@0.38.1/dist/autocomplete.min.js></script><script src=https://cdn.jsdelivr.net/npm/fuse.js@7.0.0/dist/fuse.min.js></script><script src=https://cdn.jsdelivr.net/npm/lazysizes@5.3.2/lazysizes.min.js></script><script src=https://cdn.jsdelivr.net/npm/clipboard@2.0.11/dist/clipboard.min.js></script><script src=https://cdn.jsdelivr.net/npm/sharer.js@0.5.2/sharer.min.js></script><script>window.config={search:{fuseIndexURL:"/index.json",fuseOpts:{distance:100,findAllMatches:!1,ignoreLocation:!0,isCaseSensitive:!1,location:0,minMatchCharLength:2,threshold:.3},highlightTag:"em",maxResultLength:10,noResultsFound:"No results found",snippetLength:30,type:"fuse"}}</script><script src=/js/theme.js></script><script>let r=new XMLHttpRequest,views=document.getElementById("page-views");var get_path=function(){var e,n=location,s=document.querySelector('link[rel="canonical"][href]');s&&(e=document.createElement("a"),e.href=s.href,e.hostname.replace(/^www\./,"")===location.hostname.replace(/^www\./,"")&&(n=e));let t=n.pathname;return t.endsWith("/")&&(t=t.slice(0,-1)),t||"/"};views&&(r.addEventListener("load",function(){const e=JSON.parse(this.responseText);views.innerHTML=`${e.count_unique} views on this page (powered by <a href="https://www.goatcounter.com/">Goat Counter</a>)`}),r.open("GET","https://emecas.goatcounter.com/counter/"+encodeURIComponent(get_path())+".json"),r.send())</script><script data-goatcounter=https://emecas.goatcounter.com/count async src=//gc.zgo.at/count.js></script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+    <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="robots" content="noodp" />
+        <title>Apache Druid - My Notes</title><meta name="Description" content="Apache Druid (incubating) Apache Druid (incubating) is a high performance analytics data store for event-driven data. Overview Druid is primarily used to…"><meta property="og:url" content="http://localhost:1313/posts/2018-09-21-apache-druid/">
+	<meta property="og:site_name" content="My Notes">
+	<meta property="og:title" content="Apache Druid">
+	<meta property="og:description" content="Apache Druid (incubating) Apache Druid (incubating) is a high performance analytics data store for event-driven data. Overview Druid is primarily used to…">
+	<meta property="og:locale" content="en">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="posts">
+		<meta property="article:published_time" content="2018-09-21T13:01:08-04:00">
+		<meta property="article:modified_time" content="2026-12-03T16:26:41-05:00">
+		<meta property="article:tag" content="Data">
+		<meta property="article:tag" content="Store">
+		<meta property="article:tag" content="Event-Driven">
+		<meta property="article:tag" content="Analytics">
+		<meta property="article:tag" content="Apache">
+		<meta property="article:tag" content="Apache-Druid">
+		<meta property="og:image" content="http://localhost:1313/cards/commit_hu_38d8993e798e9be4.png">
+
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:image" content="http://localhost:1313/cards/commit_hu_38d8993e798e9be4.png">
+	<meta name="twitter:title" content="Apache Druid">
+	<meta name="twitter:description" content="Apache Druid (incubating) Apache Druid (incubating) is a high performance analytics data store for event-driven data. Overview Druid is primarily used to…">
+<meta name="application-name" content="My Notes">
+<meta name="apple-mobile-web-app-title" content="My Notes">
+<meta name="referrer" content="no-referrer" /><meta name="theme-color" content="#ffffff"><meta name="msapplication-TileColor" content="#ffffff"><link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />
+        <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><link rel="canonical" href="http://localhost:1313/posts/2018-09-21-apache-druid/" /><link rel="prev" href="http://localhost:1313/posts/2018-09-20-quicktheories-quicktheories/" /><link rel="next" href="http://localhost:1313/posts/2018-09-22-apache-casbin-jcasbin/" /><link rel="stylesheet" href="/css/style.min.css"><link rel="preload" href="/lib/fontawesome-free/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+        <noscript><link rel="stylesheet" href="/lib/fontawesome-free/css/all.min.css"></noscript><link rel="preload" href="/lib/animate/animate.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+        <noscript><link rel="stylesheet" href="/lib/animate/animate.min.css"></noscript><script type="application/ld+json">
+    {
+        "@context": "http://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Apache Druid",
+        "inLanguage": "en",
+        "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "http:\/\/localhost:1313\/posts\/2018-09-21-apache-druid\/"
+        },"image": ["http:\/\/localhost:1313\/images\/social-card.png"],"genre": "posts","keywords": "data, store, event-driven, analytics, apache, apache-druid, stream, query, repo, druid, olap, real-time, database","wordcount":  569 ,
+        "url": "http:\/\/localhost:1313\/posts\/2018-09-21-apache-druid\/","datePublished": "2018-09-21T13:01:08-04:00","dateModified": "2026-12-03T16:26:41-05:00","publisher": {
+            "@type": "Organization",
+            "name": "emecas","logo": "http:\/\/localhost:1313\/images\/avatar.jpg"},"author": {
+                "@type": "Person",
+                "name": "emecas"
+            },"description": "Apache Druid (incubating) Apache Druid (incubating) is a high performance analytics data store for event-driven data. Overview Druid is primarily used to…"
+    }
+    </script></head>
+    <body data-header-desktop="fixed" data-header-mobile="auto"><script>
+          const query = window.matchMedia('(prefers-color-scheme: dark)');
+          function applyTheme() {
+            let theme = window.localStorage?.getItem('theme') || 'auto';
+            let isDark = theme === 'dark' || (theme === 'auto' && query.matches);
+            document.body.setAttribute('theme', isDark? 'dark' : 'light');
+            document.body.setAttribute('cfg-theme', theme);
+          }
+
+          applyTheme();
+          query.addEventListener('change', applyTheme);
+        </script>
+
+        <div id="mask"></div><div class="wrapper"><header class="desktop" id="header-desktop">
+    <div class="header-wrapper">
+        <div class="header-title">
+            <a href="/" title="My Notes">My Notes</a>
+        </div>
+        <div class="menu">
+            <div class="menu-inner"><a class="menu-item" href="/posts/"> Posts </a><a class="menu-item" href="/tags/"> Tags </a><a class="menu-item" href="/categories/"> Categories </a><a class="menu-item" href="/stats/"> Stats </a><a class="menu-item" href="/changelog/"> Changelog </a><span class="menu-item delimiter"></span><span class="menu-item search" id="search-desktop">
+                        <input type="text" placeholder="Search titles or contents..." id="search-input-desktop">
+                        <a href="javascript:void(0);" class="search-button search-toggle" id="search-toggle-desktop" title="Search">
+                            <i class="fas fa-search" aria-hidden="true"></i>
+                        </a>
+                        <a href="javascript:void(0);" class="search-button search-clear" id="search-clear-desktop" title="Clear">
+                            <i class="fas fa-times-circle" aria-hidden="true"></i>
+                        </a>
+                        <span class="search-button search-loading" id="search-loading-desktop">
+                            <i class="fas fa-spinner fa-spin" aria-hidden="true"></i>
+                        </span>
+                    </span><a href="javascript:void(0);" class="menu-item theme-switch" title="Switch Theme">
+                    <i class="fas fa-adjust" aria-hidden="true"></i>
+                </a></div>
+        </div>
+    </div>
+</header><header class="mobile" id="header-mobile">
+    <div class="header-container">
+        <div class="header-wrapper">
+            <div class="header-title">
+                <a href="/" title="My Notes">My Notes</a>
+            </div>
+            <div class="menu-toggle" id="menu-toggle-mobile">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+        <div class="menu" id="menu-mobile"><div class="search-wrapper">
+                    <div class="search mobile" id="search-mobile">
+                        <input type="text" placeholder="Search titles or contents..." id="search-input-mobile">
+                        <a href="javascript:void(0);" class="search-button search-toggle" id="search-toggle-mobile" title="Search">
+                            <i class="fas fa-search" aria-hidden="true"></i>
+                        </a>
+                        <a href="javascript:void(0);" class="search-button search-clear" id="search-clear-mobile" title="Clear">
+                            <i class="fas fa-times-circle" aria-hidden="true"></i>
+                        </a>
+                        <span class="search-button search-loading" id="search-loading-mobile">
+                            <i class="fas fa-spinner fa-spin" aria-hidden="true"></i>
+                        </span>
+                    </div>
+                    <a href="javascript:void(0);" class="search-cancel" id="search-cancel-mobile">
+                        Cancel
+                    </a>
+                </div><a class="menu-item" href="/posts/" title="">Posts</a><a class="menu-item" href="/tags/" title="">Tags</a><a class="menu-item" href="/categories/" title="">Categories</a><a class="menu-item" href="/stats/" title="">Stats</a><a class="menu-item" href="/changelog/" title="">Changelog</a><a href="javascript:void(0);" class="menu-item theme-switch" title="Switch Theme">
+                <i class="fas fa-adjust" aria-hidden="true"></i>
+            </a></div>
+    </div>
+</header><div class="search-dropdown desktop">
+        <div id="search-dropdown-desktop"></div>
+    </div>
+    <div class="search-dropdown mobile">
+        <div id="search-dropdown-mobile"></div>
+    </div><main class="main">
+                <div class="container"><div class="toc" id="toc-auto">
+            <h2 class="toc-title">Contents</h2>
+            <div class="toc-content" id="toc-content-auto"></div>
+        </div><article class="page single" data-pagefind-body><h1 class="single-title animate__animated animate__flipInX" data-pagefind-meta="title[data-title]" data-title="Apache Druid">Apache Druid</h1><div class="post-meta" data-pagefind-ignore>
+            <div class="post-meta-line"><span class="post-author"><a href="https://github.com/emecas" title="Author" target="_blank" rel="noopener noreffer author" class="author"><i class="fas fa-user-circle" aria-hidden="true"></i>emecas</a></span>&nbsp;<span class="post-category">included in <a href="/categories/big-data-and-data-processing/"><i class="far fa-folder" aria-hidden="true"></i>Big Data and Data Processing</a>&nbsp;<a href="/categories/databases/"><i class="far fa-folder" aria-hidden="true"></i>Databases</a></span></div>
+            <div class="post-meta-line"><i class="far fa-calendar-alt" aria-hidden="true"></i>&nbsp;<time datetime="2018-09-21">2018-09-21</time>&nbsp;<i class="fas fa-pencil-alt" aria-hidden="true"></i>&nbsp;569 words&nbsp;
+                <i class="far fa-clock" aria-hidden="true"></i>&nbsp;3 minutes&nbsp;</div>
+        </div><div class="details toc" id="toc-static" data-pagefind-ignore data-kept="">
+                <div class="details-summary toc-title">
+                    <span>Contents</span>
+                    <span><i class="details-icon fas fa-angle-right" aria-hidden="true"></i></span>
+                </div>
+                <div class="details-content toc-content" id="toc-content-static"><nav id="TableOfContents">
+  <ul>
+    <li><a href="#the-home-page-then">The home page then</a></li>
+    <li><a href="#the-project-now">The project now</a></li>
+    <li><a href="#the-repository">The repository</a></li>
+  </ul>
+</nav></div>
+            </div><div class="content" id="content"><p>Apache Druid (incubating)<br>
+<a href="http://druid.io/" target="_blank" rel="noopener noreffer ">http://druid.io/</a><br>
+Apache Druid (incubating) is a high performance analytics data store for event-driven data.<br>
+GIT: <a href="https://github.com/apache/incubator-druid" target="_blank" rel="noopener noreffer ">https://github.com/apache/incubator-druid</a></p>
+<p>Overview</p>
+<p>Druid is primarily used to store, query, and analyze large event streams. Examples of event streams include user generated data such as clickstreams, application generated data such as performance metrics, and machine generated data such as network flows and server metrics. Druid is optimized for sub-second queries to slice-and-dice, drill down, search, filter, and aggregate this data. Druid is commonly used to power interactive applications where performance, concurrency, and uptime are important.</p>
+<p>Druid was initially created to power a scalable, visual, multi-tenant application where users could not only rapidly slice and dice data to create ad-hoc reports, but also interactively explore data to quickly determine the root cause of patterns and anomalies. Druid is designed from the ground up for sub-second queries, which are critical in interactive applications as usability studies have shown that humans get distracted and lose their train of thought if responses take longer than a second.</p>
+<p>Apache Druid is a database for analytics on event data (clickstreams, application metrics, network flows), built for queries that answer in under a second. The lines above are its home page as it was in September 2018, word for word, when the project was new at the Apache Software Foundation: it had entered the Apache Incubator in February 2018, hence &ldquo;(incubating)&rdquo;. druid.io now leads to the project&rsquo;s Apache site, and the repository&rsquo;s address to apache/druid.</p>
+<h2 id="the-home-page-then">The home page then</h2>
+<p>Archived copy (2018-09-20): <a href="http://web.archive.org/web/20180920221307/http://druid.io/" target="_blank" rel="noopener noreffer ">http://web.archive.org/web/20180920221307/http://druid.io/</a><br>
+After the two paragraphs above, the page went on with the design:</p>
+<blockquote>
+<p>Druid’s core design combines ideas from OLAP/analytic databases, timeseries databases, and search systems to create a unified system for operational analytics.</p>
+</blockquote>
+<p>Its core ideas, as listed there: column-oriented storage, native search indexes, streaming and batch ingest, flexible schemas, time-optimized partitioning, SQL support, horizontal scaling, and easy operation. Then the use cases (analyze performance, diagnose problems, find commonalities, increase efficiency) and the latest releases, the newest being Druid 0.12.3 (Sep 18 2018), three days before this note. Its footer read:</p>
+<blockquote>
+<p>Disclaimer: Apache Druid is an effort undergoing incubation at The Apache Software Foundation (ASF), sponsored by the Apache Incubator.</p>
+</blockquote>
+<h2 id="the-project-now">The project now</h2>
+<p><a class="note-image note-image-logo" href="https://druid.apache.org/" title="https://druid.apache.org/"><img src="/note-images/c645a0b55885.png" width="300" height="105" loading="lazy" alt="Apache Druid logo"></a><br>
+Druid graduated from the Incubator on 2019-12-18 and is now a top-level Apache project. The Incubator&rsquo;s page on Druid: <a href="https://incubator.apache.org/projects/druid.html" target="_blank" rel="noopener noreffer ">https://incubator.apache.org/projects/druid.html</a><br>
+Archived copy (2026-05-20): <a href="http://web.archive.org/web/20260520135349/https://incubator.apache.org/projects/druid.html" target="_blank" rel="noopener noreffer ">http://web.archive.org/web/20260520135349/https://incubator.apache.org/projects/druid.html</a><br>
+Its last release with &ldquo;incubating&rdquo; in the name was 0.16.0 (2019-09-25). The numbering went on from 0.17.0 to 0.23.0, then jumped to 24.0.0 (2022-09-16).<br>
+The home page today: <a href="https://druid.apache.org/" target="_blank" rel="noopener noreffer ">https://druid.apache.org/</a><br>
+Archived copy (2026-12-01): <a href="http://web.archive.org/web/20261201163051/https://druid.apache.org/" target="_blank" rel="noopener noreffer ">http://web.archive.org/web/20261201163051/https://druid.apache.org/</a><br>
+Today (2026-12-03) it calls Druid</p>
+<blockquote>
+<p>A high performance, real-time analytics database that delivers sub-second queries on streaming and batch data at scale and under load.</p>
+</blockquote>
+<p>Its overview promises sub-second queries at any scale, high concurrency, and real-time and historical insights through native integration with Apache Kafka and Amazon Kinesis. The newest release it lists is 39.0.0, dated Nov 19 2026.</p>
+<h2 id="the-repository">The repository</h2>
+<p>Archived copy (2019-03-29): <a href="http://web.archive.org/web/20190329134945/https://github.com/apache/incubator-druid" target="_blank" rel="noopener noreffer ">http://web.archive.org/web/20190329134945/https://github.com/apache/incubator-druid</a><br>
+The code had moved to that address in July 2018, two months before the note (the Incubator&rsquo;s page above). The address now leads to <a href="https://github.com/apache/druid" target="_blank" rel="noopener noreffer ">https://github.com/apache/druid</a> <a class="star-note-link" href="/posts/2018-09-20-apache-druid/" title="apache/druid: my star note">★&nbsp;star&nbsp;note</a><br>
+Archived copy (2026-06-24): <a href="http://web.archive.org/web/20260624071035/https://github.com/apache/druid" target="_blank" rel="noopener noreffer ">http://web.archive.org/web/20260624071035/https://github.com/apache/druid</a><br>
+The repository itself dates from 2012-10-23, years before Druid came to Apache. Today (2026-12-03) it describes the project as &ldquo;Apache Druid: a high performance real-time analytics database.&rdquo;, has 14,101 stars, and its latest release on GitHub is Druid 39.0.0, published 2026-12-02.</p>
+<hr>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/c4cdf163cee933f29a32b438b98d53941339ae65" target="_blank" rel="noopener noreffer "><code>c4cdf16</code></a> in My-Notes, improved in <a href="https://github.com/emecas/My-Notes/commit/44a149b9e7e690f08caed1c3b4e9d4926e576a95" target="_blank" rel="noopener noreffer "><code>44a149b</code></a> (2026-12-03).</em></p>
+</div><div data-pagefind-ignore><section class="note-links" id="note-links">
+    <details class="toc" open>
+        <summary class="nl-title">Connected notes · 1</summary>
+        <div class="toc-content"><ul><li><a href="/posts/2018-09-20-apache-druid/">★ apache/druid</a>
+    <span class="nl-meta">Star Note · starred 2018-09-20</span></li>
+</ul></div>
+    </details>
+</section>
+<script>
+(function () {
+    var box = document.getElementById('note-links'), wide = window.matchMedia('(min-width: 961px)');
+    var core = document.getElementById('TableOfContents'), hasToc = !!(core && core.querySelector('li'));
+    function place() {
+        var auto = document.getElementById('toc-auto'), stat = document.getElementById('toc-static');
+        if (wide.matches && auto) { auto.appendChild(box); box.className = 'note-links in-toc' + (hasToc ? ' with-contents' : ''); }
+        else if (stat) {
+            stat.parentNode.insertBefore(box, stat.nextSibling); box.className = 'note-links in-top';
+            box.querySelector('details').open = false;   
+        }
+    }
+    place();
+    wide.addEventListener('change', place);
+})();
+</script>
+<style>
+.note-links { margin: 2rem 0 1rem; }
+.note-links summary { cursor: pointer; list-style: none; }
+.note-links summary::-webkit-details-marker { display: none; }
+.note-links summary::after { content: " ▾"; font-weight: normal; }
+.note-links details:not([open]) summary::after { content: " ▸"; }
+.note-links .toc-content { font-size: .9rem; }
+.note-links .toc-content ul { list-style: none; padding-left: .8rem; text-indent: -.85rem; margin: .5rem 0; }
+.note-links .nl-meta { display: block; opacity: .7; font-size: .85em; text-indent: 0; }
+ 
+.note-links .nl-title { font-size: .9rem; font-weight: 600; opacity: .75; }
+.note-links .nl-more summary { font-size: .85rem; opacity: .7; margin: .2rem 0 0 .8rem; }
+.note-links.in-toc { margin: .8rem 0; }
+.note-links.in-toc.with-contents { border-top: 1px solid rgba(127,127,127,.25); padding-top: .6rem; }
+.note-links.in-top { margin: .5rem 0 1rem; }
+</style><div class="post-footer" id="post-footer">
+    <div class="post-info">
+        <div class="post-info-line">
+            <div class="post-info-mod">
+                <span>Updated on 2026-12-03</span>
+            </div></div>
+        <div class="post-info-line">
+            <div class="post-info-md"></div>
+            <div class="post-info-share">
+                <span><a href="javascript:void(0);" title="Share on X" data-sharer="x" data-url="http://localhost:1313/posts/2018-09-21-apache-druid/" data-title="Apache Druid" data-hashtags="data,store,event-driven,analytics,apache,apache-druid,stream,query,repo,druid,olap,real-time,database"><i class="fab fa-x-twitter" aria-hidden="true"></i></a><a href="javascript:void(0);" title="Share on Threads" data-sharer="threads" data-url="http://localhost:1313/posts/2018-09-21-apache-druid/" data-title="Apache Druid"><i class="fab fa-threads" aria-hidden="true"></i></a><a href="javascript:void(0);" title="Share on Facebook" data-sharer="facebook" data-url="http://localhost:1313/posts/2018-09-21-apache-druid/" data-hashtag="data"><i class="fab fa-facebook-square" aria-hidden="true"></i></a><a href="javascript:void(0);" title="Share on Hacker News" data-sharer="hackernews" data-url="http://localhost:1313/posts/2018-09-21-apache-druid/" data-title="Apache Druid"><i class="fab fa-hacker-news" aria-hidden="true"></i></a><a href="javascript:void(0);" title="Share on Line" data-sharer="line" data-url="http://localhost:1313/posts/2018-09-21-apache-druid/" data-title="Apache Druid"><i data-svg-src="/lib/simple-icons/icons/line.min.svg" aria-hidden="true"></i></a><a href="javascript:void(0);" title="Share on 微博" data-sharer="weibo" data-url="http://localhost:1313/posts/2018-09-21-apache-druid/" data-title="Apache Druid"><i class="fab fa-weibo" aria-hidden="true"></i></a><a href="javascript:void(0);" title="Share on Diaspora" data-sharer="diaspora" data-url="http://localhost:1313/posts/2018-09-21-apache-druid/" data-title="Apache Druid" data-description="Apache Druid (incubating) Apache Druid (incubating) is a high performance analytics data store for event-driven data. Overview Druid is primarily used to…"><i class="fab fa-diaspora" aria-hidden="true"></i></a><a href="https://t.me/share/url?url=http%3a%2f%2flocalhost%3a1313%2fposts%2f2018-09-21-apache-druid%2f&amp;text=Apache%20Druid" target="_blank" title="Share on Telegram"><i class="fab fa-telegram" aria-hidden="true"></i></a></span>
+            </div>
+        </div>
+    </div>
+
+    <div class="post-info-more">
+        <section class="post-tags"><i class="fas fa-tags" aria-hidden="true"></i>&nbsp;<a href="/tags/data/">Data</a>,&nbsp;<a href="/tags/store/">Store</a>,&nbsp;<a href="/tags/event-driven/">Event-Driven</a>,&nbsp;<a href="/tags/analytics/">Analytics</a>,&nbsp;<a href="/tags/apache/">Apache</a>,&nbsp;<a href="/tags/apache-druid/">Apache-Druid</a>,&nbsp;<a href="/tags/stream/">Stream</a>,&nbsp;<a href="/tags/query/">Query</a>,&nbsp;<a href="/tags/repo/">Repo</a>,&nbsp;<a href="/tags/druid/">Druid</a>,&nbsp;<a href="/tags/olap/">Olap</a>,&nbsp;<a href="/tags/real-time/">Real-Time</a>,&nbsp;<a href="/tags/database/">Database</a></section>
+        <section>
+            <span><a href="javascript:void(0);" onclick="window.history.back();">Back</a></span>&nbsp;|&nbsp;<span><a href="/">Home</a></span>
+        </section>
+    </div>
+
+    <div class="post-nav"><a href="/posts/2018-09-20-quicktheories-quicktheories/" class="prev" rel="prev" title="quicktheories/QuickTheories"><i class="fas fa-angle-left" aria-hidden="true"></i>quicktheories/QuickTheories</a>
+            <a href="/posts/2018-09-22-apache-casbin-jcasbin/" class="next" rel="next" title="apache/casbin-jcasbin">apache/casbin-jcasbin<i class="fas fa-angle-right" aria-hidden="true"></i></a></div>
+</div>
+</div><div data-pagefind-ignore></div>
+    </article></div>
+            </main><footer class="footer">
+        <div class="footer-container"><div class="footer-line">Powered by <a href="https://gohugo.io/" target="_blank" rel="noopener noreffer" title="Hugo 0.169.0">Hugo</a> | Theme - <a href="https://github.com/dillonzq/LoveIt" target="_blank" rel="noopener noreffer" title="LoveIt 1.0.0"><i class="far fa-kiss-wink-heart" aria-hidden="true"></i> LoveIt</a>
+                </div><div class="footer-line" itemscope itemtype="http://schema.org/CreativeWork"><i class="far fa-copyright" aria-hidden="true"></i><span itemprop="copyrightYear">2013 - 2026</span><span class="author" itemprop="copyrightHolder">&nbsp;<a href="https://github.com/emecas" target="_blank">emecas</a></span></div>
+        </div>
+    </footer></div>
+
+        <div id="fixed-buttons"><a href="#" id="back-to-top" class="fixed-button" title="Back to Top">
+                <i class="fas fa-arrow-up" aria-hidden="true"></i>
+            </a>
+        </div>
+
+        <div id="fixed-buttons-hidden"><a href="#" id="view-comments" class="fixed-button" title="View Comments">
+                <i class="fas fa-comment" aria-hidden="true"></i>
+            </a>
+        </div><script src="/lib/autocomplete/autocomplete.min.js"></script><script src="/lib/fuse/fuse.min.js"></script><script src="/lib/lazysizes/lazysizes.min.js"></script><script src="/lib/clipboard/clipboard.min.js"></script><script src="/lib/sharer/sharer.min.js"></script><script>window.config={"search":{"fuseIndexURL":"/index.json","fuseOpts":{"distance":100,"findAllMatches":false,"ignoreLocation":true,"isCaseSensitive":false,"location":0,"minMatchCharLength":2,"threshold":0.3},"highlightTag":"em","maxResultLength":10,"noResultsFound":"No results found","snippetLength":30,"type":"fuse"}};</script><script src="/js/theme.js"></script></body>
+</html>

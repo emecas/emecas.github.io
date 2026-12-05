@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Firebug - Tag - My Notes</title><link>https://blog.emecas.net/tags/firebug/</link><description>Firebug - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 13 Mar 2013 13:26:27 +0100</lastBuildDate><atom:link href="https://blog.emecas.net/tags/firebug/" rel="self" type="application/rss+xml"/><item><title>FIREBUG - FIREFOX PROBLEM solution</title><link>https://blog.emecas.net/posts/2013-03-13-firebug-firefox-problem-solution/</link><pubDate>Wed, 13 Mar 2013 13:26:27 +0100</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-03-13-firebug-firefox-problem-solution/</guid><description><![CDATA[<p>firebug says &ldquo;debugger not activated&rdquo; even when script panel is activated&hellip;<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Firebug - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/firebug/</link>
+        <description>Firebug - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 13 Mar 2013 13:26:27 &#43;0100</lastBuildDate><atom:link href="http://localhost:1313/tags/firebug/" rel="self" type="application/rss+xml" /><item>
+    <title>FIREBUG - FIREFOX PROBLEM solution</title>
+    <link>http://localhost:1313/posts/2013-03-13-firebug-firefox-problem-solution/</link>
+    <pubDate>Wed, 13 Mar 2013 13:26:27 &#43;0100</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2013-03-13-firebug-firefox-problem-solution/</guid>
+    <description><![CDATA[<p>firebug says &ldquo;debugger not activated&rdquo; even when script panel is activated&hellip;<br>
 FIREBUG - FIREFOX PROBLEM</p>
 <p><a href="https://groups.google.com/forum/?fromgroups=#!topic/firebug/HW1uNT-VwSQ" target="_blank" rel="noopener noreffer ">https://groups.google.com/forum/?fromgroups=#!topic/firebug/HW1uNT-VwSQ</a><br>
 Quick and easy fix that worked for me:</p>
@@ -9,4 +20,7 @@ here: <a href="http://kb.mozillazine.org/About:config" target="_blank" rel="noop
 * Close the window / tab and reload your page.  Debugger should<br>
 appear.</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/4139fb23242e2b15f0d8af2f1e26b27e2c913eab" target="_blank" rel="noopener noreffer "><code>4139fb2</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/4139fb23242e2b15f0d8af2f1e26b27e2c913eab" target="_blank" rel="noopener noreffer "><code>4139fb2</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

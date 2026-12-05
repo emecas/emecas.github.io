@@ -1,17 +1,47 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Streaming - Tag - My Notes</title><link>https://blog.emecas.net/tags/streaming/</link><description>Streaming - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 11 Jun 2019 15:50:04 -0400</lastBuildDate><atom:link href="https://blog.emecas.net/tags/streaming/" rel="self" type="application/rss+xml"/><item><title>NATS</title><link>https://blog.emecas.net/posts/2019-06-11-nats/</link><pubDate>Tue, 11 Jun 2019 15:50:04 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-06-11-nats/</guid><description><![CDATA[<p>NATS<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Streaming - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/streaming/</link>
+        <description>Streaming - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 11 Jun 2019 15:50:04 -0400</lastBuildDate><atom:link href="http://localhost:1313/tags/streaming/" rel="self" type="application/rss+xml" /><item>
+    <title>NATS</title>
+    <link>http://localhost:1313/posts/2019-06-11-nats/</link>
+    <pubDate>Tue, 11 Jun 2019 15:50:04 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-06-11-nats/</guid>
+    <description><![CDATA[<p>NATS<br>
 <a href="https://nats.io/" target="_blank" rel="noopener noreffer ">https://nats.io/</a><br>
 NATS is a family of open source products that are tightly integrated but can be deployed independently. NATS is being deployed globally by thousands of companies, spanning innovative use-cases including: Mobile apps, Microservices and Cloud Native, and IoT.</p>
 <p>NATS is also available as a global communications system called NGS. Get Started today for free at NGS Signup.</p>
-<p>The core NATS Server acts as a central nervous system for building distributed applications. There are dozens of clients ranging from Java, .NET, to GO. NATS Streaming extends the platform to provide for real-time streaming &amp; big data use-cases.</p>]]></description></item><item><title>apache/kafka</title><link>https://blog.emecas.net/posts/2019-04-30-apache-kafka/</link><pubDate>Tue, 30 Apr 2019 18:28:01 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-04-30-apache-kafka/</guid><description><![CDATA[<p>apache/kafka<br>
-Apache Kafka - A distributed event streaming platform<br>
-Java repository by apache, created in 2011, with 34,205 stars and 15,683 forks. License: Apache-2.0. Starred on 2019-04-30.<br>
+<p>The core NATS Server acts as a central nervous system for building distributed applications. There are dozens of clients ranging from Java, .NET, to GO. NATS Streaming extends the platform to provide for real-time streaming &amp; big data use-cases.</p>]]></description>
+</item>
+<item>
+    <title>apache/kafka</title>
+    <link>http://localhost:1313/posts/2019-04-30-apache-kafka/</link>
+    <pubDate>Tue, 30 Apr 2019 18:28:01 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-04-30-apache-kafka/</guid>
+    <description><![CDATA[<p>apache/kafka</p>
+<p><a class="note-image note-image-logo" href="https://kafka.apache.org/" title="https://kafka.apache.org/"></a></p>
+<p>Apache Kafka - A distributed event streaming platform</p>
+<p>Thousands of companies use Kafka for high-performance data pipelines, streaming analytics, data integration and mission-critical applications. It is built and tested with Java 17 and 25, and Scala 2.13 is the only Scala it supports (its README).</p>
+<p>Java repository by apache, created in 2011, with 34,205 stars and 15,683 forks. License: Apache-2.0. Starred on 2019-04-30.<br>
 Homepage: <a href="https://kafka.apache.org/" target="_blank" rel="noopener noreffer ">https://kafka.apache.org/</a><br>
-<a href="https://github.com/apache/kafka" target="_blank" rel="noopener noreffer ">https://github.com/apache/kafka</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-04-30: <a href="https://github.com/apache/kafka" target="_blank" rel="noopener noreffer ">apache/kafka</a>.</em></p>]]></description></item><item><title>Apache Beam</title><link>https://blog.emecas.net/posts/2017-02-07-apache-beam/</link><pubDate>Tue, 07 Feb 2017 08:25:37 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-02-07-apache-beam/</guid><description><![CDATA[<p>Apache Beam<br>
+<a href="https://github.com/apache/kafka" target="_blank" rel="noopener noreffer ">https://github.com/apache/kafka</a></p>]]></description>
+</item>
+<item>
+    <title>Apache Beam</title>
+    <link>http://localhost:1313/posts/2017-02-07-apache-beam/</link>
+    <pubDate>Tue, 07 Feb 2017 08:25:37 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-02-07-apache-beam/</guid>
+    <description><![CDATA[<p>Apache Beam<br>
 <a href="https://beam.apache.org/" target="_blank" rel="noopener noreffer ">https://beam.apache.org/</a><br>
 Apache Beam provides an advanced unified programming model, allowing you to implement batch and streaming data processing jobs that can run on any execution engine</p>
 <p>Apache Beam is:<br>
 •UNIFIED - Use a single programming model for both batch and streaming use cases.<br>
 •PORTABLE - Execute pipelines on multiple execution environments, including Apache Apex, Apache Flink, Apache Spark, and Google Cloud Dataflow.<br>
-•EXTENSIBLE - Write and share new SDKs, IO connectors, and transformation libraries.</p>]]></description></item></channel></rss>
+•EXTENSIBLE - Write and share new SDKs, IO connectors, and transformation libraries.</p>]]></description>
+</item>
+</channel>
+</rss>

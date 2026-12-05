@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Homebrew - Tag - My Notes</title><link>https://blog.emecas.net/tags/homebrew/</link><description>Homebrew - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 14 Feb 2020 16:07:22 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/tags/homebrew/" rel="self" type="application/rss+xml"/><item><title>Scoop</title><link>https://blog.emecas.net/posts/2020-02-14-scoop/</link><pubDate>Fri, 14 Feb 2020 16:07:22 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-14-scoop/</guid><description><![CDATA[<p>Scoop<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Homebrew - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/homebrew/</link>
+        <description>Homebrew - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 14 Feb 2020 16:07:22 -0500</lastBuildDate><atom:link href="http://localhost:1313/tags/homebrew/" rel="self" type="application/rss+xml" /><item>
+    <title>Scoop</title>
+    <link>http://localhost:1313/posts/2020-02-14-scoop/</link>
+    <pubDate>Fri, 14 Feb 2020 16:07:22 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-02-14-scoop/</guid>
+    <description><![CDATA[<p>Scoop<br>
 <a href="https://scoop.sh/" target="_blank" rel="noopener noreffer ">https://scoop.sh/</a><br>
 A command-line installer for Windows<br>
 Scoop installs apps from the command line with a minimal amount of friction. It:</p>
@@ -12,11 +23,30 @@ Scoop installs apps from the command line with a minimal amount of friction. It:
 </ul>
 <p><a href="https://github.com/ScoopInstaller/Scoop" target="_blank" rel="noopener noreffer ">https://github.com/ScoopInstaller/Scoop</a> <a class="star-note-link" href="/posts/2020-02-14-scoopinstaller-scoop/" title="ScoopInstaller/Scoop: my star note">★&nbsp;star&nbsp;note</a><sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup><br>
 scoop-directory is a searchable directory of buckets (app sources), though ScoopSearch is now the official search.<br>
-<a href="https://github.com/rasa/scoop-directory" target="_blank" rel="noopener noreffer ">https://github.com/rasa/scoop-directory</a></p>]]></description></item><item><title>MongoDB as Service on MAC</title><link>https://blog.emecas.net/posts/2013-03-17-mongodb-as-service-on-mac/</link><pubDate>Sun, 17 Mar 2013 01:16:48 +0100</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-03-17-mongodb-as-service-on-mac/</guid><description><![CDATA[<p>MongoDB<br>
+<a href="https://github.com/rasa/scoop-directory" target="_blank" rel="noopener noreffer ">https://github.com/rasa/scoop-directory</a></p>]]></description>
+</item>
+<item>
+    <title>MongoDB as Service on MAC</title>
+    <link>http://localhost:1313/posts/2013-03-17-mongodb-as-service-on-mac/</link>
+    <pubDate>Sun, 17 Mar 2013 01:16:48 &#43;0100</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2013-03-17-mongodb-as-service-on-mac/</guid>
+    <description><![CDATA[<p>MongoDB<br>
 MongoDB Installation on Mac OS X as Service<br>
 <del>http://www.joyceleong.com/log/mongodb-installation-on-mac-os-x/</del><sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup><br>
 Running MongoDB on a Mac as a service: Joyce Leong&rsquo;s post of 2010-09-26 installs MongoDB 1.6.3 by hand and registers it with launchd, macOS&rsquo;s service manager, so it starts with the machine and stays up. Today MongoDB&rsquo;s own guide does the same with Homebrew: brew services starts MongoDB 9.0 Community Edition, and starts it again at every login.<br>
-Archived copy (2013-06-27): <a href="http://web.archive.org/web/20130627155859/http://www.joyceleong.com:80/log/mongodb-installation-on-mac-os-x/" target="_blank" rel="noopener noreffer ">http://web.archive.org/web/20130627155859/http://www.joyceleong.com:80/log/mongodb-installation-on-mac-os-x/</a></p>]]></description></item><item><title>Installing PHP on MAC OS X 1.8</title><link>https://blog.emecas.net/posts/2013-03-10-new-links/</link><pubDate>Sun, 10 Mar 2013 14:06:54 +0100</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-03-10-new-links/</guid><description><![CDATA[<p>Installing PHP on MAC OS X 1.8<br>
+Archived copy (2013-06-27): <a href="http://web.archive.org/web/20130627155859/http://www.joyceleong.com:80/log/mongodb-installation-on-mac-os-x/" target="_blank" rel="noopener noreffer ">http://web.archive.org/web/20130627155859/http://www.joyceleong.com:80/log/mongodb-installation-on-mac-os-x/</a></p>]]></description>
+</item>
+<item>
+    <title>Installing PHP on MAC OS X 1.8</title>
+    <link>http://localhost:1313/posts/2013-03-10-new-links/</link>
+    <pubDate>Sun, 10 Mar 2013 14:06:54 &#43;0100</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2013-03-10-new-links/</guid>
+    <description><![CDATA[<p>Installing PHP on MAC OS X 1.8<br>
 <del>http://php-osx.liip.ch/</del><sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup><br>
 PHP for Mac OS X as a binary package: Liip&rsquo;s php-osx installed PHP 5.3 or 5.4 on OS X 10.6, 10.7 and 10.8 (Mountain Lion) with one shell line, for the Apache that came with OS X. Its makers later deprecated it and recommended Homebrew, and its site no longer answers. Today php.net also points to Homebrew, and macOS no longer comes with PHP (since Monterey, 12.0).<br>
-Archived copy (2013-01-21): <a href="http://web.archive.org/web/20130121044554/http://php-osx.liip.ch/" target="_blank" rel="noopener noreffer ">http://web.archive.org/web/20130121044554/http://php-osx.liip.ch/</a></p>]]></description></item></channel></rss>
+Archived copy (2013-01-21): <a href="http://web.archive.org/web/20130121044554/http://php-osx.liip.ch/" target="_blank" rel="noopener noreffer ">http://web.archive.org/web/20130121044554/http://php-osx.liip.ch/</a></p>]]></description>
+</item>
+</channel>
+</rss>

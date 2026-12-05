@@ -1,10 +1,32 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Advertising - Tag - My Notes</title><link>https://blog.emecas.net/tags/advertising/</link><description>Advertising - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 02 Dec 2013 21:42:33 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/tags/advertising/" rel="self" type="application/rss+xml"/><item><title>Self-Regulatory Program for Online Behavioral Advertising</title><link>https://blog.emecas.net/posts/2013-12-02-self-regulatory-program-for-online-behavioral-advertising/</link><pubDate>Mon, 02 Dec 2013 21:42:33 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-12-02-self-regulatory-program-for-online-behavioral-advertising/</guid><description><![CDATA[<p>Digital Advertising Alliance&rsquo;s (DAA)<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Advertising - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/advertising/</link>
+        <description>Advertising - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 02 Dec 2013 21:42:33 -0500</lastBuildDate><atom:link href="http://localhost:1313/tags/advertising/" rel="self" type="application/rss+xml" /><item>
+    <title>Self-Regulatory Program for Online Behavioral Advertising</title>
+    <link>http://localhost:1313/posts/2013-12-02-self-regulatory-program-for-online-behavioral-advertising/</link>
+    <pubDate>Mon, 02 Dec 2013 21:42:33 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2013-12-02-self-regulatory-program-for-online-behavioral-advertising/</guid>
+    <description><![CDATA[<p>Digital Advertising Alliance&rsquo;s (DAA)<br>
 Self-Regulatory Program for Online Behavioral Advertising.<br>
 <a href="http://www.aboutads.info" target="_blank" rel="noopener noreffer ">http://www.aboutads.info</a><br>
 DAA Announces Guidance for<br>
 Self-Reg Principles in Mobile Environment</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/289b17daa65f8c7c75e802c839b31b676a11c698" target="_blank" rel="noopener noreffer "><code>289b17d</code></a> in My-Notes.</em></p>]]></description></item><item><title>Ad Networks Detector App for Android</title><link>https://blog.emecas.net/posts/2013-11-23-ad-networks-detector-app-for-android/</link><pubDate>Sat, 23 Nov 2013 20:33:47 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-11-23-ad-networks-detector-app-for-android/</guid><description><![CDATA[<p>Ad Networks Detector for Android<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/289b17daa65f8c7c75e802c839b31b676a11c698" target="_blank" rel="noopener noreffer "><code>289b17d</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>Ad Networks Detector App for Android</title>
+    <link>http://localhost:1313/posts/2013-11-23-ad-networks-detector-app-for-android/</link>
+    <pubDate>Sat, 23 Nov 2013 20:33:47 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2013-11-23-ad-networks-detector-app-for-android/</guid>
+    <description><![CDATA[<p>Ad Networks Detector for Android<br>
 Free Android App Exposes All the Ad Networks On Your Device<br>
 Lookout&rsquo;s free Ad Network Detector (2012) scanned the apps on an Android phone for the code of the common mobile ad networks (35 at first, among them Google AdMob, InMobi and Millennial) and told you how each showed ads, what it collected and how to opt out. It is no longer on Google Play.<br>
-PCMag SecurityWatch (2012-03-03): <a href="https://www.pcmag.com/archive/free-android-app-exposes-all-the-ad-networks-on-your-device-294907" target="_blank" rel="noopener noreffer ">https://www.pcmag.com/archive/free-android-app-exposes-all-the-ad-networks-on-your-device-294907</a><sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup></p>]]></description></item></channel></rss>
+PCMag SecurityWatch (2012-03-03): <a href="https://www.pcmag.com/archive/free-android-app-exposes-all-the-ad-networks-on-your-device-294907" target="_blank" rel="noopener noreffer ">https://www.pcmag.com/archive/free-android-app-exposes-all-the-ad-networks-on-your-device-294907</a><sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup></p>]]></description>
+</item>
+</channel>
+</rss>

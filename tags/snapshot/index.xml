@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Snapshot - Tag - My Notes</title><link>https://blog.emecas.net/tags/snapshot/</link><description>Snapshot - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 21 Feb 2020 17:55:35 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/snapshot/" rel="self" type="application/rss+xml"/><item><title>On [Serializable] Snapshot Isolation (SSI)</title><link>https://blog.emecas.net/posts/2020-02-21-on-serializable-snapshot-isolation-ssi/</link><pubDate>Fri, 21 Feb 2020 17:55:35 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-21-on-serializable-snapshot-isolation-ssi/</guid><description><![CDATA[<p>On [Serializable] Snapshot Isolation (SSI)<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Snapshot - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/snapshot/</link>
+        <description>Snapshot - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 21 Feb 2020 17:55:35 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/snapshot/" rel="self" type="application/rss+xml" /><item>
+    <title>On [Serializable] Snapshot Isolation (SSI)</title>
+    <link>http://localhost:1313/posts/2020-02-21-on-serializable-snapshot-isolation-ssi/</link>
+    <pubDate>Fri, 21 Feb 2020 17:55:35 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-02-21-on-serializable-snapshot-isolation-ssi/</guid>
+    <description><![CDATA[<p>On [Serializable] Snapshot Isolation (SSI)<br>
 <a href="https://en.m.wikipedia.org/wiki/Snapshot_isolation" target="_blank" rel="noopener noreffer ">https://en.m.wikipedia.org/wiki/Snapshot_isolation</a></p>
 <p>Look for b1 here -&gt;</p>
 <p><a href="https://dblp.org/pers/c/Cahill:Michael_J=.html" target="_blank" rel="noopener noreffer ">https://dblp.org/pers/c/Cahill:Michael_J=.html</a></p>
@@ -6,9 +17,19 @@
 <p>Issue #11 in emecas/commitit, open, opened on 2020-02-21.<br>
 <a href="https://github.com/emecas/commitit/issues/11" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/11</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/11" target="_blank" rel="noopener noreffer ">#11</a> in emecas/commitit, opened on 2020-02-21.</em></p>]]></description></item><item><title>syrusakbary/snapshottest</title><link>https://blog.emecas.net/posts/2019-04-06-syrusakbary-snapshottest/</link><pubDate>Sat, 06 Apr 2019 11:41:04 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-04-06-syrusakbary-snapshottest/</guid><description><![CDATA[<p>syrusakbary/snapshottest<br>
-Snapshot Testing utils for Python 📸<br>
-Python repository by syrusakbary, created in 2017, with 551 stars and 105 forks. License: MIT. Starred on 2019-04-06.<br>
-<a href="https://github.com/syrusakbary/snapshottest" target="_blank" rel="noopener noreffer ">https://github.com/syrusakbary/snapshottest</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-04-06: <a href="https://github.com/syrusakbary/snapshottest" target="_blank" rel="noopener noreffer ">syrusakbary/snapshottest</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/11" target="_blank" rel="noopener noreffer ">#11</a> in emecas/commitit, opened on 2020-02-21.</em></p>]]></description>
+</item>
+<item>
+    <title>syrusakbary/snapshottest</title>
+    <link>http://localhost:1313/posts/2019-04-06-syrusakbary-snapshottest/</link>
+    <pubDate>Sat, 06 Apr 2019 11:41:04 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-04-06-syrusakbary-snapshottest/</guid>
+    <description><![CDATA[<p>syrusakbary/snapshottest</p>
+<p>Snapshot Testing utils for Python 📸</p>
+<p>A snapshot is a single state of your API saved in a file; once a feature changes the API, the snapshots are generated again automatically, so APIs are tested without writing test cases by hand. It works with unittest, nose, pytest and Django&rsquo;s tests (its README).</p>
+<p>Python repository by syrusakbary, created in 2017, with 551 stars and 105 forks. License: MIT. Starred on 2019-04-06.<br>
+<a href="https://github.com/syrusakbary/snapshottest" target="_blank" rel="noopener noreffer ">https://github.com/syrusakbary/snapshottest</a></p>]]></description>
+</item>
+</channel>
+</rss>

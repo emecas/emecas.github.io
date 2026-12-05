@@ -1,20 +1,58 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Format - Tag - My Notes</title><link>https://blog.emecas.net/tags/format/</link><description>Format - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 18 Oct 2024 13:12:30 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/format/" rel="self" type="application/rss+xml"/><item><title>[Security] Finding Vulnerability Variants at Scale - file format vulnerability</title><link>https://blog.emecas.net/posts/2024-10-18-security-finding-vulnerability-variants-at-scale-file-format/</link><pubDate>Fri, 18 Oct 2024 13:12:30 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-10-18-security-finding-vulnerability-variants-at-scale-file-format/</guid><description><![CDATA[<p>[Security] Finding Vulnerability Variants at Scale - file format vulnerability<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Format - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/format/</link>
+        <description>Format - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 18 Oct 2024 13:12:30 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/format/" rel="self" type="application/rss+xml" /><item>
+    <title>[Security] Finding Vulnerability Variants at Scale - file format vulnerability</title>
+    <link>http://localhost:1313/posts/2024-10-18-security-finding-vulnerability-variants-at-scale-file-format/</link>
+    <pubDate>Fri, 18 Oct 2024 13:12:30 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-10-18-security-finding-vulnerability-variants-at-scale-file-format/</guid>
+    <description><![CDATA[<p>[Security] Finding Vulnerability Variants at Scale - file format vulnerability<br>
 <a href="https://blackwinghq.com/blog/posts/finding-vulnerability-variants-at-scale/" target="_blank" rel="noopener noreffer ">https://blackwinghq.com/blog/posts/finding-vulnerability-variants-at-scale/</a></p>
 <p>While performing a security audit, I discovered a file format vulnerability that took me down an unexpected rabbit hole. The bug was fairly straightforward but what made it interesting was its origin and its variants found across numerous popular projects.</p>
 <p>Issue #183 in emecas/commitit, open, opened on 2024-10-18.<br>
 <a href="https://github.com/emecas/commitit/issues/183" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/183</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/183" target="_blank" rel="noopener noreffer ">#183</a> in emecas/commitit, opened on 2024-10-18.</em></p>]]></description></item><item><title>OpenRefine</title><link>https://blog.emecas.net/posts/2022-07-31-openrefine-ce960ac/</link><pubDate>Sun, 31 Jul 2022 16:11:33 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-07-31-openrefine-ce960ac/</guid><description><![CDATA[<p>OpenRefine<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/183" target="_blank" rel="noopener noreffer ">#183</a> in emecas/commitit, opened on 2024-10-18.</em></p>]]></description>
+</item>
+<item>
+    <title>OpenRefine</title>
+    <link>http://localhost:1313/posts/2022-07-31-openrefine-ce960ac/</link>
+    <pubDate>Sun, 31 Jul 2022 16:11:33 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2022-07-31-openrefine-ce960ac/</guid>
+    <description><![CDATA[<p>OpenRefine<br>
 <a href="https://openrefine.org/" target="_blank" rel="noopener noreffer ">https://openrefine.org/</a></p>
 <p><a href="https://github.com/OpenRefine/OpenRefine" target="_blank" rel="noopener noreffer ">https://github.com/OpenRefine/OpenRefine</a></p>
 <p>OpenRefine (previously Google Refine) is a powerful tool for working with messy data: cleaning it; transforming it from one format into another; and extending it with web services and external data.</p>
-<p>OpenRefine always keeps your data private on your own computer until YOU want to share or collaborate. Your private data never leaves your computer unless you want it to. (It works by running a small server on your computer and you use your web browser to interact with it)</p>]]></description></item><item><title>OpenRefine</title><link>https://blog.emecas.net/posts/2022-07-31-openrefine/</link><pubDate>Sun, 31 Jul 2022 16:11:33 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-07-31-openrefine/</guid><description><![CDATA[<p>OpenRefine<br>
+<p>OpenRefine always keeps your data private on your own computer until YOU want to share or collaborate. Your private data never leaves your computer unless you want it to. (It works by running a small server on your computer and you use your web browser to interact with it)</p>]]></description>
+</item>
+<item>
+    <title>OpenRefine</title>
+    <link>http://localhost:1313/posts/2022-07-31-openrefine/</link>
+    <pubDate>Sun, 31 Jul 2022 16:11:33 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2022-07-31-openrefine/</guid>
+    <description><![CDATA[<p>OpenRefine<br>
 <a href="https://openrefine.org/" target="_blank" rel="noopener noreffer ">https://openrefine.org/</a></p>
 <p><a href="https://github.com/OpenRefine/OpenRefine" target="_blank" rel="noopener noreffer ">https://github.com/OpenRefine/OpenRefine</a></p>
 <p>OpenRefine (previously Google Refine) is a powerful tool for working with messy data: cleaning it; transforming it from one format into another; and extending it with web services and external data.</p>
-<p>OpenRefine always keeps your data private on your own computer until YOU want to share or collaborate. Your private data never leaves your computer unless you want it to. (It works by running a small server on your computer and you use your web browser to interact with it)</p>]]></description></item><item><title>JSON EDITOR ONLINE</title><link>https://blog.emecas.net/posts/2016-04-21-json-editor-online/</link><pubDate>Thu, 21 Apr 2016 04:39:02 +0200</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2016-04-21-json-editor-online/</guid><description><![CDATA[<p>JSON Editor Online - Documentation<br>
+<p>OpenRefine always keeps your data private on your own computer until YOU want to share or collaborate. Your private data never leaves your computer unless you want it to. (It works by running a small server on your computer and you use your web browser to interact with it)</p>]]></description>
+</item>
+<item>
+    <title>JSON EDITOR ONLINE</title>
+    <link>http://localhost:1313/posts/2016-04-21-json-editor-online/</link>
+    <pubDate>Thu, 21 Apr 2016 04:39:02 &#43;0200</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2016-04-21-json-editor-online/</guid>
+    <description><![CDATA[<p>JSON Editor Online - Documentation<br>
 JSON Editor Online is a web-based tool to view, edit, and format JSON. It shows your data side by side in a clear, editable treeview and in a code editor.<br>
 Supported browsers: Chrome, Firefox, Safari, Opera, Internet Explorer 8+.<br>
 <a href="http://jsoneditoronline.org" target="_blank" rel="noopener noreffer ">http://jsoneditoronline.org</a>.</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/65473661503179ca1ce55bdfec1d1bbf2155968c" target="_blank" rel="noopener noreffer "><code>6547366</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/65473661503179ca1ce55bdfec1d1bbf2155968c" target="_blank" rel="noopener noreffer "><code>6547366</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

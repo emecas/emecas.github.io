@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Tomcat - Tag - My Notes</title><link>https://blog.emecas.net/tags/tomcat/</link><description>Tomcat - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 25 May 2020 12:18:19 -0400</lastBuildDate><atom:link href="https://blog.emecas.net/tags/tomcat/" rel="self" type="application/rss+xml"/><item><title>Meecrowave</title><link>https://blog.emecas.net/posts/2020-05-25-meecrowave/</link><pubDate>Mon, 25 May 2020 12:18:19 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-05-25-meecrowave/</guid><description><![CDATA[<p>Meecrowave<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Tomcat - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/tomcat/</link>
+        <description>Tomcat - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 25 May 2020 12:18:19 -0400</lastBuildDate><atom:link href="http://localhost:1313/tags/tomcat/" rel="self" type="application/rss+xml" /><item>
+    <title>Meecrowave</title>
+    <link>http://localhost:1313/posts/2020-05-25-meecrowave/</link>
+    <pubDate>Mon, 25 May 2020 12:18:19 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-05-25-meecrowave/</guid>
+    <description><![CDATA[<p>Meecrowave<br>
 <a href="http://openwebbeans.apache.org/meecrowave/index.html" target="_blank" rel="noopener noreffer ">http://openwebbeans.apache.org/meecrowave/index.html</a><br>
 A light JAX-RS+CDI+JSON server!</p>
 <p>Community / Downloads<br>
@@ -14,7 +25,15 @@ A light JAX-RS+CDI+JSON server!</p>
 <p>Meecrowave Core</p>
 <p>Core component is the backbone of Meecrowave. It is based on Tomcat embedded for Servlet container, CXF for JAX-RS, OpenWebBeans for CDI and Log4j2 for the logging.</p>
 <p>Meecrowave JPA</p>
-<p>Meecrowave JPA provides a thin layer on top of JPA to make it easier to use JPA without requiring to use a full container like JavaEE or Spring. It is just a CDI extension.</p>]]></description></item><item><title>Kibana Filters</title><link>https://blog.emecas.net/posts/2020-02-04-kibana-filters/</link><pubDate>Tue, 04 Feb 2020 23:27:13 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-04-kibana-filters/</guid><description><![CDATA[<p>Kibana Filters</p>
+<p>Meecrowave JPA provides a thin layer on top of JPA to make it easier to use JPA without requiring to use a full container like JavaEE or Spring. It is just a CDI extension.</p>]]></description>
+</item>
+<item>
+    <title>Kibana Filters</title>
+    <link>http://localhost:1313/posts/2020-02-04-kibana-filters/</link>
+    <pubDate>Tue, 04 Feb 2020 23:27:13 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-02-04-kibana-filters/</guid>
+    <description><![CDATA[<p>Kibana Filters</p>
 <p>tomcat</p>
 <p>message:	Written [{&ldquo;sp&rdquo;:{&ldquo;success&rdquo;:false,&ldquo;code&rdquo;:57013,&ldquo;message&rdquo;:&ldquo;java.lang.NullPointerException ZRESIDENCE.TRANSACT.fci_complete_with_get_budget{p_term_code=202020, p_pidm=12345678}&rdquo;},&ldquo;stz&rdquo;:{&ldquo;success&rdquo;:false,&ldquo;code&rdquo;:-1,&ldquo;message&rdquo;:&ldquo;NOT_CALLED&rdquo;}}] as &ldquo;application/json&rdquo; using [org.springframework.http.converter.StringHttpMessageConverter@bdc8014]</p>
 <p>log.file.path: 	/opt/tomcat/embedded/contex-path/logs/service.log</p>
@@ -31,14 +50,30 @@ A light JAX-RS+CDI+JSON server!</p>
 <p>request.domain = 	<a href="http://www.freedom.edu" target="_blank" rel="noopener noreffer ">http://www.freedom.edu</a></p>
 <p>request.method = POST</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/2bdf6a33ca498ae0690481c905f411c0c34160bc" target="_blank" rel="noopener noreffer "><code>2bdf6a3</code></a> in My-Notes.</em></p>]]></description></item><item><title>araczkowski/docker-oracle-apex-ords</title><link>https://blog.emecas.net/posts/2017-07-27-araczkowski-docker-oracle-apex-ords/</link><pubDate>Thu, 27 Jul 2017 18:17:45 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-07-27-araczkowski-docker-oracle-apex-ords/</guid><description><![CDATA[<p>araczkowski/docker-oracle-apex-ords</p>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/2bdf6a33ca498ae0690481c905f411c0c34160bc" target="_blank" rel="noopener noreffer "><code>2bdf6a3</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>araczkowski/docker-oracle-apex-ords</title>
+    <link>http://localhost:1313/posts/2017-07-27-araczkowski-docker-oracle-apex-ords/</link>
+    <pubDate>Thu, 27 Jul 2017 18:17:45 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-07-27-araczkowski-docker-oracle-apex-ords/</guid>
+    <description><![CDATA[<p>araczkowski/docker-oracle-apex-ords</p>
 <p>Oracle Express Edition 11g Release 2 on Ubuntu 14.04.1 LTS with APEX 5.1.1 and ORDS 3.0.9 on Tomcat</p>
 <p>You can build the image yourself, with your own password, or pull it ready-made from Docker Hub (its README). Related star: <a href="https://github.com/krisrice/docker-ords-sqlcl-apex" target="_blank" rel="noopener noreffer ">https://github.com/krisrice/docker-ords-sqlcl-apex</a> <a class="star-note-link" href="/posts/2017-07-27-krisrice-docker-ords-sqlcl-apex/" title="krisrice/docker-ords-sqlcl-apex: my star note">★&nbsp;star&nbsp;note</a></p>
 <p>Shell repository by araczkowski, created in 2016, with 49 stars and 33 forks. Starred on 2017-07-27.<br>
 Homepage: <a href="https://hub.docker.com/r/araczkowski/oracle-apex-ords/" target="_blank" rel="noopener noreffer ">https://hub.docker.com/r/araczkowski/oracle-apex-ords/</a><br>
 <a href="https://github.com/araczkowski/docker-oracle-apex-ords" target="_blank" rel="noopener noreffer ">https://github.com/araczkowski/docker-oracle-apex-ords</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2017-07-27: <a href="https://github.com/araczkowski/docker-oracle-apex-ords" target="_blank" rel="noopener noreffer ">araczkowski/docker-oracle-apex-ords</a>.</em></p>]]></description></item><item><title>73. Embedded servlet containers</title><link>https://blog.emecas.net/posts/2017-05-17-73-embedded-servlet-containers/</link><pubDate>Wed, 17 May 2017 08:33:15 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-05-17-73-embedded-servlet-containers/</guid><description><![CDATA[<p>73. Embedded servlet containers<br>
+<p><em>Source: starred on GitHub on 2017-07-27: <a href="https://github.com/araczkowski/docker-oracle-apex-ords" target="_blank" rel="noopener noreffer ">araczkowski/docker-oracle-apex-ords</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>73. Embedded servlet containers</title>
+    <link>http://localhost:1313/posts/2017-05-17-73-embedded-servlet-containers/</link>
+    <pubDate>Wed, 17 May 2017 08:33:15 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-05-17-73-embedded-servlet-containers/</guid>
+    <description><![CDATA[<p>73. Embedded servlet containers<br>
 Part IX. ‘How-to’ guides<br>
 <a href="https://docs.spring.io/spring-boot/docs/current/reference/html/howto-embedded-servlet-containers.html" target="_blank" rel="noopener noreffer ">https://docs.spring.io/spring-boot/docs/current/reference/html/howto-embedded-servlet-containers.html</a><br>
 73. Embedded servlet containers</p>
@@ -51,8 +86,19 @@ Part IX. ‘How-to’ guides<br>
 73.4. Discover the HTTP port at runtime<br>
 73.5. Configure SSL<br>
 73.6. Configure Access Logging<br>
-73.7. Use behind a front-end proxy server</p>]]></description></item><item><title>tomcatmanager/tomcatmanager</title><link>https://blog.emecas.net/posts/2013-11-21-tomcatmanager-tomcatmanager/</link><pubDate>Thu, 21 Nov 2013 15:23:49 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-11-21-tomcatmanager-tomcatmanager/</guid><description><![CDATA[<p>tomcatmanager/tomcatmanager</p>
+73.7. Use behind a front-end proxy server</p>]]></description>
+</item>
+<item>
+    <title>tomcatmanager/tomcatmanager</title>
+    <link>http://localhost:1313/posts/2013-11-21-tomcatmanager-tomcatmanager/</link>
+    <pubDate>Thu, 21 Nov 2013 15:23:49 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2013-11-21-tomcatmanager-tomcatmanager/</guid>
+    <description><![CDATA[<p>tomcatmanager/tomcatmanager</p>
 <p>A command line tool and python library for managing a tomcat server</p>
 <p>Another way to deploy war files to Apache Tomcat, besides the Manager web app, Tomcat&rsquo;s Ant tasks and Cargo: the tomcat-manager command is easy to script from a shell, and its interactive mode connects to a server&rsquo;s manager to list and deploy applications (its README).</p>
 <p>Python repository by tomcatmanager, created in 2013, with 116 stars and 33 forks. License: MIT. Starred on 2013-11-21.<br>
-<a href="https://github.com/tomcatmanager/tomcatmanager" target="_blank" rel="noopener noreffer ">https://github.com/tomcatmanager/tomcatmanager</a></p>]]></description></item></channel></rss>
+<a href="https://github.com/tomcatmanager/tomcatmanager" target="_blank" rel="noopener noreffer ">https://github.com/tomcatmanager/tomcatmanager</a></p>]]></description>
+</item>
+</channel>
+</rss>

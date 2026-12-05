@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Dashboard - Tag - My Notes</title><link>https://blog.emecas.net/tags/dashboard/</link><description>Dashboard - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 22 Feb 2026 11:43:14 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/tags/dashboard/" rel="self" type="application/rss+xml"/><item><title>Apache Superset</title><link>https://blog.emecas.net/posts/2026-02-22-apache-superset/</link><pubDate>Sun, 22 Feb 2026 11:43:14 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-02-22-apache-superset/</guid><description><![CDATA[<p>Apache Superset<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Dashboard - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/dashboard/</link>
+        <description>Dashboard - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 22 Feb 2026 11:43:14 -0500</lastBuildDate><atom:link href="http://localhost:1313/tags/dashboard/" rel="self" type="application/rss+xml" /><item>
+    <title>Apache Superset</title>
+    <link>http://localhost:1313/posts/2026-02-22-apache-superset/</link>
+    <pubDate>Sun, 22 Feb 2026 11:43:14 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-02-22-apache-superset/</guid>
+    <description><![CDATA[<p>Apache Superset<br>
 <a href="https://superset.apache.org/" target="_blank" rel="noopener noreffer ">https://superset.apache.org/</a><br>
 Apache Superset is an open-source modern data exploration and visualization platform.</p>
 <p>Key features</p>
@@ -10,12 +21,31 @@ Apache Superset is an open-source modern data exploration and visualization plat
 • Semantic layer for SQL data transformations<br>
 • Cross-filters, drill-to-detail, and drill-by features for deeper data analysis<br>
 • Virtual datasets for ad-hoc data exploration<br>
-• Access to new functionalities through feature flags</p>]]></description></item><item><title>appsmithorg/appsmith</title><link>https://blog.emecas.net/posts/2020-10-03-appsmithorg-appsmith/</link><pubDate>Sat, 03 Oct 2020 10:22:17 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-03-appsmithorg-appsmith/</guid><description><![CDATA[<p>appsmithorg/appsmith<br>
+• Access to new functionalities through feature flags</p>]]></description>
+</item>
+<item>
+    <title>appsmithorg/appsmith</title>
+    <link>http://localhost:1313/posts/2020-10-03-appsmithorg-appsmith/</link>
+    <pubDate>Sat, 03 Oct 2020 10:22:17 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-10-03-appsmithorg-appsmith/</guid>
+    <description><![CDATA[<p>appsmithorg/appsmith<br>
 Platform to build admin panels, internal tools, and dashboards. Integrates with 25+ databases and any API.<br>
 TypeScript repository by appsmithorg, created in 2020, with 41,220 stars and 4,832 forks. License: Apache-2.0. Starred on 2020-10-03.<br>
 Homepage: <a href="https://www.appsmith.com" target="_blank" rel="noopener noreffer ">https://www.appsmith.com</a><br>
 <a href="https://github.com/appsmithorg/appsmith" target="_blank" rel="noopener noreffer ">https://github.com/appsmithorg/appsmith</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-10-03: <a href="https://github.com/appsmithorg/appsmith" target="_blank" rel="noopener noreffer ">appsmithorg/appsmith</a>.</em></p>]]></description></item><item><title>notwaldorf/tiny-care-terminal</title><link>https://blog.emecas.net/posts/2017-04-18-notwaldorf-tiny-care-terminal/</link><pubDate>Tue, 18 Apr 2017 14:41:54 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-04-18-notwaldorf-tiny-care-terminal/</guid><description><![CDATA[<p>notwaldorf/tiny-care-terminal</p>
+<p><em>Source: starred on GitHub on 2020-10-03: <a href="https://github.com/appsmithorg/appsmith" target="_blank" rel="noopener noreffer ">appsmithorg/appsmith</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>notwaldorf/tiny-care-terminal</title>
+    <link>http://localhost:1313/posts/2017-04-18-notwaldorf-tiny-care-terminal/</link>
+    <pubDate>Tue, 18 Apr 2017 14:41:54 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-04-18-notwaldorf-tiny-care-terminal/</guid>
+    <description><![CDATA[<p>notwaldorf/tiny-care-terminal</p>
 <p>💖💻 A little dashboard that tries to take care of you when you&rsquo;re using your terminal.</p>
-<p>A small terminal dashboard by Monica Dinculescu that tries to take care of you while you work: your git commits of today and of the last week (to see how much you did), the weather, a pomodoro timer, and posts from self-care bots that remind you to take breaks and drink water (its README).</p>]]></description></item></channel></rss>
+<p>A small terminal dashboard by Monica Dinculescu that tries to take care of you while you work: your git commits of today and of the last week (to see how much you did), the weather, a pomodoro timer, and posts from self-care bots that remind you to take breaks and drink water (its README).</p>]]></description>
+</item>
+</channel>
+</rss>

@@ -1,16 +1,46 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Todolist - Tag - My Notes</title><link>https://blog.emecas.net/tags/todolist/</link><description>Todolist - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 24 Aug 2025 15:21:22 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/todolist/" rel="self" type="application/rss+xml"/><item><title>AbstractSpoon ToDoList</title><link>https://blog.emecas.net/posts/2025-08-24-abstractspoon-todolist/</link><pubDate>Sun, 24 Aug 2025 15:21:22 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2025-08-24-abstractspoon-todolist/</guid><description><![CDATA[<p>AbstractSpoon ToDoList<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Todolist - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/todolist/</link>
+        <description>Todolist - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 24 Aug 2025 15:21:22 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/todolist/" rel="self" type="application/rss+xml" /><item>
+    <title>AbstractSpoon ToDoList</title>
+    <link>http://localhost:1313/posts/2025-08-24-abstractspoon-todolist/</link>
+    <pubDate>Sun, 24 Aug 2025 15:21:22 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2025-08-24-abstractspoon-todolist/</guid>
+    <description><![CDATA[<p>AbstractSpoon ToDoList<br>
 <a href="http://abstractspoon.com/" target="_blank" rel="noopener noreffer ">http://abstractspoon.com/</a></p>
 <p>Issue #195 in emecas/commitit, open, opened on 2025-08-24.<br>
 <a href="https://github.com/emecas/commitit/issues/195" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/195</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/195" target="_blank" rel="noopener noreffer ">#195</a> in emecas/commitit, opened on 2025-08-24.</em></p>]]></description></item><item><title>Open Source ToDoList Alternatives: Todo List Managers</title><link>https://blog.emecas.net/posts/2025-08-24-open-source-todolist-alternatives-todo-list-managers/</link><pubDate>Sun, 24 Aug 2025 15:19:58 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2025-08-24-open-source-todolist-alternatives-todo-list-managers/</guid><description><![CDATA[<p>Open Source ToDoList Alternatives: Todo List Managers<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/195" target="_blank" rel="noopener noreffer ">#195</a> in emecas/commitit, opened on 2025-08-24.</em></p>]]></description>
+</item>
+<item>
+    <title>Open Source ToDoList Alternatives: Todo List Managers</title>
+    <link>http://localhost:1313/posts/2025-08-24-open-source-todolist-alternatives-todo-list-managers/</link>
+    <pubDate>Sun, 24 Aug 2025 15:19:58 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2025-08-24-open-source-todolist-alternatives-todo-list-managers/</guid>
+    <description><![CDATA[<p>Open Source ToDoList Alternatives: Todo List Managers<br>
 <a href="https://alternativeto.net/software/todolist/?license=opensource" target="_blank" rel="noopener noreffer ">https://alternativeto.net/software/todolist/?license=opensource</a></p>
 <p>Issue #194 in emecas/commitit, open, opened on 2025-08-24.<br>
 <a href="https://github.com/emecas/commitit/issues/194" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/194</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/194" target="_blank" rel="noopener noreffer ">#194</a> in emecas/commitit, opened on 2025-08-24.</em></p>]]></description></item><item><title>yokadi</title><link>https://blog.emecas.net/posts/2019-05-13-yokadi/</link><pubDate>Mon, 13 May 2019 22:52:02 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-05-13-yokadi/</guid><description><![CDATA[<p>yokadi<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/194" target="_blank" rel="noopener noreffer ">#194</a> in emecas/commitit, opened on 2025-08-24.</em></p>]]></description>
+</item>
+<item>
+    <title>yokadi</title>
+    <link>http://localhost:1313/posts/2019-05-13-yokadi/</link>
+    <pubDate>Mon, 13 May 2019 22:52:02 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-05-13-yokadi/</guid>
+    <description><![CDATA[<p>yokadi<br>
 <a href="http://yokadi.github.io/" target="_blank" rel="noopener noreffer ">http://yokadi.github.io/</a><br>
 Yokadi is a command line oriented, sqlite powered, todo-list.<br>
 <a href="https://github.com/agateau/yokadi" target="_blank" rel="noopener noreffer ">https://github.com/agateau/yokadi</a> <a class="star-note-link" href="/posts/2019-05-14-agateau-yokadi/" title="agateau/yokadi: my star note">★&nbsp;star&nbsp;note</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/cb0b665b7bdf8539f3fd400c2fed569a5cf6fd7d" target="_blank" rel="noopener noreffer "><code>cb0b665</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/cb0b665b7bdf8539f3fd400c2fed569a5cf6fd7d" target="_blank" rel="noopener noreffer "><code>cb0b665</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

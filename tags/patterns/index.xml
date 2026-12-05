@@ -1,29 +1,80 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Patterns - Tag - My Notes</title><link>https://blog.emecas.net/tags/patterns/</link><description>Patterns - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 14 Sep 2026 13:59:10 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/patterns/" rel="self" type="application/rss+xml"/><item><title>thangchung/clean-architecture-dotnet</title><link>https://blog.emecas.net/posts/2026-09-14-thangchung-clean-architecture-dotnet/</link><pubDate>Mon, 14 Sep 2026 13:59:10 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-09-14-thangchung-clean-architecture-dotnet/</guid><description><![CDATA[<p>thangchung/clean-architecture-dotnet<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Patterns - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/patterns/</link>
+        <description>Patterns - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 14 Sep 2026 13:59:10 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/patterns/" rel="self" type="application/rss+xml" /><item>
+    <title>thangchung/clean-architecture-dotnet</title>
+    <link>http://localhost:1313/posts/2026-09-14-thangchung-clean-architecture-dotnet/</link>
+    <pubDate>Mon, 14 Sep 2026 13:59:10 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-09-14-thangchung-clean-architecture-dotnet/</guid>
+    <description><![CDATA[<p>thangchung/clean-architecture-dotnet<br>
 🕸 Yet Another .NET Clean Architecture, but for Microservices project. It uses Minimal Clean Architecture with DDD-lite, CQRS-lite, and just enough Cloud-native patterns apply on the simple eCommerce sample and run on Tye with Dapr extension 🍻<br>
 C# repository by thangchung, created in 2021, with 1,363 stars and 288 forks. License: MIT. Starred on 2026-09-14.<br>
 <a href="https://github.com/thangchung/clean-architecture-dotnet" target="_blank" rel="noopener noreffer ">https://github.com/thangchung/clean-architecture-dotnet</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-09-14: <a href="https://github.com/thangchung/clean-architecture-dotnet" target="_blank" rel="noopener noreffer ">thangchung/clean-architecture-dotnet</a>.</em></p>]]></description></item><item><title>nilbuild/design-patterns-for-humans</title><link>https://blog.emecas.net/posts/2025-02-19-nilbuild-design-patterns-for-humans/</link><pubDate>Wed, 19 Feb 2025 01:52:55 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2025-02-19-nilbuild-design-patterns-for-humans/</guid><description><![CDATA[<p>nilbuild/design-patterns-for-humans<br>
+<p><em>Source: starred on GitHub on 2026-09-14: <a href="https://github.com/thangchung/clean-architecture-dotnet" target="_blank" rel="noopener noreffer ">thangchung/clean-architecture-dotnet</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>nilbuild/design-patterns-for-humans</title>
+    <link>http://localhost:1313/posts/2025-02-19-nilbuild-design-patterns-for-humans/</link>
+    <pubDate>Wed, 19 Feb 2025 01:52:55 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2025-02-19-nilbuild-design-patterns-for-humans/</guid>
+    <description><![CDATA[<p>nilbuild/design-patterns-for-humans<br>
 An ultra-simplified explanation to design patterns<br>
 Repository by nilbuild, created in 2017, with 48,944 stars and 5,572 forks. Starred on 2025-02-19.<br>
 <a href="https://github.com/nilbuild/design-patterns-for-humans" target="_blank" rel="noopener noreffer ">https://github.com/nilbuild/design-patterns-for-humans</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2025-02-19: <a href="https://github.com/nilbuild/design-patterns-for-humans" target="_blank" rel="noopener noreffer ">nilbuild/design-patterns-for-humans</a>.</em></p>]]></description></item><item><title>chanakaudaya/solution-architecture-patterns</title><link>https://blog.emecas.net/posts/2024-06-01-chanakaudaya-solution-architecture-patterns/</link><pubDate>Sat, 01 Jun 2024 15:28:29 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-06-01-chanakaudaya-solution-architecture-patterns/</guid><description><![CDATA[<p>chanakaudaya/solution-architecture-patterns<br>
+<p><em>Source: starred on GitHub on 2025-02-19: <a href="https://github.com/nilbuild/design-patterns-for-humans" target="_blank" rel="noopener noreffer ">nilbuild/design-patterns-for-humans</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>chanakaudaya/solution-architecture-patterns</title>
+    <link>http://localhost:1313/posts/2024-06-01-chanakaudaya-solution-architecture-patterns/</link>
+    <pubDate>Sat, 01 Jun 2024 15:28:29 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-06-01-chanakaudaya-solution-architecture-patterns/</guid>
+    <description><![CDATA[<p>chanakaudaya/solution-architecture-patterns<br>
 Reusable, vendor-neutral, industry-specific, vendor-specific solution architecture patterns for enterprise<br>
 Repository by chanakaudaya, created in 2019, with 3,479 stars and 674 forks. License: CC-BY-4.0. Starred on 2024-06-01.<br>
 Homepage: <a href="https://chanakaudaya.github.io/solution-architecture-patterns/" target="_blank" rel="noopener noreffer ">https://chanakaudaya.github.io/solution-architecture-patterns/</a><br>
 <a href="https://github.com/chanakaudaya/solution-architecture-patterns" target="_blank" rel="noopener noreffer ">https://github.com/chanakaudaya/solution-architecture-patterns</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2024-06-01: <a href="https://github.com/chanakaudaya/solution-architecture-patterns" target="_blank" rel="noopener noreffer ">chanakaudaya/solution-architecture-patterns</a>.</em></p>]]></description></item><item><title>Solution Architecture Patterns | solution-architecture-patterns</title><link>https://blog.emecas.net/posts/2024-06-01-solution-architecture-patterns-solution-architecture-pattern/</link><pubDate>Sat, 01 Jun 2024 15:26:53 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-06-01-solution-architecture-patterns-solution-architecture-pattern/</guid><description><![CDATA[<p>Solution Architecture Patterns | solution-architecture-patterns<br>
+<p><em>Source: starred on GitHub on 2024-06-01: <a href="https://github.com/chanakaudaya/solution-architecture-patterns" target="_blank" rel="noopener noreffer ">chanakaudaya/solution-architecture-patterns</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Solution Architecture Patterns | solution-architecture-patterns</title>
+    <link>http://localhost:1313/posts/2024-06-01-solution-architecture-patterns-solution-architecture-pattern/</link>
+    <pubDate>Sat, 01 Jun 2024 15:26:53 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-06-01-solution-architecture-patterns-solution-architecture-pattern/</guid>
+    <description><![CDATA[<p>Solution Architecture Patterns | solution-architecture-patterns<br>
 <a href="https://chanakaudaya.github.io/solution-architecture-patterns/" target="_blank" rel="noopener noreffer ">https://chanakaudaya.github.io/solution-architecture-patterns/</a> <a class="star-note-link" href="/posts/2024-06-01-chanakaudaya-solution-architecture-patterns/" title="chanakaudaya/solution-architecture-patterns: my star note">★&nbsp;star&nbsp;note</a></p>
 <p>Issue #176 in emecas/commitit, open, opened on 2024-06-01.<br>
 <a href="https://github.com/emecas/commitit/issues/176" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/176</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/176" target="_blank" rel="noopener noreffer ">#176</a> in emecas/commitit, opened on 2024-06-01.</em></p>]]></description></item><item><title>victorrentea/structural-patterns-spring</title><link>https://blog.emecas.net/posts/2020-10-23-victorrentea-structural-patterns-spring/</link><pubDate>Fri, 23 Oct 2020 16:13:14 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-23-victorrentea-structural-patterns-spring/</guid><description><![CDATA[<p>victorrentea/structural-patterns-spring<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/176" target="_blank" rel="noopener noreffer ">#176</a> in emecas/commitit, opened on 2024-06-01.</em></p>]]></description>
+</item>
+<item>
+    <title>victorrentea/structural-patterns-spring</title>
+    <link>http://localhost:1313/posts/2020-10-23-victorrentea-structural-patterns-spring/</link>
+    <pubDate>Fri, 23 Oct 2020 16:13:14 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-10-23-victorrentea-structural-patterns-spring/</guid>
+    <description><![CDATA[<p>victorrentea/structural-patterns-spring<br>
 Java repository by victorrentea, created in 2019, with 24 stars and 37 forks. License: Unlicense. Starred on 2020-10-23.<br>
 <a href="https://github.com/victorrentea/structural-patterns-spring" target="_blank" rel="noopener noreffer ">https://github.com/victorrentea/structural-patterns-spring</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-10-23: <a href="https://github.com/victorrentea/structural-patterns-spring" target="_blank" rel="noopener noreffer ">victorrentea/structural-patterns-spring</a>.</em></p>]]></description></item><item><title>SAGA - PatternEventual consistency and compensation</title><link>https://blog.emecas.net/posts/2020-05-11-saga-patterneventual-consistency-and-compensation/</link><pubDate>Mon, 11 May 2020 17:54:06 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-05-11-saga-patterneventual-consistency-and-compensation/</guid><description><![CDATA[<p>SAGA - PatternEventual consistency and compensation<br>
+<p><em>Source: starred on GitHub on 2020-10-23: <a href="https://github.com/victorrentea/structural-patterns-spring" target="_blank" rel="noopener noreffer ">victorrentea/structural-patterns-spring</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>SAGA - PatternEventual consistency and compensation</title>
+    <link>http://localhost:1313/posts/2020-05-11-saga-patterneventual-consistency-and-compensation/</link>
+    <pubDate>Mon, 11 May 2020 17:54:06 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-05-11-saga-patterneventual-consistency-and-compensation/</guid>
+    <description><![CDATA[<p>SAGA - PatternEventual consistency and compensation<br>
 refs:</p>
 <p>Pattern: Saga<br>
 <a href="https://microservices.io/patterns/data/saga.html" target="_blank" rel="noopener noreffer ">https://microservices.io/patterns/data/saga.html</a><br>
@@ -35,13 +86,29 @@ See Discussion.</p>
 <p>Issue #51 in emecas/commitit, open, opened on 2020-05-11.<br>
 <a href="https://github.com/emecas/commitit/issues/51" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/51</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/51" target="_blank" rel="noopener noreffer ">#51</a> in emecas/commitit, opened on 2020-05-11.</em></p>]]></description></item><item><title>Design patterns implemented in Java</title><link>https://blog.emecas.net/posts/2019-02-11-design-patterns-implemented-in-java/</link><pubDate>Mon, 11 Feb 2019 11:03:25 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-02-11-design-patterns-implemented-in-java/</guid><description><![CDATA[<p>Design patterns implemented in Java<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/51" target="_blank" rel="noopener noreffer ">#51</a> in emecas/commitit, opened on 2020-05-11.</em></p>]]></description>
+</item>
+<item>
+    <title>Design patterns implemented in Java</title>
+    <link>http://localhost:1313/posts/2019-02-11-design-patterns-implemented-in-java/</link>
+    <pubDate>Mon, 11 Feb 2019 11:03:25 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-02-11-design-patterns-implemented-in-java/</guid>
+    <description><![CDATA[<p>Design patterns implemented in Java<br>
 <a href="https://java-design-patterns.com/" target="_blank" rel="noopener noreffer ">https://java-design-patterns.com/</a><br>
 Repo: <a href="https://github.com/iluwatar/java-design-patterns" target="_blank" rel="noopener noreffer ">https://github.com/iluwatar/java-design-patterns</a> <a class="star-note-link" href="/posts/2017-09-02-iluwatar-java-design-patterns/" title="iluwatar/java-design-patterns: my star note">★&nbsp;star&nbsp;note</a></p>
 <p>Introduction</p>
 <p>Design patterns are formalized best practices that the programmer can use to solve common problems when designing an application or system.</p>
 <p>Design patterns can speed up the development process by providing tested, proven development paradigms.</p>
-<p>Reusing design patterns helps to prevent subtle issues that can cause major problems, and it also improves code readability for coders and architects who are familiar with the patterns.</p>]]></description></item><item><title>.gitignore nice pattern</title><link>https://blog.emecas.net/posts/2019-02-01-gitignore-nice-pattern/</link><pubDate>Fri, 01 Feb 2019 12:55:12 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-02-01-gitignore-nice-pattern/</guid><description><![CDATA[<p>.gitignore nice pattern</p>
+<p>Reusing design patterns helps to prevent subtle issues that can cause major problems, and it also improves code readability for coders and architects who are familiar with the patterns.</p>]]></description>
+</item>
+<item>
+    <title>.gitignore nice pattern</title>
+    <link>http://localhost:1313/posts/2019-02-01-gitignore-nice-pattern/</link>
+    <pubDate>Fri, 01 Feb 2019 12:55:12 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-02-01-gitignore-nice-pattern/</guid>
+    <description><![CDATA[<p>.gitignore nice pattern</p>
 <p>[TIL] : there is not other place where you can see a practical example<br>
 Ref: <a href="https://stackoverflow.com/a/8527645/833336" target="_blank" rel="noopener noreffer ">https://stackoverflow.com/a/8527645/833336</a></p>
 <p>Line Examples:</p>
@@ -63,15 +130,34 @@ bld/<br>
 <a href="http://man7.org/linux/man-pages/man3/fnmatch.3.html" target="_blank" rel="noopener noreffer ">http://man7.org/linux/man-pages/man3/fnmatch.3.html</a><br>
 [TC] Repo: <a href="https://github.com/github/gitignore" target="_blank" rel="noopener noreffer ">https://github.com/github/gitignore</a> <a class="star-note-link" href="/posts/2018-06-06-github-gitignore/" title="github/gitignore: my star note">★&nbsp;star&nbsp;note</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/df05c293725e3941cfbe0f13f56b867cd4d777b9" target="_blank" rel="noopener noreffer "><code>df05c29</code></a> in My-Notes.</em></p>]]></description></item><item><title>Investigating the CQRS pattern using GraphQL and SPQR</title><link>https://blog.emecas.net/posts/2019-01-30-investigating-the-cqrs-pattern-using-graphql-and-spqr/</link><pubDate>Wed, 30 Jan 2019 17:33:02 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-01-30-investigating-the-cqrs-pattern-using-graphql-and-spqr/</guid><description><![CDATA[<p>Investigating the CQRS pattern using GraphQL and SPQR<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/df05c293725e3941cfbe0f13f56b867cd4d777b9" target="_blank" rel="noopener noreffer "><code>df05c29</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>Investigating the CQRS pattern using GraphQL and SPQR</title>
+    <link>http://localhost:1313/posts/2019-01-30-investigating-the-cqrs-pattern-using-graphql-and-spqr/</link>
+    <pubDate>Wed, 30 Jan 2019 17:33:02 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-01-30-investigating-the-cqrs-pattern-using-graphql-and-spqr/</guid>
+    <description><![CDATA[<p>Investigating the CQRS pattern using GraphQL and SPQR<br>
 <a href="https://medium.com/@kenanderson_38113/the-cqrs-pattern-using-graphql-and-spqr-e69c57939582" target="_blank" rel="noopener noreffer ">https://medium.com/@kenanderson_38113/the-cqrs-pattern-using-graphql-and-spqr-e69c57939582</a><br>
 Ken Anderson<br>
 Aug 26, 2018</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/a2b2256bd5354daa70a904723418636d8479b64d" target="_blank" rel="noopener noreffer "><code>a2b2256</code></a> in My-Notes.</em></p>]]></description></item><item><title>bethrobson/Head-First-Design-Patterns</title><link>https://blog.emecas.net/posts/2018-01-05-bethrobson-head-first-design-patterns/</link><pubDate>Fri, 05 Jan 2018 21:40:01 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-01-05-bethrobson-head-first-design-patterns/</guid><description><![CDATA[<p>bethrobson/Head-First-Design-Patterns</p>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/a2b2256bd5354daa70a904723418636d8479b64d" target="_blank" rel="noopener noreffer "><code>a2b2256</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>bethrobson/Head-First-Design-Patterns</title>
+    <link>http://localhost:1313/posts/2018-01-05-bethrobson-head-first-design-patterns/</link>
+    <pubDate>Fri, 05 Jan 2018 21:40:01 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2018-01-05-bethrobson-head-first-design-patterns/</guid>
+    <description><![CDATA[<p>bethrobson/Head-First-Design-Patterns</p>
 <p>Code for Head First Design Patterns book (2020)</p>
 <p>The example code of the book, updated for its second edition, published in December 2020. It runs from the command line or in Eclipse, with Java 8 or later (its README).</p>
 <p>Java repository by bethrobson, created in 2014, with 3,266 stars and 1,924 forks. Starred on 2018-01-05.<br>
 <a href="https://github.com/bethrobson/Head-First-Design-Patterns" target="_blank" rel="noopener noreffer ">https://github.com/bethrobson/Head-First-Design-Patterns</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2018-01-05: <a href="https://github.com/bethrobson/Head-First-Design-Patterns" target="_blank" rel="noopener noreffer ">bethrobson/Head-First-Design-Patterns</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2018-01-05: <a href="https://github.com/bethrobson/Head-First-Design-Patterns" target="_blank" rel="noopener noreffer ">bethrobson/Head-First-Design-Patterns</a>.</em></p>]]></description>
+</item>
+</channel>
+</rss>

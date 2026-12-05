@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Dependency - Tag - My Notes</title><link>https://blog.emecas.net/tags/dependency/</link><description>Dependency - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 18 Sep 2024 14:41:06 -0400</lastBuildDate><atom:link href="https://blog.emecas.net/tags/dependency/" rel="self" type="application/rss+xml"/><item><title>Poetry</title><link>https://blog.emecas.net/posts/2024-09-18-poetry/</link><pubDate>Wed, 18 Sep 2024 14:41:06 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-09-18-poetry/</guid><description><![CDATA[<p>Poetry<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Dependency - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/dependency/</link>
+        <description>Dependency - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 18 Sep 2024 14:41:06 -0400</lastBuildDate><atom:link href="http://localhost:1313/tags/dependency/" rel="self" type="application/rss+xml" /><item>
+    <title>Poetry</title>
+    <link>http://localhost:1313/posts/2024-09-18-poetry/</link>
+    <pubDate>Wed, 18 Sep 2024 14:41:06 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-09-18-poetry/</guid>
+    <description><![CDATA[<p>Poetry<br>
 <a href="https://python-poetry.org/" target="_blank" rel="noopener noreffer ">https://python-poetry.org/</a><br>
 Python packaging and dependency management made easy<br>
 REPO: <a href="https://github.com/python-poetry/poetry" target="_blank" rel="noopener noreffer ">https://github.com/python-poetry/poetry</a></p>
@@ -9,24 +20,64 @@ Easily build and package your projects with a single command.</p>
 <p>- Share your work Publish<br>
 Make your work known by publishing it to PyPI.</p>
 <p>- Check the state of your dependencies Track<br>
-Having an insight of your project&rsquo;s dependencies is just one command away.</p>]]></description></item><item><title>renovatebot/renovate</title><link>https://blog.emecas.net/posts/2023-09-07-renovatebot-renovate/</link><pubDate>Thu, 07 Sep 2023 22:30:29 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-09-07-renovatebot-renovate/</guid><description><![CDATA[<p>renovatebot/renovate<br>
+Having an insight of your project&rsquo;s dependencies is just one command away.</p>]]></description>
+</item>
+<item>
+    <title>renovatebot/renovate</title>
+    <link>http://localhost:1313/posts/2023-09-07-renovatebot-renovate/</link>
+    <pubDate>Thu, 07 Sep 2023 22:30:29 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2023-09-07-renovatebot-renovate/</guid>
+    <description><![CDATA[<p>renovatebot/renovate<br>
 Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io<br>
 TypeScript repository by renovatebot, created in 2016, with 23,363 stars and 3,496 forks. License: AGPL-3.0. Starred on 2023-09-07.<br>
 Homepage: <a href="https://mend.io/renovate" target="_blank" rel="noopener noreffer ">https://mend.io/renovate</a><br>
 <a href="https://github.com/renovatebot/renovate" target="_blank" rel="noopener noreffer ">https://github.com/renovatebot/renovate</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2023-09-07: <a href="https://github.com/renovatebot/renovate" target="_blank" rel="noopener noreffer ">renovatebot/renovate</a>.</em></p>]]></description></item><item><title>JDepend</title><link>https://blog.emecas.net/posts/2019-03-05-jdepend/</link><pubDate>Tue, 05 Mar 2019 11:14:16 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-03-05-jdepend/</guid><description><![CDATA[<p>JDepend<br>
+<p><em>Source: starred on GitHub on 2023-09-07: <a href="https://github.com/renovatebot/renovate" target="_blank" rel="noopener noreffer ">renovatebot/renovate</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>JDepend</title>
+    <link>http://localhost:1313/posts/2019-03-05-jdepend/</link>
+    <pubDate>Tue, 05 Mar 2019 11:14:16 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-03-05-jdepend/</guid>
+    <description><![CDATA[<p>JDepend<br>
 <a href="https://github.com/clarkware/jdepend" target="_blank" rel="noopener noreffer ">https://github.com/clarkware/jdepend</a><br>
 A Java package dependency analyzer that generates design quality metrics.</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/52fdd4cb442cb05a8925fbd3c3bfdcba08f4163c" target="_blank" rel="noopener noreffer "><code>52fdd4c</code></a> in My-Notes.</em></p>]]></description></item><item><title>X-Ray</title><link>https://blog.emecas.net/posts/2019-02-26-x-ray/</link><pubDate>Tue, 26 Feb 2019 16:44:35 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-02-26-x-ray/</guid><description><![CDATA[<p>X-Ray<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/52fdd4cb442cb05a8925fbd3c3bfdcba08f4163c" target="_blank" rel="noopener noreffer "><code>52fdd4c</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>X-Ray</title>
+    <link>http://localhost:1313/posts/2019-02-26-x-ray/</link>
+    <pubDate>Tue, 26 Feb 2019 16:44:35 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-02-26-x-ray/</guid>
+    <description><![CDATA[<p>X-Ray<br>
 <a href="http://xray.inf.usi.ch/xray.php" target="_blank" rel="noopener noreffer ">http://xray.inf.usi.ch/xray.php</a></p>
 <p>X-Ray 1.0.4.1, my Bachelor and Research Project<br>
 Jul 5, 2008<br>
-X-Ray is an open-source software visualization plug-in for the Eclipse framework. It is my bachelor project and thesis, as far as my research topic, supervised by Prof. Dr. Michele Lanza and Dipl. Ing. Mircea Lungu. It provides System Complexity View, Class and Package Dependency View for a given Java project. Moreover, its model of the underlying Java project can be triggered and used by other plug-ins</p>]]></description></item><item><title>ArchUnit - checking the architecture of your Java code</title><link>https://blog.emecas.net/posts/2019-02-19-archunit-checking-the-architecture-of-your-java-code/</link><pubDate>Tue, 19 Feb 2019 13:37:59 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-02-19-archunit-checking-the-architecture-of-your-java-code/</guid><description><![CDATA[<p>ArchUnit<br>
+X-Ray is an open-source software visualization plug-in for the Eclipse framework. It is my bachelor project and thesis, as far as my research topic, supervised by Prof. Dr. Michele Lanza and Dipl. Ing. Mircea Lungu. It provides System Complexity View, Class and Package Dependency View for a given Java project. Moreover, its model of the underlying Java project can be triggered and used by other plug-ins</p>]]></description>
+</item>
+<item>
+    <title>ArchUnit - checking the architecture of your Java code</title>
+    <link>http://localhost:1313/posts/2019-02-19-archunit-checking-the-architecture-of-your-java-code/</link>
+    <pubDate>Tue, 19 Feb 2019 13:37:59 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-02-19-archunit-checking-the-architecture-of-your-java-code/</guid>
+    <description><![CDATA[<p>ArchUnit<br>
 <a href="https://www.archunit.org/" target="_blank" rel="noopener noreffer ">https://www.archunit.org/</a><br>
 ArchUnit is a free, simple and extensible library for checking the architecture of your Java code using any plain Java unit test framework. That is, ArchUnit can check dependencies between packages and classes, layers and slices, check for cyclic dependencies and more. It does so by analyzing given Java bytecode, importing all classes into a Java code structure. You can find examples for the current release at ArchUnit Examples and the sources on GitHub.<br>
-<a href="https://github.com/TNG/ArchUnit" target="_blank" rel="noopener noreffer ">https://github.com/TNG/ArchUnit</a> <a class="star-note-link" href="/posts/2019-02-19-tng-archunit/" title="TNG/ArchUnit: my star note">★&nbsp;star&nbsp;note</a></p>]]></description></item><item><title>The Twelve-Factor App (Methodology)</title><link>https://blog.emecas.net/posts/2016-12-07-the-twelve-factor-app-methodology/</link><pubDate>Wed, 07 Dec 2016 09:21:34 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2016-12-07-the-twelve-factor-app-methodology/</guid><description><![CDATA[<p>The twelve-factor app (Methodology)<br>
+<a href="https://github.com/TNG/ArchUnit" target="_blank" rel="noopener noreffer ">https://github.com/TNG/ArchUnit</a> <a class="star-note-link" href="/posts/2019-02-19-tng-archunit/" title="TNG/ArchUnit: my star note">★&nbsp;star&nbsp;note</a></p>]]></description>
+</item>
+<item>
+    <title>The Twelve-Factor App (Methodology)</title>
+    <link>http://localhost:1313/posts/2016-12-07-the-twelve-factor-app-methodology/</link>
+    <pubDate>Wed, 07 Dec 2016 09:21:34 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2016-12-07-the-twelve-factor-app-methodology/</guid>
+    <description><![CDATA[<p>The twelve-factor app (Methodology)<br>
 <a href="https://12factor.net/" target="_blank" rel="noopener noreffer ">https://12factor.net/</a></p>
 <blockquote>
 <p>In the modern era, software is commonly delivered as a service: called web apps, or software-as-a-service. The twelve-factor app is a methodology for building software-as-a-service apps.</p>
@@ -47,4 +98,7 @@ ArchUnit is a free, simple and extensible library for checking the architecture 
 <li>XII. Admin processes: Run admin/management tasks as one-off processes</li>
 </ul>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/43e4f30ee4a9ca0c827b6ed98cb3239a8bcc6aef" target="_blank" rel="noopener noreffer "><code>43e4f30</code></a> in My-Notes, improved in <a href="https://github.com/emecas/My-Notes/commit/3f7d65daa387ce5ae0430b9abff16e3db7f9b330" target="_blank" rel="noopener noreffer "><code>3f7d65d</code></a> (2026-11-23).</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/43e4f30ee4a9ca0c827b6ed98cb3239a8bcc6aef" target="_blank" rel="noopener noreffer "><code>43e4f30</code></a> in My-Notes, improved in <a href="https://github.com/emecas/My-Notes/commit/3f7d65daa387ce5ae0430b9abff16e3db7f9b330" target="_blank" rel="noopener noreffer "><code>3f7d65d</code></a> (2026-11-23).</em></p>]]></description>
+</item>
+</channel>
+</rss>

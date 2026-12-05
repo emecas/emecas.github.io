@@ -1,22 +1,60 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Transactions - Tag - My Notes</title><link>https://blog.emecas.net/tags/transactions/</link><description>Transactions - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 17 Aug 2022 08:14:33 -0400</lastBuildDate><atom:link href="https://blog.emecas.net/tags/transactions/" rel="self" type="application/rss+xml"/><item><title>Spring Batch</title><link>https://blog.emecas.net/posts/2022-08-17-spring-batch/</link><pubDate>Wed, 17 Aug 2022 08:14:33 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-08-17-spring-batch/</guid><description><![CDATA[<p>Spring Batch<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Transactions - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/transactions/</link>
+        <description>Transactions - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 17 Aug 2022 08:14:33 -0400</lastBuildDate><atom:link href="http://localhost:1313/tags/transactions/" rel="self" type="application/rss+xml" /><item>
+    <title>Spring Batch</title>
+    <link>http://localhost:1313/posts/2022-08-17-spring-batch/</link>
+    <pubDate>Wed, 17 Aug 2022 08:14:33 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2022-08-17-spring-batch/</guid>
+    <description><![CDATA[<p>Spring Batch<br>
 Link: <a href="https://spring.io/projects/spring-batch" target="_blank" rel="noopener noreffer ">https://spring.io/projects/spring-batch</a></p>
 <p>A lightweight, comprehensive batch framework designed to enable the development of robust batch applications vital for the daily operations of enterprise systems.</p>
 <p>Spring Batch provides reusable functions that are essential in processing large volumes of records, including logging/tracing, transaction management, job processing statistics, job restart, skip, and resource management. It also provides more advanced technical services and features that will enable extremely high-volume and high performance batch jobs through optimization and partitioning techniques. Simple as well as complex, high-volume batch jobs can leverage the framework in a highly scalable manner to process significant volumes of information.<br>
-Features</p>]]></description></item><item><title>Concurrency and Distributed Transactions</title><link>https://blog.emecas.net/posts/2020-04-12-concurrency-and-distributed-transactions/</link><pubDate>Sun, 12 Apr 2020 15:46:25 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-04-12-concurrency-and-distributed-transactions/</guid><description><![CDATA[<p>Concurrency and Distributed Transactions</p>
+Features</p>]]></description>
+</item>
+<item>
+    <title>Concurrency and Distributed Transactions</title>
+    <link>http://localhost:1313/posts/2020-04-12-concurrency-and-distributed-transactions/</link>
+    <pubDate>Sun, 12 Apr 2020 15:46:25 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-04-12-concurrency-and-distributed-transactions/</guid>
+    <description><![CDATA[<p>Concurrency and Distributed Transactions</p>
 <p>Issue #44 in emecas/commitit, open, opened on 2020-04-12. Labels: EPIC.<br>
 <a href="https://github.com/emecas/commitit/issues/44" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/44</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/44" target="_blank" rel="noopener noreffer ">#44</a> in emecas/commitit, opened on 2020-04-12.</em></p>]]></description></item><item><title>The Byzantine Generals Problem</title><link>https://blog.emecas.net/posts/2020-03-06-the-byzantine-generals-problem/</link><pubDate>Fri, 06 Mar 2020 12:59:56 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-03-06-the-byzantine-generals-problem/</guid><description><![CDATA[<p>The Byzantine Generals Problem<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/44" target="_blank" rel="noopener noreffer ">#44</a> in emecas/commitit, opened on 2020-04-12.</em></p>]]></description>
+</item>
+<item>
+    <title>The Byzantine Generals Problem</title>
+    <link>http://localhost:1313/posts/2020-03-06-the-byzantine-generals-problem/</link>
+    <pubDate>Fri, 06 Mar 2020 12:59:56 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-03-06-the-byzantine-generals-problem/</guid>
+    <description><![CDATA[<p>The Byzantine Generals Problem<br>
 ACM Transactions on Programming Language and Systems (TOPLAS), V4 N3 382-401 Jul 1982</p>
 <p><a href="https://people.eecs.berkeley.edu/~luca/cs174/byzantine.pdf" target="_blank" rel="noopener noreffer ">https://people.eecs.berkeley.edu/~luca/cs174/byzantine.pdf</a></p>
 <p>Issue #28 in emecas/commitit, open, opened on 2020-03-06.<br>
 <a href="https://github.com/emecas/commitit/issues/28" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/28</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/28" target="_blank" rel="noopener noreffer ">#28</a> in emecas/commitit, opened on 2020-03-06.</em></p>]]></description></item><item><title>Autonomous Transactions</title><link>https://blog.emecas.net/posts/2020-01-07-autonomous-transactions/</link><pubDate>Tue, 07 Jan 2020 12:07:07 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-01-07-autonomous-transactions/</guid><description><![CDATA[<p>Autonomous Transactions<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/28" target="_blank" rel="noopener noreffer ">#28</a> in emecas/commitit, opened on 2020-03-06.</em></p>]]></description>
+</item>
+<item>
+    <title>Autonomous Transactions</title>
+    <link>http://localhost:1313/posts/2020-01-07-autonomous-transactions/</link>
+    <pubDate>Tue, 07 Jan 2020 12:07:07 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-01-07-autonomous-transactions/</guid>
+    <description><![CDATA[<p>Autonomous Transactions<br>
 <a href="https://oracle-base.com/articles/misc/autonomous-transactions" target="_blank" rel="noopener noreffer ">https://oracle-base.com/articles/misc/autonomous-transactions</a><br>
 Autonomous transactions allow you to leave the context of the calling transaction,<br>
 perform an independant transaction, and return to the calling transaction without affecting it&rsquo;s state.<br>
 The autonomous transaction has no link to the calling transaction,<br>
 so only commited data can be shared by both transactions.</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/cda164afd2950bc2feaa380c00f85c33a24c6946" target="_blank" rel="noopener noreffer "><code>cda164a</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/cda164afd2950bc2feaa380c00f85c33a24c6946" target="_blank" rel="noopener noreffer "><code>cda164a</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

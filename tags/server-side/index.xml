@@ -1,7 +1,21 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Server-Side - Tag - My Notes</title><link>https://blog.emecas.net/tags/server-side/</link><description>Server-Side - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 31 Jan 2019 01:40:00 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/server-side/" rel="self" type="application/rss+xml"/><item><title>agrestio/agrest</title><link>https://blog.emecas.net/posts/2019-01-31-agrestio-agrest/</link><pubDate>Thu, 31 Jan 2019 01:40:00 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-01-31-agrestio-agrest/</guid><description><![CDATA[<p>agrestio/agrest<br>
-Server-side Java REST Framework for easy access to data graphs from various backends<br>
-Java repository by agrestio, created in 2014, with 88 stars and 33 forks. License: Apache-2.0. Starred on 2019-01-31.<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Server-Side - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/server-side/</link>
+        <description>Server-Side - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 31 Jan 2019 01:40:00 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/server-side/" rel="self" type="application/rss+xml" /><item>
+    <title>agrestio/agrest</title>
+    <link>http://localhost:1313/posts/2019-01-31-agrestio-agrest/</link>
+    <pubDate>Thu, 31 Jan 2019 01:40:00 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-01-31-agrestio-agrest/</guid>
+    <description><![CDATA[<p>agrestio/agrest</p>
+<p><a class="note-image note-image-logo" href="https://agrest.io" title="https://agrest.io"></a></p>
+<p>Server-side Java REST Framework for easy access to data graphs from various backends</p>
+<p>Agrest, formerly LinkRest, is model-driven: it lets a client navigate a data graph without sending the server one request after another. Its examples include an app with Bootique, Cayenne and Derby (its README).</p>
+<p>Java repository by agrestio, created in 2014, with 88 stars and 33 forks. License: Apache-2.0. Starred on 2019-01-31.<br>
 Homepage: <a href="https://agrest.io" target="_blank" rel="noopener noreffer ">https://agrest.io</a><br>
-<a href="https://github.com/agrestio/agrest" target="_blank" rel="noopener noreffer ">https://github.com/agrestio/agrest</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-01-31: <a href="https://github.com/agrestio/agrest" target="_blank" rel="noopener noreffer ">agrestio/agrest</a>.</em></p>]]></description></item></channel></rss>
+<a href="https://github.com/agrestio/agrest" target="_blank" rel="noopener noreffer ">https://github.com/agrestio/agrest</a></p>]]></description>
+</item>
+</channel>
+</rss>

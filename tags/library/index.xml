@@ -1,16 +1,43 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Library - Tag - My Notes</title><link>https://blog.emecas.net/tags/library/</link><description>Library - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 29 May 2024 01:51:36 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/library/" rel="self" type="application/rss+xml"/><item><title>10 Best Java NLP Libraries &amp; Tools</title><link>https://blog.emecas.net/posts/2024-05-29-10-best-java-nlp-libraries-tools/</link><pubDate>Wed, 29 May 2024 01:51:36 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-05-29-10-best-java-nlp-libraries-tools/</guid><description><![CDATA[<p>10 Best Java NLP Libraries &amp; Tools<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Library - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/library/</link>
+        <description>Library - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 29 May 2024 01:51:36 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/library/" rel="self" type="application/rss+xml" /><item>
+    <title>10 Best Java NLP Libraries &amp; Tools</title>
+    <link>http://localhost:1313/posts/2024-05-29-10-best-java-nlp-libraries-tools/</link>
+    <pubDate>Wed, 29 May 2024 01:51:36 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-05-29-10-best-java-nlp-libraries-tools/</guid>
+    <description><![CDATA[<p>10 Best Java NLP Libraries &amp; Tools<br>
 <a href="https://www.bairesdev.com/blog/java-nlp-libraries-tools/" target="_blank" rel="noopener noreffer ">https://www.bairesdev.com/blog/java-nlp-libraries-tools/</a></p>
 <p>Comment on 2024-05-29:<br>
 Optimizing Marketing Campaigns with NLP: A 10-Step Guide</p>
 <p>Here&rsquo;s a 10-step guide on how to optimize your marketing campaigns using NLP, with some necessary assumptions:</p>
 <p>1. Define Campaign Goals &amp; Target Audience: Clearly define your marketing goals (brand awareness, lead generation, sales) and identify your target audience (demographics, interests).</p>
-<p>2. Collect Customer Data: Gather relevant text data from various sources like social media posts, website reviews, surveys, and customer service interactions.</p>]]></description></item><item><title>fffaraz/awesome-cpp</title><link>https://blog.emecas.net/posts/2024-05-27-fffaraz-awesome-cpp/</link><pubDate>Mon, 27 May 2024 17:17:17 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-05-27-fffaraz-awesome-cpp/</guid><description><![CDATA[<p>fffaraz/awesome-cpp<br>
+<p>2. Collect Customer Data: Gather relevant text data from various sources like social media posts, website reviews, surveys, and customer service interactions.</p>]]></description>
+</item>
+<item>
+    <title>fffaraz/awesome-cpp</title>
+    <link>http://localhost:1313/posts/2024-05-27-fffaraz-awesome-cpp/</link>
+    <pubDate>Mon, 27 May 2024 17:17:17 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-05-27-fffaraz-awesome-cpp/</guid>
+    <description><![CDATA[<p>fffaraz/awesome-cpp<br>
 A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny things. Inspired by awesome-&hellip; stuff.<br>
 Repository by fffaraz, created in 2014, with 74,355 stars and 8,378 forks. License: MIT. Starred on 2024-05-27.<br>
 Homepage: <a href="http://fffaraz.github.io/awesome-cpp/" target="_blank" rel="noopener noreffer ">http://fffaraz.github.io/awesome-cpp/</a><br>
 <a href="https://github.com/fffaraz/awesome-cpp" target="_blank" rel="noopener noreffer ">https://github.com/fffaraz/awesome-cpp</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2024-05-27: <a href="https://github.com/fffaraz/awesome-cpp" target="_blank" rel="noopener noreffer ">fffaraz/awesome-cpp</a>.</em></p>]]></description></item><item><title>InboxSDK</title><link>https://blog.emecas.net/posts/2022-10-12-inboxsdk/</link><pubDate>Wed, 12 Oct 2022 09:17:06 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-10-12-inboxsdk/</guid><description><![CDATA[<p>InboxSDK<br>
+<p><em>Source: starred on GitHub on 2024-05-27: <a href="https://github.com/fffaraz/awesome-cpp" target="_blank" rel="noopener noreffer ">fffaraz/awesome-cpp</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>InboxSDK</title>
+    <link>http://localhost:1313/posts/2022-10-12-inboxsdk/</link>
+    <pubDate>Wed, 12 Oct 2022 09:17:06 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2022-10-12-inboxsdk/</guid>
+    <description><![CDATA[<p>InboxSDK<br>
 Repo: <a href="https://github.com/inboxSDK/inboxsdk" target="_blank" rel="noopener noreffer ">https://github.com/inboxSDK/inboxsdk</a><br>
 Documentation: <a href="https://inboxsdk.github.io/inboxsdk-docs/" target="_blank" rel="noopener noreffer ">https://inboxsdk.github.io/inboxsdk-docs/</a><br>
 Doc repo: <a href="https://github.com/InboxSDK/inboxsdk-docs" target="_blank" rel="noopener noreffer ">https://github.com/InboxSDK/inboxsdk-docs</a><br>
@@ -19,29 +46,69 @@ The InboxSDK lets you build apps for Gmail.</p>
 <p>Getting Started<br>
 <a href="https://inboxsdk.github.io/inboxsdk-docs/#quick-start" target="_blank" rel="noopener noreffer ">https://inboxsdk.github.io/inboxsdk-docs/#quick-start</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/93c90fa846f91fbed9683e049292ffc827102c82" target="_blank" rel="noopener noreffer "><code>93c90fa</code></a> in My-Notes.</em></p>]]></description></item><item><title>github/codeql</title><link>https://blog.emecas.net/posts/2022-02-16-github-codeql/</link><pubDate>Wed, 16 Feb 2022 17:30:33 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-02-16-github-codeql/</guid><description><![CDATA[<p>github/codeql<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/93c90fa846f91fbed9683e049292ffc827102c82" target="_blank" rel="noopener noreffer "><code>93c90fa</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>github/codeql</title>
+    <link>http://localhost:1313/posts/2022-02-16-github-codeql/</link>
+    <pubDate>Wed, 16 Feb 2022 17:30:33 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2022-02-16-github-codeql/</guid>
+    <description><![CDATA[<p>github/codeql<br>
 CodeQL: the libraries and queries that power security researchers around the world, as well as code scanning in GitHub Advanced Security<br>
 CodeQL repository by github, created in 2018, with 10,339 stars and 2,144 forks. License: MIT. Starred on 2022-02-16.<br>
 Homepage: <a href="https://codeql.github.com" target="_blank" rel="noopener noreffer ">https://codeql.github.com</a><br>
 <a href="https://github.com/github/codeql" target="_blank" rel="noopener noreffer ">https://github.com/github/codeql</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2022-02-16: <a href="https://github.com/github/codeql" target="_blank" rel="noopener noreffer ">github/codeql</a>.</em></p>]]></description></item><item><title>ExpediaGroup/graphql-kotlin</title><link>https://blog.emecas.net/posts/2020-10-29-expediagroup-graphql-kotlin/</link><pubDate>Thu, 29 Oct 2020 16:44:17 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-29-expediagroup-graphql-kotlin/</guid><description><![CDATA[<p>ExpediaGroup/graphql-kotlin<br>
+<p><em>Source: starred on GitHub on 2022-02-16: <a href="https://github.com/github/codeql" target="_blank" rel="noopener noreffer ">github/codeql</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>ExpediaGroup/graphql-kotlin</title>
+    <link>http://localhost:1313/posts/2020-10-29-expediagroup-graphql-kotlin/</link>
+    <pubDate>Thu, 29 Oct 2020 16:44:17 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-10-29-expediagroup-graphql-kotlin/</guid>
+    <description><![CDATA[<p>ExpediaGroup/graphql-kotlin<br>
 Libraries for running GraphQL in Kotlin<br>
 Kotlin repository by ExpediaGroup, created in 2018, with 1,804 stars and 382 forks. License: Apache-2.0. Starred on 2020-10-29.<br>
 Homepage: <a href="https://opensource.expediagroup.com/graphql-kotlin/" target="_blank" rel="noopener noreffer ">https://opensource.expediagroup.com/graphql-kotlin/</a><br>
 <a href="https://github.com/ExpediaGroup/graphql-kotlin" target="_blank" rel="noopener noreffer ">https://github.com/ExpediaGroup/graphql-kotlin</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-10-29: <a href="https://github.com/ExpediaGroup/graphql-kotlin" target="_blank" rel="noopener noreffer ">ExpediaGroup/graphql-kotlin</a>.</em></p>]]></description></item><item><title>radcortez/java-libraries</title><link>https://blog.emecas.net/posts/2020-10-28-radcortez-java-libraries/</link><pubDate>Wed, 28 Oct 2020 13:48:17 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-28-radcortez-java-libraries/</guid><description><![CDATA[<p>radcortez/java-libraries<br>
+<p><em>Source: starred on GitHub on 2020-10-29: <a href="https://github.com/ExpediaGroup/graphql-kotlin" target="_blank" rel="noopener noreffer ">ExpediaGroup/graphql-kotlin</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>radcortez/java-libraries</title>
+    <link>http://localhost:1313/posts/2020-10-28-radcortez-java-libraries/</link>
+    <pubDate>Wed, 28 Oct 2020 13:48:17 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-10-28-radcortez-java-libraries/</guid>
+    <description><![CDATA[<p>radcortez/java-libraries<br>
 Java repository by radcortez, created in 2020, with 13 stars and 5 forks. License: Apache-2.0. Starred on 2020-10-28.<br>
 <a href="https://github.com/radcortez/java-libraries" target="_blank" rel="noopener noreffer ">https://github.com/radcortez/java-libraries</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-10-28: <a href="https://github.com/radcortez/java-libraries" target="_blank" rel="noopener noreffer ">radcortez/java-libraries</a>.</em></p>]]></description></item><item><title>arXiv/arxiv-base</title><link>https://blog.emecas.net/posts/2020-08-16-arxiv-arxiv-base/</link><pubDate>Sun, 16 Aug 2020 13:12:47 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-08-16-arxiv-arxiv-base/</guid><description><![CDATA[<p>arXiv/arxiv-base<br>
+<p><em>Source: starred on GitHub on 2020-10-28: <a href="https://github.com/radcortez/java-libraries" target="_blank" rel="noopener noreffer ">radcortez/java-libraries</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>arXiv/arxiv-base</title>
+    <link>http://localhost:1313/posts/2020-08-16-arxiv-arxiv-base/</link>
+    <pubDate>Sun, 16 Aug 2020 13:12:47 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-08-16-arxiv-arxiv-base/</guid>
+    <description><![CDATA[<p>arXiv/arxiv-base<br>
 Supporting libraries for templates and arXiv services<br>
 Python repository by arXiv, created in 2017, with 61 stars and 14 forks. Starred on 2020-08-16.<br>
 Homepage: <a href="https://arxiv.github.io/arxiv-base/" target="_blank" rel="noopener noreffer ">https://arxiv.github.io/arxiv-base/</a><br>
 <a href="https://github.com/arXiv/arxiv-base" target="_blank" rel="noopener noreffer ">https://github.com/arXiv/arxiv-base</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-08-16: <a href="https://github.com/arXiv/arxiv-base" target="_blank" rel="noopener noreffer ">arXiv/arxiv-base</a>.</em></p>]]></description></item><item><title>JavaFaker</title><link>https://blog.emecas.net/posts/2020-04-27-javafaker/</link><pubDate>Mon, 27 Apr 2020 20:51:02 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-04-27-javafaker/</guid><description><![CDATA[<p>JavaFaker<br>
+<p><em>Source: starred on GitHub on 2020-08-16: <a href="https://github.com/arXiv/arxiv-base" target="_blank" rel="noopener noreffer ">arXiv/arxiv-base</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>JavaFaker</title>
+    <link>http://localhost:1313/posts/2020-04-27-javafaker/</link>
+    <pubDate>Mon, 27 Apr 2020 20:51:02 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-04-27-javafaker/</guid>
+    <description><![CDATA[<p>JavaFaker<br>
 <a href="https://github.com/DiUS/java-faker" target="_blank" rel="noopener noreffer ">https://github.com/DiUS/java-faker</a> <a class="star-note-link" href="/posts/2020-04-28-dius-java-faker/" title="DiUS/java-faker: my star note">★&nbsp;star&nbsp;note</a><br>
 Brings the popular ruby faker gem to Java<br>
 JavaFaker is a library that can be used to generate a wide array of real-looking data from addresses to popular culture references.</p>
@@ -59,7 +126,15 @@ implementation &lsquo;com.github.javafaker:javafaker:1.0.2&rsquo;<br>
 Faker faker = new Faker();</p>
 <p>String name = faker.name().fullName(); // Miss Samanta Schmidt<br>
 String firstName = faker.name().firstName(); // Emory<br>
-String lastName = faker.name().lastName(); // Barton</p>]]></description></item><item><title>Remoter Library</title><link>https://blog.emecas.net/posts/2020-03-19-remoter-library/</link><pubDate>Thu, 19 Mar 2020 12:00:38 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-03-19-remoter-library/</guid><description><![CDATA[<p>The Remoter Library<br>
+String lastName = faker.name().lastName(); // Barton</p>]]></description>
+</item>
+<item>
+    <title>Remoter Library</title>
+    <link>http://localhost:1313/posts/2020-03-19-remoter-library/</link>
+    <pubDate>Thu, 19 Mar 2020 12:00:38 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-03-19-remoter-library/</guid>
+    <description><![CDATA[<p>The Remoter Library<br>
 <a href="https://www.remoter.com/" target="_blank" rel="noopener noreffer ">https://www.remoter.com/</a><br>
 Learn about recruiting, leadership, management and scaling remote teams from seasoned remoters.</p>
 <p>Explore by type<br>
@@ -78,11 +153,22 @@ Business &amp; Finance<br>
 Diverse Workspace</p>
 <p>REF: torre.bio/torrenegra  -&gt; <a href="https://bio.torre.co/en/torrenegra" target="_blank" rel="noopener noreffer ">https://bio.torre.co/en/torrenegra</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/0d81463f08101f441a84e83e11b372f264a0db75" target="_blank" rel="noopener noreffer "><code>0d81463</code></a> in My-Notes.</em></p>]]></description></item><item><title>CRNK</title><link>https://blog.emecas.net/posts/2020-01-13-crnk/</link><pubDate>Mon, 13 Jan 2020 10:51:45 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-01-13-crnk/</guid><description><![CDATA[<p>CRNK<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/0d81463f08101f441a84e83e11b372f264a0db75" target="_blank" rel="noopener noreffer "><code>0d81463</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>CRNK</title>
+    <link>http://localhost:1313/posts/2020-01-13-crnk/</link>
+    <pubDate>Mon, 13 Jan 2020 10:51:45 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-01-13-crnk/</guid>
+    <description><![CDATA[<p>CRNK<br>
 <a href="https://www.crnk.io/" target="_blank" rel="noopener noreffer ">https://www.crnk.io/</a><br>
 Crnk is a native resource-oriented rest library where resources and relationships are first class citizens and not just path mappings on methods.<br>
 Model your application as resources and relationshipsand implement the repositories to access them.<br>
 This simplifies development and opens up many, powerful new possibilities</p>
 <p>REF: <a href="https://dev.to/nchrisz/creating-rest-with-crnk-3a6m" target="_blank" rel="noopener noreffer ">https://dev.to/nchrisz/creating-rest-with-crnk-3a6m</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/50822b8ad10126e24aaacca08bf1fe8c648747df" target="_blank" rel="noopener noreffer "><code>50822b8</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/50822b8ad10126e24aaacca08bf1fe8c648747df" target="_blank" rel="noopener noreffer "><code>50822b8</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

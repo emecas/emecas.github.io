@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Cognitive - Tag - My Notes</title><link>https://blog.emecas.net/tags/cognitive/</link><description>Cognitive - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 15 Nov 2026 14:09:36 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/cognitive/" rel="self" type="application/rss+xml"/><item><title>knlb.dev | Resisting Cognitive Surrender</title><link>https://blog.emecas.net/posts/2026-11-15-knlb-dev-resisting-cognitive-surrender/</link><pubDate>Sun, 15 Nov 2026 14:09:36 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-15-knlb-dev-resisting-cognitive-surrender/</guid><description><![CDATA[<p>knlb.dev | Resisting Cognitive Surrender<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Cognitive - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/cognitive/</link>
+        <description>Cognitive - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 15 Nov 2026 14:09:36 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/cognitive/" rel="self" type="application/rss+xml" /><item>
+    <title>knlb.dev | Resisting Cognitive Surrender</title>
+    <link>http://localhost:1313/posts/2026-11-15-knlb-dev-resisting-cognitive-surrender/</link>
+    <pubDate>Sun, 15 Nov 2026 14:09:36 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-11-15-knlb-dev-resisting-cognitive-surrender/</guid>
+    <description><![CDATA[<p>knlb.dev | Resisting Cognitive Surrender<br>
 Url: <a href="https://knlb.dev/essays/surrender" target="_blank" rel="noopener noreffer ">https://knlb.dev/essays/surrender</a></p>
 <p>Author: Kunal<br>
 Type: blogpost</p>
@@ -26,22 +37,49 @@ notes/positive_intelligence<br>
 notes/software_design<br>
 notes/how/engineer/planning<br>
 notes/writing/approaches<br>
-notes/tech_talks_ideas</p>]]></description></item><item><title>Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task — MIT Media Lab</title><link>https://blog.emecas.net/posts/2025-06-23-your-brain-on-chatgpt-accumulation-of-cognitive-debt-when-us/</link><pubDate>Mon, 23 Jun 2025 12:42:20 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2025-06-23-your-brain-on-chatgpt-accumulation-of-cognitive-debt-when-us/</guid><description><![CDATA[<p>Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task — MIT Media Lab<br>
+notes/tech_talks_ideas</p>]]></description>
+</item>
+<item>
+    <title>Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task — MIT Media Lab</title>
+    <link>http://localhost:1313/posts/2025-06-23-your-brain-on-chatgpt-accumulation-of-cognitive-debt-when-us/</link>
+    <pubDate>Mon, 23 Jun 2025 12:42:20 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2025-06-23-your-brain-on-chatgpt-accumulation-of-cognitive-debt-when-us/</guid>
+    <description><![CDATA[<p>Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task — MIT Media Lab<br>
 <a href="https://www.media.mit.edu/publications/your-brain-on-chatgpt/" target="_blank" rel="noopener noreffer ">https://www.media.mit.edu/publications/your-brain-on-chatgpt/</a></p>
 <p>Comment on 2025-06-23:<br>
 <a href="https://arxiv.org/abs/2506.08872" target="_blank" rel="noopener noreffer ">https://arxiv.org/abs/2506.08872</a></p>
 <p>Issue #191 in emecas/commitit, open, opened on 2025-06-23.<br>
 <a href="https://github.com/emecas/commitit/issues/191" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/191</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/191" target="_blank" rel="noopener noreffer ">#191</a> in emecas/commitit, opened on 2025-06-23.</em></p>]]></description></item><item><title>zakirullin/cognitive-load</title><link>https://blog.emecas.net/posts/2024-10-09-zakirullin-cognitive-load/</link><pubDate>Wed, 09 Oct 2024 11:30:47 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-10-09-zakirullin-cognitive-load/</guid><description><![CDATA[<p>zakirullin/cognitive-load<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/191" target="_blank" rel="noopener noreffer ">#191</a> in emecas/commitit, opened on 2025-06-23.</em></p>]]></description>
+</item>
+<item>
+    <title>zakirullin/cognitive-load</title>
+    <link>http://localhost:1313/posts/2024-10-09-zakirullin-cognitive-load/</link>
+    <pubDate>Wed, 09 Oct 2024 11:30:47 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-10-09-zakirullin-cognitive-load/</guid>
+    <description><![CDATA[<p>zakirullin/cognitive-load<br>
 🧠 Cognitive load is what matters<br>
 Repository by zakirullin, created in 2023, with 12,536 stars and 310 forks. License: CC-BY-4.0. Starred on 2024-10-09.<br>
 <a href="https://github.com/zakirullin/cognitive-load" target="_blank" rel="noopener noreffer ">https://github.com/zakirullin/cognitive-load</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2024-10-09: <a href="https://github.com/zakirullin/cognitive-load" target="_blank" rel="noopener noreffer ">zakirullin/cognitive-load</a>.</em></p>]]></description></item><item><title>List of cognitive biases</title><link>https://blog.emecas.net/posts/2019-03-27-list-of-cognitive-biases/</link><pubDate>Wed, 27 Mar 2019 22:21:27 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-03-27-list-of-cognitive-biases/</guid><description><![CDATA[<p>List of cognitive biases<br>
+<p><em>Source: starred on GitHub on 2024-10-09: <a href="https://github.com/zakirullin/cognitive-load" target="_blank" rel="noopener noreffer ">zakirullin/cognitive-load</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>List of cognitive biases</title>
+    <link>http://localhost:1313/posts/2019-03-27-list-of-cognitive-biases/</link>
+    <pubDate>Wed, 27 Mar 2019 22:21:27 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-03-27-list-of-cognitive-biases/</guid>
+    <description><![CDATA[<p>List of cognitive biases<br>
 <a href="https://en.wikipedia.org/wiki/List_of_cognitive_biases" target="_blank" rel="noopener noreffer ">https://en.wikipedia.org/wiki/List_of_cognitive_biases</a></p>
 <p>1	Decision-making, belief, and behavioral biases<br>
 2	Social biases<br>
 3	Memory errors and biases</p>
 <p>Cognitive biases are systematic patterns of deviation from norm or rationality in judgment, and are often studied in psychology and behavioral economics.</p>
-<p>Although the reality of these biases is confirmed by replicable research, there are often controversies about how to classify these biases or how to explain them. Some are effects of information-processing rules (i.e., mental shortcuts), called heuristics, that the brain uses to produce decisions or judgments. Biases have a variety of forms and appear as cognitive (&ldquo;cold&rdquo;) bias, such as mental noise, or motivational (&ldquo;hot&rdquo;) bias, such as when beliefs are distorted by wishful thinking. Both effects can be present at the same time.</p>]]></description></item></channel></rss>
+<p>Although the reality of these biases is confirmed by replicable research, there are often controversies about how to classify these biases or how to explain them. Some are effects of information-processing rules (i.e., mental shortcuts), called heuristics, that the brain uses to produce decisions or judgments. Biases have a variety of forms and appear as cognitive (&ldquo;cold&rdquo;) bias, such as mental noise, or motivational (&ldquo;hot&rdquo;) bias, such as when beliefs are distorted by wishful thinking. Both effects can be present at the same time.</p>]]></description>
+</item>
+</channel>
+</rss>

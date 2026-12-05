@@ -1,5 +1,19 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Jaxb - Tag - My Notes</title><link>https://blog.emecas.net/tags/jaxb/</link><description>Jaxb - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 06 Nov 2013 21:53:38 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/tags/jaxb/" rel="self" type="application/rss+xml"/><item><title>Jersey and Cayenne</title><link>https://blog.emecas.net/posts/2013-11-06-jersey-and-cayenne/</link><pubDate>Wed, 06 Nov 2013 21:53:38 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-11-06-jersey-and-cayenne/</guid><description><![CDATA[<p>Old Thread about Jersey and Cayenne<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Jaxb - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/jaxb/</link>
+        <description>Jaxb - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 06 Nov 2013 21:53:38 -0500</lastBuildDate><atom:link href="http://localhost:1313/tags/jaxb/" rel="self" type="application/rss+xml" /><item>
+    <title>Jersey and Cayenne</title>
+    <link>http://localhost:1313/posts/2013-11-06-jersey-and-cayenne/</link>
+    <pubDate>Wed, 06 Nov 2013 21:53:38 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2013-11-06-jersey-and-cayenne/</guid>
+    <description><![CDATA[<p>Old Thread about Jersey and Cayenne<br>
 Help with Jersey Rest Services and Cayenne<br>
 A thread of June 2011 on the Apache Cayenne user mailing list: a Jersey REST service that turns Cayenne objects into XML or JSON with JAXB fails, because JAXB reaches the object&rsquo;s DataContext. Andrus Adamchik, one of Cayenne&rsquo;s developers, advised plain data transfer objects (DTOs) instead, and listed what Cayenne had tried for XML serialization; JAXB bindings for Cayenne had not been written.<br>
 <a href="http://comments.gmane.org/gmane.comp.java.cayenne.user/13326" target="_blank" rel="noopener noreffer ">http://comments.gmane.org/gmane.comp.java.cayenne.user/13326</a><br>
-The thread in Apache&rsquo;s mail archive: <a href="https://lists.apache.org/thread/sq7y8x27b9q842s8tkq4y2kyq8hzophx" target="_blank" rel="noopener noreffer ">https://lists.apache.org/thread/sq7y8x27b9q842s8tkq4y2kyq8hzophx</a></p>]]></description></item></channel></rss>
+The thread in Apache&rsquo;s mail archive: <a href="https://lists.apache.org/thread/sq7y8x27b9q842s8tkq4y2kyq8hzophx" target="_blank" rel="noopener noreffer ">https://lists.apache.org/thread/sq7y8x27b9q842s8tkq4y2kyq8hzophx</a></p>]]></description>
+</item>
+</channel>
+</rss>

@@ -1,8 +1,27 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Empiredb - Tag - My Notes</title><link>https://blog.emecas.net/tags/empiredb/</link><description>Empiredb - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 25 May 2020 02:33:53 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/empiredb/" rel="self" type="application/rss+xml"/><item><title>Tomee EmpireDB POC</title><link>https://blog.emecas.net/posts/2020-05-25-tomee-empiredb-poc/</link><pubDate>Mon, 25 May 2020 02:33:53 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-05-25-tomee-empiredb-poc/</guid><description><![CDATA[<p>Tomee EmpireDB POC</p>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Empiredb - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/empiredb/</link>
+        <description>Empiredb - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 25 May 2020 02:33:53 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/empiredb/" rel="self" type="application/rss+xml" /><item>
+    <title>Tomee EmpireDB POC</title>
+    <link>http://localhost:1313/posts/2020-05-25-tomee-empiredb-poc/</link>
+    <pubDate>Mon, 25 May 2020 02:33:53 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-05-25-tomee-empiredb-poc/</guid>
+    <description><![CDATA[<p>Tomee EmpireDB POC</p>
 <p>Issue #57 in emecas/commitit, open, opened on 2020-05-25. Labels: WIP.<br>
 <a href="https://github.com/emecas/commitit/issues/57" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/57</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/57" target="_blank" rel="noopener noreffer ">#57</a> in emecas/commitit, opened on 2020-05-25.</em></p>]]></description></item><item><title>Evaluate Apache EmpireDB</title><link>https://blog.emecas.net/posts/2020-05-14-evaluate-apache-empiredb/</link><pubDate>Thu, 14 May 2020 23:19:48 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-05-14-evaluate-apache-empiredb/</guid><description><![CDATA[<p>Evaluate Apache EmpireDB<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/57" target="_blank" rel="noopener noreffer ">#57</a> in emecas/commitit, opened on 2020-05-25.</em></p>]]></description>
+</item>
+<item>
+    <title>Evaluate Apache EmpireDB</title>
+    <link>http://localhost:1313/posts/2020-05-14-evaluate-apache-empiredb/</link>
+    <pubDate>Thu, 14 May 2020 23:19:48 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-05-14-evaluate-apache-empiredb/</guid>
+    <description><![CDATA[<p>Evaluate Apache EmpireDB<br>
 ☐ Build from source<br>
 ☐ Test/Run Basic DB example<br>
 ☐ Test/Run Advanced DB example<br>
@@ -11,9 +30,20 @@
 <p>Issue #54 in emecas/commitit, open, opened on 2020-05-14.<br>
 <a href="https://github.com/emecas/commitit/issues/54" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/54</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/54" target="_blank" rel="noopener noreffer ">#54</a> in emecas/commitit, opened on 2020-05-14.</em></p>]]></description></item><item><title>apache/empire-db</title><link>https://blog.emecas.net/posts/2020-05-13-apache-empire-db/</link><pubDate>Wed, 13 May 2020 23:55:14 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-05-13-apache-empire-db/</guid><description><![CDATA[<p>apache/empire-db<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/54" target="_blank" rel="noopener noreffer ">#54</a> in emecas/commitit, opened on 2020-05-14.</em></p>]]></description>
+</item>
+<item>
+    <title>apache/empire-db</title>
+    <link>http://localhost:1313/posts/2020-05-13-apache-empire-db/</link>
+    <pubDate>Wed, 13 May 2020 23:55:14 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-05-13-apache-empire-db/</guid>
+    <description><![CDATA[<p>apache/empire-db<br>
 Mirror of Apache Empire-db<br>
 Java repository by apache, created in 2011, with 95 stars and 26 forks. License: Apache-2.0. Starred on 2020-05-13.<br>
 <a href="https://github.com/apache/empire-db" target="_blank" rel="noopener noreffer ">https://github.com/apache/empire-db</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-05-13: <a href="https://github.com/apache/empire-db" target="_blank" rel="noopener noreffer ">apache/empire-db</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2020-05-13: <a href="https://github.com/apache/empire-db" target="_blank" rel="noopener noreffer ">apache/empire-db</a>.</em></p>]]></description>
+</item>
+</channel>
+</rss>

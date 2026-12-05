@@ -1,15 +1,42 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Video - Tag - My Notes</title><link>https://blog.emecas.net/tags/video/</link><description>Video - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 19 Jan 2021 03:44:30 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/video/" rel="self" type="application/rss+xml"/><item><title>ytdl-org/youtube-dl</title><link>https://blog.emecas.net/posts/2021-01-19-ytdl-org-youtube-dl/</link><pubDate>Tue, 19 Jan 2021 03:44:30 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2021-01-19-ytdl-org-youtube-dl/</guid><description><![CDATA[<p>ytdl-org/youtube-dl<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Video - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/video/</link>
+        <description>Video - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 19 Jan 2021 03:44:30 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/video/" rel="self" type="application/rss+xml" /><item>
+    <title>ytdl-org/youtube-dl</title>
+    <link>http://localhost:1313/posts/2021-01-19-ytdl-org-youtube-dl/</link>
+    <pubDate>Tue, 19 Jan 2021 03:44:30 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2021-01-19-ytdl-org-youtube-dl/</guid>
+    <description><![CDATA[<p>ytdl-org/youtube-dl<br>
 Command-line program to download videos from YouTube.com and other video sites<br>
 Python repository by ytdl-org, created in 2010, with 141,526 stars and 10,685 forks. License: Unlicense. Starred on 2021-01-19.<br>
 Homepage: <a href="http://ytdl-org.github.io/youtube-dl/" target="_blank" rel="noopener noreffer ">http://ytdl-org.github.io/youtube-dl/</a><br>
 <a href="https://github.com/ytdl-org/youtube-dl" target="_blank" rel="noopener noreffer ">https://github.com/ytdl-org/youtube-dl</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2021-01-19: <a href="https://github.com/ytdl-org/youtube-dl" target="_blank" rel="noopener noreffer ">ytdl-org/youtube-dl</a>.</em></p>]]></description></item><item><title>jeonghopark/SketchSynthVideo-Simple</title><link>https://blog.emecas.net/posts/2020-10-26-jeonghopark-sketchsynthvideo-simple/</link><pubDate>Mon, 26 Oct 2020 21:18:29 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-26-jeonghopark-sketchsynthvideo-simple/</guid><description><![CDATA[<p>jeonghopark/SketchSynthVideo-Simple<br>
+<p><em>Source: starred on GitHub on 2021-01-19: <a href="https://github.com/ytdl-org/youtube-dl" target="_blank" rel="noopener noreffer ">ytdl-org/youtube-dl</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>jeonghopark/SketchSynthVideo-Simple</title>
+    <link>http://localhost:1313/posts/2020-10-26-jeonghopark-sketchsynthvideo-simple/</link>
+    <pubDate>Mon, 26 Oct 2020 21:18:29 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-10-26-jeonghopark-sketchsynthvideo-simple/</guid>
+    <description><![CDATA[<p>jeonghopark/SketchSynthVideo-Simple<br>
 A video version of SketchSynth.<br>
 C++ repository by jeonghopark, created in 2020, with 55 stars and 5 forks. License: MIT. Starred on 2020-10-26.<br>
 <a href="https://github.com/jeonghopark/SketchSynthVideo-Simple" target="_blank" rel="noopener noreffer ">https://github.com/jeonghopark/SketchSynthVideo-Simple</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-10-26: <a href="https://github.com/jeonghopark/SketchSynthVideo-Simple" target="_blank" rel="noopener noreffer ">jeonghopark/SketchSynthVideo-Simple</a>.</em></p>]]></description></item><item><title>Chronotron</title><link>https://blog.emecas.net/posts/2020-08-29-chronotron/</link><pubDate>Sat, 29 Aug 2020 19:42:56 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-08-29-chronotron/</guid><description><![CDATA[<p>Chronotron<br>
+<p><em>Source: starred on GitHub on 2020-10-26: <a href="https://github.com/jeonghopark/SketchSynthVideo-Simple" target="_blank" rel="noopener noreffer ">jeonghopark/SketchSynthVideo-Simple</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Chronotron</title>
+    <link>http://localhost:1313/posts/2020-08-29-chronotron/</link>
+    <pubDate>Sat, 29 Aug 2020 19:42:56 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-08-29-chronotron/</guid>
+    <description><![CDATA[<p>Chronotron<br>
 <a href="https://www.chronotron.com/" target="_blank" rel="noopener noreffer ">https://www.chronotron.com/</a><br>
 Chronotron is the media player every musician should have in their toolbox.<br>
 Tempo and pitch can be adjusted independently during audio and video playback without affecting one another,<br>
@@ -28,14 +55,30 @@ Enhance your sound with the 10-band equalizer, volume and balance controls<br>
 Fine-tune audio and video synchronization with the video delay control<br>
 Recall last used tempo and key settings automatically when opening playlists or individual files<br>
 Render tempo and key changes to a new media file (.mp3, .m4a or .wav for audio, .mp4 for video)<br>
-Supports .m3u, .mp4, .m4a, .wmv, .mp3, .wav, .flac and .wma</p>]]></description></item><item><title>Kast</title><link>https://blog.emecas.net/posts/2020-05-13-kast/</link><pubDate>Wed, 13 May 2020 16:41:36 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-05-13-kast/</guid><description><![CDATA[<p>Kast<br>
+Supports .m3u, .mp4, .m4a, .wmv, .mp3, .wav, .flac and .wma</p>]]></description>
+</item>
+<item>
+    <title>Kast</title>
+    <link>http://localhost:1313/posts/2020-05-13-kast/</link>
+    <pubDate>Wed, 13 May 2020 16:41:36 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-05-13-kast/</guid>
+    <description><![CDATA[<p>Kast<br>
 <a href="https://kast.gg" target="_blank" rel="noopener noreffer ">https://kast.gg</a><br>
 Kast is Watch Parties Made Easy<br>
 Share movies, TV shows, games, and whatever you want with 100+ people.</p>
 <p>Mission</p>
 <p>It is a fundamental human need to feel connected; share, engage, and build connections around what we experience. Our mission is to be the ecosystem that empowers people to share their experiences, engage and build relationships with like-minded people.</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/aab086aa72a97474cd53c8c306bff593ef62f276" target="_blank" rel="noopener noreffer "><code>aab086a</code></a> in My-Notes.</em></p>]]></description></item><item><title>Guru99</title><link>https://blog.emecas.net/posts/2019-03-03-guru99/</link><pubDate>Sun, 03 Mar 2019 19:36:24 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-03-03-guru99/</guid><description><![CDATA[<p>Guru99<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/aab086aa72a97474cd53c8c306bff593ef62f276" target="_blank" rel="noopener noreffer "><code>aab086a</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>Guru99</title>
+    <link>http://localhost:1313/posts/2019-03-03-guru99/</link>
+    <pubDate>Sun, 03 Mar 2019 19:36:24 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-03-03-guru99/</guid>
+    <description><![CDATA[<p>Guru99<br>
 <a href="https://www.guru99.com/" target="_blank" rel="noopener noreffer ">https://www.guru99.com/</a></p>
 <p>Guru99 is totally new kind of learning experience.</p>
 <p>Here you learn by practice. We make tons of efforts to take boredom out of learning and make education a fun experience.</p>
@@ -64,24 +107,56 @@ Live Scrum(Agile) Testing<br>
 Live Insurance Testing<br>
 Live Payment Gateway<br>
 Live Telecom<br>
-Live Java Project</p>]]></description></item><item><title>Efficient Programming with Components</title><link>https://blog.emecas.net/posts/2019-01-28-efficient-programming-with-components/</link><pubDate>Mon, 28 Jan 2019 11:07:40 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-01-28-efficient-programming-with-components/</guid><description><![CDATA[<p>Efficient Programming with Components (39 videos)<br>
+Live Java Project</p>]]></description>
+</item>
+<item>
+    <title>Efficient Programming with Components</title>
+    <link>http://localhost:1313/posts/2019-01-28-efficient-programming-with-components/</link>
+    <pubDate>Mon, 28 Jan 2019 11:07:40 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-01-28-efficient-programming-with-components/</guid>
+    <description><![CDATA[<p>Efficient Programming with Components (39 videos)<br>
 <a href="https://www.youtube.com/playlist?list=PLHxtyCq_WDLXryyw91lahwdtpZsmo4BGD" target="_blank" rel="noopener noreffer ">https://www.youtube.com/playlist?list=PLHxtyCq_WDLXryyw91lahwdtpZsmo4BGD</a><br>
 By Alexander Stepanov<br>
 A9 Videos<br>
 Published on Apr 22, 2013</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/0dc08da016adad81c7702d459960e8b2d1bd25a7" target="_blank" rel="noopener noreffer "><code>0dc08da</code></a> in My-Notes.</em></p>]]></description></item><item><title>vladmihalcea/high-performance-java-persistence</title><link>https://blog.emecas.net/posts/2018-05-29-vladmihalcea-high-performance-java-persistence/</link><pubDate>Tue, 29 May 2018 18:43:08 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-05-29-vladmihalcea-high-performance-java-persistence/</guid><description><![CDATA[<p>vladmihalcea/high-performance-java-persistence</p>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/0dc08da016adad81c7702d459960e8b2d1bd25a7" target="_blank" rel="noopener noreffer "><code>0dc08da</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>vladmihalcea/high-performance-java-persistence</title>
+    <link>http://localhost:1313/posts/2018-05-29-vladmihalcea-high-performance-java-persistence/</link>
+    <pubDate>Tue, 29 May 2018 18:43:08 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2018-05-29-vladmihalcea-high-performance-java-persistence/</guid>
+    <description><![CDATA[<p>vladmihalcea/high-performance-java-persistence</p>
 <p>The High-Performance Java Persistence book and video course code examples</p>
 <p>Code examples from Vlad Mihalcea&rsquo;s book and video course High-Performance Java Persistence. He suggests the repository as a way to test JDBC, JPA, Hibernate and jOOQ code (its README).</p>
 <p>Java repository by vladmihalcea, created in 2015, with 1,505 stars and 520 forks. License: Apache-2.0. Starred on 2018-05-29.<br>
 <a href="https://github.com/vladmihalcea/high-performance-java-persistence" target="_blank" rel="noopener noreffer ">https://github.com/vladmihalcea/high-performance-java-persistence</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2018-05-29: <a href="https://github.com/vladmihalcea/high-performance-java-persistence" target="_blank" rel="noopener noreffer ">vladmihalcea/high-performance-java-persistence</a>.</em></p>]]></description></item><item><title>appear.in</title><link>https://blog.emecas.net/posts/2015-07-13-appear-in/</link><pubDate>Mon, 13 Jul 2015 16:35:33 +0200</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2015-07-13-appear-in/</guid><description><![CDATA[<p>appear.in<br>
+<p><em>Source: starred on GitHub on 2018-05-29: <a href="https://github.com/vladmihalcea/high-performance-java-persistence" target="_blank" rel="noopener noreffer ">vladmihalcea/high-performance-java-persistence</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>appear.in</title>
+    <link>http://localhost:1313/posts/2015-07-13-appear-in/</link>
+    <pubDate>Mon, 13 Jul 2015 16:35:33 &#43;0200</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2015-07-13-appear-in/</guid>
+    <description><![CDATA[<p>appear.in<br>
 <a href="https://appear.in/" target="_blank" rel="noopener noreffer ">https://appear.in/</a><br>
 Video conversations with up to 8 people for free.<br>
 No login required — no installs</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/253018347eb95c88ba73111c452e516bd74e9f87" target="_blank" rel="noopener noreffer "><code>2530183</code></a> in My-Notes.</em></p>]]></description></item><item><title>OpenCore</title><link>https://blog.emecas.net/posts/2013-04-20-opencore/</link><pubDate>Sat, 20 Apr 2013 22:51:22 +0200</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-04-20-opencore/</guid><description><![CDATA[<p>opencore multimédia framework<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/253018347eb95c88ba73111c452e516bd74e9f87" target="_blank" rel="noopener noreffer "><code>2530183</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>OpenCore</title>
+    <link>http://localhost:1313/posts/2013-04-20-opencore/</link>
+    <pubDate>Sat, 20 Apr 2013 22:51:22 &#43;0200</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2013-04-20-opencore/</guid>
+    <description><![CDATA[<p>opencore multimédia framework<br>
 OpenCORE is the multimedia framework of Android<br>
 originally contributed by PacketVideo.  It provides<br>
 an extensible framework for multimedia rendering and<br>
@@ -89,4 +164,7 @@ authoring and video telephony (3G-324M).</p>
 <p><a href="https://android.googlesource.com/platform/external/opencore.git" target="_blank" rel="noopener noreffer ">https://android.googlesource.com/platform/external/opencore.git</a><br>
 <a href="https://github.com/android/platform_external_opencore" target="_blank" rel="noopener noreffer ">https://github.com/android/platform_external_opencore</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/2b375413b675a4d0558015862b74fb6a802e38df" target="_blank" rel="noopener noreffer "><code>2b37541</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/2b375413b675a4d0558015862b74fb6a802e38df" target="_blank" rel="noopener noreffer "><code>2b37541</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

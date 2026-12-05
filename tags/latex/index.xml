@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Latex - Tag - My Notes</title><link>https://blog.emecas.net/tags/latex/</link><description>Latex - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 26 Nov 2013 01:21:53 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/tags/latex/" rel="self" type="application/rss+xml"/><item><title>Latex Slides &amp;&amp; MOOC music</title><link>https://blog.emecas.net/posts/2013-11-26-latex-slides-mooc-music/</link><pubDate>Tue, 26 Nov 2013 01:21:53 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-11-26-latex-slides-mooc-music/</guid><description><![CDATA[<p>LaTex Transparencies - Slides &amp; Python Material<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Latex - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/latex/</link>
+        <description>Latex - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 26 Nov 2013 01:21:53 -0500</lastBuildDate><atom:link href="http://localhost:1313/tags/latex/" rel="self" type="application/rss+xml" /><item>
+    <title>Latex Slides &amp;&amp; MOOC music</title>
+    <link>http://localhost:1313/posts/2013-11-26-latex-slides-mooc-music/</link>
+    <pubDate>Tue, 26 Nov 2013 01:21:53 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2013-11-26-latex-slides-mooc-music/</guid>
+    <description><![CDATA[<p>LaTex Transparencies - Slides &amp; Python Material<br>
 A real good sample how to do it<br>
 <a href="https://github.com/vterron/PyConES-2013" target="_blank" rel="noopener noreffer ">https://github.com/vterron/PyConES-2013</a></p>
 <p>Play With Your Music<br>
@@ -6,4 +17,7 @@ A real good sample how to do it<br>
 A Mechanical MOOC Production<br>
 The next course starts January 15</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/1a915f7268b3ef2020d112d614b4d84ed5873ed3" target="_blank" rel="noopener noreffer "><code>1a915f7</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/1a915f7268b3ef2020d112d614b4d84ed5873ed3" target="_blank" rel="noopener noreffer "><code>1a915f7</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

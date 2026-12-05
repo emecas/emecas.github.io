@@ -1,7 +1,21 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Mastodon - Tag - My Notes</title><link>https://blog.emecas.net/tags/mastodon/</link><description>Mastodon - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 07 Apr 2017 14:25:53 -0400</lastBuildDate><atom:link href="https://blog.emecas.net/tags/mastodon/" rel="self" type="application/rss+xml"/><item><title>Mastodon</title><link>https://blog.emecas.net/posts/2017-04-07-mastodon/</link><pubDate>Fri, 07 Apr 2017 14:25:53 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-04-07-mastodon/</guid><description><![CDATA[<p>Mastodon<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Mastodon - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/mastodon/</link>
+        <description>Mastodon - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 07 Apr 2017 14:25:53 -0400</lastBuildDate><atom:link href="http://localhost:1313/tags/mastodon/" rel="self" type="application/rss+xml" /><item>
+    <title>Mastodon</title>
+    <link>http://localhost:1313/posts/2017-04-07-mastodon/</link>
+    <pubDate>Fri, 07 Apr 2017 14:25:53 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-04-07-mastodon/</guid>
+    <description><![CDATA[<p>Mastodon<br>
 <a href="https://mastodon.social" target="_blank" rel="noopener noreffer ">https://mastodon.social</a><br>
 <a href="https://mastodon.social/about" target="_blank" rel="noopener noreffer ">https://mastodon.social/about</a><br>
 Mastodon is a free, open-source social network. A decentralized alternative to commercial platforms, it avoids the risks of a single company monopolizing your communication. Pick a server that you trust — whichever you choose, you can interact with everyone else. Anyone can run their own Mastodon instance and participate in the social network seamlessly.</p>
 <p>Github: <a href="https://github.com/tootsuite/mastodon" target="_blank" rel="noopener noreffer ">https://github.com/tootsuite/mastodon</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/568298eb8deaba3ee0aeca1cede5be26faf25c66" target="_blank" rel="noopener noreffer "><code>568298e</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/568298eb8deaba3ee0aeca1cede5be26faf25c66" target="_blank" rel="noopener noreffer "><code>568298e</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

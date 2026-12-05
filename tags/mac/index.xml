@@ -1,16 +1,43 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Mac - Tag - My Notes</title><link>https://blog.emecas.net/tags/mac/</link><description>Mac - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 03 Dec 2026 05:02:04 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/mac/" rel="self" type="application/rss+xml"/><item><title>Lakr233/vphone-cli</title><link>https://blog.emecas.net/posts/2026-12-03-lakr233-vphone-cli/</link><pubDate>Thu, 03 Dec 2026 05:02:04 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-03-lakr233-vphone-cli/</guid><description><![CDATA[<p>Lakr233/vphone-cli<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Mac - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/mac/</link>
+        <description>Mac - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 03 Dec 2026 05:02:04 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/mac/" rel="self" type="application/rss+xml" /><item>
+    <title>Lakr233/vphone-cli</title>
+    <link>http://localhost:1313/posts/2026-12-03-lakr233-vphone-cli/</link>
+    <pubDate>Thu, 03 Dec 2026 05:02:04 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-12-03-lakr233-vphone-cli/</guid>
+    <description><![CDATA[<p>Lakr233/vphone-cli<br>
 <a class="note-image note-image-logo" href="https://lakr233.github.io/vphone-cli/" title="https://lakr233.github.io/vphone-cli/"></a><br>
 Run a virtual iPhone on an Apple Silicon Mac.<br>
 Swift repository by Lakr233, created in 2026, with 17,244 stars and 2,016 forks. License: MIT. Starred on 2026-12-03.<br>
 <a href="https://github.com/Lakr233/vphone-cli" target="_blank" rel="noopener noreffer ">https://github.com/Lakr233/vphone-cli</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-12-03: <a href="https://github.com/Lakr233/vphone-cli" target="_blank" rel="noopener noreffer ">Lakr233/vphone-cli</a>.</em></p>]]></description></item><item><title>libracoder/kiri</title><link>https://blog.emecas.net/posts/2026-11-17-libracoder-kiri/</link><pubDate>Tue, 17 Nov 2026 12:59:20 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-17-libracoder-kiri/</guid><description><![CDATA[<p>libracoder/kiri<br>
+<p><em>Source: starred on GitHub on 2026-12-03: <a href="https://github.com/Lakr233/vphone-cli" target="_blank" rel="noopener noreffer ">Lakr233/vphone-cli</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>libracoder/kiri</title>
+    <link>http://localhost:1313/posts/2026-11-17-libracoder-kiri/</link>
+    <pubDate>Tue, 17 Nov 2026 12:59:20 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-11-17-libracoder-kiri/</guid>
+    <description><![CDATA[<p>libracoder/kiri<br>
 A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative<br>
 Rust repository by libracoder, created in 2026, with 11,718 stars and 547 forks. License: Apache-2.0. Starred on 2026-11-17.<br>
 Homepage: <a href="https://runkiri.com" target="_blank" rel="noopener noreffer ">https://runkiri.com</a><br>
 <a href="https://github.com/libracoder/kiri" target="_blank" rel="noopener noreffer ">https://github.com/libracoder/kiri</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-11-17: <a href="https://github.com/libracoder/kiri" target="_blank" rel="noopener noreffer ">libracoder/kiri</a>.</em></p>]]></description></item><item><title>Hey</title><link>https://blog.emecas.net/posts/2024-10-17-hey/</link><pubDate>Thu, 17 Oct 2024 14:14:06 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-10-17-hey/</guid><description><![CDATA[<p>Hey<br>
+<p><em>Source: starred on GitHub on 2026-11-17: <a href="https://github.com/libracoder/kiri" target="_blank" rel="noopener noreffer ">libracoder/kiri</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Hey</title>
+    <link>http://localhost:1313/posts/2024-10-17-hey/</link>
+    <pubDate>Thu, 17 Oct 2024 14:14:06 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-10-17-hey/</guid>
+    <description><![CDATA[<p>Hey<br>
 <a href="https://github.com/rakyll/hey" target="_blank" rel="noopener noreffer ">https://github.com/rakyll/hey</a> <a class="star-note-link" href="/posts/2024-10-17-rakyll-hey/" title="rakyll/hey: my star note">★&nbsp;star&nbsp;note</a></p>
 <p>hey is a tiny program that sends some load to a web application.</p>
 <p>hey was originally called boom and was influenced from Tarek Ziade&rsquo;s tool at tarekziade/boom.</p>
@@ -18,46 +45,105 @@ Homepage: <a href="https://runkiri.com" target="_blank" rel="noopener noreffer "
 To preserve the name for its original owner, we renamed this project to hey.</p>
 <p>Previously known as github.com/rakyll/boom.</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/a637379bba8aa1cbe9af900c9e049c7e6517c7fa" target="_blank" rel="noopener noreffer "><code>a637379</code></a> in My-Notes.</em></p>]]></description></item><item><title>utmapp/UTM</title><link>https://blog.emecas.net/posts/2020-09-14-utmapp-utm/</link><pubDate>Mon, 14 Sep 2020 12:58:42 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-14-utmapp-utm/</guid><description><![CDATA[<p>utmapp/UTM<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/a637379bba8aa1cbe9af900c9e049c7e6517c7fa" target="_blank" rel="noopener noreffer "><code>a637379</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>utmapp/UTM</title>
+    <link>http://localhost:1313/posts/2020-09-14-utmapp-utm/</link>
+    <pubDate>Mon, 14 Sep 2020 12:58:42 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-09-14-utmapp-utm/</guid>
+    <description><![CDATA[<p>utmapp/UTM<br>
 Virtual machines for iOS and macOS<br>
 Swift repository by utmapp, created in 2019, with 36,829 stars and 1,914 forks. License: Apache-2.0. Starred on 2020-09-14.<br>
 Homepage: <a href="https://getutm.app" target="_blank" rel="noopener noreffer ">https://getutm.app</a><br>
 <a href="https://github.com/utmapp/UTM" target="_blank" rel="noopener noreffer ">https://github.com/utmapp/UTM</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-09-14: <a href="https://github.com/utmapp/UTM" target="_blank" rel="noopener noreffer ">utmapp/UTM</a>.</em></p>]]></description></item><item><title>xpra multi-platform screen and application forwarding system</title><link>https://blog.emecas.net/posts/2020-03-15-xpra-multi-platform-screen-and-application-forwarding-system/</link><pubDate>Sun, 15 Mar 2020 23:32:49 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-03-15-xpra-multi-platform-screen-and-application-forwarding-system/</guid><description><![CDATA[<p>xpra<br>
+<p><em>Source: starred on GitHub on 2020-09-14: <a href="https://github.com/utmapp/UTM" target="_blank" rel="noopener noreffer ">utmapp/UTM</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>xpra multi-platform screen and application forwarding system</title>
+    <link>http://localhost:1313/posts/2020-03-15-xpra-multi-platform-screen-and-application-forwarding-system/</link>
+    <pubDate>Sun, 15 Mar 2020 23:32:49 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-03-15-xpra-multi-platform-screen-and-application-forwarding-system/</guid>
+    <description><![CDATA[<p>xpra<br>
 <a href="https://xpra.org/" target="_blank" rel="noopener noreffer ">https://xpra.org/</a><br>
 multi-platform screen and application forwarding system &ldquo;screen for X11&rdquo;<br>
 Xpra is an open-source multi-platform persistent remote display server and client for forwarding applications and desktop screens.</p>
 <p>It gives you remote access to individual applications or full desktops.<br>
 On X11, it is also known as screen for X11: it allows you to run programs, usually on a remote host, direct their display to your local machine, and then to disconnect from these programs and reconnect from the same or another machine, without losing any state.<br>
-It can also be used to forward full desktops, from X11 servers, MS Windows, or Mac OS X.</p>]]></description></item><item><title>Monitoror</title><link>https://blog.emecas.net/posts/2020-03-07-monitoror/</link><pubDate>Sat, 07 Mar 2020 20:09:37 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-03-07-monitoror/</guid><description><![CDATA[<p>Monitoror<br>
+It can also be used to forward full desktops, from X11 servers, MS Windows, or Mac OS X.</p>]]></description>
+</item>
+<item>
+    <title>Monitoror</title>
+    <link>http://localhost:1313/posts/2020-03-07-monitoror/</link>
+    <pubDate>Sat, 07 Mar 2020 20:09:37 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-03-07-monitoror/</guid>
+    <description><![CDATA[<p>Monitoror<br>
 <a href="https://monitoror.com" target="_blank" rel="noopener noreffer ">https://monitoror.com</a><br>
 Unified monitoring wallboard — Light, ergonomic and reliable monitoring for anything.<br>
 <a href="https://github.com/monitoror/monitoror" target="_blank" rel="noopener noreffer ">https://github.com/monitoror/monitoror</a> <a class="star-note-link" href="/posts/2020-03-07-monitoror-monitoror/" title="monitoror/monitoror: my star note">★&nbsp;star&nbsp;note</a><br>
 <a href="https://demo.monitoror.com/" target="_blank" rel="noopener noreffer ">https://demo.monitoror.com/</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/e53666b372f9c2c54da467b48bf49dbfaeeebb5a" target="_blank" rel="noopener noreffer "><code>e53666b</code></a> in My-Notes.</em></p>]]></description></item><item><title>thebackroomtech for IP Address From a MAC</title><link>https://blog.emecas.net/posts/2016-04-25-thebackroomtech-for-ip-address-from-a-mac/</link><pubDate>Mon, 25 Apr 2016 04:22:54 +0200</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2016-04-25-thebackroomtech-for-ip-address-from-a-mac/</guid><description><![CDATA[<p>thebackroomtech<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/e53666b372f9c2c54da467b48bf49dbfaeeebb5a" target="_blank" rel="noopener noreffer "><code>e53666b</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>thebackroomtech for IP Address From a MAC</title>
+    <link>http://localhost:1313/posts/2016-04-25-thebackroomtech-for-ip-address-from-a-mac/</link>
+    <pubDate>Mon, 25 Apr 2016 04:22:54 &#43;0200</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2016-04-25-thebackroomtech-for-ip-address-from-a-mac/</guid>
+    <description><![CDATA[<p>thebackroomtech<br>
 <a href="http://thebackroomtech.com" target="_blank" rel="noopener noreffer ">http://thebackroomtech.com</a><br>
 serving up the info back room techs everywhere find interesting</p>
 <p>Ref: Determine IP Address From a MAC Address<br>
 <a href="http://thebackroomtech.com/2010/08/22/determine-ip-address-from-a-mac-address/" target="_blank" rel="noopener noreffer ">http://thebackroomtech.com/2010/08/22/determine-ip-address-from-a-mac-address/</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/49e9702fb75854e7c7b24afd3583647a706cf1c8" target="_blank" rel="noopener noreffer "><code>49e9702</code></a> in My-Notes.</em></p>]]></description></item><item><title>Lynx on Mac</title><link>https://blog.emecas.net/posts/2014-03-01-lynx-on-mac/</link><pubDate>Sat, 01 Mar 2014 22:40:34 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2014-03-01-lynx-on-mac/</guid><description><![CDATA[<p>Lynx on Mac<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/49e9702fb75854e7c7b24afd3583647a706cf1c8" target="_blank" rel="noopener noreffer "><code>49e9702</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>Lynx on Mac</title>
+    <link>http://localhost:1313/posts/2014-03-01-lynx-on-mac/</link>
+    <pubDate>Sat, 01 Mar 2014 22:40:34 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2014-03-01-lynx-on-mac/</guid>
+    <description><![CDATA[<p>Lynx on Mac<br>
 Installing Lynx 2.8.7 on Mac OS X 10.6 Snow Leopard<br>
 <a href="https://wincent.com/wiki/Installing_Lynx_2.8.7_on_Mac_OS_X_10.6_Snow_Leopard" target="_blank" rel="noopener noreffer ">https://wincent.com/wiki/Installing_Lynx_2.8.7_on_Mac_OS_X_10.6_Snow_Leopard</a><br>
 Last Stable Release: <a href="http://lynx.isc.org/lynx2.8.8/index.html" target="_blank" rel="noopener noreffer ">http://lynx.isc.org/lynx2.8.8/index.html</a></p>
 <p>REF: SO extensio<br>
 <a href="http://stackapps.com/questions/542/column-80-plain-text-optimised-sofu" target="_blank" rel="noopener noreffer ">http://stackapps.com/questions/542/column-80-plain-text-optimised-sofu</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/ba36592a1317ce33e40e4f3def72d1d8413b24fd" target="_blank" rel="noopener noreffer "><code>ba36592</code></a> in My-Notes.</em></p>]]></description></item><item><title>Sprite Kit</title><link>https://blog.emecas.net/posts/2014-02-13-sprite-kit/</link><pubDate>Thu, 13 Feb 2014 15:11:59 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2014-02-13-sprite-kit/</guid><description><![CDATA[<p>Sprite Kit<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/ba36592a1317ce33e40e4f3def72d1d8413b24fd" target="_blank" rel="noopener noreffer "><code>ba36592</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>Sprite Kit</title>
+    <link>http://localhost:1313/posts/2014-02-13-sprite-kit/</link>
+    <pubDate>Thu, 13 Feb 2014 15:11:59 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2014-02-13-sprite-kit/</guid>
+    <description><![CDATA[<p>Sprite Kit<br>
 <a href="http://www.sprite-kit.com/" target="_blank" rel="noopener noreffer ">http://www.sprite-kit.com/</a><br>
 Sprite Kit is a powerful iOS/Mac graphics framework for 2D games (side-scrolling shooters, puzzle games, and platformers) introduced by Apple targetting games on iOS 7, OS X Mavericks and potentially Applet TV:</p>
 <p>A flexible API lets developers control sprite attributes such as position, size, rotation, gravity, and mass without requiring advanced knowledge of the underlying OpenGL code</p>
-<p>Built-in support for physics to depict the force of gravity and inertia</p>]]></description></item><item><title>MySql: Thread stack overrun</title><link>https://blog.emecas.net/posts/2013-12-06-mysql-thread-stack-overrun/</link><pubDate>Fri, 06 Dec 2013 00:43:07 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-12-06-mysql-thread-stack-overrun/</guid><description><![CDATA[<p>MySql: Thread stack overrun on XAMPP for Mac OS X<br>
+<p>Built-in support for physics to depict the force of gravity and inertia</p>]]></description>
+</item>
+<item>
+    <title>MySql: Thread stack overrun</title>
+    <link>http://localhost:1313/posts/2013-12-06-mysql-thread-stack-overrun/</link>
+    <pubDate>Fri, 06 Dec 2013 00:43:07 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2013-12-06-mysql-thread-stack-overrun/</guid>
+    <description><![CDATA[<p>MySql: Thread stack overrun on XAMPP for Mac OS X<br>
 <a href="http://www.apachefriends.org/f/viewtopic.php?p=144638" target="_blank" rel="noopener noreffer ">http://www.apachefriends.org/f/viewtopic.php?p=144638</a><br>
 Solution: (changing the &ldquo;my.cnf&rdquo;)</p>
 <p>Related:<br>
 Why does this MySQL trigger cause a stack overflow?<br>
 <a href="http://stackoverflow.com/questions/5021945/why-does-this-mysql-trigger-cause-a-stack-overflow" target="_blank" rel="noopener noreffer ">http://stackoverflow.com/questions/5021945/why-does-this-mysql-trigger-cause-a-stack-overflow</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/e5dd19b19d2fd459cee6d724827306b9502c287d" target="_blank" rel="noopener noreffer "><code>e5dd19b</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/e5dd19b19d2fd459cee6d724827306b9502c287d" target="_blank" rel="noopener noreffer "><code>e5dd19b</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

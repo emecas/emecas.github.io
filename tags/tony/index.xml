@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Tony - Tag - My Notes</title><link>https://blog.emecas.net/tags/tony/</link><description>Tony - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 23 Mar 2020 14:34:31 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/tony/" rel="self" type="application/rss+xml"/><item><title>Go Deeper on Formalized Subjects about Tony Buzan and Mind Mapping</title><link>https://blog.emecas.net/posts/2020-03-23-go-deeper-on-formalized-subjects-about-tony-buzan-and-mind-m/</link><pubDate>Mon, 23 Mar 2020 14:34:31 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-03-23-go-deeper-on-formalized-subjects-about-tony-buzan-and-mind-m/</guid><description><![CDATA[<p>Go Deeper on Formalized Subjects about Tony Buzan and Mind Mapping<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Tony - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/tony/</link>
+        <description>Tony - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 23 Mar 2020 14:34:31 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/tony/" rel="self" type="application/rss+xml" /><item>
+    <title>Go Deeper on Formalized Subjects about Tony Buzan and Mind Mapping</title>
+    <link>http://localhost:1313/posts/2020-03-23-go-deeper-on-formalized-subjects-about-tony-buzan-and-mind-m/</link>
+    <pubDate>Mon, 23 Mar 2020 14:34:31 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-03-23-go-deeper-on-formalized-subjects-about-tony-buzan-and-mind-m/</guid>
+    <description><![CDATA[<p>Go Deeper on Formalized Subjects about Tony Buzan and Mind Mapping<br>
 Refs:</p>
 <p><a href="https://en.wikipedia.org/wiki/Tony_Buzan" target="_blank" rel="noopener noreffer ">https://en.wikipedia.org/wiki/Tony_Buzan</a></p>
 <p><a href="https://buzan.us/" target="_blank" rel="noopener noreffer ">https://buzan.us/</a></p>
@@ -9,4 +20,7 @@ Refs:</p>
         </span></p>
 <p><a href="https://m.youtube.com/watch?v=nMZCghZ1hB4" target="_blank" rel="noopener noreffer ">https://m.youtube.com/watch?v=nMZCghZ1hB4</a><span class="embed embed-video" data-yt="nMZCghZ1hB4"><button type="button" class="embed-play">&#x25BA; Play here</button> <span class="embed-title">The Power of a Mind to Map: Tony Buzan at TEDxSquareMile</span>
             <span class="embed-meta"> · TEDx Talks on YouTube · copied 2026-11-20</span>
-        </span></p>]]></description></item></channel></rss>
+        </span></p>]]></description>
+</item>
+</channel>
+</rss>

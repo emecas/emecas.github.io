@@ -1,7 +1,21 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Simulator - Tag - My Notes</title><link>https://blog.emecas.net/tags/simulator/</link><description>Simulator - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 13 Dec 2016 10:52:10 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/tags/simulator/" rel="self" type="application/rss+xml"/><item><title>TV Simulator</title><link>https://blog.emecas.net/posts/2016-12-13-tv-simulator/</link><pubDate>Tue, 13 Dec 2016 10:52:10 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2016-12-13-tv-simulator/</guid><description><![CDATA[<p>A Television Simulator<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Simulator - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/simulator/</link>
+        <description>Simulator - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 13 Dec 2016 10:52:10 -0500</lastBuildDate><atom:link href="http://localhost:1313/tags/simulator/" rel="self" type="application/rss+xml" /><item>
+    <title>TV Simulator</title>
+    <link>http://localhost:1313/posts/2016-12-13-tv-simulator/</link>
+    <pubDate>Tue, 13 Dec 2016 10:52:10 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2016-12-13-tv-simulator/</guid>
+    <description><![CDATA[<p>A Television Simulator<br>
 CRT Emulation for the Atari VCS<br>
 <a href="http://bogost.com/games/a_television_simulator/" target="_blank" rel="noopener noreffer ">http://bogost.com/games/a_television_simulator/</a><br>
 One of the main themes of Racing the Beam is the strong affinity between the Atari VCS and the CRT television. The system was designed around the TV and it interfaces with that display in an unusual and specific way.<br>
 by Ian Bogost <a href="http://bogost.com/" target="_blank" rel="noopener noreffer ">http://bogost.com/</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/6e64d5f5c363afc61627361081e36c7589f2d6b7" target="_blank" rel="noopener noreffer "><code>6e64d5f</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/6e64d5f5c363afc61627361081e36c7589f2d6b7" target="_blank" rel="noopener noreffer "><code>6e64d5f</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

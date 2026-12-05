@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Tilt - Tag - My Notes</title><link>https://blog.emecas.net/tags/tilt/</link><description>Tilt - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 29 Nov 2026 11:49:01 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/tags/tilt/" rel="self" type="application/rss+xml"/><item><title>Local Kubernetes for development: Kind and Tilt</title><link>https://blog.emecas.net/posts/2026-11-29-local-kubernetes-for-development-kind-and-tilt/</link><pubDate>Sun, 29 Nov 2026 11:49:01 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-29-local-kubernetes-for-development-kind-and-tilt/</guid><description><![CDATA[<p>Two tools in my notes deal with the same problem from opposite ends: having Kubernetes on my own
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Tilt - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/tilt/</link>
+        <description>Tilt - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 29 Nov 2026 11:49:01 -0500</lastBuildDate><atom:link href="http://localhost:1313/tags/tilt/" rel="self" type="application/rss+xml" /><item>
+    <title>Local Kubernetes for development: Kind and Tilt</title>
+    <link>http://localhost:1313/posts/2026-11-29-local-kubernetes-for-development-kind-and-tilt/</link>
+    <pubDate>Sun, 29 Nov 2026 11:49:01 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-11-29-local-kubernetes-for-development-kind-and-tilt/</guid>
+    <description><![CDATA[<p>Two tools in my notes deal with the same problem from opposite ends: having Kubernetes on my own
 machine while I develop. Kind gives me the cluster. Tilt keeps my app running on a cluster while I
 change the code.</p>
 <h2 id="kind">Kind</h2>
@@ -7,10 +18,21 @@ clusters using Docker container &rsquo;nodes&rsquo;&rdquo;. It was &ldquo;primar
 but may be used for local development or CI&rdquo;. Each node is a container, bootstrapped with
 <code>kubeadm</code>, so a whole cluster, even one with several nodes, runs on one laptop and is gone when you
 delete it. It is a Kubernetes SIGs project, written in Go, under the Apache 2.0 license
-(<a href="https://github.com/kubernetes-sigs/kind" target="_blank" rel="noopener noreffer ">kubernetes-sigs/kind</a> <a class="star-note-link" href="/posts/2026-11-29-kubernetes-sigs-kind/" title="kubernetes-sigs/kind: my star note">★&nbsp;star&nbsp;note</a>, v0.33.0 the latest release).<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup></p>]]></description></item><item><title>tilt</title><link>https://blog.emecas.net/posts/2020-03-24-tilt/</link><pubDate>Tue, 24 Mar 2020 19:08:24 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-03-24-tilt/</guid><description><![CDATA[<p>Tilt<br>
+(<a href="https://github.com/kubernetes-sigs/kind" target="_blank" rel="noopener noreffer ">kubernetes-sigs/kind</a> <a class="star-note-link" href="/posts/2026-11-29-kubernetes-sigs-kind/" title="kubernetes-sigs/kind: my star note">★&nbsp;star&nbsp;note</a>, v0.33.0 the latest release).<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup></p>]]></description>
+</item>
+<item>
+    <title>tilt</title>
+    <link>http://localhost:1313/posts/2020-03-24-tilt/</link>
+    <pubDate>Tue, 24 Mar 2020 19:08:24 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-03-24-tilt/</guid>
+    <description><![CDATA[<p>Tilt<br>
 <a href="https://tilt.dev/" target="_blank" rel="noopener noreffer ">https://tilt.dev/</a><br>
 Tilt Up and Get Stuff Done<br>
 Tilt manages local development instances for teams that deploy to Kubernetes.</p>
 <p>Transition easily from any setup<br>
 Tilt is super fast to set up for greenfield projects, but it really shines when your setup requires some “extra love”<br>
-(and even then it’s still pretty quick!) Any setup, any architecture, no matter how complex. Any engineer can run tilt up to see the app live instantly.</p>]]></description></item></channel></rss>
+(and even then it’s still pretty quick!) Any setup, any architecture, no matter how complex. Any engineer can run tilt up to see the app live instantly.</p>]]></description>
+</item>
+</channel>
+</rss>

@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Options - Tag - My Notes</title><link>https://blog.emecas.net/tags/options/</link><description>Options - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 05 Jan 2021 23:56:03 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/options/" rel="self" type="application/rss+xml"/><item><title>Enable Discussions and Research API available options</title><link>https://blog.emecas.net/posts/2021-01-05-enable-discussions-and-research-api-available-options/</link><pubDate>Tue, 05 Jan 2021 23:56:03 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2021-01-05-enable-discussions-and-research-api-available-options/</guid><description><![CDATA[<p>Enable Discussions and Research API available options<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Options - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/options/</link>
+        <description>Options - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 05 Jan 2021 23:56:03 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/options/" rel="self" type="application/rss+xml" /><item>
+    <title>Enable Discussions and Research API available options</title>
+    <link>http://localhost:1313/posts/2021-01-05-enable-discussions-and-research-api-available-options/</link>
+    <pubDate>Tue, 05 Jan 2021 23:56:03 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2021-01-05-enable-discussions-and-research-api-available-options/</guid>
+    <description><![CDATA[<p>Enable Discussions and Research API available options<br>
 Explore on this repo initially</p>
 <p>Comment on 2021-01-06:<br>
 Announcement</p>
@@ -16,4 +27,7 @@ GitHub Discussions now available as a public beta<br>
 <p>Issue #70 in emecas/commitit, open, opened on 2021-01-05. Labels: TODO.<br>
 <a href="https://github.com/emecas/commitit/issues/70" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/70</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/70" target="_blank" rel="noopener noreffer ">#70</a> in emecas/commitit, opened on 2021-01-05.</em></p>]]></description></item></channel></rss>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/70" target="_blank" rel="noopener noreffer ">#70</a> in emecas/commitit, opened on 2021-01-05.</em></p>]]></description>
+</item>
+</channel>
+</rss>

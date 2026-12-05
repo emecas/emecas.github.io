@@ -1,8 +1,27 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Generator - Tag - My Notes</title><link>https://blog.emecas.net/tags/generator/</link><description>Generator - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 25 Oct 2024 02:48:33 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/generator/" rel="self" type="application/rss+xml"/><item><title>Diagram(s) generator from OpenAPI documentation</title><link>https://blog.emecas.net/posts/2024-10-25-diagram-s-generator-from-openapi-documentation/</link><pubDate>Fri, 25 Oct 2024 02:48:33 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-10-25-diagram-s-generator-from-openapi-documentation/</guid><description><![CDATA[<p>Diagram(s) generator from OpenAPI documentation</p>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Generator - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/generator/</link>
+        <description>Generator - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 25 Oct 2024 02:48:33 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/generator/" rel="self" type="application/rss+xml" /><item>
+    <title>Diagram(s) generator from OpenAPI documentation</title>
+    <link>http://localhost:1313/posts/2024-10-25-diagram-s-generator-from-openapi-documentation/</link>
+    <pubDate>Fri, 25 Oct 2024 02:48:33 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-10-25-diagram-s-generator-from-openapi-documentation/</guid>
+    <description><![CDATA[<p>Diagram(s) generator from OpenAPI documentation</p>
 <p>Issue #184 in emecas/commitit, open, opened on 2024-10-25.<br>
 <a href="https://github.com/emecas/commitit/issues/184" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/184</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/184" target="_blank" rel="noopener noreffer ">#184</a> in emecas/commitit, opened on 2024-10-25.</em></p>]]></description></item><item><title>Oha</title><link>https://blog.emecas.net/posts/2024-10-18-oha/</link><pubDate>Fri, 18 Oct 2024 13:08:24 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-10-18-oha/</guid><description><![CDATA[<p>oha<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/184" target="_blank" rel="noopener noreffer ">#184</a> in emecas/commitit, opened on 2024-10-25.</em></p>]]></description>
+</item>
+<item>
+    <title>Oha</title>
+    <link>http://localhost:1313/posts/2024-10-18-oha/</link>
+    <pubDate>Fri, 18 Oct 2024 13:08:24 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-10-18-oha/</guid>
+    <description><![CDATA[<p>oha<br>
 <a href="https://github.com/hatoo/oha" target="_blank" rel="noopener noreffer ">https://github.com/hatoo/oha</a><br>
 Ohayou(おはよう), HTTP load generator, inspired by rakyll/hey with tui animation.</p>
 <p>oha is a tiny program that sends some load to a web application and show realtime tui inspired by rakyll/hey.</p>
@@ -21,46 +40,111 @@ Successfully verified installer hash<br>
 Starting package install&hellip;<br>
 Path environment variable modified; restart your shell to use the new value.<br>
 Command line alias added: &ldquo;oha&rdquo;<br>
-Successfully installed</p>]]></description></item><item><title>rakyll/hey</title><link>https://blog.emecas.net/posts/2024-10-17-rakyll-hey/</link><pubDate>Thu, 17 Oct 2024 18:07:49 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-10-17-rakyll-hey/</guid><description><![CDATA[<p>rakyll/hey<br>
+Successfully installed</p>]]></description>
+</item>
+<item>
+    <title>rakyll/hey</title>
+    <link>http://localhost:1313/posts/2024-10-17-rakyll-hey/</link>
+    <pubDate>Thu, 17 Oct 2024 18:07:49 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-10-17-rakyll-hey/</guid>
+    <description><![CDATA[<p>rakyll/hey<br>
 HTTP load generator, ApacheBench (ab) replacement<br>
 Go repository by rakyll, created in 2016, with 20,778 stars and 1,326 forks. License: Apache-2.0. Starred on 2024-10-17.<br>
 <a href="https://github.com/rakyll/hey" target="_blank" rel="noopener noreffer ">https://github.com/rakyll/hey</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2024-10-17: <a href="https://github.com/rakyll/hey" target="_blank" rel="noopener noreffer ">rakyll/hey</a>.</em></p>]]></description></item><item><title>bermi/password-generator</title><link>https://blog.emecas.net/posts/2022-08-19-bermi-password-generator/</link><pubDate>Fri, 19 Aug 2022 00:25:37 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-08-19-bermi-password-generator/</guid><description><![CDATA[<p>bermi/password-generator<br>
+<p><em>Source: starred on GitHub on 2024-10-17: <a href="https://github.com/rakyll/hey" target="_blank" rel="noopener noreffer ">rakyll/hey</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>bermi/password-generator</title>
+    <link>http://localhost:1313/posts/2022-08-19-bermi-password-generator/</link>
+    <pubDate>Fri, 19 Aug 2022 00:25:37 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2022-08-19-bermi-password-generator/</guid>
+    <description><![CDATA[<p>bermi/password-generator<br>
 Memorable password generator<br>
 TypeScript repository by bermi, created in 2011, with 449 stars and 54 forks. License: MIT. Starred on 2022-08-19.<br>
 <a href="https://github.com/bermi/password-generator" target="_blank" rel="noopener noreffer ">https://github.com/bermi/password-generator</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2022-08-19: <a href="https://github.com/bermi/password-generator" target="_blank" rel="noopener noreffer ">bermi/password-generator</a>.</em></p>]]></description></item><item><title>jekyll/jekyll</title><link>https://blog.emecas.net/posts/2022-07-24-jekyll-jekyll/</link><pubDate>Sun, 24 Jul 2022 00:10:30 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-07-24-jekyll-jekyll/</guid><description><![CDATA[<p>jekyll/jekyll<br>
+<p><em>Source: starred on GitHub on 2022-08-19: <a href="https://github.com/bermi/password-generator" target="_blank" rel="noopener noreffer ">bermi/password-generator</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>jekyll/jekyll</title>
+    <link>http://localhost:1313/posts/2022-07-24-jekyll-jekyll/</link>
+    <pubDate>Sun, 24 Jul 2022 00:10:30 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2022-07-24-jekyll-jekyll/</guid>
+    <description><![CDATA[<p>jekyll/jekyll<br>
 :globe_with_meridians: Jekyll is a blog-aware static site generator in Ruby<br>
 Ruby repository by jekyll, created in 2008, with 51,762 stars and 10,299 forks. License: MIT. Starred on 2022-07-24.<br>
 Homepage: <a href="https://jekyllrb.com" target="_blank" rel="noopener noreffer ">https://jekyllrb.com</a><br>
 <a href="https://github.com/jekyll/jekyll" target="_blank" rel="noopener noreffer ">https://github.com/jekyll/jekyll</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2022-07-24: <a href="https://github.com/jekyll/jekyll" target="_blank" rel="noopener noreffer ">jekyll/jekyll</a>.</em></p>]]></description></item><item><title>microprofile/microprofile-starter</title><link>https://blog.emecas.net/posts/2020-10-13-microprofile-microprofile-starter/</link><pubDate>Tue, 13 Oct 2020 04:13:01 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-13-microprofile-microprofile-starter/</guid><description><![CDATA[<p>microprofile/microprofile-starter<br>
+<p><em>Source: starred on GitHub on 2022-07-24: <a href="https://github.com/jekyll/jekyll" target="_blank" rel="noopener noreffer ">jekyll/jekyll</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>microprofile/microprofile-starter</title>
+    <link>http://localhost:1313/posts/2020-10-13-microprofile-microprofile-starter/</link>
+    <pubDate>Tue, 13 Oct 2020 04:13:01 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-10-13-microprofile-microprofile-starter/</guid>
+    <description><![CDATA[<p>microprofile/microprofile-starter<br>
 MicroProfile project generator source code<br>
 Java repository by microprofile, created in 2018, with 78 stars and 49 forks. License: Apache-2.0. Starred on 2020-10-13.<br>
 <a href="https://github.com/microprofile/microprofile-starter" target="_blank" rel="noopener noreffer ">https://github.com/microprofile/microprofile-starter</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-10-13: <a href="https://github.com/microprofile/microprofile-starter" target="_blank" rel="noopener noreffer ">microprofile/microprofile-starter</a>.</em></p>]]></description></item><item><title>myles/awesome-static-generators</title><link>https://blog.emecas.net/posts/2019-10-05-myles-awesome-static-generators/</link><pubDate>Sat, 05 Oct 2019 14:06:01 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-10-05-myles-awesome-static-generators/</guid><description><![CDATA[<p>myles/awesome-static-generators<br>
-A curated list of static web site generators.<br>
-Repository by myles, created in 2014, with 3,773 stars and 284 forks. License: CC0-1.0. Archived by its owner. Starred on 2019-10-05.<br>
+<p><em>Source: starred on GitHub on 2020-10-13: <a href="https://github.com/microprofile/microprofile-starter" target="_blank" rel="noopener noreffer ">microprofile/microprofile-starter</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>myles/awesome-static-generators</title>
+    <link>http://localhost:1313/posts/2019-10-05-myles-awesome-static-generators/</link>
+    <pubDate>Sat, 05 Oct 2019 14:06:01 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-10-05-myles-awesome-static-generators/</guid>
+    <description><![CDATA[<p>myles/awesome-static-generators</p>
+<p>A curated list of static web site generators.</p>
+<p>The list is archived and will be deleted on 1 November 2027: new generators came faster than its author could review them. Its README points to Jamstack&rsquo;s searchable list of generators, and its author now uses Astro (its README).</p>
+<p>Repository by myles, created in 2014, with 3,773 stars and 284 forks. License: CC0-1.0. Archived by its owner. Starred on 2019-10-05.<br>
 Homepage: <a href="https://myles.github.io/awesome-static-generators/" target="_blank" rel="noopener noreffer ">https://myles.github.io/awesome-static-generators/</a><br>
-<a href="https://github.com/myles/awesome-static-generators" target="_blank" rel="noopener noreffer ">https://github.com/myles/awesome-static-generators</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-10-05: <a href="https://github.com/myles/awesome-static-generators" target="_blank" rel="noopener noreffer ">myles/awesome-static-generators</a>.</em></p>]]></description></item><item><title>siesgstarena/uuidapikey</title><link>https://blog.emecas.net/posts/2019-03-14-siesgstarena-uuidapikey/</link><pubDate>Thu, 14 Mar 2019 12:09:47 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-03-14-siesgstarena-uuidapikey/</guid><description><![CDATA[<p>siesgstarena/uuidapikey<br>
-A Base32-Crockford encoded API Key generator, validator and converter to turn UUIDs into human readable API Keys for Golang<br>
-Go repository by siesgstarena, created in 2018, with 10 stars and 3 forks. License: Apache-2.0. Starred on 2019-03-14.<br>
-<a href="https://github.com/siesgstarena/uuidapikey" target="_blank" rel="noopener noreffer ">https://github.com/siesgstarena/uuidapikey</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-03-14: <a href="https://github.com/siesgstarena/uuidapikey" target="_blank" rel="noopener noreffer ">siesgstarena/uuidapikey</a>.</em></p>]]></description></item><item><title>mulesoft-labs/raml-java-client-generator</title><link>https://blog.emecas.net/posts/2018-03-26-mulesoft-labs-raml-java-client-generator/</link><pubDate>Mon, 26 Mar 2018 19:18:37 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-03-26-mulesoft-labs-raml-java-client-generator/</guid><description><![CDATA[<p>mulesoft-labs/raml-java-client-generator</p>
+<a href="https://github.com/myles/awesome-static-generators" target="_blank" rel="noopener noreffer ">https://github.com/myles/awesome-static-generators</a></p>]]></description>
+</item>
+<item>
+    <title>siesgstarena/uuidapikey</title>
+    <link>http://localhost:1313/posts/2019-03-14-siesgstarena-uuidapikey/</link>
+    <pubDate>Thu, 14 Mar 2019 12:09:47 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-03-14-siesgstarena-uuidapikey/</guid>
+    <description><![CDATA[<p>siesgstarena/uuidapikey</p>
+<p>A Base32-Crockford encoded API Key generator, validator and converter to turn UUIDs into human readable API Keys for Golang</p>
+<p>It creates a UUID and its API key as a pair, checks that a string is a valid UUID or API key, and converts one into the other; an API key looks like 38QARV0-1ET0G6Z-2CJD9VA-2ZZAR0X (its README).</p>
+<p>Go repository by siesgstarena, created in 2018, with 10 stars and 3 forks. License: Apache-2.0. Starred on 2019-03-14.<br>
+<a href="https://github.com/siesgstarena/uuidapikey" target="_blank" rel="noopener noreffer ">https://github.com/siesgstarena/uuidapikey</a></p>]]></description>
+</item>
+<item>
+    <title>mulesoft-labs/raml-java-client-generator</title>
+    <link>http://localhost:1313/posts/2018-03-26-mulesoft-labs-raml-java-client-generator/</link>
+    <pubDate>Mon, 26 Mar 2018 19:18:37 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2018-03-26-mulesoft-labs-raml-java-client-generator/</guid>
+    <description><![CDATA[<p>mulesoft-labs/raml-java-client-generator</p>
 <p>Raml Java Client Generator</p>
 <p>From a RAML description of an API (RAML 0.8 or 1.0), it generates a Java REST client organized by resource, so a call reads like client.users.get() (its README). The RAML specification is another star: <a href="https://github.com/raml-org/raml-spec" target="_blank" rel="noopener noreffer ">https://github.com/raml-org/raml-spec</a> <a class="star-note-link" href="/posts/2017-07-18-raml-org-raml-spec/" title="raml-org/raml-spec: my star note">★&nbsp;star&nbsp;note</a>.</p>
 <p>Java repository by mulesoft-labs, created in 2015, with 34 stars and 30 forks. License: Apache-2.0. Archived by its owner. Starred on 2018-03-26.<br>
 <a href="https://github.com/mulesoft-labs/raml-java-client-generator" target="_blank" rel="noopener noreffer ">https://github.com/mulesoft-labs/raml-java-client-generator</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2018-03-26: <a href="https://github.com/mulesoft-labs/raml-java-client-generator" target="_blank" rel="noopener noreffer ">mulesoft-labs/raml-java-client-generator</a>.</em></p>]]></description></item><item><title>What is ANTLR?</title><link>https://blog.emecas.net/posts/2013-03-13-what-is-antlr/</link><pubDate>Wed, 13 Mar 2013 13:42:46 +0100</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-03-13-what-is-antlr/</guid><description><![CDATA[<p>ANTLR<br>
+<p><em>Source: starred on GitHub on 2018-03-26: <a href="https://github.com/mulesoft-labs/raml-java-client-generator" target="_blank" rel="noopener noreffer ">mulesoft-labs/raml-java-client-generator</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>What is ANTLR?</title>
+    <link>http://localhost:1313/posts/2013-03-13-what-is-antlr/</link>
+    <pubDate>Wed, 13 Mar 2013 13:42:46 &#43;0100</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2013-03-13-what-is-antlr/</guid>
+    <description><![CDATA[<p>ANTLR<br>
 What is ANTLR?<br>
 &ldquo;ANTLR (ANother Tool for Language Recognition) is a powerful parser generator for reading, processing, executing, or translating structured text or binary files. It&rsquo;s widely used to build languages, tools, and frameworks. From a grammar, ANTLR generates a parser that can build and walk parse trees. From <a href="http://www.antlr.org" target="_blank" rel="noopener noreffer ">http://www.antlr.org</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/3850341814475b9caa37ba4b6148990b281274e9" target="_blank" rel="noopener noreffer "><code>3850341</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/3850341814475b9caa37ba4b6148990b281274e9" target="_blank" rel="noopener noreffer "><code>3850341</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

@@ -1,16 +1,51 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Cloud and Serverless - Category - My Notes</title><link>https://blog.emecas.net/categories/cloud-and-serverless/</link><description>Cloud and Serverless - Category - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 18 Aug 2022 19:52:26 -0400</lastBuildDate><atom:link href="https://blog.emecas.net/categories/cloud-and-serverless/" rel="self" type="application/rss+xml"/><item><title>Azure Cosmos DB</title><link>https://blog.emecas.net/posts/2022-08-18-azure-cosmos-db/</link><pubDate>Thu, 18 Aug 2022 19:52:26 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-08-18-azure-cosmos-db/</guid><description><![CDATA[<p>Azure Cosmos DB<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Cloud and Serverless - Category - My Notes</title>
+        <link>http://localhost:1313/categories/cloud-and-serverless/</link>
+        <description>Cloud and Serverless - Category - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 18 Aug 2022 19:52:26 -0400</lastBuildDate><atom:link href="http://localhost:1313/categories/cloud-and-serverless/" rel="self" type="application/rss+xml" /><item>
+    <title>Azure Cosmos DB</title>
+    <link>http://localhost:1313/posts/2022-08-18-azure-cosmos-db/</link>
+    <pubDate>Thu, 18 Aug 2022 19:52:26 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2022-08-18-azure-cosmos-db/</guid>
+    <description><![CDATA[<p>Azure Cosmos DB<br>
 <a href="https://azure.microsoft.com/en-us/services/cosmos-db/#overview" target="_blank" rel="noopener noreffer ">https://azure.microsoft.com/en-us/services/cosmos-db/#overview</a><br>
 Build or modernize scalable, high-performance apps</p>
-<p>Azure Cosmos DB is a fully managed, serverless NoSQL database for high-performance applications of any size or scale. Get guaranteed single-digit millisecond performance and 99.999-percent availability, backed by SLAs, automatic and instant scalability, enterprise-grade security, and open-source APIs for NoSQL databases including MongoDB and Cassandra. Enjoy fast writes and reads anywhere in the world with multi-region writes and data replication. Gain insight over real-time data with no-ETL (extract, transform, load) analytics using Azure Synapse Link for Azure Cosmos DB.</p>]]></description></item><item><title>[Meeting] Hillsborough Community Collge Business Industry Leadership Team_NSF_Cloud Computing initiative</title><link>https://blog.emecas.net/posts/2022-08-16-meeting-hillsborough-community-collge-business-industry-lead/</link><pubDate>Tue, 16 Aug 2022 15:33:21 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-08-16-meeting-hillsborough-community-collge-business-industry-lead/</guid><description><![CDATA[<p>[Meeting] Hillsborough Community Collge Business Industry Leadership Team_NSF_Cloud Computing initiative<br>
+<p>Azure Cosmos DB is a fully managed, serverless NoSQL database for high-performance applications of any size or scale. Get guaranteed single-digit millisecond performance and 99.999-percent availability, backed by SLAs, automatic and instant scalability, enterprise-grade security, and open-source APIs for NoSQL databases including MongoDB and Cassandra. Enjoy fast writes and reads anywhere in the world with multi-region writes and data replication. Gain insight over real-time data with no-ETL (extract, transform, load) analytics using Azure Synapse Link for Azure Cosmos DB.</p>]]></description>
+</item>
+<item>
+    <title>[Meeting] Hillsborough Community Collge Business Industry Leadership Team_NSF_Cloud Computing initiative</title>
+    <link>http://localhost:1313/posts/2022-08-16-meeting-hillsborough-community-collge-business-industry-lead/</link>
+    <pubDate>Tue, 16 Aug 2022 15:33:21 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2022-08-16-meeting-hillsborough-community-collge-business-industry-lead/</guid>
+    <description><![CDATA[<p>[Meeting] Hillsborough Community Collge Business Industry Leadership Team_NSF_Cloud Computing initiative<br>
 Hillsborough Community Collge Business Industry Leadership Team_NSF_Cloud Computing initiative</p>
 <p>The new Cloud Computing program at Hillsborough Community College, Tampa Florida.</p>
-<p>HCC has received a grant from a National Science Foundation, which is providing the funding for development of a new associate of science degree plan and a college certificate program in cloud computing for the college. To support the new programs, HCC is launching a Business and Industry Leadership Team (BILT) model with business and industry experts to align the new curriculum to industry needs and ensure students are prepared for careers in cloud computing.</p>]]></description></item><item><title>payara/Payara</title><link>https://blog.emecas.net/posts/2020-09-30-payara-payara/</link><pubDate>Wed, 30 Sep 2020 10:31:42 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-30-payara-payara/</guid><description><![CDATA[<p>payara/Payara<br>
+<p>HCC has received a grant from a National Science Foundation, which is providing the funding for development of a new associate of science degree plan and a college certificate program in cloud computing for the college. To support the new programs, HCC is launching a Business and Industry Leadership Team (BILT) model with business and industry experts to align the new curriculum to industry needs and ensure students are prepared for careers in cloud computing.</p>]]></description>
+</item>
+<item>
+    <title>payara/Payara</title>
+    <link>http://localhost:1313/posts/2020-09-30-payara-payara/</link>
+    <pubDate>Wed, 30 Sep 2020 10:31:42 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-09-30-payara-payara/</guid>
+    <description><![CDATA[<p>payara/Payara<br>
 Payara Server is an open source middleware platform that supports reliable and secure deployments of Java EE (Jakarta EE) and MicroProfile applications in any environment: on premise, in the cloud or hybrid.<br>
 Java repository by payara, created in 2014, with 923 stars and 322 forks. Starred on 2020-09-30.<br>
 Homepage: <a href="http://www.payara.fish" target="_blank" rel="noopener noreffer ">http://www.payara.fish</a><br>
 <a href="https://github.com/payara/Payara" target="_blank" rel="noopener noreffer ">https://github.com/payara/Payara</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-09-30: <a href="https://github.com/payara/Payara" target="_blank" rel="noopener noreffer ">payara/Payara</a>.</em></p>]]></description></item><item><title>MinIO</title><link>https://blog.emecas.net/posts/2020-09-23-minio/</link><pubDate>Wed, 23 Sep 2020 23:32:13 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-23-minio/</guid><description><![CDATA[<p>MinIO<br>
+<p><em>Source: starred on GitHub on 2020-09-30: <a href="https://github.com/payara/Payara" target="_blank" rel="noopener noreffer ">payara/Payara</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>MinIO</title>
+    <link>http://localhost:1313/posts/2020-09-23-minio/</link>
+    <pubDate>Wed, 23 Sep 2020 23:32:13 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-09-23-minio/</guid>
+    <description><![CDATA[<p>MinIO<br>
 <a href="https://min.io/" target="_blank" rel="noopener noreffer ">https://min.io/</a><br>
 Kubernetes Native, High Performance Object Storage</p>
 <p>MinIO&rsquo;s high-performance object storage suite is software defined and<br>
@@ -19,37 +54,88 @@ machine learning, analytics and application data workloads.</p>
 <p>The defacto standard for Amazon S3 compatibility.</p>
 <p><a href="https://github.com/minio/minio" target="_blank" rel="noopener noreffer ">https://github.com/minio/minio</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/83cd25f395f96a5f8678b05a1ececbbd4cd47e7d" target="_blank" rel="noopener noreffer "><code>83cd25f</code></a> in My-Notes.</em></p>]]></description></item><item><title>datastacktv/data-engineer-roadmap</title><link>https://blog.emecas.net/posts/2020-09-06-datastacktv-data-engineer-roadmap/</link><pubDate>Sun, 06 Sep 2020 19:25:50 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-06-datastacktv-data-engineer-roadmap/</guid><description><![CDATA[<p>datastacktv/data-engineer-roadmap<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/83cd25f395f96a5f8678b05a1ececbbd4cd47e7d" target="_blank" rel="noopener noreffer "><code>83cd25f</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>datastacktv/data-engineer-roadmap</title>
+    <link>http://localhost:1313/posts/2020-09-06-datastacktv-data-engineer-roadmap/</link>
+    <pubDate>Sun, 06 Sep 2020 19:25:50 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-09-06-datastacktv-data-engineer-roadmap/</guid>
+    <description><![CDATA[<p>datastacktv/data-engineer-roadmap<br>
 Roadmap to becoming a data engineer in 2021<br>
 Repository by datastacktv, created in 2020, with 12,759 stars and 1,334 forks. Starred on 2020-09-06.<br>
 Homepage: <a href="https://datastack.tv" target="_blank" rel="noopener noreffer ">https://datastack.tv</a><br>
 <a href="https://github.com/datastacktv/data-engineer-roadmap" target="_blank" rel="noopener noreffer ">https://github.com/datastacktv/data-engineer-roadmap</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-09-06: <a href="https://github.com/datastacktv/data-engineer-roadmap" target="_blank" rel="noopener noreffer ">datastacktv/data-engineer-roadmap</a>.</em></p>]]></description></item><item><title>OpenNebula/one</title><link>https://blog.emecas.net/posts/2020-09-06-opennebula-one/</link><pubDate>Sun, 06 Sep 2020 15:10:21 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-06-opennebula-one/</guid><description><![CDATA[<p>OpenNebula/one<br>
+<p><em>Source: starred on GitHub on 2020-09-06: <a href="https://github.com/datastacktv/data-engineer-roadmap" target="_blank" rel="noopener noreffer ">datastacktv/data-engineer-roadmap</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>OpenNebula/one</title>
+    <link>http://localhost:1313/posts/2020-09-06-opennebula-one/</link>
+    <pubDate>Sun, 06 Sep 2020 15:10:21 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-09-06-opennebula-one/</guid>
+    <description><![CDATA[<p>OpenNebula/one<br>
 The open source Cloud &amp; Edge Computing Platform bringing real freedom to your Enterprise Cloud 🚀<br>
 JavaScript repository by OpenNebula, created in 2011, with 1,765 stars and 538 forks. License: Apache-2.0. Starred on 2020-09-06.<br>
 Homepage: <a href="http://opennebula.io" target="_blank" rel="noopener noreffer ">http://opennebula.io</a><br>
 <a href="https://github.com/OpenNebula/one" target="_blank" rel="noopener noreffer ">https://github.com/OpenNebula/one</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-09-06: <a href="https://github.com/OpenNebula/one" target="_blank" rel="noopener noreffer ">OpenNebula/one</a>.</em></p>]]></description></item><item><title>sslab-gatech/apollo</title><link>https://blog.emecas.net/posts/2020-09-03-sslab-gatech-apollo/</link><pubDate>Thu, 03 Sep 2020 11:42:17 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-03-sslab-gatech-apollo/</guid><description><![CDATA[<p>sslab-gatech/apollo<br>
+<p><em>Source: starred on GitHub on 2020-09-06: <a href="https://github.com/OpenNebula/one" target="_blank" rel="noopener noreffer ">OpenNebula/one</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>sslab-gatech/apollo</title>
+    <link>http://localhost:1313/posts/2020-09-03-sslab-gatech-apollo/</link>
+    <pubDate>Thu, 03 Sep 2020 11:42:17 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-09-03-sslab-gatech-apollo/</guid>
+    <description><![CDATA[<p>sslab-gatech/apollo<br>
 A toolchain for automatically detecting, reporting, and diagnosing performance bugs in DBMSs.<br>
 HCL repository by sslab-gatech, created in 2019, with 74 stars and 14 forks. Starred on 2020-09-03.<br>
 <a href="https://github.com/sslab-gatech/apollo" target="_blank" rel="noopener noreffer ">https://github.com/sslab-gatech/apollo</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-09-03: <a href="https://github.com/sslab-gatech/apollo" target="_blank" rel="noopener noreffer ">sslab-gatech/apollo</a>.</em></p>]]></description></item><item><title>The Serverless Framework</title><link>https://blog.emecas.net/posts/2020-04-14-the-serverless-framework/</link><pubDate>Tue, 14 Apr 2020 19:13:42 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-04-14-the-serverless-framework/</guid><description><![CDATA[<p>The Serverless Framework<br>
+<p><em>Source: starred on GitHub on 2020-09-03: <a href="https://github.com/sslab-gatech/apollo" target="_blank" rel="noopener noreffer ">sslab-gatech/apollo</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>The Serverless Framework</title>
+    <link>http://localhost:1313/posts/2020-04-14-the-serverless-framework/</link>
+    <pubDate>Tue, 14 Apr 2020 19:13:42 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-04-14-the-serverless-framework/</guid>
+    <description><![CDATA[<p>The Serverless Framework<br>
 <a href="https://serverless.com/" target="_blank" rel="noopener noreffer ">https://serverless.com/</a><br>
 The Serverless Framework gives you everything you need to develop, deploy, monitor and secure serverless applications on any cloud.</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/faaaf68cb502a4d48c580683d4af06d02290aee4" target="_blank" rel="noopener noreffer "><code>faaaf68</code></a> in My-Notes.</em></p>]]></description></item><item><title>AWS Cloud Development Kit - AWS CDK</title><link>https://blog.emecas.net/posts/2020-03-31-aws-cloud-development-kit-aws-cdk/</link><pubDate>Tue, 31 Mar 2020 19:06:57 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-03-31-aws-cloud-development-kit-aws-cdk/</guid><description><![CDATA[<p>AWS Cloud Development Kit - AWS CDK<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/faaaf68cb502a4d48c580683d4af06d02290aee4" target="_blank" rel="noopener noreffer "><code>faaaf68</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>AWS Cloud Development Kit - AWS CDK</title>
+    <link>http://localhost:1313/posts/2020-03-31-aws-cloud-development-kit-aws-cdk/</link>
+    <pubDate>Tue, 31 Mar 2020 19:06:57 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-03-31-aws-cloud-development-kit-aws-cdk/</guid>
+    <description><![CDATA[<p>AWS Cloud Development Kit - AWS CDK<br>
 <a href="https://cdkworkshop.com/" target="_blank" rel="noopener noreffer ">https://cdkworkshop.com/</a><br>
 The AWS CDK is a new software development framework from AWS with the sole purpose of making it fun<br>
 and easy to define cloud infrastructure in your favorite programming language and deploy it using AWS CloudFormation.</p>
 <p>Next, we’ll introduce the powerful concept of CDK constructs.<br>
 Constructs allow you to bundle up a bunch of infrastructure into reusable components which<br>
-anyone can compose into their apps. We’ll walk you through writing your own construct.</p>]]></description></item><item><title>saltstack/salt</title><link>https://blog.emecas.net/posts/2020-01-27-saltstack-salt/</link><pubDate>Mon, 27 Jan 2020 19:03:29 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-01-27-saltstack-salt/</guid><description><![CDATA[<p>saltstack/salt<br>
+anyone can compose into their apps. We’ll walk you through writing your own construct.</p>]]></description>
+</item>
+<item>
+    <title>saltstack/salt</title>
+    <link>http://localhost:1313/posts/2020-01-27-saltstack-salt/</link>
+    <pubDate>Mon, 27 Jan 2020 19:03:29 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-01-27-saltstack-salt/</guid>
+    <description><![CDATA[<p>saltstack/salt<br>
 Software to automate the management and configuration of infrastructure and applications at scale.<br>
 Python repository by saltstack, created in 2011, with 15,752 stars and 5,613 forks. License: Apache-2.0. Starred on 2020-01-27.<br>
 Homepage: <a href="https://docs.saltproject.io/salt/install-guide/en/latest/" target="_blank" rel="noopener noreffer ">https://docs.saltproject.io/salt/install-guide/en/latest/</a><br>
 <a href="https://github.com/saltstack/salt" target="_blank" rel="noopener noreffer ">https://github.com/saltstack/salt</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-01-27: <a href="https://github.com/saltstack/salt" target="_blank" rel="noopener noreffer ">saltstack/salt</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2020-01-27: <a href="https://github.com/saltstack/salt" target="_blank" rel="noopener noreffer ">saltstack/salt</a>.</em></p>]]></description>
+</item>
+</channel>
+</rss>

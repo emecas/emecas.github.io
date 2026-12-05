@@ -1,7 +1,21 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Extracting - Tag - My Notes</title><link>https://blog.emecas.net/tags/extracting/</link><description>Extracting - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 25 Apr 2017 21:22:40 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/extracting/" rel="self" type="application/rss+xml"/><item><title>natbusa/geo-services.scikit-learn</title><link>https://blog.emecas.net/posts/2017-04-25-natbusa-geo-services-scikit-learn/</link><pubDate>Tue, 25 Apr 2017 21:22:40 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-04-25-natbusa-geo-services-scikit-learn/</guid><description><![CDATA[<p>natbusa/geo-services.scikit-learn</p>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Extracting - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/extracting/</link>
+        <description>Extracting - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 25 Apr 2017 21:22:40 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/extracting/" rel="self" type="application/rss+xml" /><item>
+    <title>natbusa/geo-services.scikit-learn</title>
+    <link>http://localhost:1313/posts/2017-04-25-natbusa-geo-services-scikit-learn/</link>
+    <pubDate>Tue, 25 Apr 2017 21:22:40 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-04-25-natbusa-geo-services-scikit-learn/</guid>
+    <description><![CDATA[<p>natbusa/geo-services.scikit-learn</p>
 <p>Geo-Located Data: Extracting Patterns from Mobile Data using Scikit-Learn and Cassandra</p>
 <p>Natalino Busa&rsquo;s tutorial on finding patterns in geo-located mobile data with scikit-learn and Cassandra (its README). It moved to <a href="https://github.com/natbusa/geo-services-tutorial" target="_blank" rel="noopener noreffer ">https://github.com/natbusa/geo-services-tutorial</a>, and this repository is archived.</p>
 <p>Repository by natbusa, created in 2016, with 29 stars and 18 forks. Archived by its owner. Starred on 2017-04-25.<br>
 <a href="https://github.com/natbusa/geo-services.scikit-learn" target="_blank" rel="noopener noreffer ">https://github.com/natbusa/geo-services.scikit-learn</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2017-04-25: <a href="https://github.com/natbusa/geo-services.scikit-learn" target="_blank" rel="noopener noreffer ">natbusa/geo-services.scikit-learn</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2017-04-25: <a href="https://github.com/natbusa/geo-services.scikit-learn" target="_blank" rel="noopener noreffer ">natbusa/geo-services.scikit-learn</a>.</em></p>]]></description>
+</item>
+</channel>
+</rss>

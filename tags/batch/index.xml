@@ -1,21 +1,59 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Batch - Tag - My Notes</title><link>https://blog.emecas.net/tags/batch/</link><description>Batch - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 17 Aug 2022 15:31:25 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/batch/" rel="self" type="application/rss+xml"/><item><title>rodrigolgraciano/batch-demo</title><link>https://blog.emecas.net/posts/2022-08-17-rodrigolgraciano-batch-demo/</link><pubDate>Wed, 17 Aug 2022 15:31:25 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-08-17-rodrigolgraciano-batch-demo/</guid><description><![CDATA[<p>rodrigolgraciano/batch-demo<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Batch - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/batch/</link>
+        <description>Batch - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 17 Aug 2022 15:31:25 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/batch/" rel="self" type="application/rss+xml" /><item>
+    <title>rodrigolgraciano/batch-demo</title>
+    <link>http://localhost:1313/posts/2022-08-17-rodrigolgraciano-batch-demo/</link>
+    <pubDate>Wed, 17 Aug 2022 15:31:25 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2022-08-17-rodrigolgraciano-batch-demo/</guid>
+    <description><![CDATA[<p>rodrigolgraciano/batch-demo<br>
 Code demo for Spring Batch Presentation<br>
 Java repository by rodrigolgraciano, created in 2022, with 5 stars and 1 forks. Starred on 2022-08-17.<br>
 <a href="https://github.com/rodrigolgraciano/batch-demo" target="_blank" rel="noopener noreffer ">https://github.com/rodrigolgraciano/batch-demo</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2022-08-17: <a href="https://github.com/rodrigolgraciano/batch-demo" target="_blank" rel="noopener noreffer ">rodrigolgraciano/batch-demo</a>.</em></p>]]></description></item><item><title>Spring Batch</title><link>https://blog.emecas.net/posts/2022-08-17-spring-batch/</link><pubDate>Wed, 17 Aug 2022 08:14:33 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-08-17-spring-batch/</guid><description><![CDATA[<p>Spring Batch<br>
+<p><em>Source: starred on GitHub on 2022-08-17: <a href="https://github.com/rodrigolgraciano/batch-demo" target="_blank" rel="noopener noreffer ">rodrigolgraciano/batch-demo</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Spring Batch</title>
+    <link>http://localhost:1313/posts/2022-08-17-spring-batch/</link>
+    <pubDate>Wed, 17 Aug 2022 08:14:33 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2022-08-17-spring-batch/</guid>
+    <description><![CDATA[<p>Spring Batch<br>
 Link: <a href="https://spring.io/projects/spring-batch" target="_blank" rel="noopener noreffer ">https://spring.io/projects/spring-batch</a></p>
 <p>A lightweight, comprehensive batch framework designed to enable the development of robust batch applications vital for the daily operations of enterprise systems.</p>
 <p>Spring Batch provides reusable functions that are essential in processing large volumes of records, including logging/tracing, transaction management, job processing statistics, job restart, skip, and resource management. It also provides more advanced technical services and features that will enable extremely high-volume and high performance batch jobs through optimization and partitioning techniques. Simple as well as complex, high-volume batch jobs can leverage the framework in a highly scalable manner to process significant volumes of information.<br>
-Features</p>]]></description></item><item><title>[Review] Spring Batch (4.3.6)</title><link>https://blog.emecas.net/posts/2022-08-17-review-spring-batch-4-3-6/</link><pubDate>Wed, 17 Aug 2022 12:08:38 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-08-17-review-spring-batch-4-3-6/</guid><description><![CDATA[<p>[Review] Spring Batch (4.3.6)<br>
+Features</p>]]></description>
+</item>
+<item>
+    <title>[Review] Spring Batch (4.3.6)</title>
+    <link>http://localhost:1313/posts/2022-08-17-review-spring-batch-4-3-6/</link>
+    <pubDate>Wed, 17 Aug 2022 12:08:38 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2022-08-17-review-spring-batch-4-3-6/</guid>
+    <description><![CDATA[<p>[Review] Spring Batch (4.3.6)<br>
 Link: <a href="https://spring.io/projects/spring-batch" target="_blank" rel="noopener noreffer ">https://spring.io/projects/spring-batch</a></p>
 <p>Spring Batch 4.3.6</p>
 <p>A lightweight, comprehensive batch framework designed to enable the development of robust batch applications vital for the daily operations of enterprise systems.</p>
 <p>Spring Batch provides reusable functions that are essential in processing large volumes of records, including logging/tracing, transaction management, job processing statistics, job restart, skip, and resource management. It also provides more advanced technical services and features that will enable extremely high-volume and high performance batch jobs through optimization and partitioning techniques. Simple as well as complex, high-volume batch jobs can leverage the framework in a highly scalable manner to process significant volumes of information.<br>
-Features</p>]]></description></item><item><title>Apache Beam</title><link>https://blog.emecas.net/posts/2017-02-07-apache-beam/</link><pubDate>Tue, 07 Feb 2017 08:25:37 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-02-07-apache-beam/</guid><description><![CDATA[<p>Apache Beam<br>
+Features</p>]]></description>
+</item>
+<item>
+    <title>Apache Beam</title>
+    <link>http://localhost:1313/posts/2017-02-07-apache-beam/</link>
+    <pubDate>Tue, 07 Feb 2017 08:25:37 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-02-07-apache-beam/</guid>
+    <description><![CDATA[<p>Apache Beam<br>
 <a href="https://beam.apache.org/" target="_blank" rel="noopener noreffer ">https://beam.apache.org/</a><br>
 Apache Beam provides an advanced unified programming model, allowing you to implement batch and streaming data processing jobs that can run on any execution engine</p>
 <p>Apache Beam is:<br>
 •UNIFIED - Use a single programming model for both batch and streaming use cases.<br>
 •PORTABLE - Execute pipelines on multiple execution environments, including Apache Apex, Apache Flink, Apache Spark, and Google Cloud Dataflow.<br>
-•EXTENSIBLE - Write and share new SDKs, IO connectors, and transformation libraries.</p>]]></description></item></channel></rss>
+•EXTENSIBLE - Write and share new SDKs, IO connectors, and transformation libraries.</p>]]></description>
+</item>
+</channel>
+</rss>

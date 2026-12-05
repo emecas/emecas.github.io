@@ -1,32 +1,86 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Talk - Tag - My Notes</title><link>https://blog.emecas.net/tags/talk/</link><description>Talk - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 14 Apr 2026 17:31:14 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/talk/" rel="self" type="application/rss+xml"/><item><title>xTryHard/ok-what-about-predictive-ai</title><link>https://blog.emecas.net/posts/2026-04-14-xtryhard-ok-what-about-predictive-ai/</link><pubDate>Tue, 14 Apr 2026 17:31:14 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-04-14-xtryhard-ok-what-about-predictive-ai/</guid><description><![CDATA[<p>xTryHard/ok-what-about-predictive-ai<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Talk - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/talk/</link>
+        <description>Talk - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 14 Apr 2026 17:31:14 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/talk/" rel="self" type="application/rss+xml" /><item>
+    <title>xTryHard/ok-what-about-predictive-ai</title>
+    <link>http://localhost:1313/posts/2026-04-14-xtryhard-ok-what-about-predictive-ai/</link>
+    <pubDate>Tue, 14 Apr 2026 17:31:14 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-04-14-xtryhard-ok-what-about-predictive-ai/</guid>
+    <description><![CDATA[<p>xTryHard/ok-what-about-predictive-ai<br>
 Repository for Devnexus&rsquo; &ldquo;OK, But What About Predictive AI?&rdquo; talk<br>
 Java repository by xTryHard, created in 2026, with 11 stars and 1 forks. Starred on 2026-04-14.<br>
 <a href="https://github.com/xTryHard/ok-what-about-predictive-ai" target="_blank" rel="noopener noreffer ">https://github.com/xTryHard/ok-what-about-predictive-ai</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-04-14: <a href="https://github.com/xTryHard/ok-what-about-predictive-ai" target="_blank" rel="noopener noreffer ">xTryHard/ok-what-about-predictive-ai</a>.</em></p>]]></description></item><item><title>nickjj/docker-community-all-hands</title><link>https://blog.emecas.net/posts/2021-03-11-nickjj-docker-community-all-hands/</link><pubDate>Thu, 11 Mar 2021 18:08:40 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2021-03-11-nickjj-docker-community-all-hands/</guid><description><![CDATA[<p>nickjj/docker-community-all-hands<br>
+<p><em>Source: starred on GitHub on 2026-04-14: <a href="https://github.com/xTryHard/ok-what-about-predictive-ai" target="_blank" rel="noopener noreffer ">xTryHard/ok-what-about-predictive-ai</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>nickjj/docker-community-all-hands</title>
+    <link>http://localhost:1313/posts/2021-03-11-nickjj-docker-community-all-hands/</link>
+    <pubDate>Thu, 11 Mar 2021 18:08:40 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2021-03-11-nickjj-docker-community-all-hands/</guid>
+    <description><![CDATA[<p>nickjj/docker-community-all-hands<br>
 Reference links to every talk I&rsquo;ve given for the Docker Community All-Hands events.<br>
 Repository by nickjj, created in 2021, with 15 stars and 3 forks. Starred on 2021-03-11.<br>
 <a href="https://github.com/nickjj/docker-community-all-hands" target="_blank" rel="noopener noreffer ">https://github.com/nickjj/docker-community-all-hands</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2021-03-11: <a href="https://github.com/nickjj/docker-community-all-hands" target="_blank" rel="noopener noreffer ">nickjj/docker-community-all-hands</a>.</em></p>]]></description></item><item><title>Jfokus Developers Conference</title><link>https://blog.emecas.net/posts/2019-02-06-jfokus-developers-conference/</link><pubDate>Wed, 06 Feb 2019 13:40:00 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-02-06-jfokus-developers-conference/</guid><description><![CDATA[<p>Jfokus Developers Conference<br>
+<p><em>Source: starred on GitHub on 2021-03-11: <a href="https://github.com/nickjj/docker-community-all-hands" target="_blank" rel="noopener noreffer ">nickjj/docker-community-all-hands</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Jfokus Developers Conference</title>
+    <link>http://localhost:1313/posts/2019-02-06-jfokus-developers-conference/</link>
+    <pubDate>Wed, 06 Feb 2019 13:40:00 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-02-06-jfokus-developers-conference/</guid>
+    <description><![CDATA[<p>Jfokus Developers Conference<br>
 <a href="https://www.jfokus.se" target="_blank" rel="noopener noreffer ">https://www.jfokus.se</a><br>
 4-6 February 2019Stockholm, Sweden<br>
 <a href="https://www.jfokus.se/jfokus19/speakers" target="_blank" rel="noopener noreffer ">https://www.jfokus.se/jfokus19/speakers</a><br>
 <a href="https://www.jfokus.se/jfokus19/talks" target="_blank" rel="noopener noreffer ">https://www.jfokus.se/jfokus19/talks</a><br>
 Archive 2007-2018</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/dadadeaa907ed1340df7f76aecdfc676078ffe89" target="_blank" rel="noopener noreffer "><code>dadadea</code></a> in My-Notes.</em></p>]]></description></item><item><title>azzazzel/DecomposingJavaApplications</title><link>https://blog.emecas.net/posts/2018-05-30-azzazzel-decomposingjavaapplications/</link><pubDate>Wed, 30 May 2018 17:34:02 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-05-30-azzazzel-decomposingjavaapplications/</guid><description><![CDATA[<p>azzazzel/DecomposingJavaApplications</p>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/dadadeaa907ed1340df7f76aecdfc676078ffe89" target="_blank" rel="noopener noreffer "><code>dadadea</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>azzazzel/DecomposingJavaApplications</title>
+    <link>http://localhost:1313/posts/2018-05-30-azzazzel-decomposingjavaapplications/</link>
+    <pubDate>Wed, 30 May 2018 17:34:02 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2018-05-30-azzazzel-decomposingjavaapplications/</guid>
+    <description><![CDATA[<p>azzazzel/DecomposingJavaApplications</p>
 <p>The code for &ldquo;Decomposing Java applications&rdquo; talk.</p>
 <p>Eight versions of one small example, a house-cleaning company, each split into more modules than the one before: from Harry doing everything himself, to departments such as a front office and a back office, to a version with a transport module of its own. The first three versions explain the company&rsquo;s structure in their READMEs (the repository).</p>
 <p>Java repository by azzazzel, created in 2018, with 18 stars and 6 forks. Starred on 2018-05-30.<br>
-<a href="https://github.com/azzazzel/DecomposingJavaApplications" target="_blank" rel="noopener noreffer ">https://github.com/azzazzel/DecomposingJavaApplications</a></p>]]></description></item><item><title>40 Agile Methods in 40 Minutes</title><link>https://blog.emecas.net/posts/2016-12-28-40-agile-methods-in-40-minutes/</link><pubDate>Wed, 28 Dec 2016 15:54:59 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2016-12-28-40-agile-methods-in-40-minutes/</guid><description><![CDATA[<p>Scrum Australia 2014: 40 Agile Methods in 40 Minutes by Craig Smith<br>
+<a href="https://github.com/azzazzel/DecomposingJavaApplications" target="_blank" rel="noopener noreffer ">https://github.com/azzazzel/DecomposingJavaApplications</a></p>]]></description>
+</item>
+<item>
+    <title>40 Agile Methods in 40 Minutes</title>
+    <link>http://localhost:1313/posts/2016-12-28-40-agile-methods-in-40-minutes/</link>
+    <pubDate>Wed, 28 Dec 2016 15:54:59 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2016-12-28-40-agile-methods-in-40-minutes/</guid>
+    <description><![CDATA[<p>Scrum Australia 2014: 40 Agile Methods in 40 Minutes by Craig Smith<br>
 Craig Smith&rsquo;s talk at Scrum Australia (21 October 2014): a fast tour of 40 agile methods and movements beyond Scrum, such as Mikado, Nonban and Vanguard, Holacracy, Drive and Stoos, so the team can pick the right tool for the problem. The post has the abstract; the slides are on SlideShare.<br>
 Blop post: <a href="https://craigsmith.id.au/2014/10/21/scrum-australia-2014-40-agile-methods-in-40-minutes/" target="_blank" rel="noopener noreffer ">https://craigsmith.id.au/2014/10/21/scrum-australia-2014-40-agile-methods-in-40-minutes/</a></p>
 <blockquote>
 <p>With 73% of the world using Scrum as their predominant Agile method, this session will open up your eyes to the many other Agile and edgy Agile methods and movements in the world today. For many, Agile is a toolbox of potential methods, practices and techniques, and like any good toolbox it is often more about using the right tool for the problem that will result in meaningful results.</p>
 <p>Huge recognition to Renee Troughton who created the basis for this talk as part of her Enterprise Transformation Meta Model work.</p>
-</blockquote>]]></description></item><item><title>rydnr/codemotion-2014</title><link>https://blog.emecas.net/posts/2015-06-09-rydnr-codemotion-2014/</link><pubDate>Tue, 09 Jun 2015 17:53:05 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2015-06-09-rydnr-codemotion-2014/</guid><description><![CDATA[<p>rydnr/codemotion-2014</p>
+</blockquote>]]></description>
+</item>
+<item>
+    <title>rydnr/codemotion-2014</title>
+    <link>http://localhost:1313/posts/2015-06-09-rydnr-codemotion-2014/</link>
+    <pubDate>Tue, 09 Jun 2015 17:53:05 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2015-06-09-rydnr-codemotion-2014/</guid>
+    <description><![CDATA[<p>rydnr/codemotion-2014</p>
 <p>Content for my talk at Codemotion 2014 (Madrid)</p>
 <p>The slides of Jose San Leandro&rsquo;s talk on continuous delivery with Maven, Jenkins, Docker, Puppet, Shipyard and MCollective, given on 2014-11-22, in Org mode and as PDF, with a meetup version and a Beamer theme made for Codemotion Madrid 2014 (the repository).</p>
 <p>TeX repository by rydnr, created in 2014, with 2 stars and 0 forks. License: GPL-3.0. Starred on 2015-06-09.<br>
-<a href="https://github.com/rydnr/codemotion-2014" target="_blank" rel="noopener noreffer ">https://github.com/rydnr/codemotion-2014</a></p>]]></description></item></channel></rss>
+<a href="https://github.com/rydnr/codemotion-2014" target="_blank" rel="noopener noreffer ">https://github.com/rydnr/codemotion-2014</a></p>]]></description>
+</item>
+</channel>
+</rss>

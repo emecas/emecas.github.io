@@ -1,26 +1,69 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Specification - Tag - My Notes</title><link>https://blog.emecas.net/tags/specification/</link><description>Specification - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sat, 21 Nov 2026 13:34:19 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/specification/" rel="self" type="application/rss+xml"/><item><title>universal-tool-calling-protocol/utcp-specification</title><link>https://blog.emecas.net/posts/2026-11-21-universal-tool-calling-protocol-utcp-specification/</link><pubDate>Sat, 21 Nov 2026 13:34:19 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-21-universal-tool-calling-protocol-utcp-specification/</guid><description><![CDATA[<p>universal-tool-calling-protocol/utcp-specification<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Specification - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/specification/</link>
+        <description>Specification - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sat, 21 Nov 2026 13:34:19 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/specification/" rel="self" type="application/rss+xml" /><item>
+    <title>universal-tool-calling-protocol/utcp-specification</title>
+    <link>http://localhost:1313/posts/2026-11-21-universal-tool-calling-protocol-utcp-specification/</link>
+    <pubDate>Sat, 21 Nov 2026 13:34:19 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-11-21-universal-tool-calling-protocol-utcp-specification/</guid>
+    <description><![CDATA[<p>universal-tool-calling-protocol/utcp-specification<br>
 The specification for the Universal Tool Calling Protocol<br>
 TypeScript repository by universal-tool-calling-protocol, created in 2025, with 339 stars and 33 forks. Starred on 2026-11-21.<br>
 Homepage: <a href="https://www.utcp.io/" target="_blank" rel="noopener noreffer ">https://www.utcp.io/</a><br>
 <a href="https://github.com/universal-tool-calling-protocol/utcp-specification" target="_blank" rel="noopener noreffer ">https://github.com/universal-tool-calling-protocol/utcp-specification</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-11-21: <a href="https://github.com/universal-tool-calling-protocol/utcp-specification" target="_blank" rel="noopener noreffer ">universal-tool-calling-protocol/utcp-specification</a>.</em></p>]]></description></item><item><title>About the OMG System Modeling Language Specification Version 2.0 beta 2</title><link>https://blog.emecas.net/posts/2025-02-25-about-the-omg-system-modeling-language-specification-version/</link><pubDate>Tue, 25 Feb 2025 13:55:20 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2025-02-25-about-the-omg-system-modeling-language-specification-version/</guid><description><![CDATA[<p>About the OMG System Modeling Language Specification Version 2.0 beta 2<br>
+<p><em>Source: starred on GitHub on 2026-11-21: <a href="https://github.com/universal-tool-calling-protocol/utcp-specification" target="_blank" rel="noopener noreffer ">universal-tool-calling-protocol/utcp-specification</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>About the OMG System Modeling Language Specification Version 2.0 beta 2</title>
+    <link>http://localhost:1313/posts/2025-02-25-about-the-omg-system-modeling-language-specification-version/</link>
+    <pubDate>Tue, 25 Feb 2025 13:55:20 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2025-02-25-about-the-omg-system-modeling-language-specification-version/</guid>
+    <description><![CDATA[<p>About the OMG System Modeling Language Specification Version 2.0 beta 2<br>
 <a href="https://www.omg.org/spec/SysML" target="_blank" rel="noopener noreffer ">https://www.omg.org/spec/SysML</a></p>
 <p>Issue #190 in emecas/commitit, open, opened on 2025-02-25.<br>
 <a href="https://github.com/emecas/commitit/issues/190" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/190</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/190" target="_blank" rel="noopener noreffer ">#190</a> in emecas/commitit, opened on 2025-02-25.</em></p>]]></description></item><item><title>About the Unified Modeling Language Specification Version 2.5.1</title><link>https://blog.emecas.net/posts/2025-02-25-about-the-unified-modeling-language-specification-version-2/</link><pubDate>Tue, 25 Feb 2025 13:53:27 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2025-02-25-about-the-unified-modeling-language-specification-version-2/</guid><description><![CDATA[<p>About the Unified Modeling Language Specification Version 2.5.1<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/190" target="_blank" rel="noopener noreffer ">#190</a> in emecas/commitit, opened on 2025-02-25.</em></p>]]></description>
+</item>
+<item>
+    <title>About the Unified Modeling Language Specification Version 2.5.1</title>
+    <link>http://localhost:1313/posts/2025-02-25-about-the-unified-modeling-language-specification-version-2/</link>
+    <pubDate>Tue, 25 Feb 2025 13:53:27 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2025-02-25-about-the-unified-modeling-language-specification-version-2/</guid>
+    <description><![CDATA[<p>About the Unified Modeling Language Specification Version 2.5.1<br>
 <a href="https://www.omg.org/spec/UML" target="_blank" rel="noopener noreffer ">https://www.omg.org/spec/UML</a></p>
 <p>Issue #189 in emecas/commitit, open, opened on 2025-02-25.<br>
 <a href="https://github.com/emecas/commitit/issues/189" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/189</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/189" target="_blank" rel="noopener noreffer ">#189</a> in emecas/commitit, opened on 2025-02-25.</em></p>]]></description></item><item><title>jakartaee/platform</title><link>https://blog.emecas.net/posts/2020-10-13-jakartaee-platform/</link><pubDate>Tue, 13 Oct 2020 04:12:49 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-13-jakartaee-platform/</guid><description><![CDATA[<p>jakartaee/platform<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/189" target="_blank" rel="noopener noreffer ">#189</a> in emecas/commitit, opened on 2025-02-25.</em></p>]]></description>
+</item>
+<item>
+    <title>jakartaee/platform</title>
+    <link>http://localhost:1313/posts/2020-10-13-jakartaee-platform/</link>
+    <pubDate>Tue, 13 Oct 2020 04:12:49 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-10-13-jakartaee-platform/</guid>
+    <description><![CDATA[<p>jakartaee/platform<br>
 The Jakarta EE Platform project produces the Jakarta EE platform specification, which is an umbrella specification that aggregates all other Jakarta EE specifications.<br>
 Repository by jakartaee, created in 2018, with 232 stars and 77 forks. License: EPL-2.0. Starred on 2020-10-13.<br>
 Homepage: <a href="https://jakartaee.github.io/platform/" target="_blank" rel="noopener noreffer ">https://jakartaee.github.io/platform/</a><br>
 <a href="https://github.com/jakartaee/platform" target="_blank" rel="noopener noreffer ">https://github.com/jakartaee/platform</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-10-13: <a href="https://github.com/jakartaee/platform" target="_blank" rel="noopener noreffer ">jakartaee/platform</a>.</em></p>]]></description></item><item><title>JSR-377 Desktop\|Embedded Application API</title><link>https://blog.emecas.net/posts/2020-05-27-jsr-377-desktop-embedded-application-api/</link><pubDate>Wed, 27 May 2020 17:57:12 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-05-27-jsr-377-desktop-embedded-application-api/</guid><description><![CDATA[<p>JSR-377 Desktop|Embedded Application API<br>
+<p><em>Source: starred on GitHub on 2020-10-13: <a href="https://github.com/jakartaee/platform" target="_blank" rel="noopener noreffer ">jakartaee/platform</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>JSR-377 Desktop\|Embedded Application API</title>
+    <link>http://localhost:1313/posts/2020-05-27-jsr-377-desktop-embedded-application-api/</link>
+    <pubDate>Wed, 27 May 2020 17:57:12 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-05-27-jsr-377-desktop-embedded-application-api/</guid>
+    <description><![CDATA[<p>JSR-377 Desktop|Embedded Application API<br>
 <a href="https://jcp.org/en/jsr/detail?id=377" target="_blank" rel="noopener noreffer ">https://jcp.org/en/jsr/detail?id=377</a><br>
 <a href="http://jsr377.github.io/site/" target="_blank" rel="noopener noreffer ">http://jsr377.github.io/site/</a></p>
 <p>The goal of this specification is to define an API for common behavior shared by many desktop applications. Most applications require the following features</p>
@@ -36,7 +79,15 @@ action management.<br>
 component life-cycle.<br>
 light-weight event bus.<br>
 honor threading concerns (specific to UI toolkit).<br>
-application extensibility via plugins (implies modularity).</p>]]></description></item><item><title>Semantic Versioning 2.0.0</title><link>https://blog.emecas.net/posts/2020-04-02-semantic-versioning-2-0-0/</link><pubDate>Thu, 02 Apr 2020 16:55:34 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-04-02-semantic-versioning-2-0-0/</guid><description><![CDATA[<p>Semantic Versioning 2.0.0<br>
+application extensibility via plugins (implies modularity).</p>]]></description>
+</item>
+<item>
+    <title>Semantic Versioning 2.0.0</title>
+    <link>http://localhost:1313/posts/2020-04-02-semantic-versioning-2-0-0/</link>
+    <pubDate>Thu, 02 Apr 2020 16:55:34 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-04-02-semantic-versioning-2-0-0/</guid>
+    <description><![CDATA[<p>Semantic Versioning 2.0.0<br>
 <a href="https://semver.org/" target="_blank" rel="noopener noreffer ">https://semver.org/</a><br>
 Summary</p>
 <p>Given a version number MAJOR.MINOR.PATCH, increment the:</p>
@@ -45,23 +96,55 @@ MINOR version when you add functionality in a backwards compatible manner, and<b
 PATCH version when you make backwards compatible bug fixes.</p>
 <p>Additional labels for pre-release and build metadata are available as extensions to the MAJOR.MINOR.PATCH format.</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/ac6c027d7207a41502168e13410bcad9d76eb0b4" target="_blank" rel="noopener noreffer "><code>ac6c027</code></a> in My-Notes.</em></p>]]></description></item><item><title>OAI/OpenAPI-Specification</title><link>https://blog.emecas.net/posts/2019-05-14-oai-openapi-specification/</link><pubDate>Tue, 14 May 2019 18:52:35 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-05-14-oai-openapi-specification/</guid><description><![CDATA[<p>OAI/OpenAPI-Specification<br>
-The OpenAPI Specification Repository<br>
-Markdown repository by OAI, created in 2014, with 31,314 stars and 9,141 forks. License: Apache-2.0. Starred on 2019-05-14.<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/ac6c027d7207a41502168e13410bcad9d76eb0b4" target="_blank" rel="noopener noreffer "><code>ac6c027</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>OAI/OpenAPI-Specification</title>
+    <link>http://localhost:1313/posts/2019-05-14-oai-openapi-specification/</link>
+    <pubDate>Tue, 14 May 2019 18:52:35 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-05-14-oai-openapi-specification/</guid>
+    <description><![CDATA[<p>OAI/OpenAPI-Specification</p>
+<p><a class="note-image note-image-logo" href="https://openapis.org" title="https://openapis.org"></a></p>
+<p>The OpenAPI Specification Repository</p>
+<p>Within the OpenAPI Initiative, a Linux Foundation project, the specification describes HTTP APIs in a language-agnostic way, so people and programs understand what a service does without its source code, extra documentation or watching its traffic (its README). MicroProfile OpenAPI is another star: <a href="https://github.com/microprofile/microprofile-open-api" target="_blank" rel="noopener noreffer ">https://github.com/microprofile/microprofile-open-api</a> <a class="star-note-link" href="/posts/2019-05-14-microprofile-microprofile-open-api/" title="microprofile/microprofile-open-api: my star note">★&nbsp;star&nbsp;note</a>.</p>
+<p>Markdown repository by OAI, created in 2014, with 31,314 stars and 9,141 forks. License: Apache-2.0. Starred on 2019-05-14.<br>
 Homepage: <a href="https://openapis.org" target="_blank" rel="noopener noreffer ">https://openapis.org</a><br>
-<a href="https://github.com/OAI/OpenAPI-Specification" target="_blank" rel="noopener noreffer ">https://github.com/OAI/OpenAPI-Specification</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-05-14: <a href="https://github.com/OAI/OpenAPI-Specification" target="_blank" rel="noopener noreffer ">OAI/OpenAPI-Specification</a>.</em></p>]]></description></item><item><title>RAML (RESTful API Modeling Language)</title><link>https://blog.emecas.net/posts/2017-07-18-raml-restful-api-modeling-language/</link><pubDate>Tue, 18 Jul 2017 15:52:14 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-07-18-raml-restful-api-modeling-language/</guid><description><![CDATA[<p>RAML (RESTful API Modeling Language)<br>
+<a href="https://github.com/OAI/OpenAPI-Specification" target="_blank" rel="noopener noreffer ">https://github.com/OAI/OpenAPI-Specification</a></p>]]></description>
+</item>
+<item>
+    <title>RAML (RESTful API Modeling Language)</title>
+    <link>http://localhost:1313/posts/2017-07-18-raml-restful-api-modeling-language/</link>
+    <pubDate>Tue, 18 Jul 2017 15:52:14 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-07-18-raml-restful-api-modeling-language/</guid>
+    <description><![CDATA[<p>RAML (RESTful API Modeling Language)<br>
 <a href="https://raml.org/" target="_blank" rel="noopener noreffer ">https://raml.org/</a><br>
 The simplest way to design APIs<br>
 RESTful API Modeling Language (RAML) makes it easy to manage the whole API lifecycle from design to sharing. It&rsquo;s concise - you only write what you need to define - and reusable. It is machine readable API design that is actually human friendly.</p>
-<p>REST is used in the context of an API implemented using some or all of the principles of REST (Representational State Transfer), which was introduced and first defined in 2000 in Chapter 5, REST, of the doctoral dissertation &ldquo;Architectural Styles and the Design of Network-based Software Architecture&rdquo; by Roy Fielding.</p>]]></description></item><item><title>raml-org/raml-spec</title><link>https://blog.emecas.net/posts/2017-07-18-raml-org-raml-spec/</link><pubDate>Tue, 18 Jul 2017 19:15:56 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-07-18-raml-org-raml-spec/</guid><description><![CDATA[<p>raml-org/raml-spec</p>
+<p>REST is used in the context of an API implemented using some or all of the principles of REST (Representational State Transfer), which was introduced and first defined in 2000 in Chapter 5, REST, of the doctoral dissertation &ldquo;Architectural Styles and the Design of Network-based Software Architecture&rdquo; by Roy Fielding.</p>]]></description>
+</item>
+<item>
+    <title>raml-org/raml-spec</title>
+    <link>http://localhost:1313/posts/2017-07-18-raml-org-raml-spec/</link>
+    <pubDate>Tue, 18 Jul 2017 19:15:56 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-07-18-raml-org-raml-spec/</guid>
+    <description><![CDATA[<p>raml-org/raml-spec</p>
 <p><a class="note-image note-image-logo" href="http://raml.org" title="http://raml.org"></a></p>
 <p>RAML Specification</p>
 <p>RAML (RESTful API Modeling Language) is a way to describe HTTP APIs in YAML, from which code and documentation can be generated; 1.0 is the current version. The repository is archived (its README). Related stars: <a href="https://github.com/raml-org/raml-java-parser" target="_blank" rel="noopener noreffer ">https://github.com/raml-org/raml-java-parser</a> <a class="star-note-link" href="/posts/2017-07-18-raml-org-raml-java-parser/" title="raml-org/raml-java-parser: my star note">★&nbsp;star&nbsp;note</a> and <a href="https://github.com/raml-org/raml-dotnet-parser-2" target="_blank" rel="noopener noreffer ">https://github.com/raml-org/raml-dotnet-parser-2</a> <a class="star-note-link" href="/posts/2017-08-11-raml-org-raml-dotnet-parser-2/" title="raml-org/raml-dotnet-parser-2: my star note">★&nbsp;star&nbsp;note</a>.</p>
 <p>Repository by raml-org, created in 2013, with 3,842 stars and 839 forks. Archived by its owner. Starred on 2017-07-18.<br>
 Homepage: <a href="http://raml.org" target="_blank" rel="noopener noreffer ">http://raml.org</a><br>
-<a href="https://github.com/raml-org/raml-spec" target="_blank" rel="noopener noreffer ">https://github.com/raml-org/raml-spec</a></p>]]></description></item><item><title>Spock Framework</title><link>https://blog.emecas.net/posts/2017-02-06-spock-framework/</link><pubDate>Mon, 06 Feb 2017 16:24:53 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-02-06-spock-framework/</guid><description><![CDATA[<p>Spock Framework<br>
+<a href="https://github.com/raml-org/raml-spec" target="_blank" rel="noopener noreffer ">https://github.com/raml-org/raml-spec</a></p>]]></description>
+</item>
+<item>
+    <title>Spock Framework</title>
+    <link>http://localhost:1313/posts/2017-02-06-spock-framework/</link>
+    <pubDate>Mon, 06 Feb 2017 16:24:53 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-02-06-spock-framework/</guid>
+    <description><![CDATA[<p>Spock Framework<br>
 <a href="http://spockframework.org/" target="_blank" rel="noopener noreffer ">http://spockframework.org/</a><br>
 the enterprise ready specification framework</p>
 <p>Examples spockframework/spock-example<br>
@@ -70,4 +153,7 @@ the enterprise ready specification framework</p>
 Using Spock to test Groovy AND Java applications<br>
 <a href="https://zeroturnaround.com/rebellabs/using-spock-to-test-groovy-and-java-applications/" target="_blank" rel="noopener noreffer ">https://zeroturnaround.com/rebellabs/using-spock-to-test-groovy-and-java-applications/</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/61b013a90a70d1b6042a359d1638b118dc6b604d" target="_blank" rel="noopener noreffer "><code>61b013a</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/61b013a90a70d1b6042a359d1638b118dc6b604d" target="_blank" rel="noopener noreffer "><code>61b013a</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

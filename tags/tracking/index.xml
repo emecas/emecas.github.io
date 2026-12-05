@@ -1,14 +1,52 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Tracking - Tag - My Notes</title><link>https://blog.emecas.net/tags/tracking/</link><description>Tracking - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 02 Feb 2021 10:48:00 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/tracking/" rel="self" type="application/rss+xml"/><item><title>civictechindex/BOP</title><link>https://blog.emecas.net/posts/2021-02-02-civictechindex-bop/</link><pubDate>Tue, 02 Feb 2021 10:48:00 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2021-02-02-civictechindex-bop/</guid><description><![CDATA[<p>civictechindex/BOP<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Tracking - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/tracking/</link>
+        <description>Tracking - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 02 Feb 2021 10:48:00 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/tracking/" rel="self" type="application/rss+xml" /><item>
+    <title>civictechindex/BOP</title>
+    <link>http://localhost:1313/posts/2021-02-02-civictechindex-bop/</link>
+    <pubDate>Tue, 02 Feb 2021 10:48:00 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2021-02-02-civictechindex-bop/</guid>
+    <description><![CDATA[<p>civictechindex/BOP<br>
 A repo for tracking work regarding the Brigade Organizer&rsquo;s Playbook<br>
 Jupyter Notebook repository by civictechindex, created in 2020, with 10 stars and 4 forks. Starred on 2021-02-02.<br>
 <a href="https://github.com/civictechindex/BOP" target="_blank" rel="noopener noreffer ">https://github.com/civictechindex/BOP</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2021-02-02: <a href="https://github.com/civictechindex/BOP" target="_blank" rel="noopener noreffer ">civictechindex/BOP</a>.</em></p>]]></description></item><item><title>edgewall/trac</title><link>https://blog.emecas.net/posts/2017-06-10-edgewall-trac/</link><pubDate>Sat, 10 Jun 2017 04:55:09 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-06-10-edgewall-trac/</guid><description><![CDATA[<p>edgewall/trac</p>
+<p><em>Source: starred on GitHub on 2021-02-02: <a href="https://github.com/civictechindex/BOP" target="_blank" rel="noopener noreffer ">civictechindex/BOP</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>edgewall/trac</title>
+    <link>http://localhost:1313/posts/2017-06-10-edgewall-trac/</link>
+    <pubDate>Sat, 10 Jun 2017 04:55:09 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-06-10-edgewall-trac/</guid>
+    <description><![CDATA[<p>edgewall/trac</p>
 <p><a class="note-image note-image-logo" href="https://trac.edgewall.org/" title="https://trac.edgewall.org/"></a></p>
 <p>Trac is an enhanced wiki and issue tracking system for software development projects (mirror)</p>
-<p>Trac is a web-based project manager and issue tracker with a wiki, reports, and a view of Git and Subversion repositories, under a modified BSD license. This repository is a mirror; Trac is still released (its README). Related stars: <a href="https://github.com/trac-hacks/trac-code-comments-plugin" target="_blank" rel="noopener noreffer ">https://github.com/trac-hacks/trac-code-comments-plugin</a> <a class="star-note-link" href="/posts/2017-04-19-trac-hacks-trac-code-comments-plugin/" title="trac-hacks/trac-code-comments-plugin: my star note">★&nbsp;star&nbsp;note</a> and <a href="https://github.com/apache/bloodhound" target="_blank" rel="noopener noreffer ">https://github.com/apache/bloodhound</a> <a class="star-note-link" href="/posts/2017-11-19-apache-bloodhound/" title="apache/bloodhound: my star note">★&nbsp;star&nbsp;note</a>, built on Trac.</p>]]></description></item><item><title>auduno/clmtrackr</title><link>https://blog.emecas.net/posts/2014-02-11-auduno-clmtrackr/</link><pubDate>Tue, 11 Feb 2014 21:57:26 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2014-02-11-auduno-clmtrackr/</guid><description><![CDATA[<p>auduno/clmtrackr</p>
+<p>Trac is a web-based project manager and issue tracker with a wiki, reports, and a view of Git and Subversion repositories, under a modified BSD license. This repository is a mirror; Trac is still released (its README). Related stars: <a href="https://github.com/trac-hacks/trac-code-comments-plugin" target="_blank" rel="noopener noreffer ">https://github.com/trac-hacks/trac-code-comments-plugin</a> <a class="star-note-link" href="/posts/2017-04-19-trac-hacks-trac-code-comments-plugin/" title="trac-hacks/trac-code-comments-plugin: my star note">★&nbsp;star&nbsp;note</a> and <a href="https://github.com/apache/bloodhound" target="_blank" rel="noopener noreffer ">https://github.com/apache/bloodhound</a> <a class="star-note-link" href="/posts/2017-11-19-apache-bloodhound/" title="apache/bloodhound: my star note">★&nbsp;star&nbsp;note</a>, built on Trac.</p>]]></description>
+</item>
+<item>
+    <title>auduno/clmtrackr</title>
+    <link>http://localhost:1313/posts/2014-02-11-auduno-clmtrackr/</link>
+    <pubDate>Tue, 11 Feb 2014 21:57:26 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2014-02-11-auduno-clmtrackr/</guid>
+    <description><![CDATA[<p>auduno/clmtrackr</p>
 <p>Javascript library for precise tracking of facial features via Constrained Local Models</p>
-<p>clmtrackr fits a face model to a face in a video or an image and returns the positions of the model&rsquo;s points as an array. It implements Jason Saragih&rsquo;s constrained local models fitted by regularized landmark mean-shift, with models trained on the MUCT database; its examples include face substitution, face masking, emotion detection and caricatures (its README).</p>]]></description></item><item><title>Windows Phone 8 Run Tracking App</title><link>https://blog.emecas.net/posts/2013-05-11-windows-phone-8-run-tracking-app/</link><pubDate>Sat, 11 May 2013 02:17:41 +0200</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-05-11-windows-phone-8-run-tracking-app/</guid><description><![CDATA[<p>A Windows Phone 8 Run Tracking App in 100 Lines of Code!<br>
+<p>clmtrackr fits a face model to a face in a video or an image and returns the positions of the model&rsquo;s points as an array. It implements Jason Saragih&rsquo;s constrained local models fitted by regularized landmark mean-shift, with models trained on the MUCT database; its examples include face substitution, face masking, emotion detection and caricatures (its README).</p>]]></description>
+</item>
+<item>
+    <title>Windows Phone 8 Run Tracking App</title>
+    <link>http://localhost:1313/posts/2013-05-11-windows-phone-8-run-tracking-app/</link>
+    <pubDate>Sat, 11 May 2013 02:17:41 &#43;0200</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2013-05-11-windows-phone-8-run-tracking-app/</guid>
+    <description><![CDATA[<p>A Windows Phone 8 Run Tracking App in 100 Lines of Code!<br>
 <a href="http://www.developer.nokia.com/Community/Wiki/A_Windows_Phone_8_Run_Tracking_App_in_100_Lines_of_Code" target="_blank" rel="noopener noreffer ">http://www.developer.nokia.com/Community/Wiki/A_Windows_Phone_8_Run_Tracking_App_in_100_Lines_of_Code</a>!</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/32dc308b7bda6c78b9fd656b554b650d1d194c64" target="_blank" rel="noopener noreffer "><code>32dc308</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/32dc308b7bda6c78b9fd656b554b650d1d194c64" target="_blank" rel="noopener noreffer "><code>32dc308</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

@@ -1,10 +1,29 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Forum - Tag - My Notes</title><link>https://blog.emecas.net/tags/forum/</link><description>Forum - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 26 Oct 2025 16:19:35 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/forum/" rel="self" type="application/rss+xml"/><item><title>São Paulo Forum - Foro de São Paulo – Wikipédia, a enciclopédia livre</title><link>https://blog.emecas.net/posts/2025-10-26-sao-paulo-forum-foro-de-sao-paulo-wikipedia-a-enciclopedia-l/</link><pubDate>Sun, 26 Oct 2025 16:19:35 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2025-10-26-sao-paulo-forum-foro-de-sao-paulo-wikipedia-a-enciclopedia-l/</guid><description><![CDATA[<p>São Paulo Forum - Foro de São Paulo – Wikipédia, a enciclopédia livre<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Forum - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/forum/</link>
+        <description>Forum - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 26 Oct 2025 16:19:35 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/forum/" rel="self" type="application/rss+xml" /><item>
+    <title>São Paulo Forum - Foro de São Paulo – Wikipédia, a enciclopédia livre</title>
+    <link>http://localhost:1313/posts/2025-10-26-sao-paulo-forum-foro-de-sao-paulo-wikipedia-a-enciclopedia-l/</link>
+    <pubDate>Sun, 26 Oct 2025 16:19:35 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2025-10-26-sao-paulo-forum-foro-de-sao-paulo-wikipedia-a-enciclopedia-l/</guid>
+    <description><![CDATA[<p>São Paulo Forum - Foro de São Paulo – Wikipédia, a enciclopédia livre<br>
 Foro de São Paulo – Wikipédia, a enciclopédia livre <a href="https://share.google/Lj6bl4w2H5aiohGh4" target="_blank" rel="noopener noreffer ">https://share.google/Lj6bl4w2H5aiohGh4</a></p>
 <p><a href="https://en.wikipedia.org/wiki/S%C3%A3o_Paulo_Forum" target="_blank" rel="noopener noreffer ">https://en.wikipedia.org/wiki/S%C3%A3o_Paulo_Forum</a></p>
 <p>Issue #198 in emecas/commitit, open, opened on 2025-10-26.<br>
 <a href="https://github.com/emecas/commitit/issues/198" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/198</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/198" target="_blank" rel="noopener noreffer ">#198</a> in emecas/commitit, opened on 2025-10-26.</em></p>]]></description></item><item><title>Free Code Camp</title><link>https://blog.emecas.net/posts/2020-11-08-free-code-camp/</link><pubDate>Sun, 08 Nov 2020 20:02:57 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-11-08-free-code-camp/</guid><description><![CDATA[<p>Free Code Camp<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/198" target="_blank" rel="noopener noreffer ">#198</a> in emecas/commitit, opened on 2025-10-26.</em></p>]]></description>
+</item>
+<item>
+    <title>Free Code Camp</title>
+    <link>http://localhost:1313/posts/2020-11-08-free-code-camp/</link>
+    <pubDate>Sun, 08 Nov 2020 20:02:57 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-11-08-free-code-camp/</guid>
+    <description><![CDATA[<p>Free Code Camp<br>
 <a href="https://www.freecodecamp.org/" target="_blank" rel="noopener noreffer ">https://www.freecodecamp.org/</a><br>
 Learn to code at home.<br>
 Build projects.<br>
@@ -12,7 +31,15 @@ Earn certifications.<br>
 Since 2014, more than 40,000 freeCodeCamp.org graduates have gotten jobs at tech companies<br>
 forum: <a href="https://forum.freecodecamp.org/" target="_blank" rel="noopener noreffer ">https://forum.freecodecamp.org/</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/508aaf0cdf958318b41a789ccf55ec8d53c306f3" target="_blank" rel="noopener noreffer "><code>508aaf0</code></a> in My-Notes.</em></p>]]></description></item><item><title>openFrameworks</title><link>https://blog.emecas.net/posts/2020-10-25-openframeworks/</link><pubDate>Sun, 25 Oct 2020 07:49:51 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-25-openframeworks/</guid><description><![CDATA[<p>openFrameworks<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/508aaf0cdf958318b41a789ccf55ec8d53c306f3" target="_blank" rel="noopener noreffer "><code>508aaf0</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>openFrameworks</title>
+    <link>http://localhost:1313/posts/2020-10-25-openframeworks/</link>
+    <pubDate>Sun, 25 Oct 2020 07:49:51 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-10-25-openframeworks/</guid>
+    <description><![CDATA[<p>openFrameworks<br>
 <a href="https://openframeworks.cc/" target="_blank" rel="noopener noreffer ">https://openframeworks.cc/</a><br>
 openFrameworks is an open source C++ toolkit for creative coding.</p>
 <p>Repos: <a href="https://github.com/openframeworks" target="_blank" rel="noopener noreffer ">https://github.com/openframeworks</a></p>
@@ -21,4 +48,7 @@ openFrameworks is an open source C++ toolkit for creative coding.</p>
 <p>Documentation <a href="https://openframeworks.cc/documentation/" target="_blank" rel="noopener noreffer ">https://openframeworks.cc/documentation/</a></p>
 <p>Reference for openFrameworks classes, functions and addons. You can also check the tutorials section <a href="https://openframeworks.cc/tutorials" target="_blank" rel="noopener noreffer ">https://openframeworks.cc/tutorials</a>.</p>
 <p>Forum <a href="https://forum.openframeworks.cc/" target="_blank" rel="noopener noreffer ">https://forum.openframeworks.cc/</a></p>
-<p>The forum is a place to meet other people working with openFrameworks. It&rsquo;s a place to share your work, or find help solving problems.</p>]]></description></item></channel></rss>
+<p>The forum is a place to meet other people working with openFrameworks. It&rsquo;s a place to share your work, or find help solving problems.</p>]]></description>
+</item>
+</channel>
+</rss>

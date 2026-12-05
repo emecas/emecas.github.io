@@ -1,10 +1,29 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Developer - Tag - My Notes</title><link>https://blog.emecas.net/tags/developer/</link><description>Developer - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 15 Oct 2024 08:45:53 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/developer/" rel="self" type="application/rss+xml"/><item><title>tolgee/tolgee-platform</title><link>https://blog.emecas.net/posts/2024-10-15-tolgee-tolgee-platform/</link><pubDate>Tue, 15 Oct 2024 08:45:53 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-10-15-tolgee-tolgee-platform/</guid><description><![CDATA[<p>tolgee/tolgee-platform<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Developer - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/developer/</link>
+        <description>Developer - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 15 Oct 2024 08:45:53 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/developer/" rel="self" type="application/rss+xml" /><item>
+    <title>tolgee/tolgee-platform</title>
+    <link>http://localhost:1313/posts/2024-10-15-tolgee-tolgee-platform/</link>
+    <pubDate>Tue, 15 Oct 2024 08:45:53 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-10-15-tolgee-tolgee-platform/</guid>
+    <description><![CDATA[<p>tolgee/tolgee-platform<br>
 Developer &amp; translator friendly web-based localization platform<br>
 TypeScript repository by tolgee, created in 2020, with 4,157 stars and 382 forks. Starred on 2024-10-15.<br>
 Homepage: <a href="https://tolgee.io" target="_blank" rel="noopener noreffer ">https://tolgee.io</a><br>
 <a href="https://github.com/tolgee/tolgee-platform" target="_blank" rel="noopener noreffer ">https://github.com/tolgee/tolgee-platform</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2024-10-15: <a href="https://github.com/tolgee/tolgee-platform" target="_blank" rel="noopener noreffer ">tolgee/tolgee-platform</a>.</em></p>]]></description></item><item><title>Mojo 🔥: Programming language for all of AI</title><link>https://blog.emecas.net/posts/2024-04-11-mojo-programming-language-for-all-of-ai/</link><pubDate>Thu, 11 Apr 2024 15:52:52 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-04-11-mojo-programming-language-for-all-of-ai/</guid><description><![CDATA[<p>Mojo 🔥: Programming language for all of AI<br>
+<p><em>Source: starred on GitHub on 2024-10-15: <a href="https://github.com/tolgee/tolgee-platform" target="_blank" rel="noopener noreffer ">tolgee/tolgee-platform</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Mojo 🔥: Programming language for all of AI</title>
+    <link>http://localhost:1313/posts/2024-04-11-mojo-programming-language-for-all-of-ai/</link>
+    <pubDate>Thu, 11 Apr 2024 15:52:52 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-04-11-mojo-programming-language-for-all-of-ai/</guid>
+    <description><![CDATA[<p>Mojo 🔥: Programming language for all of AI<br>
 <a href="https://www.modular.com/max/mojo" target="_blank" rel="noopener noreffer ">https://www.modular.com/max/mojo</a></p>
 <p>MAX Platform<br>
 Mojo<br>
@@ -12,47 +31,114 @@ Mojo 🔥 — the programming language for all AI developers</p>
 <p>Issue #162 in emecas/commitit, open, opened on 2024-04-11.<br>
 <a href="https://github.com/emecas/commitit/issues/162" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/162</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/162" target="_blank" rel="noopener noreffer ">#162</a> in emecas/commitit, opened on 2024-04-11.</em></p>]]></description></item><item><title>Developer Productivity With IntelliJ IDEA - Trisha Gee</title><link>https://blog.emecas.net/posts/2024-04-09-developer-productivity-with-intellij-idea-trisha-gee/</link><pubDate>Tue, 09 Apr 2024 19:54:57 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-04-09-developer-productivity-with-intellij-idea-trisha-gee/</guid><description><![CDATA[<p>Developer Productivity With IntelliJ IDEA - Trisha Gee<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/162" target="_blank" rel="noopener noreffer ">#162</a> in emecas/commitit, opened on 2024-04-11.</em></p>]]></description>
+</item>
+<item>
+    <title>Developer Productivity With IntelliJ IDEA - Trisha Gee</title>
+    <link>http://localhost:1313/posts/2024-04-09-developer-productivity-with-intellij-idea-trisha-gee/</link>
+    <pubDate>Tue, 09 Apr 2024 19:54:57 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-04-09-developer-productivity-with-intellij-idea-trisha-gee/</guid>
+    <description><![CDATA[<p>Developer Productivity With IntelliJ IDEA - Trisha Gee<br>
 <a href="https://trishagee.com/developer-productivity-with-intellij-idea/" target="_blank" rel="noopener noreffer ">https://trishagee.com/developer-productivity-with-intellij-idea/</a></p>
 <p>Issue #158 in emecas/commitit, open, opened on 2024-04-09.<br>
 <a href="https://github.com/emecas/commitit/issues/158" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/158</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/158" target="_blank" rel="noopener noreffer ">#158</a> in emecas/commitit, opened on 2024-04-09.</em></p>]]></description></item><item><title>Table API | ServiceNow Developers</title><link>https://blog.emecas.net/posts/2023-11-11-table-api-servicenow-developers/</link><pubDate>Sat, 11 Nov 2023 16:20:43 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-11-11-table-api-servicenow-developers/</guid><description><![CDATA[<p>Table API | ServiceNow Developers<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/158" target="_blank" rel="noopener noreffer ">#158</a> in emecas/commitit, opened on 2024-04-09.</em></p>]]></description>
+</item>
+<item>
+    <title>Table API | ServiceNow Developers</title>
+    <link>http://localhost:1313/posts/2023-11-11-table-api-servicenow-developers/</link>
+    <pubDate>Sat, 11 Nov 2023 16:20:43 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2023-11-11-table-api-servicenow-developers/</guid>
+    <description><![CDATA[<p>Table API | ServiceNow Developers<br>
 <a href="https://developer.servicenow.com/dev.do#!/reference/api/sandiego/rest/c_TableAPI" target="_blank" rel="noopener noreffer ">https://developer.servicenow.com/dev.do#!/reference/api/sandiego/rest/c_TableAPI</a></p>
 <p>Issue #130 in emecas/commitit, open, opened on 2023-11-11.<br>
 <a href="https://github.com/emecas/commitit/issues/130" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/130</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/130" target="_blank" rel="noopener noreffer ">#130</a> in emecas/commitit, opened on 2023-11-11.</em></p>]]></description></item><item><title>The ReadME Project</title><link>https://blog.emecas.net/posts/2022-08-12-the-readme-project/</link><pubDate>Fri, 12 Aug 2022 14:04:50 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-08-12-the-readme-project/</guid><description><![CDATA[<p>The ReadME Project<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/130" target="_blank" rel="noopener noreffer ">#130</a> in emecas/commitit, opened on 2023-11-11.</em></p>]]></description>
+</item>
+<item>
+    <title>The ReadME Project</title>
+    <link>http://localhost:1313/posts/2022-08-12-the-readme-project/</link>
+    <pubDate>Fri, 12 Aug 2022 14:04:50 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2022-08-12-the-readme-project/</guid>
+    <description><![CDATA[<p>The ReadME Project<br>
 <a href="https://github.com/readme" target="_blank" rel="noopener noreffer ">https://github.com/readme</a></p>
 <p>About:</p>
 <p>Coding is usually seen as a solitary activity, but it’s actually the world’s largest community effort led by open source maintainers, contributors, and teams. These unsung heroes put in long hours to build software, fix issues, field questions, and manage communities.</p>
-<p>The ReadME Project is part of GitHub’s ongoing effort to amplify the voices of the developer community. It’s an evolving space to engage with the community and explore the stories, challenges, technology, and culture that surround the world of open source.</p>]]></description></item><item><title>slackapi/java-slack-sdk</title><link>https://blog.emecas.net/posts/2022-03-02-slackapi-java-slack-sdk/</link><pubDate>Wed, 02 Mar 2022 21:38:03 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-03-02-slackapi-java-slack-sdk/</guid><description><![CDATA[<p>slackapi/java-slack-sdk<br>
+<p>The ReadME Project is part of GitHub’s ongoing effort to amplify the voices of the developer community. It’s an evolving space to engage with the community and explore the stories, challenges, technology, and culture that surround the world of open source.</p>]]></description>
+</item>
+<item>
+    <title>slackapi/java-slack-sdk</title>
+    <link>http://localhost:1313/posts/2022-03-02-slackapi-java-slack-sdk/</link>
+    <pubDate>Wed, 02 Mar 2022 21:38:03 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2022-03-02-slackapi-java-slack-sdk/</guid>
+    <description><![CDATA[<p>slackapi/java-slack-sdk<br>
 Slack Developer Kit (including Bolt for Java) for any JVM language<br>
 Java repository by slackapi, created in 2016, with 603 stars and 241 forks. License: MIT. Starred on 2022-03-02.<br>
 Homepage: <a href="https://docs.slack.dev/tools/java-slack-sdk/" target="_blank" rel="noopener noreffer ">https://docs.slack.dev/tools/java-slack-sdk/</a><br>
 <a href="https://github.com/slackapi/java-slack-sdk" target="_blank" rel="noopener noreffer ">https://github.com/slackapi/java-slack-sdk</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2022-03-02: <a href="https://github.com/slackapi/java-slack-sdk" target="_blank" rel="noopener noreffer ">slackapi/java-slack-sdk</a>.</em></p>]]></description></item><item><title>m-reza-rahman/jakartaee-kubernetes</title><link>https://blog.emecas.net/posts/2021-02-17-m-reza-rahman-jakartaee-kubernetes/</link><pubDate>Wed, 17 Feb 2021 19:37:57 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2021-02-17-m-reza-rahman-jakartaee-kubernetes/</guid><description><![CDATA[<p>m-reza-rahman/jakartaee-kubernetes<br>
+<p><em>Source: starred on GitHub on 2022-03-02: <a href="https://github.com/slackapi/java-slack-sdk" target="_blank" rel="noopener noreffer ">slackapi/java-slack-sdk</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>m-reza-rahman/jakartaee-kubernetes</title>
+    <link>http://localhost:1313/posts/2021-02-17-m-reza-rahman-jakartaee-kubernetes/</link>
+    <pubDate>Wed, 17 Feb 2021 19:37:57 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2021-02-17-m-reza-rahman-jakartaee-kubernetes/</guid>
+    <description><![CDATA[<p>m-reza-rahman/jakartaee-kubernetes<br>
 Effective Kubernetes for Java/Jakarta EE and MicroProfile Developers<br>
 Java repository by m-reza-rahman, created in 2019, with 43 stars and 10 forks. License: MIT. Starred on 2021-02-17.<br>
 <a href="https://github.com/m-reza-rahman/jakartaee-kubernetes" target="_blank" rel="noopener noreffer ">https://github.com/m-reza-rahman/jakartaee-kubernetes</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2021-02-17: <a href="https://github.com/m-reza-rahman/jakartaee-kubernetes" target="_blank" rel="noopener noreffer ">m-reza-rahman/jakartaee-kubernetes</a>.</em></p>]]></description></item><item><title>The QUPER Model</title><link>https://blog.emecas.net/posts/2020-11-01-the-quper-model/</link><pubDate>Sun, 01 Nov 2020 22:55:53 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-11-01-the-quper-model/</guid><description><![CDATA[<p>The QUPER Model<br>
+<p><em>Source: starred on GitHub on 2021-02-17: <a href="https://github.com/m-reza-rahman/jakartaee-kubernetes" target="_blank" rel="noopener noreffer ">m-reza-rahman/jakartaee-kubernetes</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>The QUPER Model</title>
+    <link>http://localhost:1313/posts/2020-11-01-the-quper-model/</link>
+    <pubDate>Sun, 01 Nov 2020 22:55:53 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-11-01-the-quper-model/</guid>
+    <description><![CDATA[<p>The QUPER Model<br>
 Presented on Oresund Developer Conference 2009 by Bjorn Regnell</p>
 <p>&gt; QUPER visualizes sliding-scale requirements along the axes of cost, values , and quality, The idea of the model is to estimate cost-benefit breakpoints and barriers on the sliding scale and expose them for discussion _(Differentiation and Saturation)_</p>
 <p>To Do</p>
 <p>☐ Look for video oredev 2009 Supporting roadmapping of quality requirements<br>
-☐ Look for article in IEEE Software Journal Mar/Apr 2008</p>]]></description></item><item><title>DXHeroes/knowledge-base-content</title><link>https://blog.emecas.net/posts/2020-10-03-dxheroes-knowledge-base-content/</link><pubDate>Sat, 03 Oct 2020 12:38:44 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-03-dxheroes-knowledge-base-content/</guid><description><![CDATA[<p>DXHeroes/knowledge-base-content<br>
+☐ Look for article in IEEE Software Journal Mar/Apr 2008</p>]]></description>
+</item>
+<item>
+    <title>DXHeroes/knowledge-base-content</title>
+    <link>http://localhost:1313/posts/2020-10-03-dxheroes-knowledge-base-content/</link>
+    <pubDate>Sat, 03 Oct 2020 12:38:44 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-10-03-dxheroes-knowledge-base-content/</guid>
+    <description><![CDATA[<p>DXHeroes/knowledge-base-content<br>
 Open-source knowledge base covering topics about developer experience.<br>
 TypeScript repository by DXHeroes, created in 2019, with 154 stars and 74 forks. Starred on 2020-10-03.<br>
 Homepage: <a href="https://developerexperience.io" target="_blank" rel="noopener noreffer ">https://developerexperience.io</a><br>
 <a href="https://github.com/DXHeroes/knowledge-base-content" target="_blank" rel="noopener noreffer ">https://github.com/DXHeroes/knowledge-base-content</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-10-03: <a href="https://github.com/DXHeroes/knowledge-base-content" target="_blank" rel="noopener noreffer ">DXHeroes/knowledge-base-content</a>.</em></p>]]></description></item><item><title>Jfokus Developers Conference</title><link>https://blog.emecas.net/posts/2019-02-06-jfokus-developers-conference/</link><pubDate>Wed, 06 Feb 2019 13:40:00 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-02-06-jfokus-developers-conference/</guid><description><![CDATA[<p>Jfokus Developers Conference<br>
+<p><em>Source: starred on GitHub on 2020-10-03: <a href="https://github.com/DXHeroes/knowledge-base-content" target="_blank" rel="noopener noreffer ">DXHeroes/knowledge-base-content</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Jfokus Developers Conference</title>
+    <link>http://localhost:1313/posts/2019-02-06-jfokus-developers-conference/</link>
+    <pubDate>Wed, 06 Feb 2019 13:40:00 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-02-06-jfokus-developers-conference/</guid>
+    <description><![CDATA[<p>Jfokus Developers Conference<br>
 <a href="https://www.jfokus.se" target="_blank" rel="noopener noreffer ">https://www.jfokus.se</a><br>
 4-6 February 2019Stockholm, Sweden<br>
 <a href="https://www.jfokus.se/jfokus19/speakers" target="_blank" rel="noopener noreffer ">https://www.jfokus.se/jfokus19/speakers</a><br>
 <a href="https://www.jfokus.se/jfokus19/talks" target="_blank" rel="noopener noreffer ">https://www.jfokus.se/jfokus19/talks</a><br>
 Archive 2007-2018</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/dadadeaa907ed1340df7f76aecdfc676078ffe89" target="_blank" rel="noopener noreffer "><code>dadadea</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/dadadeaa907ed1340df7f76aecdfc676078ffe89" target="_blank" rel="noopener noreffer "><code>dadadea</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

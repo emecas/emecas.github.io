@@ -1,6 +1,20 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Telegram - Tag - My Notes</title><link>https://blog.emecas.net/tags/telegram/</link><description>Telegram - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 02 Aug 2021 02:24:54 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/telegram/" rel="self" type="application/rss+xml"/><item><title>TelegramMessenger/Telegram-Android</title><link>https://blog.emecas.net/posts/2021-08-02-telegrammessenger-telegram-android/</link><pubDate>Mon, 02 Aug 2021 02:24:54 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2021-08-02-telegrammessenger-telegram-android/</guid><description><![CDATA[<p>TelegramMessenger/Telegram-Android<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Telegram - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/telegram/</link>
+        <description>Telegram - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 02 Aug 2021 02:24:54 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/telegram/" rel="self" type="application/rss+xml" /><item>
+    <title>TelegramMessenger/Telegram-Android</title>
+    <link>http://localhost:1313/posts/2021-08-02-telegrammessenger-telegram-android/</link>
+    <pubDate>Mon, 02 Aug 2021 02:24:54 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2021-08-02-telegrammessenger-telegram-android/</guid>
+    <description><![CDATA[<p>TelegramMessenger/Telegram-Android<br>
 Telegram for Android source<br>
 Java repository by TelegramMessenger, created in 2013, with 30,485 stars and 10,815 forks. License: GPL-2.0. Starred on 2021-08-02.<br>
 <a href="https://github.com/TelegramMessenger/Telegram-Android" target="_blank" rel="noopener noreffer ">https://github.com/TelegramMessenger/Telegram-Android</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2021-08-02: <a href="https://github.com/TelegramMessenger/Telegram-Android" target="_blank" rel="noopener noreffer ">TelegramMessenger/Telegram-Android</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2021-08-02: <a href="https://github.com/TelegramMessenger/Telegram-Android" target="_blank" rel="noopener noreffer ">TelegramMessenger/Telegram-Android</a>.</em></p>]]></description>
+</item>
+</channel>
+</rss>

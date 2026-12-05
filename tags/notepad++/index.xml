@@ -1,20 +1,56 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Notepad++ - Tag - My Notes</title><link>https://blog.emecas.net/tags/notepad++/</link><description>Notepad++ - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 05 Oct 2020 17:23:08 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/notepad++/" rel="self" type="application/rss+xml"/><item><title>notepad-plus-plus/notepad-plus-plus</title><link>https://blog.emecas.net/posts/2020-10-05-notepad-plus-plus-notepad-plus-plus/</link><pubDate>Mon, 05 Oct 2020 17:23:08 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-05-notepad-plus-plus-notepad-plus-plus/</guid><description><![CDATA[<p>notepad-plus-plus/notepad-plus-plus<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Notepad&#43;&#43; - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/notepad&#43;&#43;/</link>
+        <description>Notepad&#43;&#43; - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 05 Oct 2020 17:23:08 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/notepad&#43;&#43;/" rel="self" type="application/rss+xml" /><item>
+    <title>notepad-plus-plus/notepad-plus-plus</title>
+    <link>http://localhost:1313/posts/2020-10-05-notepad-plus-plus-notepad-plus-plus/</link>
+    <pubDate>Mon, 05 Oct 2020 17:23:08 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-10-05-notepad-plus-plus-notepad-plus-plus/</guid>
+    <description><![CDATA[<p>notepad-plus-plus/notepad-plus-plus<br>
 Notepad++ official repository<br>
 C++ repository by notepad-plus-plus, created in 2015, with 29,842 stars and 5,429 forks. Starred on 2020-10-05.<br>
 Homepage: <a href="https://notepad-plus-plus.org/" target="_blank" rel="noopener noreffer ">https://notepad-plus-plus.org/</a><br>
 <a href="https://github.com/notepad-plus-plus/notepad-plus-plus" target="_blank" rel="noopener noreffer ">https://github.com/notepad-plus-plus/notepad-plus-plus</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-10-05: <a href="https://github.com/notepad-plus-plus/notepad-plus-plus" target="_blank" rel="noopener noreffer ">notepad-plus-plus/notepad-plus-plus</a>.</em></p>]]></description></item><item><title>notepad-plus-plus/nppPluginList</title><link>https://blog.emecas.net/posts/2020-10-05-notepad-plus-plus-npppluginlist/</link><pubDate>Mon, 05 Oct 2020 17:05:06 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-05-notepad-plus-plus-npppluginlist/</guid><description><![CDATA[<p>notepad-plus-plus/nppPluginList<br>
+<p><em>Source: starred on GitHub on 2020-10-05: <a href="https://github.com/notepad-plus-plus/notepad-plus-plus" target="_blank" rel="noopener noreffer ">notepad-plus-plus/notepad-plus-plus</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>notepad-plus-plus/nppPluginList</title>
+    <link>http://localhost:1313/posts/2020-10-05-notepad-plus-plus-npppluginlist/</link>
+    <pubDate>Mon, 05 Oct 2020 17:05:06 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-10-05-notepad-plus-plus-npppluginlist/</guid>
+    <description><![CDATA[<p>notepad-plus-plus/nppPluginList<br>
 The official collection of Notepad++ plugins.<br>
 Python repository by notepad-plus-plus, created in 2018, with 1,713 stars and 518 forks. Starred on 2020-10-05.<br>
 <a href="https://github.com/notepad-plus-plus/nppPluginList" target="_blank" rel="noopener noreffer ">https://github.com/notepad-plus-plus/nppPluginList</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-10-05: <a href="https://github.com/notepad-plus-plus/nppPluginList" target="_blank" rel="noopener noreffer ">notepad-plus-plus/nppPluginList</a>.</em></p>]]></description></item><item><title>edusantana/asciidoc-highlight</title><link>https://blog.emecas.net/posts/2019-09-07-edusantana-asciidoc-highlight/</link><pubDate>Sat, 07 Sep 2019 16:54:33 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-09-07-edusantana-asciidoc-highlight/</guid><description><![CDATA[<p>edusantana/asciidoc-highlight<br>
-Highlight for the Asciidoc language (gedit and notepad++)<br>
-Shell repository by edusantana, created in 2013, with 74 stars and 12 forks. License: MIT. Starred on 2019-09-07.<br>
+<p><em>Source: starred on GitHub on 2020-10-05: <a href="https://github.com/notepad-plus-plus/nppPluginList" target="_blank" rel="noopener noreffer ">notepad-plus-plus/nppPluginList</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>edusantana/asciidoc-highlight</title>
+    <link>http://localhost:1313/posts/2019-09-07-edusantana-asciidoc-highlight/</link>
+    <pubDate>Sat, 07 Sep 2019 16:54:33 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-09-07-edusantana-asciidoc-highlight/</guid>
+    <description><![CDATA[<p>edusantana/asciidoc-highlight</p>
+<p>Highlight for the Asciidoc language (gedit and notepad++)</p>
+<p>AsciiDoc syntax highlighting, by Eduardo de Santana Medeiros, for Notepad++, as a userDefineLang.xml file to import, with a video on installing it, and for gedit (its README).</p>
+<p>Shell repository by edusantana, created in 2013, with 74 stars and 12 forks. License: MIT. Starred on 2019-09-07.<br>
 <a href="https://github.com/edusantana/asciidoc-highlight" target="_blank" rel="noopener noreffer ">https://github.com/edusantana/asciidoc-highlight</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2019-09-07: <a href="https://github.com/edusantana/asciidoc-highlight" target="_blank" rel="noopener noreffer ">edusantana/asciidoc-highlight</a>.</em></p>]]></description></item><item><title>NotePad++ Compare Plugin is back</title><link>https://blog.emecas.net/posts/2017-01-23-notepad-compare-plugin-is-back/</link><pubDate>Mon, 23 Jan 2017 13:22:59 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-01-23-notepad-compare-plugin-is-back/</guid><description><![CDATA[<p>NotePad++ Compare Plugin<br>
+<p><em>Source: starred on GitHub on 2019-09-07: <a href="https://github.com/edusantana/asciidoc-highlight" target="_blank" rel="noopener noreffer ">edusantana/asciidoc-highlight</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>NotePad&#43;&#43; Compare Plugin is back</title>
+    <link>http://localhost:1313/posts/2017-01-23-notepad-compare-plugin-is-back/</link>
+    <pubDate>Mon, 23 Jan 2017 13:22:59 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-01-23-notepad-compare-plugin-is-back/</guid>
+    <description><![CDATA[<p>NotePad++ Compare Plugin<br>
 Compare plugin is back!<br>
 Announcement on the Notepad++ forum (2017): <del>https://notepad-plus-plus.org/community/topic/12950/compare-plugin-is-back</del><sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup><br>
 Archived copy (2019): <a href="https://web.archive.org/web/20190325045802/https://notepad-plus-plus.org/community/topic/12950/compare-plugin-is-back" target="_blank" rel="noopener noreffer ">https://web.archive.org/web/20190325045802/https://notepad-plus-plus.org/community/topic/12950/compare-plugin-is-back</a><br>
@@ -23,4 +59,7 @@ pnedev, on the forum:</p>
 <p>It’s been a year since I started working on fixing Compare plugin’s stability issues but because I like it a lot I got way further and did a serious code rework/refactoring and made many improvements/fixes. Now finally I’m pleased to announce the new ComparePlugin version 2.0.0.</p>
 </blockquote>
 <p>Release 2.0.0: <a href="https://github.com/pnedev/comparePlus/releases/tag/v2.0.0" target="_blank" rel="noopener noreffer ">https://github.com/pnedev/comparePlus/releases/tag/v2.0.0</a><sup id="fnref:2"><a href="#fn:2" class="footnote-ref" role="doc-noteref">2</a></sup><br>
-Repository: <a href="https://github.com/pnedev/comparePlus" target="_blank" rel="noopener noreffer ">https://github.com/pnedev/comparePlus</a><sup id="fnref:3"><a href="#fn:3" class="footnote-ref" role="doc-noteref">3</a></sup></p>]]></description></item></channel></rss>
+Repository: <a href="https://github.com/pnedev/comparePlus" target="_blank" rel="noopener noreffer ">https://github.com/pnedev/comparePlus</a><sup id="fnref:3"><a href="#fn:3" class="footnote-ref" role="doc-noteref">3</a></sup></p>]]></description>
+</item>
+</channel>
+</rss>

@@ -1,21 +1,56 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Usa - Tag - My Notes</title><link>https://blog.emecas.net/tags/usa/</link><description>Usa - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 17 Mar 2024 20:13:28 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/usa/" rel="self" type="application/rss+xml"/><item><title>USA Learns Homepage</title><link>https://blog.emecas.net/posts/2024-03-17-usa-learns-homepage/</link><pubDate>Sun, 17 Mar 2024 20:13:28 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-03-17-usa-learns-homepage/</guid><description><![CDATA[<p>USA Learns Homepage<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Usa - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/usa/</link>
+        <description>Usa - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 17 Mar 2024 20:13:28 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/usa/" rel="self" type="application/rss+xml" /><item>
+    <title>USA Learns Homepage</title>
+    <link>http://localhost:1313/posts/2024-03-17-usa-learns-homepage/</link>
+    <pubDate>Sun, 17 Mar 2024 20:13:28 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-03-17-usa-learns-homepage/</guid>
+    <description><![CDATA[<p>USA Learns Homepage<br>
 <a href="https://www.usalearns.org/" target="_blank" rel="noopener noreffer ">https://www.usalearns.org/</a></p>
 <p>Issue #152 in emecas/commitit, open, opened on 2024-03-17.<br>
 <a href="https://github.com/emecas/commitit/issues/152" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/152</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/152" target="_blank" rel="noopener noreffer ">#152</a> in emecas/commitit, opened on 2024-03-17.</em></p>]]></description></item><item><title>USA Learns Homepage</title><link>https://blog.emecas.net/posts/2023-06-08-usa-learns-homepage/</link><pubDate>Thu, 08 Jun 2023 12:07:09 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-06-08-usa-learns-homepage/</guid><description><![CDATA[<p>USA Learns Homepage<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/152" target="_blank" rel="noopener noreffer ">#152</a> in emecas/commitit, opened on 2024-03-17.</em></p>]]></description>
+</item>
+<item>
+    <title>USA Learns Homepage</title>
+    <link>http://localhost:1313/posts/2023-06-08-usa-learns-homepage/</link>
+    <pubDate>Thu, 08 Jun 2023 12:07:09 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2023-06-08-usa-learns-homepage/</guid>
+    <description><![CDATA[<p>USA Learns Homepage<br>
 <a href="https://www.usalearns.org/" target="_blank" rel="noopener noreffer ">https://www.usalearns.org/</a></p>
 <p>USA Learns has these free English classes for you! Learn English speaking, listening, vocabulary, pronunciation, reading, writing and grammar:</p>
 <p>Issue #126 in emecas/commitit, open, opened on 2023-06-08.<br>
 <a href="https://github.com/emecas/commitit/issues/126" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/126</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/126" target="_blank" rel="noopener noreffer ">#126</a> in emecas/commitit, opened on 2023-06-08.</em></p>]]></description></item><item><title>Lyme Epidemic</title><link>https://blog.emecas.net/posts/2017-01-11-lyme-epidemic/</link><pubDate>Wed, 11 Jan 2017 11:39:03 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-01-11-lyme-epidemic/</guid><description><![CDATA[<p>Lyme Epidemic<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/126" target="_blank" rel="noopener noreffer ">#126</a> in emecas/commitit, opened on 2023-06-08.</em></p>]]></description>
+</item>
+<item>
+    <title>Lyme Epidemic</title>
+    <link>http://localhost:1313/posts/2017-01-11-lyme-epidemic/</link>
+    <pubDate>Wed, 11 Jan 2017 11:39:03 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-01-11-lyme-epidemic/</guid>
+    <description><![CDATA[<p>Lyme Epidemic<br>
 <a href="https://en.wikipedia.org/wiki/Lyme_disease" target="_blank" rel="noopener noreffer ">https://en.wikipedia.org/wiki/Lyme_disease</a><br>
 <a href="http://lymestats.org/" target="_blank" rel="noopener noreffer ">http://lymestats.org/</a></p>
 <p>Lyme disease is caused by a spiral shaped bacteria (spirochete) called Borrelia. There are 100 different strains of Borrelia in the USA and 300 worldwide. In the USA, Lyme disease is twice as common as Breast Cancer and six times as common as AIDS.<br>
 Source: ILADS</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/39d2d5f032b50091a8cdc2bc7e3677aad06b6ba6" target="_blank" rel="noopener noreffer "><code>39d2d5f</code></a> in My-Notes.</em></p>]]></description></item><item><title>getusvpn: a free US PPTP VPN (2013, gone)</title><link>https://blog.emecas.net/posts/2013-05-20-getusvpn/</link><pubDate>Mon, 20 May 2013 11:44:10 +0200</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-05-20-getusvpn/</guid><description><![CDATA[<p>getusvpn: a free US PPTP VPN (2013, gone)<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/39d2d5f032b50091a8cdc2bc7e3677aad06b6ba6" target="_blank" rel="noopener noreffer "><code>39d2d5f</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>getusvpn: a free US PPTP VPN (2013, gone)</title>
+    <link>http://localhost:1313/posts/2013-05-20-getusvpn/</link>
+    <pubDate>Mon, 20 May 2013 11:44:10 &#43;0200</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2013-05-20-getusvpn/</guid>
+    <description><![CDATA[<p>getusvpn: a free US PPTP VPN (2013, gone)<br>
 A free VPN service, as it was in May 2013: everyone used the same PPTP account to connect from Windows, OS X, iPhone, iPad, Android or a router through a server in the USA. The site no longer answers, and PPTP has been considered broken since 2012, so this note is only a record.</p>
 <p><del>http://www.getusvpn.com/</del><sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup><br>
 Archived copy (2013-05-09): <a href="http://web.archive.org/web/20130509025235/http://www.getusvpn.com/" target="_blank" rel="noopener noreffer ">http://web.archive.org/web/20130509025235/http://www.getusvpn.com/</a></p>
@@ -23,4 +58,7 @@ Archived copy (2013-05-09): <a href="http://web.archive.org/web/20130509025235/h
 <p>Welcome to high quality USA based Free VPN!</p>
 <p>Feel free to use the US PPTP VPN in Windows, OSX, iPhone, iPad, Android Phones, Tablets &amp; Routers!</p>
 <p>The PPTP connection involves MSCHAP-V2 for authentication and MPPE 128-bit for encryption to give users a very strong protection of their network data</p>
-</blockquote>]]></description></item></channel></rss>
+</blockquote>]]></description>
+</item>
+</channel>
+</rss>

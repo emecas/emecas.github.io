@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>RS - Tag - My Notes</title><link>https://blog.emecas.net/tags/rs/</link><description>RS - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 25 May 2020 12:18:19 -0400</lastBuildDate><atom:link href="https://blog.emecas.net/tags/rs/" rel="self" type="application/rss+xml"/><item><title>Meecrowave</title><link>https://blog.emecas.net/posts/2020-05-25-meecrowave/</link><pubDate>Mon, 25 May 2020 12:18:19 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-05-25-meecrowave/</guid><description><![CDATA[<p>Meecrowave<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>RS - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/rs/</link>
+        <description>RS - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 25 May 2020 12:18:19 -0400</lastBuildDate><atom:link href="http://localhost:1313/tags/rs/" rel="self" type="application/rss+xml" /><item>
+    <title>Meecrowave</title>
+    <link>http://localhost:1313/posts/2020-05-25-meecrowave/</link>
+    <pubDate>Mon, 25 May 2020 12:18:19 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-05-25-meecrowave/</guid>
+    <description><![CDATA[<p>Meecrowave<br>
 <a href="http://openwebbeans.apache.org/meecrowave/index.html" target="_blank" rel="noopener noreffer ">http://openwebbeans.apache.org/meecrowave/index.html</a><br>
 A light JAX-RS+CDI+JSON server!</p>
 <p>Community / Downloads<br>
@@ -14,4 +25,7 @@ A light JAX-RS+CDI+JSON server!</p>
 <p>Meecrowave Core</p>
 <p>Core component is the backbone of Meecrowave. It is based on Tomcat embedded for Servlet container, CXF for JAX-RS, OpenWebBeans for CDI and Log4j2 for the logging.</p>
 <p>Meecrowave JPA</p>
-<p>Meecrowave JPA provides a thin layer on top of JPA to make it easier to use JPA without requiring to use a full container like JavaEE or Spring. It is just a CDI extension.</p>]]></description></item></channel></rss>
+<p>Meecrowave JPA provides a thin layer on top of JPA to make it easier to use JPA without requiring to use a full container like JavaEE or Spring. It is just a CDI extension.</p>]]></description>
+</item>
+</channel>
+</rss>

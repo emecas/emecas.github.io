@@ -1,11 +1,33 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Designed - Tag - My Notes</title><link>https://blog.emecas.net/tags/designed/</link><description>Designed - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sat, 18 Jul 2026 00:37:35 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/designed/" rel="self" type="application/rss+xml"/><item><title>cyberark/FuzzyAI</title><link>https://blog.emecas.net/posts/2026-07-18-cyberark-fuzzyai/</link><pubDate>Sat, 18 Jul 2026 00:37:35 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-07-18-cyberark-fuzzyai/</guid><description><![CDATA[<p>cyberark/FuzzyAI<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Designed - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/designed/</link>
+        <description>Designed - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sat, 18 Jul 2026 00:37:35 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/designed/" rel="self" type="application/rss+xml" /><item>
+    <title>cyberark/FuzzyAI</title>
+    <link>http://localhost:1313/posts/2026-07-18-cyberark-fuzzyai/</link>
+    <pubDate>Sat, 18 Jul 2026 00:37:35 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-07-18-cyberark-fuzzyai/</guid>
+    <description><![CDATA[<p>cyberark/FuzzyAI<br>
 A powerful tool for automated LLM fuzzing. It is designed to help developers and security researchers identify and mitigate potential jailbreaks in their LLM APIs.<br>
 Jupyter Notebook repository by cyberark, created in 2024, with 1,603 stars and 220 forks. License: Apache-2.0. Starred on 2026-07-18.<br>
 <a href="https://github.com/cyberark/FuzzyAI" target="_blank" rel="noopener noreffer ">https://github.com/cyberark/FuzzyAI</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-07-18: <a href="https://github.com/cyberark/FuzzyAI" target="_blank" rel="noopener noreffer ">cyberark/FuzzyAI</a>.</em></p>]]></description></item><item><title>[Review] Spring Batch (4.3.6)</title><link>https://blog.emecas.net/posts/2022-08-17-review-spring-batch-4-3-6/</link><pubDate>Wed, 17 Aug 2022 12:08:38 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-08-17-review-spring-batch-4-3-6/</guid><description><![CDATA[<p>[Review] Spring Batch (4.3.6)<br>
+<p><em>Source: starred on GitHub on 2026-07-18: <a href="https://github.com/cyberark/FuzzyAI" target="_blank" rel="noopener noreffer ">cyberark/FuzzyAI</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>[Review] Spring Batch (4.3.6)</title>
+    <link>http://localhost:1313/posts/2022-08-17-review-spring-batch-4-3-6/</link>
+    <pubDate>Wed, 17 Aug 2022 12:08:38 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2022-08-17-review-spring-batch-4-3-6/</guid>
+    <description><![CDATA[<p>[Review] Spring Batch (4.3.6)<br>
 Link: <a href="https://spring.io/projects/spring-batch" target="_blank" rel="noopener noreffer ">https://spring.io/projects/spring-batch</a></p>
 <p>Spring Batch 4.3.6</p>
 <p>A lightweight, comprehensive batch framework designed to enable the development of robust batch applications vital for the daily operations of enterprise systems.</p>
 <p>Spring Batch provides reusable functions that are essential in processing large volumes of records, including logging/tracing, transaction management, job processing statistics, job restart, skip, and resource management. It also provides more advanced technical services and features that will enable extremely high-volume and high performance batch jobs through optimization and partitioning techniques. Simple as well as complex, high-volume batch jobs can leverage the framework in a highly scalable manner to process significant volumes of information.<br>
-Features</p>]]></description></item></channel></rss>
+Features</p>]]></description>
+</item>
+</channel>
+</rss>

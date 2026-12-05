@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Repl - Tag - My Notes</title><link>https://blog.emecas.net/tags/repl/</link><description>Repl - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 02 Oct 2020 19:42:25 -0400</lastBuildDate><atom:link href="https://blog.emecas.net/tags/repl/" rel="self" type="application/rss+xml"/><item><title>Deno</title><link>https://blog.emecas.net/posts/2020-10-02-deno/</link><pubDate>Fri, 02 Oct 2020 19:42:25 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-02-deno/</guid><description><![CDATA[<p>Deno<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Repl - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/repl/</link>
+        <description>Repl - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 02 Oct 2020 19:42:25 -0400</lastBuildDate><atom:link href="http://localhost:1313/tags/repl/" rel="self" type="application/rss+xml" /><item>
+    <title>Deno</title>
+    <link>http://localhost:1313/posts/2020-10-02-deno/</link>
+    <pubDate>Fri, 02 Oct 2020 19:42:25 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-10-02-deno/</guid>
+    <description><![CDATA[<p>Deno<br>
 <a href="https://deno.land" target="_blank" rel="noopener noreffer ">https://deno.land</a><br>
 <a href="https://deno.town" target="_blank" rel="noopener noreffer ">https://deno.town</a><br>
 <a href="https://github.com/denoland/deno" target="_blank" rel="noopener noreffer ">https://github.com/denoland/deno</a></p>
@@ -11,7 +22,15 @@ Standard esmodules<br>
 TypeScript, JSX and TSX dialects supported</p>
 <p>How</p>
 <p>AWS Lambda (and friends) by way of OpenJS Architect<br>
-Deployed continuously with begin.com (Note! We have not officially released Deno support. Keep reading if you are interested in that.)</p>]]></description></item><item><title>JShell JEP 222: jshell: The Java Shell (Read-Eval-Print Loop)</title><link>https://blog.emecas.net/posts/2017-07-31-jshell-jep-222-jshell-the-java-shell-read-eval-print-loop/</link><pubDate>Mon, 31 Jul 2017 16:24:28 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-07-31-jshell-jep-222-jshell-the-java-shell-read-eval-print-loop/</guid><description><![CDATA[<p>JEP 222: jshell: The Java Shell (Read-Eval-Print Loop)<br>
+Deployed continuously with begin.com (Note! We have not officially released Deno support. Keep reading if you are interested in that.)</p>]]></description>
+</item>
+<item>
+    <title>JShell JEP 222: jshell: The Java Shell (Read-Eval-Print Loop)</title>
+    <link>http://localhost:1313/posts/2017-07-31-jshell-jep-222-jshell-the-java-shell-read-eval-print-loop/</link>
+    <pubDate>Mon, 31 Jul 2017 16:24:28 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-07-31-jshell-jep-222-jshell-the-java-shell-read-eval-print-loop/</guid>
+    <description><![CDATA[<p>JEP 222: jshell: The Java Shell (Read-Eval-Print Loop)<br>
 <a href="https://openjdk.org/jeps/222" target="_blank" rel="noopener noreffer ">https://openjdk.org/jeps/222</a><br>
 The JDK Enhancement Proposal behind <code>jshell</code>, Java&rsquo;s read-eval-print loop: type declarations, statements and expressions and see each result at once. Delivered in JDK 9 (2017).<br>
 openjdk.org (2017):</p>
@@ -32,4 +51,7 @@ openjdk.org (2017):</p>
 <p>Release 9</p>
 <p>Issue 8043364</p>
 <p>Summary: Provide an interactive tool to evaluate declarations, statements, and expressions of the Java programming language, together with an API so that other applications can leverage this functionality.</p>
-</blockquote>]]></description></item></channel></rss>
+</blockquote>]]></description>
+</item>
+</channel>
+</rss>

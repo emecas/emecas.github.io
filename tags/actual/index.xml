@@ -1,6 +1,21 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Actual - Tag - My Notes</title><link>https://blog.emecas.net/tags/actual/</link><description>Actual - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 01 Feb 2019 19:45:21 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/actual/" rel="self" type="application/rss+xml"/><item><title>cloudseam/cloudseam</title><link>https://blog.emecas.net/posts/2019-02-01-cloudseam-cloudseam/</link><pubDate>Fri, 01 Feb 2019 19:45:21 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-02-01-cloudseam-cloudseam/</guid><description><![CDATA[<p>cloudseam/cloudseam<br>
-The actual project<br>
-JavaScript repository by cloudseam, created in 2019, with 3 stars and 1 forks. License: Apache-2.0. Starred on 2019-02-01.<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Actual - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/actual/</link>
+        <description>Actual - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 01 Feb 2019 19:45:21 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/actual/" rel="self" type="application/rss+xml" /><item>
+    <title>cloudseam/cloudseam</title>
+    <link>http://localhost:1313/posts/2019-02-01-cloudseam-cloudseam/</link>
+    <pubDate>Fri, 01 Feb 2019 19:45:21 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-02-01-cloudseam-cloudseam/</guid>
+    <description><![CDATA[<p>cloudseam/cloudseam</p>
+<p>The actual project</p>
+<p>The two functions of CloudSeam, a state machine and a task satisfier. For development, Docker Compose starts them with SQS-compatible queues on ElasticMQ, DynamoDB or PostgreSQL to keep the state, and web consoles to look at the queues and the data (its README).</p>
+<p>JavaScript repository by cloudseam, created in 2019, with 3 stars and 1 forks. License: Apache-2.0. Starred on 2019-02-01.<br>
 <a href="https://github.com/cloudseam/cloudseam" target="_blank" rel="noopener noreffer ">https://github.com/cloudseam/cloudseam</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2019-02-01: <a href="https://github.com/cloudseam/cloudseam" target="_blank" rel="noopener noreffer ">cloudseam/cloudseam</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2019-02-01: <a href="https://github.com/cloudseam/cloudseam" target="_blank" rel="noopener noreffer ">cloudseam/cloudseam</a>.</em></p>]]></description>
+</item>
+</channel>
+</rss>

@@ -1,35 +1,94 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Learning - Tag - My Notes</title><link>https://blog.emecas.net/tags/learning/</link><description>Learning - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 22 Nov 2026 20:31:20 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/tags/learning/" rel="self" type="application/rss+xml"/><item><title>Measuring and improving the quality of my notes</title><link>https://blog.emecas.net/posts/2026-11-22-measuring-and-improving-the-quality-of-my-notes/</link><pubDate>Sun, 22 Nov 2026 20:31:20 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-22-measuring-and-improving-the-quality-of-my-notes/</guid><description>&lt;p>This blog started as a text file. For more than ten years I kept short notes in one file, &lt;code>Index.txt&lt;/code>,
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Learning - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/learning/</link>
+        <description>Learning - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 22 Nov 2026 20:31:20 -0500</lastBuildDate><atom:link href="http://localhost:1313/tags/learning/" rel="self" type="application/rss+xml" /><item>
+    <title>Measuring and improving the quality of my notes</title>
+    <link>http://localhost:1313/posts/2026-11-22-measuring-and-improving-the-quality-of-my-notes/</link>
+    <pubDate>Sun, 22 Nov 2026 20:31:20 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-11-22-measuring-and-improving-the-quality-of-my-notes/</guid>
+    <description><![CDATA[<p>This blog started as a text file. For more than ten years I kept short notes in one file, <code>Index.txt</code>,
 in a Git repository: a title, a link, sometimes a line or two about why it mattered. Later came notes
 from the repositories I star on GitHub, from issues I open as reminders, and from articles. Today
 there are 1,432 of them on this site, and more are coming: I have more than 20 other data sources still
-to process and include, such as bookmarks, podcast notes, notes on my favorite blogs and the books I read.&lt;/p></description></item><item><title>Highlights from Day 1 at Alliance of Civic Technologists Congress 2026</title><link>https://blog.emecas.net/posts/2026-10-22-highlights-from-day-1-at-alliance-of-civic-technologists-con/</link><pubDate>Thu, 22 Oct 2026 22:42:15 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-10-22-highlights-from-day-1-at-alliance-of-civic-technologists-con/</guid><description><![CDATA[<p>Highlights from Day 1 at Alliance of Civic Technologists Congress 2026<br>
+to process and include, such as bookmarks, podcast notes, notes on my favorite blogs and the books I read.</p>]]></description>
+</item>
+<item>
+    <title>Highlights from Day 1 at Alliance of Civic Technologists Congress 2026</title>
+    <link>http://localhost:1313/posts/2026-10-22-highlights-from-day-1-at-alliance-of-civic-technologists-con/</link>
+    <pubDate>Thu, 22 Oct 2026 22:42:15 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-10-22-highlights-from-day-1-at-alliance-of-civic-technologists-con/</guid>
+    <description><![CDATA[<p>Highlights from Day 1 at Alliance of Civic Technologists Congress 2026<br>
 Hosted by Florida Community Innovation Started strong with Matt Zagaja from Code For Boston…<br>
 Article on dev.to, published on 2026-10-22, 2 min read. Tags: #civictech, #citizenscience, #learning, #community.<br>
 Read it on dev.to: <a href="https://dev.to/emecas/highlights-from-day-1-at-alliance-of-civic-technologists-congress-2026-41e5" target="_blank" rel="noopener noreffer ">https://dev.to/emecas/highlights-from-day-1-at-alliance-of-civic-technologists-congress-2026-41e5</a></p>
 <hr>
-<p><em>Source: article on dev.to, published on 2026-10-22: <a href="https://dev.to/emecas/highlights-from-day-1-at-alliance-of-civic-technologists-congress-2026-41e5" target="_blank" rel="noopener noreffer ">Highlights from Day 1 at Alliance of Civic Technologists Congress 2026</a>.</em></p>]]></description></item><item><title>harvard-edge/cs249r_book</title><link>https://blog.emecas.net/posts/2025-12-14-harvard-edge-cs249r-book/</link><pubDate>Sun, 14 Dec 2025 11:04:52 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2025-12-14-harvard-edge-cs249r-book/</guid><description><![CDATA[<p>harvard-edge/cs249r_book<br>
+<p><em>Source: article on dev.to, published on 2026-10-22: <a href="https://dev.to/emecas/highlights-from-day-1-at-alliance-of-civic-technologists-congress-2026-41e5" target="_blank" rel="noopener noreffer ">Highlights from Day 1 at Alliance of Civic Technologists Congress 2026</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>harvard-edge/cs249r_book</title>
+    <link>http://localhost:1313/posts/2025-12-14-harvard-edge-cs249r-book/</link>
+    <pubDate>Sun, 14 Dec 2025 11:04:52 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2025-12-14-harvard-edge-cs249r-book/</guid>
+    <description><![CDATA[<p>harvard-edge/cs249r_book<br>
 Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI (Vols I–IV) • Harvard CS249r | <a href="https://mlsysbook.ai" target="_blank" rel="noopener noreffer ">https://mlsysbook.ai</a><br>
 Python repository by harvard-edge, created in 2023, with 30,132 stars and 3,738 forks. Starred on 2025-12-14.<br>
 Homepage: <a href="https://mlsysbook.ai" target="_blank" rel="noopener noreffer ">https://mlsysbook.ai</a><br>
 <a href="https://github.com/harvard-edge/cs249r_book" target="_blank" rel="noopener noreffer ">https://github.com/harvard-edge/cs249r_book</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2025-12-14: <a href="https://github.com/harvard-edge/cs249r_book" target="_blank" rel="noopener noreffer ">harvard-edge/cs249r_book</a>.</em></p>]]></description></item><item><title>charlax/professional-programming</title><link>https://blog.emecas.net/posts/2024-03-02-charlax-professional-programming/</link><pubDate>Sat, 02 Mar 2024 17:21:52 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-03-02-charlax-professional-programming/</guid><description><![CDATA[<p>charlax/professional-programming<br>
+<p><em>Source: starred on GitHub on 2025-12-14: <a href="https://github.com/harvard-edge/cs249r_book" target="_blank" rel="noopener noreffer ">harvard-edge/cs249r_book</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>charlax/professional-programming</title>
+    <link>http://localhost:1313/posts/2024-03-02-charlax-professional-programming/</link>
+    <pubDate>Sat, 02 Mar 2024 17:21:52 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-03-02-charlax-professional-programming/</guid>
+    <description><![CDATA[<p>charlax/professional-programming<br>
 A collection of learning resources for curious software engineers<br>
 Python repository by charlax, created in 2015, with 51,672 stars and 4,033 forks. License: MIT. Starred on 2024-03-02.<br>
 <a href="https://github.com/charlax/professional-programming" target="_blank" rel="noopener noreffer ">https://github.com/charlax/professional-programming</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2024-03-02: <a href="https://github.com/charlax/professional-programming" target="_blank" rel="noopener noreffer ">charlax/professional-programming</a>.</em></p>]]></description></item><item><title>thomasnield/oreilly_machine_learning_from_scratch</title><link>https://blog.emecas.net/posts/2023-06-26-thomasnield-oreilly-machine-learning-from-scratch/</link><pubDate>Mon, 26 Jun 2023 13:08:06 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-06-26-thomasnield-oreilly-machine-learning-from-scratch/</guid><description><![CDATA[<p>thomasnield/oreilly_machine_learning_from_scratch<br>
+<p><em>Source: starred on GitHub on 2024-03-02: <a href="https://github.com/charlax/professional-programming" target="_blank" rel="noopener noreffer ">charlax/professional-programming</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>thomasnield/oreilly_machine_learning_from_scratch</title>
+    <link>http://localhost:1313/posts/2023-06-26-thomasnield-oreilly-machine-learning-from-scratch/</link>
+    <pubDate>Mon, 26 Jun 2023 13:08:06 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2023-06-26-thomasnield-oreilly-machine-learning-from-scratch/</guid>
+    <description><![CDATA[<p>thomasnield/oreilly_machine_learning_from_scratch<br>
 Resources for the O&rsquo;Reilly Online Training &ldquo;Machine Learning from Scratch&rdquo;<br>
 Python repository by thomasnield, created in 2019, with 318 stars and 284 forks. Starred on 2023-06-26.<br>
 Homepage: <a href="https://learning.oreilly.com/search/?query=machine%20learning%20from%20scratch&amp;extended_publisher_data=true&amp;highlight=true&amp;include_assessments=false&amp;include_case_studies=true&amp;include_courses=true&amp;include_orioles=true&amp;include_playlists=true&amp;include_collect" target="_blank" rel="noopener noreffer ">https://learning.oreilly.com/search/?query=machine%20learning%20from%20scratch&extended_publisher_data=true&highlight=true&include_assessments=false&include_case_studies=true&include_courses=true&include_orioles=true&include_playlists=true&include_collect</a><br>
 <a href="https://github.com/thomasnield/oreilly_machine_learning_from_scratch" target="_blank" rel="noopener noreffer ">https://github.com/thomasnield/oreilly_machine_learning_from_scratch</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2023-06-26: <a href="https://github.com/thomasnield/oreilly_machine_learning_from_scratch" target="_blank" rel="noopener noreffer ">thomasnield/oreilly_machine_learning_from_scratch</a>.</em></p>]]></description></item><item><title>pdeitel/PythonDataScienceFullThrottle</title><link>https://blog.emecas.net/posts/2023-06-22-pdeitel-pythondatasciencefullthrottle/</link><pubDate>Thu, 22 Jun 2023 17:32:38 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-06-22-pdeitel-pythondatasciencefullthrottle/</guid><description><![CDATA[<p>pdeitel/PythonDataScienceFullThrottle<br>
+<p><em>Source: starred on GitHub on 2023-06-26: <a href="https://github.com/thomasnield/oreilly_machine_learning_from_scratch" target="_blank" rel="noopener noreffer ">thomasnield/oreilly_machine_learning_from_scratch</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>pdeitel/PythonDataScienceFullThrottle</title>
+    <link>http://localhost:1313/posts/2023-06-22-pdeitel-pythondatasciencefullthrottle/</link>
+    <pubDate>Thu, 22 Jun 2023 17:32:38 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2023-06-22-pdeitel-pythondatasciencefullthrottle/</guid>
+    <description><![CDATA[<p>pdeitel/PythonDataScienceFullThrottle<br>
 Downloads for my Safari Online Learning live training course Python Data Science Full Throttle: Introductory Artificial Intelligence (AI), Big Data and Cloud Case Studies<br>
 Jupyter Notebook repository by pdeitel, created in 2019, with 272 stars and 227 forks. Archived by its owner. Starred on 2023-06-22.<br>
 <a href="https://github.com/pdeitel/PythonDataScienceFullThrottle" target="_blank" rel="noopener noreffer ">https://github.com/pdeitel/PythonDataScienceFullThrottle</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2023-06-22: <a href="https://github.com/pdeitel/PythonDataScienceFullThrottle" target="_blank" rel="noopener noreffer ">pdeitel/PythonDataScienceFullThrottle</a>.</em></p>]]></description></item><item><title>Processing</title><link>https://blog.emecas.net/posts/2022-08-16-processing/</link><pubDate>Tue, 16 Aug 2022 21:08:52 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-08-16-processing/</guid><description><![CDATA[<p>Processing<br>
+<p><em>Source: starred on GitHub on 2023-06-22: <a href="https://github.com/pdeitel/PythonDataScienceFullThrottle" target="_blank" rel="noopener noreffer ">pdeitel/PythonDataScienceFullThrottle</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Processing</title>
+    <link>http://localhost:1313/posts/2022-08-16-processing/</link>
+    <pubDate>Tue, 16 Aug 2022 21:08:52 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2022-08-16-processing/</guid>
+    <description><![CDATA[<p>Processing<br>
 <a href="https://processing.org/" target="_blank" rel="noopener noreffer ">https://processing.org/</a><br>
 Processing is a flexible software sketchbook and a language for learning how to code. Since 2001, Processing has promoted software literacy within the visual arts and visual literacy within technology. There are tens of thousands of students, artists, designers, researchers, and hobbyists who use Processing for learning and prototyping.</p>
 <p>Processing Foundation: <a href="https://processingfoundation.org/" target="_blank" rel="noopener noreffer ">https://processingfoundation.org/</a></p>
@@ -37,12 +96,28 @@ Processing is a flexible software sketchbook and a language for learning how to 
 <p>- Processing {tradicional] : <a href="https://processing.org/" target="_blank" rel="noopener noreffer ">https://processing.org/</a><br>
 - p5.js  : <a href="https://p5js.org/" target="_blank" rel="noopener noreffer ">https://p5js.org/</a><br>
 - Processing Android : <a href="https://android.processing.org/" target="_blank" rel="noopener noreffer ">https://android.processing.org/</a><br>
-- Processing Python : <a href="https://py.processing.org/" target="_blank" rel="noopener noreffer ">https://py.processing.org/</a></p>]]></description></item><item><title>eugeneyan/applied-ml</title><link>https://blog.emecas.net/posts/2021-01-19-eugeneyan-applied-ml/</link><pubDate>Tue, 19 Jan 2021 03:43:40 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2021-01-19-eugeneyan-applied-ml/</guid><description><![CDATA[<p>eugeneyan/applied-ml<br>
+- Processing Python : <a href="https://py.processing.org/" target="_blank" rel="noopener noreffer ">https://py.processing.org/</a></p>]]></description>
+</item>
+<item>
+    <title>eugeneyan/applied-ml</title>
+    <link>http://localhost:1313/posts/2021-01-19-eugeneyan-applied-ml/</link>
+    <pubDate>Tue, 19 Jan 2021 03:43:40 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2021-01-19-eugeneyan-applied-ml/</guid>
+    <description><![CDATA[<p>eugeneyan/applied-ml<br>
 📚 Papers &amp; tech blogs by companies sharing their work on data science &amp; machine learning in production.<br>
 Repository by eugeneyan, created in 2020, with 30,893 stars and 4,059 forks. License: MIT. Starred on 2021-01-19.<br>
 <a href="https://github.com/eugeneyan/applied-ml" target="_blank" rel="noopener noreffer ">https://github.com/eugeneyan/applied-ml</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2021-01-19: <a href="https://github.com/eugeneyan/applied-ml" target="_blank" rel="noopener noreffer ">eugeneyan/applied-ml</a>.</em></p>]]></description></item><item><title>IEEE P2881 - Standard for Learning Metadata</title><link>https://blog.emecas.net/posts/2020-12-23-ieee-p2881-standard-for-learning-metadata/</link><pubDate>Wed, 23 Dec 2020 19:08:42 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-12-23-ieee-p2881-standard-for-learning-metadata/</guid><description><![CDATA[<p>IEEE P2881 - Standard for Learning Metadata Working Group<br>
+<p><em>Source: starred on GitHub on 2021-01-19: <a href="https://github.com/eugeneyan/applied-ml" target="_blank" rel="noopener noreffer ">eugeneyan/applied-ml</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>IEEE P2881 - Standard for Learning Metadata</title>
+    <link>http://localhost:1313/posts/2020-12-23-ieee-p2881-standard-for-learning-metadata/</link>
+    <pubDate>Wed, 23 Dec 2020 19:08:42 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-12-23-ieee-p2881-standard-for-learning-metadata/</guid>
+    <description><![CDATA[<p>IEEE P2881 - Standard for Learning Metadata Working Group<br>
 <a href="https://sagroups.ieee.org/2881/" target="_blank" rel="noopener noreffer ">https://sagroups.ieee.org/2881/</a><br>
 Sponsoring Society and Standards Committee: IEEE Computer Society/ Learning Technology Standards Committee (C/LTSC)</p>
 <p>Title:<br>
@@ -51,10 +126,21 @@ Standard for Learning Metadata</p>
 This standard intentionally builds on the IEEE 1484.12.1 standard but is explorative to new learning paradigms and modern technology practices.<br>
 This standard will specify a conceptual data schema that defines the structure of a metadata instance.<br>
 This conceptual data schema specifies the data elements which compose a metadata instance for multiple learning types.<br>
-This standard does not define how a learning technology system implements the data schema.</p>]]></description></item><item><title>soulmachine/machine-learning-cheat-sheet</title><link>https://blog.emecas.net/posts/2020-11-10-soulmachine-machine-learning-cheat-sheet/</link><pubDate>Tue, 10 Nov 2020 17:54:15 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-11-10-soulmachine-machine-learning-cheat-sheet/</guid><description><![CDATA[<p>soulmachine/machine-learning-cheat-sheet<br>
+This standard does not define how a learning technology system implements the data schema.</p>]]></description>
+</item>
+<item>
+    <title>soulmachine/machine-learning-cheat-sheet</title>
+    <link>http://localhost:1313/posts/2020-11-10-soulmachine-machine-learning-cheat-sheet/</link>
+    <pubDate>Tue, 10 Nov 2020 17:54:15 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-11-10-soulmachine-machine-learning-cheat-sheet/</guid>
+    <description><![CDATA[<p>soulmachine/machine-learning-cheat-sheet<br>
 Classical equations and diagrams in machine learning<br>
 TeX repository by soulmachine, created in 2013, with 8,044 stars and 1,325 forks. Starred on 2020-11-10.<br>
 Homepage: <a href="http://soulmachine.me" target="_blank" rel="noopener noreffer ">http://soulmachine.me</a><br>
 <a href="https://github.com/soulmachine/machine-learning-cheat-sheet" target="_blank" rel="noopener noreffer ">https://github.com/soulmachine/machine-learning-cheat-sheet</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-11-10: <a href="https://github.com/soulmachine/machine-learning-cheat-sheet" target="_blank" rel="noopener noreffer ">soulmachine/machine-learning-cheat-sheet</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2020-11-10: <a href="https://github.com/soulmachine/machine-learning-cheat-sheet" target="_blank" rel="noopener noreffer ">soulmachine/machine-learning-cheat-sheet</a>.</em></p>]]></description>
+</item>
+</channel>
+</rss>

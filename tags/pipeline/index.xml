@@ -1,17 +1,47 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Pipeline - Tag - My Notes</title><link>https://blog.emecas.net/tags/pipeline/</link><description>Pipeline - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 13 Nov 2026 16:54:38 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/pipeline/" rel="self" type="application/rss+xml"/><item><title>ai-ml-workshops/EventDriven_AgenticArchitecture</title><link>https://blog.emecas.net/posts/2026-11-13-ai-ml-workshops-eventdriven-agenticarchitecture/</link><pubDate>Fri, 13 Nov 2026 16:54:38 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-13-ai-ml-workshops-eventdriven-agenticarchitecture/</guid><description><![CDATA[<p>ai-ml-workshops/EventDriven_AgenticArchitecture<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Pipeline - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/pipeline/</link>
+        <description>Pipeline - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 13 Nov 2026 16:54:38 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/pipeline/" rel="self" type="application/rss+xml" /><item>
+    <title>ai-ml-workshops/EventDriven_AgenticArchitecture</title>
+    <link>http://localhost:1313/posts/2026-11-13-ai-ml-workshops-eventdriven-agenticarchitecture/</link>
+    <pubDate>Fri, 13 Nov 2026 16:54:38 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-11-13-ai-ml-workshops-eventdriven-agenticarchitecture/</guid>
+    <description><![CDATA[<p>ai-ml-workshops/EventDriven_AgenticArchitecture<br>
 Basic example of a simple data pipeline<br>
 Java repository by ai-ml-workshops, created in 2026, with 6 stars and 8 forks. Starred on 2026-11-13.<br>
 <a href="https://github.com/ai-ml-workshops/EventDriven_AgenticArchitecture" target="_blank" rel="noopener noreffer ">https://github.com/ai-ml-workshops/EventDriven_AgenticArchitecture</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-11-13: <a href="https://github.com/ai-ml-workshops/EventDriven_AgenticArchitecture" target="_blank" rel="noopener noreffer ">ai-ml-workshops/EventDriven_AgenticArchitecture</a>.</em></p>]]></description></item><item><title>nsadawi/ML-DataEng-Pipelines</title><link>https://blog.emecas.net/posts/2024-05-21-nsadawi-ml-dataeng-pipelines/</link><pubDate>Tue, 21 May 2024 16:19:45 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-05-21-nsadawi-ml-dataeng-pipelines/</guid><description><![CDATA[<p>nsadawi/ML-DataEng-Pipelines<br>
+<p><em>Source: starred on GitHub on 2026-11-13: <a href="https://github.com/ai-ml-workshops/EventDriven_AgenticArchitecture" target="_blank" rel="noopener noreffer ">ai-ml-workshops/EventDriven_AgenticArchitecture</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>nsadawi/ML-DataEng-Pipelines</title>
+    <link>http://localhost:1313/posts/2024-05-21-nsadawi-ml-dataeng-pipelines/</link>
+    <pubDate>Tue, 21 May 2024 16:19:45 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-05-21-nsadawi-ml-dataeng-pipelines/</guid>
+    <description><![CDATA[<p>nsadawi/ML-DataEng-Pipelines<br>
 To show the usefulness of data engineering and ML pipelines.<br>
 Jupyter Notebook repository by nsadawi, created in 2022, with 61 stars and 66 forks. Starred on 2024-05-21.<br>
 <a href="https://github.com/nsadawi/ML-DataEng-Pipelines" target="_blank" rel="noopener noreffer ">https://github.com/nsadawi/ML-DataEng-Pipelines</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2024-05-21: <a href="https://github.com/nsadawi/ML-DataEng-Pipelines" target="_blank" rel="noopener noreffer ">nsadawi/ML-DataEng-Pipelines</a>.</em></p>]]></description></item><item><title>brentlaster/cdpjdocs</title><link>https://blog.emecas.net/posts/2017-08-01-brentlaster-cdpjdocs/</link><pubDate>Tue, 01 Aug 2017 19:51:35 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-08-01-brentlaster-cdpjdocs/</guid><description><![CDATA[<p>brentlaster/cdpjdocs</p>
+<p><em>Source: starred on GitHub on 2024-05-21: <a href="https://github.com/nsadawi/ML-DataEng-Pipelines" target="_blank" rel="noopener noreffer ">nsadawi/ML-DataEng-Pipelines</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>brentlaster/cdpjdocs</title>
+    <link>http://localhost:1313/posts/2017-08-01-brentlaster-cdpjdocs/</link>
+    <pubDate>Tue, 01 Aug 2017 19:51:35 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-08-01-brentlaster-cdpjdocs/</guid>
+    <description><![CDATA[<p>brentlaster/cdpjdocs</p>
 <p>Docs for Creating a Deployment Pipeline with Jenkins training</p>
 <p>Lab guides and setup documents, as PDF and Word files, for Brent Laster&rsquo;s training on building a deployment pipeline with Jenkins, and for his Git and Jenkins 2 workshops (the repository).</p>
 <p>Repository by brentlaster, created in 2017, with 20 stars and 21 forks. Starred on 2017-08-01.<br>
 <a href="https://github.com/brentlaster/cdpjdocs" target="_blank" rel="noopener noreffer ">https://github.com/brentlaster/cdpjdocs</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2017-08-01: <a href="https://github.com/brentlaster/cdpjdocs" target="_blank" rel="noopener noreffer ">brentlaster/cdpjdocs</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2017-08-01: <a href="https://github.com/brentlaster/cdpjdocs" target="_blank" rel="noopener noreffer ">brentlaster/cdpjdocs</a>.</em></p>]]></description>
+</item>
+</channel>
+</rss>

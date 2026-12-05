@@ -1,58 +1,144 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Code - Tag - My Notes</title><link>https://blog.emecas.net/tags/code/</link><description>Code - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 23 Nov 2026 19:40:58 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/code/" rel="self" type="application/rss+xml"/><item><title>VoltAgent/awesome-agent-skills</title><link>https://blog.emecas.net/posts/2026-11-23-voltagent-awesome-agent-skills/</link><pubDate>Mon, 23 Nov 2026 19:40:58 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-23-voltagent-awesome-agent-skills/</guid><description><![CDATA[<p>VoltAgent/awesome-agent-skills<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Code - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/code/</link>
+        <description>Code - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 23 Nov 2026 19:40:58 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/code/" rel="self" type="application/rss+xml" /><item>
+    <title>VoltAgent/awesome-agent-skills</title>
+    <link>http://localhost:1313/posts/2026-11-23-voltagent-awesome-agent-skills/</link>
+    <pubDate>Mon, 23 Nov 2026 19:40:58 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-11-23-voltagent-awesome-agent-skills/</guid>
+    <description><![CDATA[<p>VoltAgent/awesome-agent-skills<br>
 A curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.<br>
 Repository by VoltAgent, created in 2025, with 37,517 stars and 4,221 forks. License: MIT. Starred on 2026-11-23.<br>
 Homepage: <a href="https://mobile-starterkit.getdesign.md/" target="_blank" rel="noopener noreffer ">https://mobile-starterkit.getdesign.md/</a><br>
 <a href="https://github.com/VoltAgent/awesome-agent-skills" target="_blank" rel="noopener noreffer ">https://github.com/VoltAgent/awesome-agent-skills</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-11-23: <a href="https://github.com/VoltAgent/awesome-agent-skills" target="_blank" rel="noopener noreffer ">VoltAgent/awesome-agent-skills</a>.</em></p>]]></description></item><item><title>conorbronsdon/avoid-ai-writing</title><link>https://blog.emecas.net/posts/2026-11-22-conorbronsdon-avoid-ai-writing/</link><pubDate>Sun, 22 Nov 2026 03:42:56 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-22-conorbronsdon-avoid-ai-writing/</guid><description><![CDATA[<p>conorbronsdon/avoid-ai-writing<br>
+<p><em>Source: starred on GitHub on 2026-11-23: <a href="https://github.com/VoltAgent/awesome-agent-skills" target="_blank" rel="noopener noreffer ">VoltAgent/awesome-agent-skills</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>conorbronsdon/avoid-ai-writing</title>
+    <link>http://localhost:1313/posts/2026-11-22-conorbronsdon-avoid-ai-writing/</link>
+    <pubDate>Sun, 22 Nov 2026 03:42:56 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-11-22-conorbronsdon-avoid-ai-writing/</guid>
+    <description><![CDATA[<p>conorbronsdon/avoid-ai-writing<br>
 Skill that audits and rewrites content to remove AI writing patterns. Use it with your favorite agents including Claude Code, OpenClaw, Codex, and Hermes.<br>
 JavaScript repository by conorbronsdon, created in 2026, with 5,997 stars and 496 forks. License: MIT. Starred on 2026-11-22.<br>
 Homepage: <a href="https://chainofthought.show/go/avoid-ai-writing/" target="_blank" rel="noopener noreffer ">https://chainofthought.show/go/avoid-ai-writing/</a><br>
 <a href="https://github.com/conorbronsdon/avoid-ai-writing" target="_blank" rel="noopener noreffer ">https://github.com/conorbronsdon/avoid-ai-writing</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-11-22: <a href="https://github.com/conorbronsdon/avoid-ai-writing" target="_blank" rel="noopener noreffer ">conorbronsdon/avoid-ai-writing</a>.</em></p>]]></description></item><item><title>aaif-goose/goose</title><link>https://blog.emecas.net/posts/2026-08-31-aaif-goose-goose/</link><pubDate>Mon, 31 Aug 2026 18:55:00 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-08-31-aaif-goose-goose/</guid><description><![CDATA[<p>aaif-goose/goose<br>
+<p><em>Source: starred on GitHub on 2026-11-22: <a href="https://github.com/conorbronsdon/avoid-ai-writing" target="_blank" rel="noopener noreffer ">conorbronsdon/avoid-ai-writing</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>aaif-goose/goose</title>
+    <link>http://localhost:1313/posts/2026-08-31-aaif-goose-goose/</link>
+    <pubDate>Mon, 31 Aug 2026 18:55:00 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-08-31-aaif-goose-goose/</guid>
+    <description><![CDATA[<p>aaif-goose/goose<br>
 an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM<br>
 Rust repository by aaif-goose, created in 2024, with 56,440 stars and 6,576 forks. License: Apache-2.0. Starred on 2026-08-31.<br>
 Homepage: <a href="https://goose-docs.ai/" target="_blank" rel="noopener noreffer ">https://goose-docs.ai/</a><br>
 <a href="https://github.com/aaif-goose/goose" target="_blank" rel="noopener noreffer ">https://github.com/aaif-goose/goose</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-08-31: <a href="https://github.com/aaif-goose/goose" target="_blank" rel="noopener noreffer ">aaif-goose/goose</a>.</em></p>]]></description></item><item><title>fastapi/fastapi</title><link>https://blog.emecas.net/posts/2026-08-24-fastapi-fastapi/</link><pubDate>Mon, 24 Aug 2026 20:13:40 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-08-24-fastapi-fastapi/</guid><description><![CDATA[<p>fastapi/fastapi<br>
+<p><em>Source: starred on GitHub on 2026-08-31: <a href="https://github.com/aaif-goose/goose" target="_blank" rel="noopener noreffer ">aaif-goose/goose</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>fastapi/fastapi</title>
+    <link>http://localhost:1313/posts/2026-08-24-fastapi-fastapi/</link>
+    <pubDate>Mon, 24 Aug 2026 20:13:40 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-08-24-fastapi-fastapi/</guid>
+    <description><![CDATA[<p>fastapi/fastapi<br>
 FastAPI framework, high performance, easy to learn, fast to code, ready for production<br>
 Python repository by fastapi, created in 2018, with 105,161 stars and 10,423 forks. License: MIT. Starred on 2026-08-24.<br>
 Homepage: <a href="https://fastapi.tiangolo.com/" target="_blank" rel="noopener noreffer ">https://fastapi.tiangolo.com/</a><br>
 <a href="https://github.com/fastapi/fastapi" target="_blank" rel="noopener noreffer ">https://github.com/fastapi/fastapi</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-08-24: <a href="https://github.com/fastapi/fastapi" target="_blank" rel="noopener noreffer ">fastapi/fastapi</a>.</em></p>]]></description></item><item><title>ZED: I’m moving on from VS Code — and this is the open-source editor I'm switching to</title><link>https://blog.emecas.net/posts/2025-10-26-zed-im-moving-on-from-vs-code-and-this-is-the-open-source-ed/</link><pubDate>Sun, 26 Oct 2025 23:12:10 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2025-10-26-zed-im-moving-on-from-vs-code-and-this-is-the-open-source-ed/</guid><description><![CDATA[<p>ZED: I’m moving on from VS Code — and this is the open-source editor I&rsquo;m switching to<br>
+<p><em>Source: starred on GitHub on 2026-08-24: <a href="https://github.com/fastapi/fastapi" target="_blank" rel="noopener noreffer ">fastapi/fastapi</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>ZED: I’m moving on from VS Code — and this is the open-source editor I&#39;m switching to</title>
+    <link>http://localhost:1313/posts/2025-10-26-zed-im-moving-on-from-vs-code-and-this-is-the-open-source-ed/</link>
+    <pubDate>Sun, 26 Oct 2025 23:12:10 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2025-10-26-zed-im-moving-on-from-vs-code-and-this-is-the-open-source-ed/</guid>
+    <description><![CDATA[<p>ZED: I’m moving on from VS Code — and this is the open-source editor I&rsquo;m switching to<br>
 <a href="https://www.xda-developers.com/moving-on-from-vs-code-open-source-editor-switching-to/" target="_blank" rel="noopener noreffer ">https://www.xda-developers.com/moving-on-from-vs-code-open-source-editor-switching-to/</a></p>
 <p>Issue #200 in emecas/commitit, open, opened on 2025-10-26.<br>
 <a href="https://github.com/emecas/commitit/issues/200" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/200</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/200" target="_blank" rel="noopener noreffer ">#200</a> in emecas/commitit, opened on 2025-10-26.</em></p>]]></description></item><item><title>ed-donner/choose_llm</title><link>https://blog.emecas.net/posts/2024-12-06-ed-donner-choose-llm/</link><pubDate>Fri, 06 Dec 2024 17:07:50 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-12-06-ed-donner-choose-llm/</guid><description><![CDATA[<p>ed-donner/choose_llm<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/200" target="_blank" rel="noopener noreffer ">#200</a> in emecas/commitit, opened on 2025-10-26.</em></p>]]></description>
+</item>
+<item>
+    <title>ed-donner/choose_llm</title>
+    <link>http://localhost:1313/posts/2024-12-06-ed-donner-choose-llm/</link>
+    <pubDate>Fri, 06 Dec 2024 17:07:50 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-12-06-ed-donner-choose-llm/</guid>
+    <description><![CDATA[<p>ed-donner/choose_llm<br>
 Companion code to my class Choosing the Right LLM<br>
 Jupyter Notebook repository by ed-donner, created in 2024, with 83 stars and 88 forks. License: MIT. Starred on 2024-12-06.<br>
 <a href="https://github.com/ed-donner/choose_llm" target="_blank" rel="noopener noreffer ">https://github.com/ed-donner/choose_llm</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2024-12-06: <a href="https://github.com/ed-donner/choose_llm" target="_blank" rel="noopener noreffer ">ed-donner/choose_llm</a>.</em></p>]]></description></item><item><title>haruiz/geminiworkshop</title><link>https://blog.emecas.net/posts/2024-09-22-haruiz-geminiworkshop/</link><pubDate>Sun, 22 Sep 2024 01:25:46 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-09-22-haruiz-geminiworkshop/</guid><description><![CDATA[<p>haruiz/geminiworkshop<br>
+<p><em>Source: starred on GitHub on 2024-12-06: <a href="https://github.com/ed-donner/choose_llm" target="_blank" rel="noopener noreffer ">ed-donner/choose_llm</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>haruiz/geminiworkshop</title>
+    <link>http://localhost:1313/posts/2024-09-22-haruiz-geminiworkshop/</link>
+    <pubDate>Sun, 22 Sep 2024 01:25:46 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-09-22-haruiz-geminiworkshop/</guid>
+    <description><![CDATA[<p>haruiz/geminiworkshop<br>
 This repository contains the code for a workshop on Generative AI using Gemini.<br>
 Jupyter Notebook repository by haruiz, created in 2024, with 11 stars and 3 forks. Starred on 2024-09-22.<br>
 <a href="https://github.com/haruiz/geminiworkshop" target="_blank" rel="noopener noreffer ">https://github.com/haruiz/geminiworkshop</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2024-09-22: <a href="https://github.com/haruiz/geminiworkshop" target="_blank" rel="noopener noreffer ">haruiz/geminiworkshop</a>.</em></p>]]></description></item><item><title>ToolJet/ToolJet</title><link>https://blog.emecas.net/posts/2024-05-27-tooljet-tooljet/</link><pubDate>Mon, 27 May 2024 17:15:49 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-05-27-tooljet-tooljet/</guid><description><![CDATA[<p>ToolJet/ToolJet<br>
+<p><em>Source: starred on GitHub on 2024-09-22: <a href="https://github.com/haruiz/geminiworkshop" target="_blank" rel="noopener noreffer ">haruiz/geminiworkshop</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>ToolJet/ToolJet</title>
+    <link>http://localhost:1313/posts/2024-05-27-tooljet-tooljet/</link>
+    <pubDate>Mon, 27 May 2024 17:15:49 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-05-27-tooljet-tooljet/</guid>
+    <description><![CDATA[<p>ToolJet/ToolJet<br>
 Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Build visually, from a prompt, or from Claude Code, Codex and Cursor over MCP 🚀<br>
 HTML repository by ToolJet, created in 2021, with 41,219 stars and 5,507 forks. License: AGPL-3.0. Starred on 2024-05-27.<br>
 Homepage: <a href="https://tooljet.com" target="_blank" rel="noopener noreffer ">https://tooljet.com</a><br>
 <a href="https://github.com/ToolJet/ToolJet" target="_blank" rel="noopener noreffer ">https://github.com/ToolJet/ToolJet</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2024-05-27: <a href="https://github.com/ToolJet/ToolJet" target="_blank" rel="noopener noreffer ">ToolJet/ToolJet</a>.</em></p>]]></description></item><item><title>kousen/java_upgrade</title><link>https://blog.emecas.net/posts/2024-05-22-kousen-java-upgrade/</link><pubDate>Wed, 22 May 2024 15:00:59 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-05-22-kousen-java-upgrade/</guid><description><![CDATA[<p>kousen/java_upgrade<br>
+<p><em>Source: starred on GitHub on 2024-05-27: <a href="https://github.com/ToolJet/ToolJet" target="_blank" rel="noopener noreffer ">ToolJet/ToolJet</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>kousen/java_upgrade</title>
+    <link>http://localhost:1313/posts/2024-05-22-kousen-java-upgrade/</link>
+    <pubDate>Wed, 22 May 2024 15:00:59 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-05-22-kousen-java-upgrade/</guid>
+    <description><![CDATA[<p>kousen/java_upgrade<br>
 Code for Java upgrade workshop<br>
 Java repository by kousen, created in 2016, with 164 stars and 192 forks. License: MIT. Starred on 2024-05-22.<br>
 <a href="https://github.com/kousen/java_upgrade" target="_blank" rel="noopener noreffer ">https://github.com/kousen/java_upgrade</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2024-05-22: <a href="https://github.com/kousen/java_upgrade" target="_blank" rel="noopener noreffer ">kousen/java_upgrade</a>.</em></p>]]></description></item><item><title>Predictive test selection to ensure reliable code changes - Engineering at Meta</title><link>https://blog.emecas.net/posts/2024-04-09-predictive-test-selection-to-ensure-reliable-code-changes-en/</link><pubDate>Tue, 09 Apr 2024 18:45:52 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-04-09-predictive-test-selection-to-ensure-reliable-code-changes-en/</guid><description><![CDATA[<p>Predictive test selection to ensure reliable code changes - Engineering at Meta<br>
+<p><em>Source: starred on GitHub on 2024-05-22: <a href="https://github.com/kousen/java_upgrade" target="_blank" rel="noopener noreffer ">kousen/java_upgrade</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Predictive test selection to ensure reliable code changes - Engineering at Meta</title>
+    <link>http://localhost:1313/posts/2024-04-09-predictive-test-selection-to-ensure-reliable-code-changes-en/</link>
+    <pubDate>Tue, 09 Apr 2024 18:45:52 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-04-09-predictive-test-selection-to-ensure-reliable-code-changes-en/</guid>
+    <description><![CDATA[<p>Predictive test selection to ensure reliable code changes - Engineering at Meta<br>
 <a href="https://engineering.fb.com/2018/11/21/developer-tools/predictive-test-selection/" target="_blank" rel="noopener noreffer ">https://engineering.fb.com/2018/11/21/developer-tools/predictive-test-selection/</a></p>
 <p>Comment on 2024-04-09:<br>
 Paper: <a href="https://arxiv.org/abs/1810.05286" target="_blank" rel="noopener noreffer ">https://arxiv.org/abs/1810.05286</a></p>
 <p>Issue #157 in emecas/commitit, open, opened on 2024-04-09.<br>
 <a href="https://github.com/emecas/commitit/issues/157" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/157</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/157" target="_blank" rel="noopener noreffer ">#157</a> in emecas/commitit, opened on 2024-04-09.</em></p>]]></description></item></channel></rss>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/157" target="_blank" rel="noopener noreffer ">#157</a> in emecas/commitit, opened on 2024-04-09.</em></p>]]></description>
+</item>
+</channel>
+</rss>

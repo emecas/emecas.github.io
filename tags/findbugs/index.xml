@@ -1,13 +1,35 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Findbugs - Tag - My Notes</title><link>https://blog.emecas.net/tags/findbugs/</link><description>Findbugs - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 23 Nov 2017 12:53:58 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/findbugs/" rel="self" type="application/rss+xml"/><item><title>spotbugs/spotbugs</title><link>https://blog.emecas.net/posts/2017-11-23-spotbugs-spotbugs/</link><pubDate>Thu, 23 Nov 2017 12:53:58 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-11-23-spotbugs-spotbugs/</guid><description><![CDATA[<p>spotbugs/spotbugs</p>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Findbugs - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/findbugs/</link>
+        <description>Findbugs - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 23 Nov 2017 12:53:58 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/findbugs/" rel="self" type="application/rss+xml" /><item>
+    <title>spotbugs/spotbugs</title>
+    <link>http://localhost:1313/posts/2017-11-23-spotbugs-spotbugs/</link>
+    <pubDate>Thu, 23 Nov 2017 12:53:58 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-11-23-spotbugs-spotbugs/</guid>
+    <description><![CDATA[<p>spotbugs/spotbugs</p>
 <p><a class="note-image note-image-logo" href="https://spotbugs.github.io/" title="https://spotbugs.github.io/"></a></p>
 <p>SpotBugs is FindBugs&rsquo; successor. A tool for static analysis to look for bugs in Java code.</p>
 <p>It carries on from FindBugs, where FindBugs left off (its README): <a href="https://github.com/findbugsproject/findbugs" target="_blank" rel="noopener noreffer ">https://github.com/findbugsproject/findbugs</a> <a class="star-note-link" href="/posts/2017-11-23-findbugsproject-findbugs/" title="findbugsproject/findbugs: my star note">★&nbsp;star&nbsp;note</a>. Another analyzer starred the same day: <a href="https://github.com/pmd/pmd" target="_blank" rel="noopener noreffer ">https://github.com/pmd/pmd</a> <a class="star-note-link" href="/posts/2017-11-23-pmd-pmd/" title="pmd/pmd: my star note">★&nbsp;star&nbsp;note</a>.</p>
 <p>Java repository by spotbugs, created in 2016, with 3,967 stars and 698 forks. License: LGPL-2.1. Starred on 2017-11-23.<br>
 Homepage: <a href="https://spotbugs.github.io/" target="_blank" rel="noopener noreffer ">https://spotbugs.github.io/</a><br>
-<a href="https://github.com/spotbugs/spotbugs" target="_blank" rel="noopener noreffer ">https://github.com/spotbugs/spotbugs</a></p>]]></description></item><item><title>findbugsproject/findbugs</title><link>https://blog.emecas.net/posts/2017-11-23-findbugsproject-findbugs/</link><pubDate>Thu, 23 Nov 2017 12:53:27 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-11-23-findbugsproject-findbugs/</guid><description><![CDATA[<p>findbugsproject/findbugs</p>
+<a href="https://github.com/spotbugs/spotbugs" target="_blank" rel="noopener noreffer ">https://github.com/spotbugs/spotbugs</a></p>]]></description>
+</item>
+<item>
+    <title>findbugsproject/findbugs</title>
+    <link>http://localhost:1313/posts/2017-11-23-findbugsproject-findbugs/</link>
+    <pubDate>Thu, 23 Nov 2017 12:53:27 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-11-23-findbugsproject-findbugs/</guid>
+    <description><![CDATA[<p>findbugsproject/findbugs</p>
 <p>The new home of the FindBugs project</p>
 <p>FindBugs, the static analysis tool that looks for bugs in Java bytecode, is no longer developed (its README). Its work continues in SpotBugs: <a href="https://github.com/spotbugs/spotbugs" target="_blank" rel="noopener noreffer ">https://github.com/spotbugs/spotbugs</a> <a class="star-note-link" href="/posts/2017-11-23-spotbugs-spotbugs/" title="spotbugs/spotbugs: my star note">★&nbsp;star&nbsp;note</a>. Another analyzer starred the same day: <a href="https://github.com/pmd/pmd" target="_blank" rel="noopener noreffer ">https://github.com/pmd/pmd</a> <a class="star-note-link" href="/posts/2017-11-23-pmd-pmd/" title="pmd/pmd: my star note">★&nbsp;star&nbsp;note</a>.</p>
 <p>Java repository by findbugsproject, created in 2015, with 782 stars and 186 forks. Starred on 2017-11-23.<br>
 <a href="https://github.com/findbugsproject/findbugs" target="_blank" rel="noopener noreffer ">https://github.com/findbugsproject/findbugs</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2017-11-23: <a href="https://github.com/findbugsproject/findbugs" target="_blank" rel="noopener noreffer ">findbugsproject/findbugs</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2017-11-23: <a href="https://github.com/findbugsproject/findbugs" target="_blank" rel="noopener noreffer ">findbugsproject/findbugs</a>.</em></p>]]></description>
+</item>
+</channel>
+</rss>

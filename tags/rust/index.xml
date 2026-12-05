@@ -1,49 +1,124 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Rust - Tag - My Notes</title><link>https://blog.emecas.net/tags/rust/</link><description>Rust - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 17 Nov 2026 18:08:06 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/rust/" rel="self" type="application/rss+xml"/><item><title>Kiri : A Docker Desktop Replacement in Rust That Starts Containers in 2.5 Milliseconds</title><link>https://blog.emecas.net/posts/2026-11-17-kiri-a-docker-desktop-replacement-in-rust-that-starts-contai/</link><pubDate>Tue, 17 Nov 2026 18:08:06 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-17-kiri-a-docker-desktop-replacement-in-rust-that-starts-contai/</guid><description><![CDATA[<p>Kiri : A Docker Desktop Replacement in Rust That Starts Containers in 2.5 Milliseconds<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Rust - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/rust/</link>
+        <description>Rust - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 17 Nov 2026 18:08:06 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/rust/" rel="self" type="application/rss+xml" /><item>
+    <title>Kiri : A Docker Desktop Replacement in Rust That Starts Containers in 2.5 Milliseconds</title>
+    <link>http://localhost:1313/posts/2026-11-17-kiri-a-docker-desktop-replacement-in-rust-that-starts-contai/</link>
+    <pubDate>Tue, 17 Nov 2026 18:08:06 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-11-17-kiri-a-docker-desktop-replacement-in-rust-that-starts-contai/</guid>
+    <description><![CDATA[<p>Kiri : A Docker Desktop Replacement in Rust That Starts Containers in 2.5 Milliseconds<br>
 Project Description</p>
 <p>View on GitHub: <a href="https://github.com/libracoder/kiri?utm_source=opensourceprojects.dev&amp;ref=opensourceprojects.dev" target="_blank" rel="noopener noreffer ">https://github.com/libracoder/kiri?utm_source=opensourceprojects.dev&ref=opensourceprojects.dev</a> <a class="star-note-link" href="/posts/2026-11-17-libracoder-kiri/" title="libracoder/kiri: my star note">★&nbsp;star&nbsp;note</a></p>
 <p>A Docker Desktop Replacement in Rust That Starts Containers in 2.5 Milliseconds</p>
 <p>If you&rsquo;ve ever waited for Docker Desktop to wake up, spin up its VM, and finally get around to running your container, you know the feeling. You open a terminal, type</p>
 <p>docker run</p>
-<p>, and then sit there while your machine thinks about it. Kiri is a bet that this doesn&rsquo;t have to be how it works—it&rsquo;s a lightweight container runtime written in Rust that aims to replace Docker Desktop and OrbStack without the weight.</p>]]></description></item><item><title>libracoder/kiri</title><link>https://blog.emecas.net/posts/2026-11-17-libracoder-kiri/</link><pubDate>Tue, 17 Nov 2026 12:59:20 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-17-libracoder-kiri/</guid><description><![CDATA[<p>libracoder/kiri<br>
+<p>, and then sit there while your machine thinks about it. Kiri is a bet that this doesn&rsquo;t have to be how it works—it&rsquo;s a lightweight container runtime written in Rust that aims to replace Docker Desktop and OrbStack without the weight.</p>]]></description>
+</item>
+<item>
+    <title>libracoder/kiri</title>
+    <link>http://localhost:1313/posts/2026-11-17-libracoder-kiri/</link>
+    <pubDate>Tue, 17 Nov 2026 12:59:20 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-11-17-libracoder-kiri/</guid>
+    <description><![CDATA[<p>libracoder/kiri<br>
 A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative<br>
 Rust repository by libracoder, created in 2026, with 11,718 stars and 547 forks. License: Apache-2.0. Starred on 2026-11-17.<br>
 Homepage: <a href="https://runkiri.com" target="_blank" rel="noopener noreffer ">https://runkiri.com</a><br>
 <a href="https://github.com/libracoder/kiri" target="_blank" rel="noopener noreffer ">https://github.com/libracoder/kiri</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-11-17: <a href="https://github.com/libracoder/kiri" target="_blank" rel="noopener noreffer ">libracoder/kiri</a>.</em></p>]]></description></item><item><title>fabio-rovai/open-ontologies</title><link>https://blog.emecas.net/posts/2026-10-10-fabio-rovai-open-ontologies/</link><pubDate>Sat, 10 Oct 2026 01:29:23 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-10-10-fabio-rovai-open-ontologies/</guid><description><![CDATA[<p>fabio-rovai/open-ontologies<br>
+<p><em>Source: starred on GitHub on 2026-11-17: <a href="https://github.com/libracoder/kiri" target="_blank" rel="noopener noreffer ">libracoder/kiri</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>fabio-rovai/open-ontologies</title>
+    <link>http://localhost:1313/posts/2026-10-10-fabio-rovai-open-ontologies/</link>
+    <pubDate>Sat, 10 Oct 2026 01:29:23 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-10-10-fabio-rovai-open-ontologies/</guid>
+    <description><![CDATA[<p>fabio-rovai/open-ontologies<br>
 Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.<br>
 Rust repository by fabio-rovai, created in 2026, with 2,870 stars and 323 forks. License: MIT. Starred on 2026-10-10.<br>
 Homepage: <a href="https://tesseractsemantics.com" target="_blank" rel="noopener noreffer ">https://tesseractsemantics.com</a><br>
 <a href="https://github.com/fabio-rovai/open-ontologies" target="_blank" rel="noopener noreffer ">https://github.com/fabio-rovai/open-ontologies</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-10-10: <a href="https://github.com/fabio-rovai/open-ontologies" target="_blank" rel="noopener noreffer ">fabio-rovai/open-ontologies</a>.</em></p>]]></description></item><item><title>aaif-goose/goose</title><link>https://blog.emecas.net/posts/2026-08-31-aaif-goose-goose/</link><pubDate>Mon, 31 Aug 2026 18:55:00 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-08-31-aaif-goose-goose/</guid><description><![CDATA[<p>aaif-goose/goose<br>
+<p><em>Source: starred on GitHub on 2026-10-10: <a href="https://github.com/fabio-rovai/open-ontologies" target="_blank" rel="noopener noreffer ">fabio-rovai/open-ontologies</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>aaif-goose/goose</title>
+    <link>http://localhost:1313/posts/2026-08-31-aaif-goose-goose/</link>
+    <pubDate>Mon, 31 Aug 2026 18:55:00 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-08-31-aaif-goose-goose/</guid>
+    <description><![CDATA[<p>aaif-goose/goose<br>
 an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM<br>
 Rust repository by aaif-goose, created in 2024, with 56,440 stars and 6,576 forks. License: Apache-2.0. Starred on 2026-08-31.<br>
 Homepage: <a href="https://goose-docs.ai/" target="_blank" rel="noopener noreffer ">https://goose-docs.ai/</a><br>
 <a href="https://github.com/aaif-goose/goose" target="_blank" rel="noopener noreffer ">https://github.com/aaif-goose/goose</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-08-31: <a href="https://github.com/aaif-goose/goose" target="_blank" rel="noopener noreffer ">aaif-goose/goose</a>.</em></p>]]></description></item><item><title>xai-org/grok-build</title><link>https://blog.emecas.net/posts/2026-07-18-xai-org-grok-build/</link><pubDate>Sat, 18 Jul 2026 00:00:02 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-07-18-xai-org-grok-build/</guid><description><![CDATA[<p>xai-org/grok-build<br>
+<p><em>Source: starred on GitHub on 2026-08-31: <a href="https://github.com/aaif-goose/goose" target="_blank" rel="noopener noreffer ">aaif-goose/goose</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>xai-org/grok-build</title>
+    <link>http://localhost:1313/posts/2026-07-18-xai-org-grok-build/</link>
+    <pubDate>Sat, 18 Jul 2026 00:00:02 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-07-18-xai-org-grok-build/</guid>
+    <description><![CDATA[<p>xai-org/grok-build<br>
 SpaceXAI&rsquo;s coding agent harness and TUI. Fullscreen, mouse interactive, extensible.<br>
 Rust repository by xai-org, created in 2026, with 27,739 stars and 5,244 forks. License: Apache-2.0. Starred on 2026-07-18.<br>
 <a href="https://github.com/xai-org/grok-build" target="_blank" rel="noopener noreffer ">https://github.com/xai-org/grok-build</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-07-18: <a href="https://github.com/xai-org/grok-build" target="_blank" rel="noopener noreffer ">xai-org/grok-build</a>.</em></p>]]></description></item><item><title>perstarkse/minne</title><link>https://blog.emecas.net/posts/2026-03-15-perstarkse-minne/</link><pubDate>Sun, 15 Mar 2026 18:16:03 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-03-15-perstarkse-minne/</guid><description><![CDATA[<p>perstarkse/minne<br>
+<p><em>Source: starred on GitHub on 2026-07-18: <a href="https://github.com/xai-org/grok-build" target="_blank" rel="noopener noreffer ">xai-org/grok-build</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>perstarkse/minne</title>
+    <link>http://localhost:1313/posts/2026-03-15-perstarkse-minne/</link>
+    <pubDate>Sun, 15 Mar 2026 18:16:03 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-03-15-perstarkse-minne/</guid>
+    <description><![CDATA[<p>perstarkse/minne<br>
 Minne, a read-it-later &amp; personal knowledge management solution<br>
 Rust repository by perstarkse, created in 2025, with 266 stars and 11 forks. License: AGPL-3.0. Starred on 2026-03-15.<br>
 <a href="https://github.com/perstarkse/minne" target="_blank" rel="noopener noreffer ">https://github.com/perstarkse/minne</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-03-15: <a href="https://github.com/perstarkse/minne" target="_blank" rel="noopener noreffer ">perstarkse/minne</a>.</em></p>]]></description></item><item><title>Python has a friend in Rust | InfoWorld</title><link>https://blog.emecas.net/posts/2025-10-25-python-has-a-friend-in-rust-infoworld/</link><pubDate>Sat, 25 Oct 2025 14:54:18 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2025-10-25-python-has-a-friend-in-rust-infoworld/</guid><description><![CDATA[<p>Python has a friend in Rust | InfoWorld<br>
+<p><em>Source: starred on GitHub on 2026-03-15: <a href="https://github.com/perstarkse/minne" target="_blank" rel="noopener noreffer ">perstarkse/minne</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Python has a friend in Rust | InfoWorld</title>
+    <link>http://localhost:1313/posts/2025-10-25-python-has-a-friend-in-rust-infoworld/</link>
+    <pubDate>Sat, 25 Oct 2025 14:54:18 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2025-10-25-python-has-a-friend-in-rust-infoworld/</guid>
+    <description><![CDATA[<p>Python has a friend in Rust | InfoWorld<br>
 <a href="https://www.infoworld.com/article/4078252/python-has-a-friend-in-rust.html" target="_blank" rel="noopener noreffer ">https://www.infoworld.com/article/4078252/python-has-a-friend-in-rust.html</a></p>
 <p>Issue #196 in emecas/commitit, open, opened on 2025-10-25.<br>
 <a href="https://github.com/emecas/commitit/issues/196" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/196</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/196" target="_blank" rel="noopener noreffer ">#196</a> in emecas/commitit, opened on 2025-10-25.</em></p>]]></description></item><item><title>Automattic/harper</title><link>https://blog.emecas.net/posts/2025-06-21-automattic-harper/</link><pubDate>Sat, 21 Jun 2025 01:39:45 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2025-06-21-automattic-harper/</guid><description><![CDATA[<p>Automattic/harper<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/196" target="_blank" rel="noopener noreffer ">#196</a> in emecas/commitit, opened on 2025-10-25.</em></p>]]></description>
+</item>
+<item>
+    <title>Automattic/harper</title>
+    <link>http://localhost:1313/posts/2025-06-21-automattic-harper/</link>
+    <pubDate>Sat, 21 Jun 2025 01:39:45 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2025-06-21-automattic-harper/</guid>
+    <description><![CDATA[<p>Automattic/harper<br>
 Offline, privacy-first grammar checker. Fast, open-source, Rust-powered<br>
 Rust repository by Automattic, created in 2023, with 17,575 stars and 815 forks. License: Apache-2.0. Starred on 2025-06-21.<br>
 Homepage: <a href="https://writewithharper.com" target="_blank" rel="noopener noreffer ">https://writewithharper.com</a><br>
 <a href="https://github.com/Automattic/harper" target="_blank" rel="noopener noreffer ">https://github.com/Automattic/harper</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2025-06-21: <a href="https://github.com/Automattic/harper" target="_blank" rel="noopener noreffer ">Automattic/harper</a>.</em></p>]]></description></item><item><title>Oha</title><link>https://blog.emecas.net/posts/2024-10-18-oha/</link><pubDate>Fri, 18 Oct 2024 13:08:24 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-10-18-oha/</guid><description><![CDATA[<p>oha<br>
+<p><em>Source: starred on GitHub on 2025-06-21: <a href="https://github.com/Automattic/harper" target="_blank" rel="noopener noreffer ">Automattic/harper</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Oha</title>
+    <link>http://localhost:1313/posts/2024-10-18-oha/</link>
+    <pubDate>Fri, 18 Oct 2024 13:08:24 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-10-18-oha/</guid>
+    <description><![CDATA[<p>oha<br>
 <a href="https://github.com/hatoo/oha" target="_blank" rel="noopener noreffer ">https://github.com/hatoo/oha</a><br>
 Ohayou(おはよう), HTTP load generator, inspired by rakyll/hey with tui animation.</p>
 <p>oha is a tiny program that sends some load to a web application and show realtime tui inspired by rakyll/hey.</p>
@@ -62,10 +137,21 @@ Successfully verified installer hash<br>
 Starting package install&hellip;<br>
 Path environment variable modified; restart your shell to use the new value.<br>
 Command line alias added: &ldquo;oha&rdquo;<br>
-Successfully installed</p>]]></description></item><item><title>starship/starship</title><link>https://blog.emecas.net/posts/2021-01-12-starship-starship/</link><pubDate>Tue, 12 Jan 2021 13:43:07 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2021-01-12-starship-starship/</guid><description><![CDATA[<p>starship/starship<br>
+Successfully installed</p>]]></description>
+</item>
+<item>
+    <title>starship/starship</title>
+    <link>http://localhost:1313/posts/2021-01-12-starship-starship/</link>
+    <pubDate>Tue, 12 Jan 2021 13:43:07 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2021-01-12-starship-starship/</guid>
+    <description><![CDATA[<p>starship/starship<br>
 ☄🌌️ The minimal, blazing-fast, and infinitely customizable prompt for any shell!<br>
 Rust repository by starship, created in 2019, with 60,686 stars and 2,843 forks. License: ISC. Starred on 2021-01-12.<br>
 Homepage: <a href="https://starship.rs" target="_blank" rel="noopener noreffer ">https://starship.rs</a><br>
 <a href="https://github.com/starship/starship" target="_blank" rel="noopener noreffer ">https://github.com/starship/starship</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2021-01-12: <a href="https://github.com/starship/starship" target="_blank" rel="noopener noreffer ">starship/starship</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2021-01-12: <a href="https://github.com/starship/starship" target="_blank" rel="noopener noreffer ">starship/starship</a>.</em></p>]]></description>
+</item>
+</channel>
+</rss>

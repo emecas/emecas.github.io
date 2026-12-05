@@ -1,9 +1,28 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Key - Tag - My Notes</title><link>https://blog.emecas.net/tags/key/</link><description>Key - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 28 Apr 2024 23:45:29 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/key/" rel="self" type="application/rss+xml"/><item><title>OKRs (Objetives and Key Results) vs KPIs (Key Performance Indicators)</title><link>https://blog.emecas.net/posts/2024-04-28-okrs-objetives-and-key-results-vs-kpis-key-performance-indic/</link><pubDate>Sun, 28 Apr 2024 23:45:29 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-04-28-okrs-objetives-and-key-results-vs-kpis-key-performance-indic/</guid><description><![CDATA[<p>OKRs (Objetives and Key Results) vs KPIs (Key Performance Indicators)<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Key - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/key/</link>
+        <description>Key - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 28 Apr 2024 23:45:29 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/key/" rel="self" type="application/rss+xml" /><item>
+    <title>OKRs (Objetives and Key Results) vs KPIs (Key Performance Indicators)</title>
+    <link>http://localhost:1313/posts/2024-04-28-okrs-objetives-and-key-results-vs-kpis-key-performance-indic/</link>
+    <pubDate>Sun, 28 Apr 2024 23:45:29 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-04-28-okrs-objetives-and-key-results-vs-kpis-key-performance-indic/</guid>
+    <description><![CDATA[<p>OKRs (Objetives and Key Results) vs KPIs (Key Performance Indicators)<br>
 <a href="https://www.linkedin.com/posts/marcellvollmer_kpis-success-entrepreneur-activity-7190222421738631168-B4xE?utm_source=share&amp;utm_medium=member_android" target="_blank" rel="noopener noreffer ">https://www.linkedin.com/posts/marcellvollmer_kpis-success-entrepreneur-activity-7190222421738631168-B4xE?utm_source=share&utm_medium=member_android</a></p>
 <p>Issue #169 in emecas/commitit, open, opened on 2024-04-28.<br>
 <a href="https://github.com/emecas/commitit/issues/169" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/169</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/169" target="_blank" rel="noopener noreffer ">#169</a> in emecas/commitit, opened on 2024-04-28.</em></p>]]></description></item><item><title>[LU] Cultural Change and Inspiring Leadership</title><link>https://blog.emecas.net/posts/2024-04-22-lu-cultural-change-and-inspiring-leadership/</link><pubDate>Mon, 22 Apr 2024 14:52:22 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-04-22-lu-cultural-change-and-inspiring-leadership/</guid><description><![CDATA[<p>[LU] Cultural Change and Inspiring Leadership<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/169" target="_blank" rel="noopener noreffer ">#169</a> in emecas/commitit, opened on 2024-04-28.</em></p>]]></description>
+</item>
+<item>
+    <title>[LU] Cultural Change and Inspiring Leadership</title>
+    <link>http://localhost:1313/posts/2024-04-22-lu-cultural-change-and-inspiring-leadership/</link>
+    <pubDate>Mon, 22 Apr 2024 14:52:22 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-04-22-lu-cultural-change-and-inspiring-leadership/</guid>
+    <description><![CDATA[<p>[LU] Cultural Change and Inspiring Leadership<br>
 - Focus Groups</p>
 <p>- key themes</p>
 <p>Decision/goal transparency<br>
@@ -25,18 +44,43 @@ Lifelong Learning<br>
 Authentic Cristian Culture<br>
 Mission-driven Excellence<br>
 Engaged Community<br>
-Stewardship and Service</p>]]></description></item><item><title>kovacshuni/koauth</title><link>https://blog.emecas.net/posts/2019-03-14-kovacshuni-koauth/</link><pubDate>Thu, 14 Mar 2019 12:22:21 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-03-14-kovacshuni-koauth/</guid><description><![CDATA[<p>kovacshuni/koauth<br>
-:closed_lock_with_key: OAuth 1.0a provider and consumer library for Scala &amp; Java, storage independent/pluggable, async/reactive, designed to be used within a completely RESTful API.<br>
-Scala repository by kovacshuni, created in 2014, with 37 stars and 12 forks. License: Apache-2.0. Starred on 2019-03-14.<br>
-<a href="https://github.com/kovacshuni/koauth" target="_blank" rel="noopener noreffer ">https://github.com/kovacshuni/koauth</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-03-14: <a href="https://github.com/kovacshuni/koauth" target="_blank" rel="noopener noreffer ">kovacshuni/koauth</a>.</em></p>]]></description></item><item><title>jcndoitt/ApiKeyTool</title><link>https://blog.emecas.net/posts/2019-03-14-jcndoitt-apikeytool/</link><pubDate>Thu, 14 Mar 2019 12:17:45 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-03-14-jcndoitt-apikeytool/</guid><description><![CDATA[<p>jcndoitt/ApiKeyTool<br>
-Java App using Spring Security to Generate API Key and Encode it using BCrypt<br>
-Java repository by jcndoitt, created in 2018, with 2 stars and 0 forks. Starred on 2019-03-14.<br>
-<a href="https://github.com/jcndoitt/ApiKeyTool" target="_blank" rel="noopener noreffer ">https://github.com/jcndoitt/ApiKeyTool</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-03-14: <a href="https://github.com/jcndoitt/ApiKeyTool" target="_blank" rel="noopener noreffer ">jcndoitt/ApiKeyTool</a>.</em></p>]]></description></item><item><title>antkorwin/xsync</title><link>https://blog.emecas.net/posts/2018-12-14-antkorwin-xsync/</link><pubDate>Fri, 14 Dec 2018 03:12:31 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-12-14-antkorwin-xsync/</guid><description><![CDATA[<p>antkorwin/xsync</p>
+Stewardship and Service</p>]]></description>
+</item>
+<item>
+    <title>kovacshuni/koauth</title>
+    <link>http://localhost:1313/posts/2019-03-14-kovacshuni-koauth/</link>
+    <pubDate>Thu, 14 Mar 2019 12:22:21 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-03-14-kovacshuni-koauth/</guid>
+    <description><![CDATA[<p>kovacshuni/koauth</p>
+<p>:closed_lock_with_key: OAuth 1.0a provider and consumer library for Scala &amp; Java, storage independent/pluggable, async/reactive, designed to be used within a completely RESTful API.</p>
+<p>Its author considers it outdated and obsolete: it was archived once and unarchived only to release a Scala 2.13 version. Samples for consumers and providers, in Scala and Java, are in koauth-samples (its README).</p>
+<p>Scala repository by kovacshuni, created in 2014, with 37 stars and 12 forks. License: Apache-2.0. Starred on 2019-03-14.<br>
+<a href="https://github.com/kovacshuni/koauth" target="_blank" rel="noopener noreffer ">https://github.com/kovacshuni/koauth</a></p>]]></description>
+</item>
+<item>
+    <title>jcndoitt/ApiKeyTool</title>
+    <link>http://localhost:1313/posts/2019-03-14-jcndoitt-apikeytool/</link>
+    <pubDate>Thu, 14 Mar 2019 12:17:45 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-03-14-jcndoitt-apikeytool/</guid>
+    <description><![CDATA[<p>jcndoitt/ApiKeyTool</p>
+<p>Java App using Spring Security to Generate API Key and Encode it using BCrypt</p>
+<p>One Java class used from the command line: -g generates a random key, 256 bits by default, -e encodes a string with BCrypt and -v checks a plain text against its encoded form, with the key length and BCrypt&rsquo;s strength as options (the repository).</p>
+<p>Java repository by jcndoitt, created in 2018, with 2 stars and 0 forks. Starred on 2019-03-14.<br>
+<a href="https://github.com/jcndoitt/ApiKeyTool" target="_blank" rel="noopener noreffer ">https://github.com/jcndoitt/ApiKeyTool</a></p>]]></description>
+</item>
+<item>
+    <title>antkorwin/xsync</title>
+    <link>http://localhost:1313/posts/2018-12-14-antkorwin-xsync/</link>
+    <pubDate>Fri, 14 Dec 2018 03:12:31 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2018-12-14-antkorwin-xsync/</guid>
+    <description><![CDATA[<p>antkorwin/xsync</p>
 <p>Tools for the synchronization on the instance of key.</p>
 <p>XSync gives you a lock for a value rather than for an object: threads that synchronize on equal keys wait for each other even when the key objects are different instances. It is a small Java library that fits in as a Spring bean (its README).</p>
 <p>Java repository by antkorwin, created in 2018, with 81 stars and 25 forks. License: Apache-2.0. Starred on 2018-12-14.<br>
-<a href="https://github.com/antkorwin/xsync" target="_blank" rel="noopener noreffer ">https://github.com/antkorwin/xsync</a></p>]]></description></item></channel></rss>
+<a href="https://github.com/antkorwin/xsync" target="_blank" rel="noopener noreffer ">https://github.com/antkorwin/xsync</a></p>]]></description>
+</item>
+</channel>
+</rss>

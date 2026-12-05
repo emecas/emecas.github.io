@@ -1,14 +1,41 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Comparison - Tag - My Notes</title><link>https://blog.emecas.net/tags/comparison/</link><description>Comparison - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 29 Nov 2023 03:54:37 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/comparison/" rel="self" type="application/rss+xml"/><item><title>Perforce VS Git: A Comprehensive Comparison</title><link>https://blog.emecas.net/posts/2023-11-29-perforce-vs-git-a-comprehensive-comparison/</link><pubDate>Wed, 29 Nov 2023 03:54:37 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-11-29-perforce-vs-git-a-comprehensive-comparison/</guid><description><![CDATA[<p>Perforce VS Git: A Comprehensive Comparison<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Comparison - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/comparison/</link>
+        <description>Comparison - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 29 Nov 2023 03:54:37 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/comparison/" rel="self" type="application/rss+xml" /><item>
+    <title>Perforce VS Git: A Comprehensive Comparison</title>
+    <link>http://localhost:1313/posts/2023-11-29-perforce-vs-git-a-comprehensive-comparison/</link>
+    <pubDate>Wed, 29 Nov 2023 03:54:37 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2023-11-29-perforce-vs-git-a-comprehensive-comparison/</guid>
+    <description><![CDATA[<p>Perforce VS Git: A Comprehensive Comparison<br>
 <a href="https://marketsplash.com/tutorials/git/perforce-vs-git/" target="_blank" rel="noopener noreffer ">https://marketsplash.com/tutorials/git/perforce-vs-git/</a></p>
 <p>Issue #135 in emecas/commitit, open, opened on 2023-11-29.<br>
 <a href="https://github.com/emecas/commitit/issues/135" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/135</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/135" target="_blank" rel="noopener noreffer ">#135</a> in emecas/commitit, opened on 2023-11-29.</em></p>]]></description></item><item><title>c-guntur/jvms-compare</title><link>https://blog.emecas.net/posts/2021-02-17-c-guntur-jvms-compare/</link><pubDate>Wed, 17 Feb 2021 14:54:55 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2021-02-17-c-guntur-jvms-compare/</guid><description><![CDATA[<p>c-guntur/jvms-compare<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/135" target="_blank" rel="noopener noreffer ">#135</a> in emecas/commitit, opened on 2023-11-29.</em></p>]]></description>
+</item>
+<item>
+    <title>c-guntur/jvms-compare</title>
+    <link>http://localhost:1313/posts/2021-02-17-c-guntur-jvms-compare/</link>
+    <pubDate>Wed, 17 Feb 2021 14:54:55 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2021-02-17-c-guntur-jvms-compare/</guid>
+    <description><![CDATA[<p>c-guntur/jvms-compare<br>
 JVM comparisons - using benchmarks<br>
 Java repository by c-guntur, created in 2019, with 20 stars and 5 forks. Starred on 2021-02-17.<br>
 <a href="https://github.com/c-guntur/jvms-compare" target="_blank" rel="noopener noreffer ">https://github.com/c-guntur/jvms-compare</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2021-02-17: <a href="https://github.com/c-guntur/jvms-compare" target="_blank" rel="noopener noreffer ">c-guntur/jvms-compare</a>.</em></p>]]></description></item><item><title>Discovery Services Consul vs. Eureka vs. Zookeeper vs. Zuul</title><link>https://blog.emecas.net/posts/2019-08-11-discovery-services-consul-vs-eureka-vs-zookeeper-vs-zuul/</link><pubDate>Sun, 11 Aug 2019 14:29:00 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-08-11-discovery-services-consul-vs-eureka-vs-zookeeper-vs-zuul/</guid><description><![CDATA[<p>Discovery Services Consul vs. Eureka vs. Zookeeper vs. Zuul</p>
+<p><em>Source: starred on GitHub on 2021-02-17: <a href="https://github.com/c-guntur/jvms-compare" target="_blank" rel="noopener noreffer ">c-guntur/jvms-compare</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Discovery Services Consul vs. Eureka vs. Zookeeper vs. Zuul</title>
+    <link>http://localhost:1313/posts/2019-08-11-discovery-services-consul-vs-eureka-vs-zookeeper-vs-zuul/</link>
+    <pubDate>Sun, 11 Aug 2019 14:29:00 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-08-11-discovery-services-consul-vs-eureka-vs-zookeeper-vs-zuul/</guid>
+    <description><![CDATA[<p>Discovery Services Consul vs. Eureka vs. Zookeeper vs. Zuul</p>
 <p>Consul vs. Eureka<br>
 <a href="https://www.consul.io/intro/vs/eureka.html" target="_blank" rel="noopener noreffer ">https://www.consul.io/intro/vs/eureka.html</a></p>
 <p>Comparison of Spring Cloud with Eureka vs. Consul.io<br>
@@ -24,12 +51,31 @@ Java repository by c-guntur, created in 2019, with 20 stars and 5 forks. Starred
 <p>What is the role of Zookeeper vs Eureka for microservices?<br>
 <a href="https://stackoverflow.com/questions/48635782/what-is-the-role-of-zookeeper-vs-eureka-for-microservices" target="_blank" rel="noopener noreffer ">https://stackoverflow.com/questions/48635782/what-is-the-role-of-zookeeper-vs-eureka-for-microservices</a></p>
 <p>Spring Cloud: use consul instead of eureka for service discovery with zuul<br>
-<a href="https://stackoverflow.com/questions/36859433/spring-cloud-use-consul-instead-of-eureka-for-service-discovery-with-zuul" target="_blank" rel="noopener noreffer ">https://stackoverflow.com/questions/36859433/spring-cloud-use-consul-instead-of-eureka-for-service-discovery-with-zuul</a></p>]]></description></item><item><title>andrus/di-comparison</title><link>https://blog.emecas.net/posts/2018-04-03-andrus-di-comparison/</link><pubDate>Tue, 03 Apr 2018 01:46:30 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-04-03-andrus-di-comparison/</guid><description><![CDATA[<p>andrus/di-comparison</p>
+<a href="https://stackoverflow.com/questions/36859433/spring-cloud-use-consul-instead-of-eureka-for-service-discovery-with-zuul" target="_blank" rel="noopener noreffer ">https://stackoverflow.com/questions/36859433/spring-cloud-use-consul-instead-of-eureka-for-service-discovery-with-zuul</a></p>]]></description>
+</item>
+<item>
+    <title>andrus/di-comparison</title>
+    <link>http://localhost:1313/posts/2018-04-03-andrus-di-comparison/</link>
+    <pubDate>Tue, 03 Apr 2018 01:46:30 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2018-04-03-andrus-di-comparison/</guid>
+    <description><![CDATA[<p>andrus/di-comparison</p>
 <p>DI containers comparison</p>
 <p>The same small app built on seven dependency-injection containers (Bootique, Cayenne DI, Dagger, Guice, OpenWebBeans, Spring and Spring Boot) to compare jar sizes and start-up times. In its Java 21 run Dagger has the smallest jar and the fastest start, and Spring Boot the largest and the slowest (its README). Cayenne DI is part of Apache Cayenne: <a href="https://github.com/apache/cayenne" target="_blank" rel="noopener noreffer ">https://github.com/apache/cayenne</a> <a class="star-note-link" href="/posts/2017-10-11-apache-cayenne/" title="apache/cayenne: my star note">★&nbsp;star&nbsp;note</a>.</p>
 <p>Java repository by andrus, created in 2018, with 20 stars and 5 forks. Starred on 2018-04-03.<br>
-<a href="https://github.com/andrus/di-comparison" target="_blank" rel="noopener noreffer ">https://github.com/andrus/di-comparison</a></p>]]></description></item><item><title>Subversion vs. Git: Myths and Facts (by a subversion lover)</title><link>https://blog.emecas.net/posts/2017-01-10-subversion-vs-git-myths-and-facts-by-a-subversion-lover/</link><pubDate>Tue, 10 Jan 2017 12:13:30 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-01-10-subversion-vs-git-myths-and-facts-by-a-subversion-lover/</guid><description><![CDATA[<p>Subversion vs. Git: Myths and Facts (by a subversion lover)<br>
+<a href="https://github.com/andrus/di-comparison" target="_blank" rel="noopener noreffer ">https://github.com/andrus/di-comparison</a></p>]]></description>
+</item>
+<item>
+    <title>Subversion vs. Git: Myths and Facts (by a subversion lover)</title>
+    <link>http://localhost:1313/posts/2017-01-10-subversion-vs-git-myths-and-facts-by-a-subversion-lover/</link>
+    <pubDate>Tue, 10 Jan 2017 12:13:30 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-01-10-subversion-vs-git-myths-and-facts-by-a-subversion-lover/</guid>
+    <description><![CDATA[<p>Subversion vs. Git: Myths and Facts (by a subversion lover)<br>
 <a href="https://svnvsgit.com/" target="_blank" rel="noopener noreffer ">https://svnvsgit.com/</a><br>
 There are a number of Subversion vs. Git comparisons around the web and most of them are based on myths rather than facts. The list below is intended to bust some of these myths. Although it doesn&rsquo;t tell which version control system is better, it should help you to understand the actual state of affairs.</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/63e521173193dfa179d41964f48fe83deb818bde" target="_blank" rel="noopener noreffer "><code>63e5211</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/63e521173193dfa179d41964f48fe83deb818bde" target="_blank" rel="noopener noreffer "><code>63e5211</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

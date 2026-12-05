@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Opentsdb - Tag - My Notes</title><link>https://blog.emecas.net/tags/opentsdb/</link><description>Opentsdb - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 15 Dec 2017 18:33:33 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/tags/opentsdb/" rel="self" type="application/rss+xml"/><item><title>OpenTSDB - The modern time series database</title><link>https://blog.emecas.net/posts/2017-12-15-opentsdb-the-modern-time-series-database/</link><pubDate>Fri, 15 Dec 2017 18:33:33 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-12-15-opentsdb-the-modern-time-series-database/</guid><description><![CDATA[<p>OpenTSDB - The modern time series database.<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Opentsdb - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/opentsdb/</link>
+        <description>Opentsdb - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 15 Dec 2017 18:33:33 -0500</lastBuildDate><atom:link href="http://localhost:1313/tags/opentsdb/" rel="self" type="application/rss+xml" /><item>
+    <title>OpenTSDB - The modern time series database</title>
+    <link>http://localhost:1313/posts/2017-12-15-opentsdb-the-modern-time-series-database/</link>
+    <pubDate>Fri, 15 Dec 2017 18:33:33 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-12-15-opentsdb-the-modern-time-series-database/</guid>
+    <description><![CDATA[<p>OpenTSDB - The modern time series database.<br>
 <a href="http://opentsdb.net/" target="_blank" rel="noopener noreffer ">http://opentsdb.net/</a><br>
 OpenTSDB is a distributed, scalable Time Series Database (TSDB) written on<br>
 top of HBase.  OpenTSDB was written to address a common need: store, index<br>
@@ -8,4 +19,7 @@ and graphable.<br>
 Repo: <a href="https://github.com/OpenTSDB/opentsdb" target="_blank" rel="noopener noreffer ">https://github.com/OpenTSDB/opentsdb</a><br>
 REF: <a href="https://stackoverflow.com/questions/47644225/sending-spark-streaming-metrics-to-open-tsdb" target="_blank" rel="noopener noreffer ">https://stackoverflow.com/questions/47644225/sending-spark-streaming-metrics-to-open-tsdb</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/66bc4726da282157d612f2f3d00a115ead2af347" target="_blank" rel="noopener noreffer "><code>66bc472</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/66bc4726da282157d612f2f3d00a115ead2af347" target="_blank" rel="noopener noreffer "><code>66bc472</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

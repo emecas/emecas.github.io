@@ -1,40 +1,102 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Home - Tag - My Notes</title><link>https://blog.emecas.net/tags/home/</link><description>Home - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 10 Apr 2024 21:47:32 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/home/" rel="self" type="application/rss+xml"/><item><title>Commonhaus Foundation- Building a forever home for open source projects</title><link>https://blog.emecas.net/posts/2024-04-10-commonhaus-foundation-building-a-forever-home-for-open-sourc/</link><pubDate>Wed, 10 Apr 2024 21:47:32 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-04-10-commonhaus-foundation-building-a-forever-home-for-open-sourc/</guid><description><![CDATA[<p>Commonhaus Foundation- Building a forever home for open source projects<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Home - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/home/</link>
+        <description>Home - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 10 Apr 2024 21:47:32 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/home/" rel="self" type="application/rss+xml" /><item>
+    <title>Commonhaus Foundation- Building a forever home for open source projects</title>
+    <link>http://localhost:1313/posts/2024-04-10-commonhaus-foundation-building-a-forever-home-for-open-sourc/</link>
+    <pubDate>Wed, 10 Apr 2024 21:47:32 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-04-10-commonhaus-foundation-building-a-forever-home-for-open-sourc/</guid>
+    <description><![CDATA[<p>Commonhaus Foundation- Building a forever home for open source projects<br>
 <a href="https://www.commonhaus.org/" target="_blank" rel="noopener noreffer ">https://www.commonhaus.org/</a></p>
 <p>Issue #160 in emecas/commitit, open, opened on 2024-04-10.<br>
 <a href="https://github.com/emecas/commitit/issues/160" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/160</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/160" target="_blank" rel="noopener noreffer ">#160</a> in emecas/commitit, opened on 2024-04-10.</em></p>]]></description></item><item><title>Home - International Neighbors</title><link>https://blog.emecas.net/posts/2023-11-13-home-international-neighbors/</link><pubDate>Mon, 13 Nov 2023 23:46:33 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-11-13-home-international-neighbors/</guid><description><![CDATA[<p>Home - International Neighbors<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/160" target="_blank" rel="noopener noreffer ">#160</a> in emecas/commitit, opened on 2024-04-10.</em></p>]]></description>
+</item>
+<item>
+    <title>Home - International Neighbors</title>
+    <link>http://localhost:1313/posts/2023-11-13-home-international-neighbors/</link>
+    <pubDate>Mon, 13 Nov 2023 23:46:33 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2023-11-13-home-international-neighbors/</guid>
+    <description><![CDATA[<p>Home - International Neighbors<br>
 <a href="https://internationalneighbors.org/" target="_blank" rel="noopener noreffer ">https://internationalneighbors.org/</a></p>
 <p>Issue #132 in emecas/commitit, open, opened on 2023-11-13.<br>
 <a href="https://github.com/emecas/commitit/issues/132" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/132</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/132" target="_blank" rel="noopener noreffer ">#132</a> in emecas/commitit, opened on 2023-11-13.</em></p>]]></description></item><item><title>renovatebot/renovate</title><link>https://blog.emecas.net/posts/2023-09-07-renovatebot-renovate/</link><pubDate>Thu, 07 Sep 2023 22:30:29 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-09-07-renovatebot-renovate/</guid><description><![CDATA[<p>renovatebot/renovate<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/132" target="_blank" rel="noopener noreffer ">#132</a> in emecas/commitit, opened on 2023-11-13.</em></p>]]></description>
+</item>
+<item>
+    <title>renovatebot/renovate</title>
+    <link>http://localhost:1313/posts/2023-09-07-renovatebot-renovate/</link>
+    <pubDate>Thu, 07 Sep 2023 22:30:29 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2023-09-07-renovatebot-renovate/</guid>
+    <description><![CDATA[<p>renovatebot/renovate<br>
 Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io<br>
 TypeScript repository by renovatebot, created in 2016, with 23,363 stars and 3,496 forks. License: AGPL-3.0. Starred on 2023-09-07.<br>
 Homepage: <a href="https://mend.io/renovate" target="_blank" rel="noopener noreffer ">https://mend.io/renovate</a><br>
 <a href="https://github.com/renovatebot/renovate" target="_blank" rel="noopener noreffer ">https://github.com/renovatebot/renovate</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2023-09-07: <a href="https://github.com/renovatebot/renovate" target="_blank" rel="noopener noreffer ">renovatebot/renovate</a>.</em></p>]]></description></item><item><title>Involvement in IEEE Mentoring Program</title><link>https://blog.emecas.net/posts/2022-07-28-involvement-in-ieee-mentoring-program/</link><pubDate>Thu, 28 Jul 2022 20:06:23 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-07-28-involvement-in-ieee-mentoring-program/</guid><description><![CDATA[<p>Involvement in IEEE Mentoring Program<br>
+<p><em>Source: starred on GitHub on 2023-09-07: <a href="https://github.com/renovatebot/renovate" target="_blank" rel="noopener noreffer ">renovatebot/renovate</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Involvement in IEEE Mentoring Program</title>
+    <link>http://localhost:1313/posts/2022-07-28-involvement-in-ieee-mentoring-program/</link>
+    <pubDate>Thu, 28 Jul 2022 20:06:23 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2022-07-28-involvement-in-ieee-mentoring-program/</guid>
+    <description><![CDATA[<p>Involvement in IEEE Mentoring Program<br>
 References:</p>
 <p>- WEB - Home Membership : <a href="https://www.ieee.org/membership.htmlMentoring" target="_blank" rel="noopener noreffer ">https://www.ieee.org/membership.htmlMentoring</a><br>
 <a href="https://www.ieee.org/membership/mentoring.html" target="_blank" rel="noopener noreffer ">https://www.ieee.org/membership/mentoring.html</a></p>
 <p>- Definition<br>
-The IEEE Mentoring Program is an online program that facilitates the matching of IEEE members for the purpose of establishing a mentoring partnership. Participation in the program is completely voluntary and open to all IEEE members (all grades) and Society Affiliates. To participate in the IEEE Mentoring Program, visit IEEE Collabratec: <a href="https://ieee-collabratec.ieee.org/?utm_source=MGA&amp;utm_medium=Website&amp;utm_campaign=MentorProgram_41215&amp;utm_content=Link&amp;utm_term=Organic&amp;WT.mc_id=MGA_Website_Link_Organic_MentorProgram_41215%c2%ae" target="_blank" rel="noopener noreffer ">https://ieee-collabratec.ieee.org/?utm_source=MGA&utm_medium=Website&utm_campaign=MentorProgram_41215&utm_content=Link&utm_term=Organic&WT.mc_id=MGA_Website_Link_Organic_MentorProgram_41215®</a> and sign in with your IEEE Account.</p>]]></description></item><item><title>EthicalSource/ethicalsource.dev</title><link>https://blog.emecas.net/posts/2020-10-15-ethicalsource-ethicalsource-dev/</link><pubDate>Thu, 15 Oct 2020 06:07:13 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-15-ethicalsource-ethicalsource-dev/</guid><description><![CDATA[<p>EthicalSource/ethicalsource.dev<br>
+The IEEE Mentoring Program is an online program that facilitates the matching of IEEE members for the purpose of establishing a mentoring partnership. Participation in the program is completely voluntary and open to all IEEE members (all grades) and Society Affiliates. To participate in the IEEE Mentoring Program, visit IEEE Collabratec: <a href="https://ieee-collabratec.ieee.org/?utm_source=MGA&amp;utm_medium=Website&amp;utm_campaign=MentorProgram_41215&amp;utm_content=Link&amp;utm_term=Organic&amp;WT.mc_id=MGA_Website_Link_Organic_MentorProgram_41215%c2%ae" target="_blank" rel="noopener noreffer ">https://ieee-collabratec.ieee.org/?utm_source=MGA&utm_medium=Website&utm_campaign=MentorProgram_41215&utm_content=Link&utm_term=Organic&WT.mc_id=MGA_Website_Link_Organic_MentorProgram_41215®</a> and sign in with your IEEE Account.</p>]]></description>
+</item>
+<item>
+    <title>EthicalSource/ethicalsource.dev</title>
+    <link>http://localhost:1313/posts/2020-10-15-ethicalsource-ethicalsource-dev/</link>
+    <pubDate>Thu, 15 Oct 2020 06:07:13 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-10-15-ethicalsource-ethicalsource-dev/</guid>
+    <description><![CDATA[<p>EthicalSource/ethicalsource.dev<br>
 Home of the Organization for Ethical Source<br>
 HTML repository by EthicalSource, created in 2019, with 147 stars and 41 forks. Starred on 2020-10-15.<br>
 Homepage: <a href="https://ethicalsource.dev" target="_blank" rel="noopener noreffer ">https://ethicalsource.dev</a><br>
 <a href="https://github.com/EthicalSource/ethicalsource.dev" target="_blank" rel="noopener noreffer ">https://github.com/EthicalSource/ethicalsource.dev</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-10-15: <a href="https://github.com/EthicalSource/ethicalsource.dev" target="_blank" rel="noopener noreffer ">EthicalSource/ethicalsource.dev</a>.</em></p>]]></description></item><item><title>Comic Agile</title><link>https://blog.emecas.net/posts/2020-05-03-comic-agile/</link><pubDate>Sun, 03 May 2020 12:39:24 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-05-03-comic-agile/</guid><description><![CDATA[<p>Comic Agile<br>
+<p><em>Source: starred on GitHub on 2020-10-15: <a href="https://github.com/EthicalSource/ethicalsource.dev" target="_blank" rel="noopener noreffer ">EthicalSource/ethicalsource.dev</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Comic Agile</title>
+    <link>http://localhost:1313/posts/2020-05-03-comic-agile/</link>
+    <pubDate>Sun, 03 May 2020 12:39:24 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-05-03-comic-agile/</guid>
+    <description><![CDATA[<p>Comic Agile<br>
 <a href="http://www.comicagile.net" target="_blank" rel="noopener noreffer ">http://www.comicagile.net</a><br>
 when agility meets reality<br>
 by Luxshan Ratnaravi and Mikkel Noe-Nygaard<br>
 <a href="https://noe-nygaard.dk/comicagile/" target="_blank" rel="noopener noreffer ">https://noe-nygaard.dk/comicagile/</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/83dcd17964435b076f6beabe460686a4778b9e77" target="_blank" rel="noopener noreffer "><code>83dcd17</code></a> in My-Notes.</em></p>]]></description></item><item><title>findbugsproject/findbugs</title><link>https://blog.emecas.net/posts/2017-11-23-findbugsproject-findbugs/</link><pubDate>Thu, 23 Nov 2017 12:53:27 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-11-23-findbugsproject-findbugs/</guid><description><![CDATA[<p>findbugsproject/findbugs</p>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/83dcd17964435b076f6beabe460686a4778b9e77" target="_blank" rel="noopener noreffer "><code>83dcd17</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>findbugsproject/findbugs</title>
+    <link>http://localhost:1313/posts/2017-11-23-findbugsproject-findbugs/</link>
+    <pubDate>Thu, 23 Nov 2017 12:53:27 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-11-23-findbugsproject-findbugs/</guid>
+    <description><![CDATA[<p>findbugsproject/findbugs</p>
 <p>The new home of the FindBugs project</p>
 <p>FindBugs, the static analysis tool that looks for bugs in Java bytecode, is no longer developed (its README). Its work continues in SpotBugs: <a href="https://github.com/spotbugs/spotbugs" target="_blank" rel="noopener noreffer ">https://github.com/spotbugs/spotbugs</a> <a class="star-note-link" href="/posts/2017-11-23-spotbugs-spotbugs/" title="spotbugs/spotbugs: my star note">★&nbsp;star&nbsp;note</a>. Another analyzer starred the same day: <a href="https://github.com/pmd/pmd" target="_blank" rel="noopener noreffer ">https://github.com/pmd/pmd</a> <a class="star-note-link" href="/posts/2017-11-23-pmd-pmd/" title="pmd/pmd: my star note">★&nbsp;star&nbsp;note</a>.</p>
 <p>Java repository by findbugsproject, created in 2015, with 782 stars and 186 forks. Starred on 2017-11-23.<br>
 <a href="https://github.com/findbugsproject/findbugs" target="_blank" rel="noopener noreffer ">https://github.com/findbugsproject/findbugs</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2017-11-23: <a href="https://github.com/findbugsproject/findbugs" target="_blank" rel="noopener noreffer ">findbugsproject/findbugs</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2017-11-23: <a href="https://github.com/findbugsproject/findbugs" target="_blank" rel="noopener noreffer ">findbugsproject/findbugs</a>.</em></p>]]></description>
+</item>
+</channel>
+</rss>

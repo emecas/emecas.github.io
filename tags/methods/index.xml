@@ -1,7 +1,26 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Methods - Tag - My Notes</title><link>https://blog.emecas.net/tags/methods/</link><description>Methods - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 15 May 2020 22:13:55 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/methods/" rel="self" type="application/rss+xml"/><item><title>The Mikado Method</title><link>https://blog.emecas.net/posts/2020-05-15-the-mikado-method/</link><pubDate>Fri, 15 May 2020 22:13:55 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-05-15-the-mikado-method/</guid><description><![CDATA[<p>The Mikado Method<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Methods - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/methods/</link>
+        <description>Methods - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 15 May 2020 22:13:55 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/methods/" rel="self" type="application/rss+xml" /><item>
+    <title>The Mikado Method</title>
+    <link>http://localhost:1313/posts/2020-05-15-the-mikado-method/</link>
+    <pubDate>Fri, 15 May 2020 22:13:55 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-05-15-the-mikado-method/</guid>
+    <description><![CDATA[<p>The Mikado Method<br>
 The Mikado Method is a book written by the creators of this process. It describes a pragmatic, straightforward, and empirical method to plan and perform non-trivial technical improvements on an existing software system. The method has simple rules, but the applicability is vast. As you read, you&rsquo;ll practice a step-by-step system for identifying the scope and nature of your technical debt &hellip;</p>
 <p><a href="https://www.manning.com/books/the-mikado-method" target="_blank" rel="noopener noreffer ">https://www.manning.com/books/the-mikado-method</a></p>
-<p><a href="http://www.methodsandtools.com/archive/mikado.php" target="_blank" rel="noopener noreffer ">http://www.methodsandtools.com/archive/mikado.php</a></p>]]></description></item><item><title>Learn REST: A RESTful Tutorial</title><link>https://blog.emecas.net/posts/2019-03-06-learn-rest-a-restful-tutorial/</link><pubDate>Wed, 06 Mar 2019 15:58:13 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-03-06-learn-rest-a-restful-tutorial/</guid><description><![CDATA[<p>Learn REST: A RESTful Tutorial<br>
+<p><a href="http://www.methodsandtools.com/archive/mikado.php" target="_blank" rel="noopener noreffer ">http://www.methodsandtools.com/archive/mikado.php</a></p>]]></description>
+</item>
+<item>
+    <title>Learn REST: A RESTful Tutorial</title>
+    <link>http://localhost:1313/posts/2019-03-06-learn-rest-a-restful-tutorial/</link>
+    <pubDate>Wed, 06 Mar 2019 15:58:13 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-03-06-learn-rest-a-restful-tutorial/</guid>
+    <description><![CDATA[<p>Learn REST: A RESTful Tutorial<br>
 <a href="https://www.restapitutorial.com/" target="_blank" rel="noopener noreffer ">https://www.restapitutorial.com/</a></p>
 <p>RestApiTutorial.com is dedicated to tracking REST API best practices and making resources available<br>
 to enable quick reference and self education for the development crafts-person.<br>
@@ -10,10 +29,21 @@ We&rsquo;ll discuss both the art and science of creating REST Web services.</p>
 <a href="https://www.restapitutorial.com/httpstatuscodes.html" target="_blank" rel="noopener noreffer ">https://www.restapitutorial.com/httpstatuscodes.html</a><br>
 <a href="https://github.com/tfredrich/RestApiTutorial.com" target="_blank" rel="noopener noreffer ">https://github.com/tfredrich/RestApiTutorial.com</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/595205110477886c2d9c02324c48f6bf2b3e6c31" target="_blank" rel="noopener noreffer "><code>5952051</code></a> in My-Notes.</em></p>]]></description></item><item><title>40 Agile Methods in 40 Minutes</title><link>https://blog.emecas.net/posts/2016-12-28-40-agile-methods-in-40-minutes/</link><pubDate>Wed, 28 Dec 2016 15:54:59 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2016-12-28-40-agile-methods-in-40-minutes/</guid><description><![CDATA[<p>Scrum Australia 2014: 40 Agile Methods in 40 Minutes by Craig Smith<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/595205110477886c2d9c02324c48f6bf2b3e6c31" target="_blank" rel="noopener noreffer "><code>5952051</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>40 Agile Methods in 40 Minutes</title>
+    <link>http://localhost:1313/posts/2016-12-28-40-agile-methods-in-40-minutes/</link>
+    <pubDate>Wed, 28 Dec 2016 15:54:59 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2016-12-28-40-agile-methods-in-40-minutes/</guid>
+    <description><![CDATA[<p>Scrum Australia 2014: 40 Agile Methods in 40 Minutes by Craig Smith<br>
 Craig Smith&rsquo;s talk at Scrum Australia (21 October 2014): a fast tour of 40 agile methods and movements beyond Scrum, such as Mikado, Nonban and Vanguard, Holacracy, Drive and Stoos, so the team can pick the right tool for the problem. The post has the abstract; the slides are on SlideShare.<br>
 Blop post: <a href="https://craigsmith.id.au/2014/10/21/scrum-australia-2014-40-agile-methods-in-40-minutes/" target="_blank" rel="noopener noreffer ">https://craigsmith.id.au/2014/10/21/scrum-australia-2014-40-agile-methods-in-40-minutes/</a></p>
 <blockquote>
 <p>With 73% of the world using Scrum as their predominant Agile method, this session will open up your eyes to the many other Agile and edgy Agile methods and movements in the world today. For many, Agile is a toolbox of potential methods, practices and techniques, and like any good toolbox it is often more about using the right tool for the problem that will result in meaningful results.</p>
 <p>Huge recognition to Renee Troughton who created the basis for this talk as part of her Enterprise Transformation Meta Model work.</p>
-</blockquote>]]></description></item></channel></rss>
+</blockquote>]]></description>
+</item>
+</channel>
+</rss>

@@ -1,23 +1,66 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Git - Tag - My Notes</title><link>https://blog.emecas.net/tags/git/</link><description>Git - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 08 Apr 2026 11:02:51 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/git/" rel="self" type="application/rss+xml"/><item><title>jesseduffield/lazygit</title><link>https://blog.emecas.net/posts/2026-04-08-jesseduffield-lazygit/</link><pubDate>Wed, 08 Apr 2026 11:02:51 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-04-08-jesseduffield-lazygit/</guid><description><![CDATA[<p>jesseduffield/lazygit<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Git - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/git/</link>
+        <description>Git - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 08 Apr 2026 11:02:51 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/git/" rel="self" type="application/rss+xml" /><item>
+    <title>jesseduffield/lazygit</title>
+    <link>http://localhost:1313/posts/2026-04-08-jesseduffield-lazygit/</link>
+    <pubDate>Wed, 08 Apr 2026 11:02:51 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-04-08-jesseduffield-lazygit/</guid>
+    <description><![CDATA[<p>jesseduffield/lazygit<br>
 simple terminal UI for git commands<br>
 Go repository by jesseduffield, created in 2018, with 83,812 stars and 3,253 forks. License: MIT. Starred on 2026-04-08.<br>
 <a href="https://github.com/jesseduffield/lazygit" target="_blank" rel="noopener noreffer ">https://github.com/jesseduffield/lazygit</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-04-08: <a href="https://github.com/jesseduffield/lazygit" target="_blank" rel="noopener noreffer ">jesseduffield/lazygit</a>.</em></p>]]></description></item><item><title>joelparkerhenderson/git-commit-message</title><link>https://blog.emecas.net/posts/2024-06-01-joelparkerhenderson-git-commit-message/</link><pubDate>Sat, 01 Jun 2024 15:15:11 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-06-01-joelparkerhenderson-git-commit-message/</guid><description><![CDATA[<p>joelparkerhenderson/git-commit-message<br>
+<p><em>Source: starred on GitHub on 2026-04-08: <a href="https://github.com/jesseduffield/lazygit" target="_blank" rel="noopener noreffer ">jesseduffield/lazygit</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>joelparkerhenderson/git-commit-message</title>
+    <link>http://localhost:1313/posts/2024-06-01-joelparkerhenderson-git-commit-message/</link>
+    <pubDate>Sat, 01 Jun 2024 15:15:11 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-06-01-joelparkerhenderson-git-commit-message/</guid>
+    <description><![CDATA[<p>joelparkerhenderson/git-commit-message<br>
 Git commit message: how to write a great git commit message and commit template for version control<br>
 Repository by joelparkerhenderson, created in 2017, with 1,305 stars and 122 forks. Starred on 2024-06-01.<br>
 <a href="https://github.com/joelparkerhenderson/git-commit-message" target="_blank" rel="noopener noreffer ">https://github.com/joelparkerhenderson/git-commit-message</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2024-06-01: <a href="https://github.com/joelparkerhenderson/git-commit-message" target="_blank" rel="noopener noreffer ">joelparkerhenderson/git-commit-message</a>.</em></p>]]></description></item><item><title>skilldocs/git-ts</title><link>https://blog.emecas.net/posts/2024-05-07-skilldocs-git-ts/</link><pubDate>Tue, 07 May 2024 00:08:27 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-05-07-skilldocs-git-ts/</guid><description><![CDATA[<p>skilldocs/git-ts<br>
+<p><em>Source: starred on GitHub on 2024-06-01: <a href="https://github.com/joelparkerhenderson/git-commit-message" target="_blank" rel="noopener noreffer ">joelparkerhenderson/git-commit-message</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>skilldocs/git-ts</title>
+    <link>http://localhost:1313/posts/2024-05-07-skilldocs-git-ts/</link>
+    <pubDate>Tue, 07 May 2024 00:08:27 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-05-07-skilldocs-git-ts/</guid>
+    <description><![CDATA[<p>skilldocs/git-ts<br>
 Repository by skilldocs, created in 2021, with 14 stars and 14 forks. License: MIT. Starred on 2024-05-07.<br>
 <a href="https://github.com/skilldocs/git-ts" target="_blank" rel="noopener noreffer ">https://github.com/skilldocs/git-ts</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2024-05-07: <a href="https://github.com/skilldocs/git-ts" target="_blank" rel="noopener noreffer ">skilldocs/git-ts</a>.</em></p>]]></description></item><item><title>Perforce VS Git: A Comprehensive Comparison</title><link>https://blog.emecas.net/posts/2023-11-29-perforce-vs-git-a-comprehensive-comparison/</link><pubDate>Wed, 29 Nov 2023 03:54:37 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-11-29-perforce-vs-git-a-comprehensive-comparison/</guid><description><![CDATA[<p>Perforce VS Git: A Comprehensive Comparison<br>
+<p><em>Source: starred on GitHub on 2024-05-07: <a href="https://github.com/skilldocs/git-ts" target="_blank" rel="noopener noreffer ">skilldocs/git-ts</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Perforce VS Git: A Comprehensive Comparison</title>
+    <link>http://localhost:1313/posts/2023-11-29-perforce-vs-git-a-comprehensive-comparison/</link>
+    <pubDate>Wed, 29 Nov 2023 03:54:37 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2023-11-29-perforce-vs-git-a-comprehensive-comparison/</guid>
+    <description><![CDATA[<p>Perforce VS Git: A Comprehensive Comparison<br>
 <a href="https://marketsplash.com/tutorials/git/perforce-vs-git/" target="_blank" rel="noopener noreffer ">https://marketsplash.com/tutorials/git/perforce-vs-git/</a></p>
 <p>Issue #135 in emecas/commitit, open, opened on 2023-11-29.<br>
 <a href="https://github.com/emecas/commitit/issues/135" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/135</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/135" target="_blank" rel="noopener noreffer ">#135</a> in emecas/commitit, opened on 2023-11-29.</em></p>]]></description></item><item><title>HackMD</title><link>https://blog.emecas.net/posts/2020-12-09-hackmd/</link><pubDate>Wed, 09 Dec 2020 15:17:16 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-12-09-hackmd/</guid><description><![CDATA[<p>HackMD<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/135" target="_blank" rel="noopener noreffer ">#135</a> in emecas/commitit, opened on 2023-11-29.</em></p>]]></description>
+</item>
+<item>
+    <title>HackMD</title>
+    <link>http://localhost:1313/posts/2020-12-09-hackmd/</link>
+    <pubDate>Wed, 09 Dec 2020 15:17:16 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-12-09-hackmd/</guid>
+    <description><![CDATA[<p>HackMD<br>
 <a href="https://hackmd.io/home#" target="_blank" rel="noopener noreffer ">https://hackmd.io/home#</a><br>
 Get everyone on the same page with Markdown<br>
 Real-time collaborate on [personal | team | professional | technical | project ] documentation in markdown. Capture fleeting ideas and formalize tribal knowledge. 44</p>
@@ -28,34 +71,76 @@ Blazing fast real-time collaboration breaks the space between members. Change no
 Sharing is caring<br>
 Team workspace for bird’s-eye view over all team documents. Shared templates keep format and styling consistent.<br>
 Keep your secret (while sharing it)<br>
-Granular note permission settings and private image storage give you full control over how and with whom you share.</p>]]></description></item><item><title>.gitattributes</title><link>https://blog.emecas.net/posts/2020-02-11-gitattributes/</link><pubDate>Tue, 11 Feb 2020 00:28:20 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-11-gitattributes/</guid><description><![CDATA[<p>.gitattributes<br>
+Granular note permission settings and private image storage give you full control over how and with whom you share.</p>]]></description>
+</item>
+<item>
+    <title>.gitattributes</title>
+    <link>http://localhost:1313/posts/2020-02-11-gitattributes/</link>
+    <pubDate>Tue, 11 Feb 2020 00:28:20 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-02-11-gitattributes/</guid>
+    <description><![CDATA[<p>.gitattributes<br>
 Please Add .gitattributes To Your Git Repository</p>
 <p><a href="https://dev.to/deadlybyte/please-add-gitattributes-to-your-git-repository-1jld" target="_blank" rel="noopener noreffer ">https://dev.to/deadlybyte/please-add-gitattributes-to-your-git-repository-1jld</a></p>
 <p>Issue #5 in emecas/commitit, open, opened on 2020-02-11.<br>
 <a href="https://github.com/emecas/commitit/issues/5" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/5</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/5" target="_blank" rel="noopener noreffer ">#5</a> in emecas/commitit, opened on 2020-02-11.</em></p>]]></description></item><item><title>maks/MGit</title><link>https://blog.emecas.net/posts/2019-12-04-maks-mgit/</link><pubDate>Wed, 04 Dec 2019 14:31:26 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-12-04-maks-mgit/</guid><description><![CDATA[<p>maks/MGit<br>
-A Git client for Android.<br>
-Java repository by maks, created in 2016, with 1,591 stars and 211 forks. License: GPL-3.0. Starred on 2019-12-04.<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/5" target="_blank" rel="noopener noreffer ">#5</a> in emecas/commitit, opened on 2020-02-11.</em></p>]]></description>
+</item>
+<item>
+    <title>maks/MGit</title>
+    <link>http://localhost:1313/posts/2019-12-04-maks-mgit/</link>
+    <pubDate>Wed, 04 Dec 2019 14:31:26 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-12-04-maks-mgit/</guid>
+    <description><![CDATA[<p>maks/MGit</p>
+<p>A Git client for Android.</p>
+<p>MGit continues the SGit project, <a href="https://github.com/sheimi/SGit" target="_blank" rel="noopener noreffer ">https://github.com/sheimi/SGit</a> <a class="star-note-link" href="/posts/2019-12-04-sheimi-sgit/" title="sheimi/SGit: my star note">★&nbsp;star&nbsp;note</a>. It is on Google Play and F-Droid, needs Android 5.0 or later, and since version 1.5.7 edits files in an editor app of your choice instead of its own (its README).</p>
+<p>Java repository by maks, created in 2016, with 1,591 stars and 211 forks. License: GPL-3.0. Starred on 2019-12-04.<br>
 Homepage: <a href="https://manichord.com/projects/mgit.html" target="_blank" rel="noopener noreffer ">https://manichord.com/projects/mgit.html</a><br>
-<a href="https://github.com/maks/MGit" target="_blank" rel="noopener noreffer ">https://github.com/maks/MGit</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-12-04: <a href="https://github.com/maks/MGit" target="_blank" rel="noopener noreffer ">maks/MGit</a>.</em></p>]]></description></item><item><title>sheimi/SGit</title><link>https://blog.emecas.net/posts/2019-12-04-sheimi-sgit/</link><pubDate>Wed, 04 Dec 2019 14:31:22 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-12-04-sheimi-sgit/</guid><description><![CDATA[<p>sheimi/SGit<br>
-A Git client for Android.<br>
-Java repository by sheimi, created in 2013, with 379 stars and 113 forks. License: GPL-3.0. Starred on 2019-12-04.<br>
+<a href="https://github.com/maks/MGit" target="_blank" rel="noopener noreffer ">https://github.com/maks/MGit</a></p>]]></description>
+</item>
+<item>
+    <title>sheimi/SGit</title>
+    <link>http://localhost:1313/posts/2019-12-04-sheimi-sgit/</link>
+    <pubDate>Wed, 04 Dec 2019 14:31:22 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-12-04-sheimi-sgit/</guid>
+    <description><![CDATA[<p>sheimi/SGit</p>
+<p>A Git client for Android.</p>
+<p>No longer maintained: development continues in MGit (its README): <a href="https://github.com/maks/MGit" target="_blank" rel="noopener noreffer ">https://github.com/maks/MGit</a> <a class="star-note-link" href="/posts/2019-12-04-maks-mgit/" title="maks/MGit: my star note">★&nbsp;star&nbsp;note</a>. A fork is another star: <a href="https://github.com/phcoder/SGit" target="_blank" rel="noopener noreffer ">https://github.com/phcoder/SGit</a> <a class="star-note-link" href="/posts/2019-12-04-phcoder-sgit/" title="phcoder/SGit: my star note">★&nbsp;star&nbsp;note</a>. Its homepage link, tiny.cc/sgit, now leads to an unrelated site.</p>
+<p>Java repository by sheimi, created in 2013, with 379 stars and 113 forks. License: GPL-3.0. Starred on 2019-12-04.<br>
 Homepage: <a href="http://tiny.cc/sgit" target="_blank" rel="noopener noreffer ">http://tiny.cc/sgit</a><br>
 <a href="https://github.com/sheimi/SGit" target="_blank" rel="noopener noreffer ">https://github.com/sheimi/SGit</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2019-12-04: <a href="https://github.com/sheimi/SGit" target="_blank" rel="noopener noreffer ">sheimi/SGit</a>.</em></p>]]></description></item><item><title>phcoder/SGit</title><link>https://blog.emecas.net/posts/2019-12-04-phcoder-sgit/</link><pubDate>Wed, 04 Dec 2019 14:31:18 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-12-04-phcoder-sgit/</guid><description><![CDATA[<p>phcoder/SGit<br>
-A Git client for Android.<br>
-Java repository by phcoder, created in 2015, with 26 stars and 6 forks. License: GPL-3.0. Starred on 2019-12-04.<br>
+<p><em>Source: starred on GitHub on 2019-12-04: <a href="https://github.com/sheimi/SGit" target="_blank" rel="noopener noreffer ">sheimi/SGit</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>phcoder/SGit</title>
+    <link>http://localhost:1313/posts/2019-12-04-phcoder-sgit/</link>
+    <pubDate>Wed, 04 Dec 2019 14:31:18 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-12-04-phcoder-sgit/</guid>
+    <description><![CDATA[<p>phcoder/SGit</p>
+<p>A Git client for Android.</p>
+<p>A fork of SGit, made only because the original seemed abandoned, for Android 4 and later; it keeps repositories in the app&rsquo;s folder on the SD card (its README). The original and its successor, MGit, are other stars: <a href="https://github.com/sheimi/SGit" target="_blank" rel="noopener noreffer ">https://github.com/sheimi/SGit</a> <a class="star-note-link" href="/posts/2019-12-04-sheimi-sgit/" title="sheimi/SGit: my star note">★&nbsp;star&nbsp;note</a> and <a href="https://github.com/maks/MGit" target="_blank" rel="noopener noreffer ">https://github.com/maks/MGit</a> <a class="star-note-link" href="/posts/2019-12-04-maks-mgit/" title="maks/MGit: my star note">★&nbsp;star&nbsp;note</a>. Its homepage link, tiny.cc/sgit, now leads to an unrelated site.</p>
+<p>Java repository by phcoder, created in 2015, with 26 stars and 6 forks. License: GPL-3.0. Starred on 2019-12-04.<br>
 Homepage: <a href="http://tiny.cc/sgit" target="_blank" rel="noopener noreffer ">http://tiny.cc/sgit</a><br>
-<a href="https://github.com/phcoder/SGit" target="_blank" rel="noopener noreffer ">https://github.com/phcoder/SGit</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-12-04: <a href="https://github.com/phcoder/SGit" target="_blank" rel="noopener noreffer ">phcoder/SGit</a>.</em></p>]]></description></item><item><title>postgres/postgres</title><link>https://blog.emecas.net/posts/2019-09-11-postgres-postgres/</link><pubDate>Wed, 11 Sep 2019 11:00:34 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-09-11-postgres-postgres/</guid><description><![CDATA[<p>postgres/postgres<br>
-Mirror of the official PostgreSQL GIT repository. Note that this is just a *mirror* - we don&rsquo;t work with pull requests on github. To contribute, please see <a href="https://wiki.postgresql.org/wiki/Submitting_a_Patch" target="_blank" rel="noopener noreffer ">https://wiki.postgresql.org/wiki/Submitting_a_Patch</a><br>
-C repository by postgres, created in 2010, with 22,782 stars and 6,103 forks. Starred on 2019-09-11.<br>
+<a href="https://github.com/phcoder/SGit" target="_blank" rel="noopener noreffer ">https://github.com/phcoder/SGit</a></p>]]></description>
+</item>
+<item>
+    <title>postgres/postgres</title>
+    <link>http://localhost:1313/posts/2019-09-11-postgres-postgres/</link>
+    <pubDate>Wed, 11 Sep 2019 11:00:34 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-09-11-postgres-postgres/</guid>
+    <description><![CDATA[<p>postgres/postgres</p>
+<p><a class="note-image note-image-logo" href="https://www.postgresql.org/" title="https://www.postgresql.org/"></a></p>
+<p>Mirror of the official PostgreSQL GIT repository. Note that this is just a *mirror* - we don&rsquo;t work with pull requests on github. To contribute, please see <a href="https://wiki.postgresql.org/wiki/Submitting_a_Patch" target="_blank" rel="noopener noreffer ">https://wiki.postgresql.org/wiki/Submitting_a_Patch</a></p>
+<p>PostgreSQL is an advanced object-relational database that supports an extended subset of the SQL standard, with transactions, foreign keys, subqueries, triggers, and user-defined types and functions (its README).</p>
+<p>C repository by postgres, created in 2010, with 22,782 stars and 6,103 forks. Starred on 2019-09-11.<br>
 Homepage: <a href="https://www.postgresql.org/" target="_blank" rel="noopener noreffer ">https://www.postgresql.org/</a><br>
-<a href="https://github.com/postgres/postgres" target="_blank" rel="noopener noreffer ">https://github.com/postgres/postgres</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-09-11: <a href="https://github.com/postgres/postgres" target="_blank" rel="noopener noreffer ">postgres/postgres</a>.</em></p>]]></description></item></channel></rss>
+<a href="https://github.com/postgres/postgres" target="_blank" rel="noopener noreffer ">https://github.com/postgres/postgres</a></p>]]></description>
+</item>
+</channel>
+</rss>

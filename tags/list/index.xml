@@ -1,10 +1,29 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>List - Tag - My Notes</title><link>https://blog.emecas.net/tags/list/</link><description>List - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 06 Sep 2020 19:42:06 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/list/" rel="self" type="application/rss+xml"/><item><title>DopplerHQ/awesome-interview-questions</title><link>https://blog.emecas.net/posts/2020-09-06-dopplerhq-awesome-interview-questions/</link><pubDate>Sun, 06 Sep 2020 19:42:06 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-06-dopplerhq-awesome-interview-questions/</guid><description><![CDATA[<p>DopplerHQ/awesome-interview-questions<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>List - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/list/</link>
+        <description>List - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 06 Sep 2020 19:42:06 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/list/" rel="self" type="application/rss+xml" /><item>
+    <title>DopplerHQ/awesome-interview-questions</title>
+    <link>http://localhost:1313/posts/2020-09-06-dopplerhq-awesome-interview-questions/</link>
+    <pubDate>Sun, 06 Sep 2020 19:42:06 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-09-06-dopplerhq-awesome-interview-questions/</guid>
+    <description><![CDATA[<p>DopplerHQ/awesome-interview-questions<br>
 :octocat: A curated awesome list of lists of interview questions. Feel free to contribute! :mortar_board:<br>
 Repository by DopplerHQ, created in 2015, with 85,500 stars and 9,609 forks. Archived by its owner. Starred on 2020-09-06.<br>
 Homepage: <a href="https://doppler.com" target="_blank" rel="noopener noreffer ">https://doppler.com</a><br>
 <a href="https://github.com/DopplerHQ/awesome-interview-questions" target="_blank" rel="noopener noreffer ">https://github.com/DopplerHQ/awesome-interview-questions</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-09-06: <a href="https://github.com/DopplerHQ/awesome-interview-questions" target="_blank" rel="noopener noreffer ">DopplerHQ/awesome-interview-questions</a>.</em></p>]]></description></item><item><title>7 Popular Unit Test Naming Conventions</title><link>https://blog.emecas.net/posts/2020-04-29-7-popular-unit-test-naming-conventions/</link><pubDate>Wed, 29 Apr 2020 18:54:24 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-04-29-7-popular-unit-test-naming-conventions/</guid><description><![CDATA[<p>7 Popular Unit Test Naming Conventions<br>
+<p><em>Source: starred on GitHub on 2020-09-06: <a href="https://github.com/DopplerHQ/awesome-interview-questions" target="_blank" rel="noopener noreffer ">DopplerHQ/awesome-interview-questions</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>7 Popular Unit Test Naming Conventions</title>
+    <link>http://localhost:1313/posts/2020-04-29-7-popular-unit-test-naming-conventions/</link>
+    <pubDate>Wed, 29 Apr 2020 18:54:24 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-04-29-7-popular-unit-test-naming-conventions/</guid>
+    <description><![CDATA[<p>7 Popular Unit Test Naming Conventions<br>
 <a href="https://dzone.com/articles/7-popular-unit-test-naming" target="_blank" rel="noopener noreffer ">https://dzone.com/articles/7-popular-unit-test-naming</a></p>
 <p>1. MethodName_StateUnderTest_ExpectedBehavior: There are arguments against this strategy that if method names change as part of code refactoring 	than test name like this should also change or it becomes difficult to comprehend at a later stage. Following are some of the example:<br>
 isAdult_AgeLessThan18_False<br>
@@ -31,18 +50,45 @@ When_AgeLessThan18_Expect_isAdultAsFalse<br>
 When_InvalidAccount_Expect_WithdrawMoneyToFail<br>
 When_MandatoryFieldsAreMissing_Expect_StudentAdmissionToFail<br>
 7. Given_Preconditions_When_StateUnderTest_Then_ExpectedBehavior: This approach is based on naming convention developed as part of Behavior-Driven Development (BDD). The idea is to break down the tests into three part such that one could come up with preconditions, state under test and expected behavior to be written in above format. Following is how tests in first example would read like if named using this technique:<br>
-Given_UserIsAuthenticated_When_InvalidAccountNumberIsUsedToWithdrawMoney_Then_TransactionsWillFail</p>]]></description></item><item><title>Tasks</title><link>https://blog.emecas.net/posts/2020-02-28-tasks/</link><pubDate>Fri, 28 Feb 2020 20:00:52 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-28-tasks/</guid><description><![CDATA[<p>Tasks<br>
+Given_UserIsAuthenticated_When_InvalidAccountNumberIsUsedToWithdrawMoney_Then_TransactionsWillFail</p>]]></description>
+</item>
+<item>
+    <title>Tasks</title>
+    <link>http://localhost:1313/posts/2020-02-28-tasks/</link>
+    <pubDate>Fri, 28 Feb 2020 20:00:52 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-02-28-tasks/</guid>
+    <description><![CDATA[<p>Tasks<br>
 <a href="https://tasks.org/" target="_blank" rel="noopener noreffer ">https://tasks.org/</a><br>
 Astrid To-Do List Clone<br>
 Bringing Astrid Tasks back from the dead <a href="http://tasks.org" target="_blank" rel="noopener noreffer ">http://tasks.org</a><br>
 github <a href="https://github.com/tasks/tasks" target="_blank" rel="noopener noreffer ">https://github.com/tasks/tasks</a> <a class="star-note-link" href="/posts/2020-03-02-tasks-tasks/" title="tasks/tasks: my star note">★&nbsp;star&nbsp;note</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/c99e4accd82a8505e18d28cd43ac162c71bcad4f" target="_blank" rel="noopener noreffer "><code>c99e4ac</code></a> in My-Notes.</em></p>]]></description></item><item><title>trimstray/the-book-of-secret-knowledge</title><link>https://blog.emecas.net/posts/2020-02-09-trimstray-the-book-of-secret-knowledge/</link><pubDate>Sun, 09 Feb 2020 03:25:09 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-09-trimstray-the-book-of-secret-knowledge/</guid><description><![CDATA[<p>trimstray/the-book-of-secret-knowledge<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/c99e4accd82a8505e18d28cd43ac162c71bcad4f" target="_blank" rel="noopener noreffer "><code>c99e4ac</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>trimstray/the-book-of-secret-knowledge</title>
+    <link>http://localhost:1313/posts/2020-02-09-trimstray-the-book-of-secret-knowledge/</link>
+    <pubDate>Sun, 09 Feb 2020 03:25:09 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-02-09-trimstray-the-book-of-secret-knowledge/</guid>
+    <description><![CDATA[<p>trimstray/the-book-of-secret-knowledge<br>
 A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.<br>
 Repository by trimstray, created in 2018, with 257,490 stars and 14,843 forks. License: MIT. Starred on 2020-02-09.<br>
 <a href="https://github.com/trimstray/the-book-of-secret-knowledge" target="_blank" rel="noopener noreffer ">https://github.com/trimstray/the-book-of-secret-knowledge</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-02-09: <a href="https://github.com/trimstray/the-book-of-secret-knowledge" target="_blank" rel="noopener noreffer ">trimstray/the-book-of-secret-knowledge</a>.</em></p>]]></description></item><item><title>Python Removing from List</title><link>https://blog.emecas.net/posts/2013-05-23-python-removing-from-list/</link><pubDate>Thu, 23 May 2013 16:13:53 +0200</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-05-23-python-removing-from-list/</guid><description><![CDATA[<p>Python Remove from List<br>
+<p><em>Source: starred on GitHub on 2020-02-09: <a href="https://github.com/trimstray/the-book-of-secret-knowledge" target="_blank" rel="noopener noreffer ">trimstray/the-book-of-secret-knowledge</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Python Removing from List</title>
+    <link>http://localhost:1313/posts/2013-05-23-python-removing-from-list/</link>
+    <pubDate>Thu, 23 May 2013 16:13:53 &#43;0200</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2013-05-23-python-removing-from-list/</guid>
+    <description><![CDATA[<p>Python Remove from List<br>
 Removing items from a list while a loop runs over that same list skips items. Instead, collect the items to remove in a second list and remove them after the loop. Here, a mouse-click handler from Rice University&rsquo;s interactive Python course, written in CodeSkulptor: a click on a ball removes it, a click anywhere else adds a new ball.<br>
 Never Remove anything from a List that you are iterating on instead mark it and remove later<br>
-The Python tutorial, &ldquo;for Statements&rdquo;: <a href="https://docs.python.org/3/tutorial/controlflow.html#for-statements" target="_blank" rel="noopener noreffer ">https://docs.python.org/3/tutorial/controlflow.html#for-statements</a></p>]]></description></item></channel></rss>
+The Python tutorial, &ldquo;for Statements&rdquo;: <a href="https://docs.python.org/3/tutorial/controlflow.html#for-statements" target="_blank" rel="noopener noreffer ">https://docs.python.org/3/tutorial/controlflow.html#for-statements</a></p>]]></description>
+</item>
+</channel>
+</rss>

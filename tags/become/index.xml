@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Become - Tag - My Notes</title><link>https://blog.emecas.net/tags/become/</link><description>Become - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 31 Jul 2022 16:46:06 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/become/" rel="self" type="application/rss+xml"/><item><title>[Video] Watch "Become a Senior Software Engineer - Interview with the Java Champion Rustam Mehmandarov" on YouTube</title><link>https://blog.emecas.net/posts/2022-07-31-video-watch-become-a-senior-software-engineer-interview-with/</link><pubDate>Sun, 31 Jul 2022 16:46:06 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-07-31-video-watch-become-a-senior-software-engineer-interview-with/</guid><description><![CDATA[<p>[Video] Watch &ldquo;Become a Senior Software Engineer - Interview with the Java Champion Rustam Mehmandarov&rdquo; on YouTube<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Become - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/become/</link>
+        <description>Become - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 31 Jul 2022 16:46:06 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/become/" rel="self" type="application/rss+xml" /><item>
+    <title>[Video] Watch &#34;Become a Senior Software Engineer - Interview with the Java Champion Rustam Mehmandarov&#34; on YouTube</title>
+    <link>http://localhost:1313/posts/2022-07-31-video-watch-become-a-senior-software-engineer-interview-with/</link>
+    <pubDate>Sun, 31 Jul 2022 16:46:06 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2022-07-31-video-watch-become-a-senior-software-engineer-interview-with/</guid>
+    <description><![CDATA[<p>[Video] Watch &ldquo;Become a Senior Software Engineer - Interview with the Java Champion Rustam Mehmandarov&rdquo; on YouTube<br>
 <a href="https://youtu.be/49M2_A_MriI" target="_blank" rel="noopener noreffer ">https://youtu.be/49M2_A_MriI</a><span class="embed embed-video" data-yt="49M2_A_MriI"><button type="button" class="embed-play">&#x25BA; Play here</button> <span class="embed-title">Become a Senior Software Engineer - Interview with the Java Champion Rustam Mehmandarov</span>
             <span class="embed-meta"> · Java Challengers on YouTube · copied 2026-11-20</span>
         </span></p>
@@ -8,9 +19,20 @@
 <p>Issue #81 in emecas/commitit, open, opened on 2022-07-31. Labels: TODO.<br>
 <a href="https://github.com/emecas/commitit/issues/81" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/81</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/81" target="_blank" rel="noopener noreffer ">#81</a> in emecas/commitit, opened on 2022-07-31.</em></p>]]></description></item><item><title>jwasham/coding-interview-university</title><link>https://blog.emecas.net/posts/2020-02-25-jwasham-coding-interview-university/</link><pubDate>Tue, 25 Feb 2020 11:41:52 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-25-jwasham-coding-interview-university/</guid><description><![CDATA[<p>jwasham/coding-interview-university<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/81" target="_blank" rel="noopener noreffer ">#81</a> in emecas/commitit, opened on 2022-07-31.</em></p>]]></description>
+</item>
+<item>
+    <title>jwasham/coding-interview-university</title>
+    <link>http://localhost:1313/posts/2020-02-25-jwasham-coding-interview-university/</link>
+    <pubDate>Tue, 25 Feb 2020 11:41:52 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-02-25-jwasham-coding-interview-university/</guid>
+    <description><![CDATA[<p>jwasham/coding-interview-university<br>
 A complete computer science study plan to become a software engineer.<br>
 Repository by jwasham, created in 2016, with 364,208 stars and 85,619 forks. License: CC-BY-SA-4.0. Starred on 2020-02-25.<br>
 <a href="https://github.com/jwasham/coding-interview-university" target="_blank" rel="noopener noreffer ">https://github.com/jwasham/coding-interview-university</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-02-25: <a href="https://github.com/jwasham/coding-interview-university" target="_blank" rel="noopener noreffer ">jwasham/coding-interview-university</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2020-02-25: <a href="https://github.com/jwasham/coding-interview-university" target="_blank" rel="noopener noreffer ">jwasham/coding-interview-university</a>.</em></p>]]></description>
+</item>
+</channel>
+</rss>

@@ -1,9 +1,28 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Index - Tag - My Notes</title><link>https://blog.emecas.net/tags/index/</link><description>Index - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 16 Oct 2020 19:35:52 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/index/" rel="self" type="application/rss+xml"/><item><title>civictechindex/CTI-website-backend</title><link>https://blog.emecas.net/posts/2020-10-16-civictechindex-cti-website-backend/</link><pubDate>Fri, 16 Oct 2020 19:35:52 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-16-civictechindex-cti-website-backend/</guid><description><![CDATA[<p>civictechindex/CTI-website-backend<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Index - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/index/</link>
+        <description>Index - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 16 Oct 2020 19:35:52 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/index/" rel="self" type="application/rss+xml" /><item>
+    <title>civictechindex/CTI-website-backend</title>
+    <link>http://localhost:1313/posts/2020-10-16-civictechindex-cti-website-backend/</link>
+    <pubDate>Fri, 16 Oct 2020 19:35:52 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-10-16-civictechindex-cti-website-backend/</guid>
+    <description><![CDATA[<p>civictechindex/CTI-website-backend<br>
 Python-Django based backend for Civic Tech Index<br>
 Python repository by civictechindex, created in 2020, with 6 stars and 8 forks. License: MIT. Starred on 2020-10-16.<br>
 <a href="https://github.com/civictechindex/CTI-website-backend" target="_blank" rel="noopener noreffer ">https://github.com/civictechindex/CTI-website-backend</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-10-16: <a href="https://github.com/civictechindex/CTI-website-backend" target="_blank" rel="noopener noreffer ">civictechindex/CTI-website-backend</a>.</em></p>]]></description></item><item><title>Evostar and EvoMUSART 2021 (Sevilla, Spain)</title><link>https://blog.emecas.net/posts/2020-08-07-evostar-and-evomusart-2021-sevilla-spain/</link><pubDate>Fri, 07 Aug 2020 19:04:05 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-08-07-evostar-and-evomusart-2021-sevilla-spain/</guid><description><![CDATA[<p>Evostar and EvoMUSART 2021 (Sevilla, Spain)<br>
+<p><em>Source: starred on GitHub on 2020-10-16: <a href="https://github.com/civictechindex/CTI-website-backend" target="_blank" rel="noopener noreffer ">civictechindex/CTI-website-backend</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Evostar and EvoMUSART 2021 (Sevilla, Spain)</title>
+    <link>http://localhost:1313/posts/2020-08-07-evostar-and-evomusart-2021-sevilla-spain/</link>
+    <pubDate>Fri, 07 Aug 2020 19:04:05 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-08-07-evostar-and-evomusart-2021-sevilla-spain/</guid>
+    <description><![CDATA[<p>Evostar and EvoMUSART 2021 (Sevilla, Spain)<br>
 <a href="http://www.evostar.org/2021/important-dates/" target="_blank" rel="noopener noreffer ">http://www.evostar.org/2021/important-dates/</a></p>
 <p>Important Dates</p>
 <p>EvoApplications Special Session proposals: 10 September, 2020<br>
@@ -13,18 +32,42 @@ EvoStar Conference: 7-9 April, 2021</p>
 <a href="http://www.evostar.org/2021/evomusart/" target="_blank" rel="noopener noreffer ">http://www.evostar.org/2021/evomusart/</a></p>
 <p>Areas of Interest and Contributions</p>
 <p>Submissions should concern the use of Artificial Intelligence techniques (e.g. Evolutionary Computation, Artificial Neural Networks, Artificial Life, Machine Learning, Deep Learning, Swarm Intelligence) in the generation, analysis and interpretation of Art, Music, Design, Architecture and other artistic fields. Topics of interest include, but are not limited to:<br>
-Generation</p>]]></description></item><item><title>microprofile/microprofile</title><link>https://blog.emecas.net/posts/2020-01-11-microprofile-microprofile/</link><pubDate>Sat, 11 Jan 2020 01:53:58 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-01-11-microprofile-microprofile/</guid><description><![CDATA[<p>microprofile/microprofile<br>
+Generation</p>]]></description>
+</item>
+<item>
+    <title>microprofile/microprofile</title>
+    <link>http://localhost:1313/posts/2020-01-11-microprofile-microprofile/</link>
+    <pubDate>Sat, 11 Jan 2020 01:53:58 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-01-11-microprofile-microprofile/</guid>
+    <description><![CDATA[<p>microprofile/microprofile<br>
 Repository for important documentation - the index to the project / community<br>
 Java repository by microprofile, created in 2016, with 696 stars and 115 forks. License: Apache-2.0. Starred on 2020-01-11.<br>
 <a href="https://github.com/microprofile/microprofile" target="_blank" rel="noopener noreffer ">https://github.com/microprofile/microprofile</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-01-11: <a href="https://github.com/microprofile/microprofile" target="_blank" rel="noopener noreffer ">microprofile/microprofile</a>.</em></p>]]></description></item><item><title>WolfgangFahl/pdfindexer</title><link>https://blog.emecas.net/posts/2017-12-09-wolfgangfahl-pdfindexer/</link><pubDate>Sat, 09 Dec 2017 20:11:10 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-12-09-wolfgangfahl-pdfindexer/</guid><description><![CDATA[<p>WolfgangFahl/pdfindexer</p>
+<p><em>Source: starred on GitHub on 2020-01-11: <a href="https://github.com/microprofile/microprofile" target="_blank" rel="noopener noreffer ">microprofile/microprofile</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>WolfgangFahl/pdfindexer</title>
+    <link>http://localhost:1313/posts/2017-12-09-wolfgangfahl-pdfindexer/</link>
+    <pubDate>Sat, 09 Dec 2017 20:11:10 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-12-09-wolfgangfahl-pdfindexer/</guid>
+    <description><![CDATA[<p>WolfgangFahl/pdfindexer</p>
 <p>Index and search PDF files using Apache Lucene and PDF Box</p>
 <p>A library and a command-line tool, by Wolfgang Fahl of BITPlan. It moved to Codeberg, and this repository is archived (its README): <a href="https://codeberg.org/WolfgangFahl/PdfIndexer" target="_blank" rel="noopener noreffer ">https://codeberg.org/WolfgangFahl/PdfIndexer</a></p>
 <p>HTML repository by WolfgangFahl, created in 2013, with 43 stars and 12 forks. License: Apache-2.0. Archived by its owner. Starred on 2017-12-09.<br>
 <a href="https://github.com/WolfgangFahl/pdfindexer" target="_blank" rel="noopener noreffer ">https://github.com/WolfgangFahl/pdfindexer</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2017-12-09: <a href="https://github.com/WolfgangFahl/pdfindexer" target="_blank" rel="noopener noreffer ">WolfgangFahl/pdfindexer</a>.</em></p>]]></description></item><item><title>An easier path to functional programming in Java</title><link>https://blog.emecas.net/posts/2017-02-27-an-easier-path-to-functional-programming-in-java/</link><pubDate>Mon, 27 Feb 2017 16:47:45 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-02-27-an-easier-path-to-functional-programming-in-java/</guid><description><![CDATA[<p>An easier path to functional programming in Java<br>
+<p><em>Source: starred on GitHub on 2017-12-09: <a href="https://github.com/WolfgangFahl/pdfindexer" target="_blank" rel="noopener noreffer ">WolfgangFahl/pdfindexer</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>An easier path to functional programming in Java</title>
+    <link>http://localhost:1313/posts/2017-02-27-an-easier-path-to-functional-programming-in-java/</link>
+    <pubDate>Mon, 27 Feb 2017 16:47:45 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-02-27-an-easier-path-to-functional-programming-in-java/</guid>
+    <description><![CDATA[<p>An easier path to functional programming in Java<br>
 <a href="http://www.ibm.com/developerworks/library/j-java8idioms1/index.html" target="_blank" rel="noopener noreffer ">http://www.ibm.com/developerworks/library/j-java8idioms1/index.html</a><br>
 By Venkat Subramaniam<br>
 Published on February 15, 2017/Updated: February 24, 2017<br>
@@ -47,15 +90,34 @@ Java 8 concurrency basics<br>
 Functional thinking, Part 1: Learn to think like a functional programmer<br>
 <a href="http://www.ibm.com/developerworks/library/j-ft1/" target="_blank" rel="noopener noreffer ">http://www.ibm.com/developerworks/library/j-ft1/</a><br>
 Functional Programming in Java: The Pragmatic Bookshelf, 2014<br>
-<a href="https://pragprog.com/book/vsjava8/functional-programming-in-java" target="_blank" rel="noopener noreffer ">https://pragprog.com/book/vsjava8/functional-programming-in-java</a></p>]]></description></item><item><title>Neo4j Spatial</title><link>https://blog.emecas.net/posts/2014-04-11-neo4j-spatial/</link><pubDate>Fri, 11 Apr 2014 11:29:11 +0200</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2014-04-11-neo4j-spatial/</guid><description><![CDATA[<p>Neo4J and  Maps (OSM)<br>
+<a href="https://pragprog.com/book/vsjava8/functional-programming-in-java" target="_blank" rel="noopener noreffer ">https://pragprog.com/book/vsjava8/functional-programming-in-java</a></p>]]></description>
+</item>
+<item>
+    <title>Neo4j Spatial</title>
+    <link>http://localhost:1313/posts/2014-04-11-neo4j-spatial/</link>
+    <pubDate>Fri, 11 Apr 2014 11:29:11 &#43;0200</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2014-04-11-neo4j-spatial/</guid>
+    <description><![CDATA[<p>Neo4J and  Maps (OSM)<br>
 <a href="https://github.com/neo4j/spatial" target="_blank" rel="noopener noreffer ">https://github.com/neo4j/spatial</a><br>
 Neo4j Spatial is a library of utilities for Neo4j that faciliates the enabling of spatial operations on data. In particular you can add spatial indexes to already located data, and perform spatial operations on the data like searching for data within specified regions or within a specified distance of a point of interest. In addition classes are…</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/43bfc282a5609ca7faaccab3c0b74282604bcd6d" target="_blank" rel="noopener noreffer "><code>43bfc28</code></a> in My-Notes.</em></p>]]></description></item><item><title>NoSQL Index</title><link>https://blog.emecas.net/posts/2013-04-24-nosql-index/</link><pubDate>Wed, 24 Apr 2013 22:51:33 +0200</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-04-24-nosql-index/</guid><description><![CDATA[<p>NoSQL Index<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/43bfc282a5609ca7faaccab3c0b74282604bcd6d" target="_blank" rel="noopener noreffer "><code>43bfc28</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>NoSQL Index</title>
+    <link>http://localhost:1313/posts/2013-04-24-nosql-index/</link>
+    <pubDate>Wed, 24 Apr 2013 22:51:33 &#43;0200</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2013-04-24-nosql-index/</guid>
+    <description><![CDATA[<p>NoSQL Index<br>
 <a href="http://nosql-database.org/" target="_blank" rel="noopener noreffer ">http://nosql-database.org/</a><br>
 Your Ultimate Guide to the<br>
 Non - Relational Universe!</p>
 <p>A bookmark from April 2013 to the &ldquo;NoSQL Archive&rdquo; at nosql-database.org: one long page that tried to put every non-relational database on a single map, kept by Prof. Dr. Stefan Edlich in Berlin. The two lines above are its tagline, copied from the page. The address still answers, but today it belongs to a different site.</p>
 <h2 id="a-tour-of-the-non-relational-universe-april-2013">A tour of the Non-Relational Universe, April 2013</h2>
 <p>Archived copy (2013-04-24, the day of the note): <a href="http://web.archive.org/web/20130424130413/http://nosql-database.org/" target="_blank" rel="noopener noreffer ">http://web.archive.org/web/20130424130413/http://nosql-database.org/</a><br>
-The page opened with a definition:</p>]]></description></item></channel></rss>
+The page opened with a definition:</p>]]></description>
+</item>
+</channel>
+</rss>

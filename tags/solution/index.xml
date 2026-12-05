@@ -1,36 +1,95 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Solution - Tag - My Notes</title><link>https://blog.emecas.net/tags/solution/</link><description>Solution - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 11 Jun 2024 14:29:49 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/solution/" rel="self" type="application/rss+xml"/><item><title>kousen/spring-and-spring-boot</title><link>https://blog.emecas.net/posts/2024-06-11-kousen-spring-and-spring-boot/</link><pubDate>Tue, 11 Jun 2024 14:29:49 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-06-11-kousen-spring-and-spring-boot/</guid><description><![CDATA[<p>kousen/spring-and-spring-boot<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Solution - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/solution/</link>
+        <description>Solution - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 11 Jun 2024 14:29:49 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/solution/" rel="self" type="application/rss+xml" /><item>
+    <title>kousen/spring-and-spring-boot</title>
+    <link>http://localhost:1313/posts/2024-06-11-kousen-spring-and-spring-boot/</link>
+    <pubDate>Tue, 11 Jun 2024 14:29:49 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-06-11-kousen-spring-and-spring-boot/</guid>
+    <description><![CDATA[<p>kousen/spring-and-spring-boot<br>
 Lab solutions for Spring and Spring Boot course<br>
 Java repository by kousen, created in 2017, with 306 stars and 257 forks. License: MIT. Starred on 2024-06-11.<br>
 <a href="https://github.com/kousen/spring-and-spring-boot" target="_blank" rel="noopener noreffer ">https://github.com/kousen/spring-and-spring-boot</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2024-06-11: <a href="https://github.com/kousen/spring-and-spring-boot" target="_blank" rel="noopener noreffer ">kousen/spring-and-spring-boot</a>.</em></p>]]></description></item><item><title>chanakaudaya/solution-architecture-patterns</title><link>https://blog.emecas.net/posts/2024-06-01-chanakaudaya-solution-architecture-patterns/</link><pubDate>Sat, 01 Jun 2024 15:28:29 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-06-01-chanakaudaya-solution-architecture-patterns/</guid><description><![CDATA[<p>chanakaudaya/solution-architecture-patterns<br>
+<p><em>Source: starred on GitHub on 2024-06-11: <a href="https://github.com/kousen/spring-and-spring-boot" target="_blank" rel="noopener noreffer ">kousen/spring-and-spring-boot</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>chanakaudaya/solution-architecture-patterns</title>
+    <link>http://localhost:1313/posts/2024-06-01-chanakaudaya-solution-architecture-patterns/</link>
+    <pubDate>Sat, 01 Jun 2024 15:28:29 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-06-01-chanakaudaya-solution-architecture-patterns/</guid>
+    <description><![CDATA[<p>chanakaudaya/solution-architecture-patterns<br>
 Reusable, vendor-neutral, industry-specific, vendor-specific solution architecture patterns for enterprise<br>
 Repository by chanakaudaya, created in 2019, with 3,479 stars and 674 forks. License: CC-BY-4.0. Starred on 2024-06-01.<br>
 Homepage: <a href="https://chanakaudaya.github.io/solution-architecture-patterns/" target="_blank" rel="noopener noreffer ">https://chanakaudaya.github.io/solution-architecture-patterns/</a><br>
 <a href="https://github.com/chanakaudaya/solution-architecture-patterns" target="_blank" rel="noopener noreffer ">https://github.com/chanakaudaya/solution-architecture-patterns</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2024-06-01: <a href="https://github.com/chanakaudaya/solution-architecture-patterns" target="_blank" rel="noopener noreffer ">chanakaudaya/solution-architecture-patterns</a>.</em></p>]]></description></item><item><title>Solution Architecture Patterns | solution-architecture-patterns</title><link>https://blog.emecas.net/posts/2024-06-01-solution-architecture-patterns-solution-architecture-pattern/</link><pubDate>Sat, 01 Jun 2024 15:26:53 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-06-01-solution-architecture-patterns-solution-architecture-pattern/</guid><description><![CDATA[<p>Solution Architecture Patterns | solution-architecture-patterns<br>
+<p><em>Source: starred on GitHub on 2024-06-01: <a href="https://github.com/chanakaudaya/solution-architecture-patterns" target="_blank" rel="noopener noreffer ">chanakaudaya/solution-architecture-patterns</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Solution Architecture Patterns | solution-architecture-patterns</title>
+    <link>http://localhost:1313/posts/2024-06-01-solution-architecture-patterns-solution-architecture-pattern/</link>
+    <pubDate>Sat, 01 Jun 2024 15:26:53 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-06-01-solution-architecture-patterns-solution-architecture-pattern/</guid>
+    <description><![CDATA[<p>Solution Architecture Patterns | solution-architecture-patterns<br>
 <a href="https://chanakaudaya.github.io/solution-architecture-patterns/" target="_blank" rel="noopener noreffer ">https://chanakaudaya.github.io/solution-architecture-patterns/</a> <a class="star-note-link" href="/posts/2024-06-01-chanakaudaya-solution-architecture-patterns/" title="chanakaudaya/solution-architecture-patterns: my star note">★&nbsp;star&nbsp;note</a></p>
 <p>Issue #176 in emecas/commitit, open, opened on 2024-06-01.<br>
 <a href="https://github.com/emecas/commitit/issues/176" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/176</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/176" target="_blank" rel="noopener noreffer ">#176</a> in emecas/commitit, opened on 2024-06-01.</em></p>]]></description></item><item><title>kousen/spring-kotlin</title><link>https://blog.emecas.net/posts/2020-07-27-kousen-spring-kotlin/</link><pubDate>Mon, 27 Jul 2020 11:53:21 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-07-27-kousen-spring-kotlin/</guid><description><![CDATA[<p>kousen/spring-kotlin<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/176" target="_blank" rel="noopener noreffer ">#176</a> in emecas/commitit, opened on 2024-06-01.</em></p>]]></description>
+</item>
+<item>
+    <title>kousen/spring-kotlin</title>
+    <link>http://localhost:1313/posts/2020-07-27-kousen-spring-kotlin/</link>
+    <pubDate>Mon, 27 Jul 2020 11:53:21 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-07-27-kousen-spring-kotlin/</guid>
+    <description><![CDATA[<p>kousen/spring-kotlin<br>
 Lab solutions for Spring with Kotlin course<br>
 Kotlin repository by kousen, created in 2019, with 31 stars and 12 forks. License: MIT. Starred on 2020-07-27.<br>
 <a href="https://github.com/kousen/spring-kotlin" target="_blank" rel="noopener noreffer ">https://github.com/kousen/spring-kotlin</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-07-27: <a href="https://github.com/kousen/spring-kotlin" target="_blank" rel="noopener noreffer ">kousen/spring-kotlin</a>.</em></p>]]></description></item><item><title>SmartBear/soapui</title><link>https://blog.emecas.net/posts/2020-06-23-smartbear-soapui/</link><pubDate>Tue, 23 Jun 2020 13:44:26 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-06-23-smartbear-soapui/</guid><description><![CDATA[<p>SmartBear/soapui<br>
+<p><em>Source: starred on GitHub on 2020-07-27: <a href="https://github.com/kousen/spring-kotlin" target="_blank" rel="noopener noreffer ">kousen/spring-kotlin</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>SmartBear/soapui</title>
+    <link>http://localhost:1313/posts/2020-06-23-smartbear-soapui/</link>
+    <pubDate>Tue, 23 Jun 2020 13:44:26 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-06-23-smartbear-soapui/</guid>
+    <description><![CDATA[<p>SmartBear/soapui<br>
 SoapUI is a free and open source cross-platform functional testing solution for APIs and web services.<br>
 Java repository by SmartBear, created in 2012, with 1,720 stars and 631 forks. Starred on 2020-06-23.<br>
 Homepage: <a href="http://www.soapui.org" target="_blank" rel="noopener noreffer ">http://www.soapui.org</a><br>
 <a href="https://github.com/SmartBear/soapui" target="_blank" rel="noopener noreffer ">https://github.com/SmartBear/soapui</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-06-23: <a href="https://github.com/SmartBear/soapui" target="_blank" rel="noopener noreffer ">SmartBear/soapui</a>.</em></p>]]></description></item><item><title>torodb/stampede</title><link>https://blog.emecas.net/posts/2014-11-18-torodb-stampede/</link><pubDate>Tue, 18 Nov 2014 15:16:48 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2014-11-18-torodb-stampede/</guid><description><![CDATA[<p>torodb/stampede</p>
+<p><em>Source: starred on GitHub on 2020-06-23: <a href="https://github.com/SmartBear/soapui" target="_blank" rel="noopener noreffer ">SmartBear/soapui</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>torodb/stampede</title>
+    <link>http://localhost:1313/posts/2014-11-18-torodb-stampede/</link>
+    <pubDate>Tue, 18 Nov 2014 15:16:48 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2014-11-18-torodb-stampede/</guid>
+    <description><![CDATA[<p>torodb/stampede</p>
 <p>The ToroDB solution to provide better analytics on top of MongoDB and make it easier to migrate from MongoDB to SQL</p>
 <p>Stampede replicates a MongoDB replica set into PostgreSQL, turning each document&rsquo;s structure into relational tables and its data into rows, so aggregate queries run in SQL with a noticeable gain in time. Version 1.0.0 came out in October 2018 (its README).</p>
 <p>Java repository by torodb, created in 2014, with 1,755 stars and 116 forks. License: AGPL-3.0. Starred on 2014-11-18.<br>
 Homepage: <a href="https://www.torodb.com/stampede/" target="_blank" rel="noopener noreffer ">https://www.torodb.com/stampede/</a><br>
-<a href="https://github.com/torodb/stampede" target="_blank" rel="noopener noreffer ">https://github.com/torodb/stampede</a></p>]]></description></item><item><title>The user specified as a definer ('root'@'%') does not exist</title><link>https://blog.emecas.net/posts/2013-12-06-the-user-specified-as-a-definer-root-does-not-exist/</link><pubDate>Fri, 06 Dec 2013 13:10:21 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-12-06-the-user-specified-as-a-definer-root-does-not-exist/</guid><description><![CDATA[<p>MySQL : &ldquo;The user specified as a definer (&lsquo;root&rsquo;@&rsquo;%&rsquo;) does not exist&rdquo;<br>
+<a href="https://github.com/torodb/stampede" target="_blank" rel="noopener noreffer ">https://github.com/torodb/stampede</a></p>]]></description>
+</item>
+<item>
+    <title>The user specified as a definer (&#39;root&#39;@&#39;%&#39;) does not exist</title>
+    <link>http://localhost:1313/posts/2013-12-06-the-user-specified-as-a-definer-root-does-not-exist/</link>
+    <pubDate>Fri, 06 Dec 2013 13:10:21 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2013-12-06-the-user-specified-as-a-definer-root-does-not-exist/</guid>
+    <description><![CDATA[<p>MySQL : &ldquo;The user specified as a definer (&lsquo;root&rsquo;@&rsquo;%&rsquo;) does not exist&rdquo;<br>
 <a href="http://www.lynnnayko.com/2010/07/mysql-user-specified-as-definer-root.html" target="_blank" rel="noopener noreffer ">http://www.lynnnayko.com/2010/07/mysql-user-specified-as-definer-root.html</a><br>
 Solution:<br>
 If you&rsquo;ve found following error while using mysql database<br>
@@ -38,7 +97,15 @@ The user specified as a definer (&lsquo;root&rsquo;@&rsquo;%&rsquo;) does not ex
 Then you can solve it by using following :<br>
 grant all on *.* to &lsquo;root&rsquo;@&rsquo;%&rsquo; identified by &lsquo;password&rsquo; with grant option</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/54cc59f5c80a05c4661fb6ca5a120bc82e4b3997" target="_blank" rel="noopener noreffer "><code>54cc59f</code></a> in My-Notes.</em></p>]]></description></item><item><title>FIREBUG - FIREFOX PROBLEM solution</title><link>https://blog.emecas.net/posts/2013-03-13-firebug-firefox-problem-solution/</link><pubDate>Wed, 13 Mar 2013 13:26:27 +0100</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-03-13-firebug-firefox-problem-solution/</guid><description><![CDATA[<p>firebug says &ldquo;debugger not activated&rdquo; even when script panel is activated&hellip;<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/54cc59f5c80a05c4661fb6ca5a120bc82e4b3997" target="_blank" rel="noopener noreffer "><code>54cc59f</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>FIREBUG - FIREFOX PROBLEM solution</title>
+    <link>http://localhost:1313/posts/2013-03-13-firebug-firefox-problem-solution/</link>
+    <pubDate>Wed, 13 Mar 2013 13:26:27 &#43;0100</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2013-03-13-firebug-firefox-problem-solution/</guid>
+    <description><![CDATA[<p>firebug says &ldquo;debugger not activated&rdquo; even when script panel is activated&hellip;<br>
 FIREBUG - FIREFOX PROBLEM</p>
 <p><a href="https://groups.google.com/forum/?fromgroups=#!topic/firebug/HW1uNT-VwSQ" target="_blank" rel="noopener noreffer ">https://groups.google.com/forum/?fromgroups=#!topic/firebug/HW1uNT-VwSQ</a><br>
 Quick and easy fix that worked for me:</p>
@@ -49,4 +116,7 @@ here: <a href="http://kb.mozillazine.org/About:config" target="_blank" rel="noop
 * Close the window / tab and reload your page.  Debugger should<br>
 appear.</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/4139fb23242e2b15f0d8af2f1e26b27e2c913eab" target="_blank" rel="noopener noreffer "><code>4139fb2</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/4139fb23242e2b15f0d8af2f1e26b27e2c913eab" target="_blank" rel="noopener noreffer "><code>4139fb2</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

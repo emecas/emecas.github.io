@@ -1,9 +1,28 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Basic - Tag - My Notes</title><link>https://blog.emecas.net/tags/basic/</link><description>Basic - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 13 Nov 2026 16:54:38 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/basic/" rel="self" type="application/rss+xml"/><item><title>ai-ml-workshops/EventDriven_AgenticArchitecture</title><link>https://blog.emecas.net/posts/2026-11-13-ai-ml-workshops-eventdriven-agenticarchitecture/</link><pubDate>Fri, 13 Nov 2026 16:54:38 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-13-ai-ml-workshops-eventdriven-agenticarchitecture/</guid><description><![CDATA[<p>ai-ml-workshops/EventDriven_AgenticArchitecture<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Basic - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/basic/</link>
+        <description>Basic - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 13 Nov 2026 16:54:38 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/basic/" rel="self" type="application/rss+xml" /><item>
+    <title>ai-ml-workshops/EventDriven_AgenticArchitecture</title>
+    <link>http://localhost:1313/posts/2026-11-13-ai-ml-workshops-eventdriven-agenticarchitecture/</link>
+    <pubDate>Fri, 13 Nov 2026 16:54:38 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-11-13-ai-ml-workshops-eventdriven-agenticarchitecture/</guid>
+    <description><![CDATA[<p>ai-ml-workshops/EventDriven_AgenticArchitecture<br>
 Basic example of a simple data pipeline<br>
 Java repository by ai-ml-workshops, created in 2026, with 6 stars and 8 forks. Starred on 2026-11-13.<br>
 <a href="https://github.com/ai-ml-workshops/EventDriven_AgenticArchitecture" target="_blank" rel="noopener noreffer ">https://github.com/ai-ml-workshops/EventDriven_AgenticArchitecture</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-11-13: <a href="https://github.com/ai-ml-workshops/EventDriven_AgenticArchitecture" target="_blank" rel="noopener noreffer ">ai-ml-workshops/EventDriven_AgenticArchitecture</a>.</em></p>]]></description></item><item><title>Evaluate Apache EmpireDB</title><link>https://blog.emecas.net/posts/2020-05-14-evaluate-apache-empiredb/</link><pubDate>Thu, 14 May 2020 23:19:48 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-05-14-evaluate-apache-empiredb/</guid><description><![CDATA[<p>Evaluate Apache EmpireDB<br>
+<p><em>Source: starred on GitHub on 2026-11-13: <a href="https://github.com/ai-ml-workshops/EventDriven_AgenticArchitecture" target="_blank" rel="noopener noreffer ">ai-ml-workshops/EventDriven_AgenticArchitecture</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Evaluate Apache EmpireDB</title>
+    <link>http://localhost:1313/posts/2020-05-14-evaluate-apache-empiredb/</link>
+    <pubDate>Thu, 14 May 2020 23:19:48 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-05-14-evaluate-apache-empiredb/</guid>
+    <description><![CDATA[<p>Evaluate Apache EmpireDB<br>
 ☐ Build from source<br>
 ☐ Test/Run Basic DB example<br>
 ☐ Test/Run Advanced DB example<br>
@@ -12,21 +31,48 @@ Java repository by ai-ml-workshops, created in 2026, with 6 stars and 8 forks. S
 <p>Issue #54 in emecas/commitit, open, opened on 2020-05-14.<br>
 <a href="https://github.com/emecas/commitit/issues/54" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/54</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/54" target="_blank" rel="noopener noreffer ">#54</a> in emecas/commitit, opened on 2020-05-14.</em></p>]]></description></item><item><title>kousen/HelloKotlinAndroid</title><link>https://blog.emecas.net/posts/2018-10-22-kousen-hellokotlinandroid/</link><pubDate>Mon, 22 Oct 2018 12:08:18 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-10-22-kousen-hellokotlinandroid/</guid><description><![CDATA[<p>kousen/HelloKotlinAndroid</p>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/54" target="_blank" rel="noopener noreffer ">#54</a> in emecas/commitit, opened on 2020-05-14.</em></p>]]></description>
+</item>
+<item>
+    <title>kousen/HelloKotlinAndroid</title>
+    <link>http://localhost:1313/posts/2018-10-22-kousen-hellokotlinandroid/</link>
+    <pubDate>Mon, 22 Oct 2018 12:08:18 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2018-10-22-kousen-hellokotlinandroid/</guid>
+    <description><![CDATA[<p>kousen/HelloKotlinAndroid</p>
 <p>Basic Hello, World! Android app written in Kotlin</p>
 <p>Ken Kousen&rsquo;s Hello, World! Android app in Kotlin for his seminars: view binding for layouts, Room and coroutines for the database and a JSON service, and Gson to turn JSON into Kotlin data classes (its README).</p>
 <p>Kotlin repository by kousen, created in 2018, with 25 stars and 23 forks. License: Apache-2.0. Starred on 2018-10-22.<br>
 <a href="https://github.com/kousen/HelloKotlinAndroid" target="_blank" rel="noopener noreffer ">https://github.com/kousen/HelloKotlinAndroid</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2018-10-22: <a href="https://github.com/kousen/HelloKotlinAndroid" target="_blank" rel="noopener noreffer ">kousen/HelloKotlinAndroid</a>.</em></p>]]></description></item><item><title>simogeo/geostats</title><link>https://blog.emecas.net/posts/2017-12-07-simogeo-geostats/</link><pubDate>Thu, 07 Dec 2017 05:55:54 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-12-07-simogeo-geostats/</guid><description><![CDATA[<p>simogeo/geostats</p>
+<p><em>Source: starred on GitHub on 2018-10-22: <a href="https://github.com/kousen/HelloKotlinAndroid" target="_blank" rel="noopener noreffer ">kousen/HelloKotlinAndroid</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>simogeo/geostats</title>
+    <link>http://localhost:1313/posts/2017-12-07-simogeo-geostats/</link>
+    <pubDate>Thu, 07 Dec 2017 05:55:54 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-12-07-simogeo-geostats/</guid>
+    <description><![CDATA[<p>simogeo/geostats</p>
 <p>A tiny and standalone javascript library for classification and basic statistics :</p>
 <p>geostats, by Simon Georget, is a small JavaScript library that classifies values for maps (equal intervals, quantiles, standard deviation, arithmetic and geometric progressions, Jenks natural breaks, unique values) and computes basic statistics (its README).</p>
 <p>JavaScript repository by simogeo, created in 2011, with 209 stars and 63 forks. Starred on 2017-12-07.<br>
 Homepage: <a href="https://www.intermezzo-coop.eu/mapping/geostats/" target="_blank" rel="noopener noreffer ">https://www.intermezzo-coop.eu/mapping/geostats/</a><br>
 <a href="https://github.com/simogeo/geostats" target="_blank" rel="noopener noreffer ">https://github.com/simogeo/geostats</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2017-12-07: <a href="https://github.com/simogeo/geostats" target="_blank" rel="noopener noreffer ">simogeo/geostats</a>.</em></p>]]></description></item><item><title>dhinojosa/scala_beyond_basics_2017-12-13</title><link>https://blog.emecas.net/posts/2016-12-30-dhinojosa-scala-beyond-basics-2017-12-13/</link><pubDate>Fri, 30 Dec 2016 16:47:36 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2016-12-30-dhinojosa-scala-beyond-basics-2017-12-13/</guid><description><![CDATA[<p>dhinojosa/scala_beyond_basics_2017-12-13</p>
+<p><em>Source: starred on GitHub on 2017-12-07: <a href="https://github.com/simogeo/geostats" target="_blank" rel="noopener noreffer ">simogeo/geostats</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>dhinojosa/scala_beyond_basics_2017-12-13</title>
+    <link>http://localhost:1313/posts/2016-12-30-dhinojosa-scala-beyond-basics-2017-12-13/</link>
+    <pubDate>Fri, 30 Dec 2016 16:47:36 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2016-12-30-dhinojosa-scala-beyond-basics-2017-12-13/</guid>
+    <description><![CDATA[<p>dhinojosa/scala_beyond_basics_2017-12-13</p>
 <p>Scala Beyond The Basics Project for O&rsquo;Reilly Training</p>
 <p>Daniel Hinojosa&rsquo;s project for an O&rsquo;Reilly training on Scala beyond the basics: ScalaTest specs on advanced implicits and advanced pattern matching, a filled-in version of the pattern-matching one, the slides as a PDF, and the setup asked of students: Java 8, sbt and an editor with Scala support (the repository).</p>
 <p>Scala repository by dhinojosa, created in 2016, with 6 stars and 5 forks. Starred on 2016-12-30.<br>
-<a href="https://github.com/dhinojosa/scala_beyond_basics_2017-12-13" target="_blank" rel="noopener noreffer ">https://github.com/dhinojosa/scala_beyond_basics_2017-12-13</a></p>]]></description></item></channel></rss>
+<a href="https://github.com/dhinojosa/scala_beyond_basics_2017-12-13" target="_blank" rel="noopener noreffer ">https://github.com/dhinojosa/scala_beyond_basics_2017-12-13</a></p>]]></description>
+</item>
+</channel>
+</rss>

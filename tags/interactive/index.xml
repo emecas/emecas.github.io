@@ -1,15 +1,42 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Interactive - Tag - My Notes</title><link>https://blog.emecas.net/tags/interactive/</link><description>Interactive - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 10 Nov 2023 03:58:54 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/interactive/" rel="self" type="application/rss+xml"/><item><title>ki: The Next Interactive Shell for Kotlin | The Kotlin Blog</title><link>https://blog.emecas.net/posts/2023-11-10-ki-the-next-interactive-shell-for-kotlin-the-kotlin-blog/</link><pubDate>Fri, 10 Nov 2023 03:58:54 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-11-10-ki-the-next-interactive-shell-for-kotlin-the-kotlin-blog/</guid><description><![CDATA[<p>ki: The Next Interactive Shell for Kotlin | The Kotlin Blog<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Interactive - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/interactive/</link>
+        <description>Interactive - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 10 Nov 2023 03:58:54 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/interactive/" rel="self" type="application/rss+xml" /><item>
+    <title>ki: The Next Interactive Shell for Kotlin | The Kotlin Blog</title>
+    <link>http://localhost:1313/posts/2023-11-10-ki-the-next-interactive-shell-for-kotlin-the-kotlin-blog/</link>
+    <pubDate>Fri, 10 Nov 2023 03:58:54 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2023-11-10-ki-the-next-interactive-shell-for-kotlin-the-kotlin-blog/</guid>
+    <description><![CDATA[<p>ki: The Next Interactive Shell for Kotlin | The Kotlin Blog<br>
 <a href="https://blog.jetbrains.com/kotlin/2021/04/ki-the-next-interactive-shell-for-kotlin/" target="_blank" rel="noopener noreffer ">https://blog.jetbrains.com/kotlin/2021/04/ki-the-next-interactive-shell-for-kotlin/</a></p>
 <p>Issue #128 in emecas/commitit, open, opened on 2023-11-10.<br>
 <a href="https://github.com/emecas/commitit/issues/128" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/128</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/128" target="_blank" rel="noopener noreffer ">#128</a> in emecas/commitit, opened on 2023-11-10.</em></p>]]></description></item><item><title>nilbuild/developer-roadmap</title><link>https://blog.emecas.net/posts/2019-01-13-nilbuild-developer-roadmap/</link><pubDate>Sun, 13 Jan 2019 04:42:19 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-01-13-nilbuild-developer-roadmap/</guid><description><![CDATA[<p>nilbuild/developer-roadmap<br>
-Interactive roadmaps, guides and other educational content to help developers grow in their careers.<br>
-TypeScript repository by nilbuild, created in 2017, with 371,768 stars and 45,855 forks. Starred on 2019-01-13.<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/128" target="_blank" rel="noopener noreffer ">#128</a> in emecas/commitit, opened on 2023-11-10.</em></p>]]></description>
+</item>
+<item>
+    <title>nilbuild/developer-roadmap</title>
+    <link>http://localhost:1313/posts/2019-01-13-nilbuild-developer-roadmap/</link>
+    <pubDate>Sun, 13 Jan 2019 04:42:19 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-01-13-nilbuild-developer-roadmap/</guid>
+    <description><![CDATA[<p>nilbuild/developer-roadmap</p>
+<p><a class="note-image note-image-logo" href="https://roadmap.sh" title="https://roadmap.sh"></a></p>
+<p>Interactive roadmaps, guides and other educational content to help developers grow in their careers.</p>
+<p>The roadmaps on roadmap.sh, for frontend, backend, DevOps, full stack and many more roles and technologies, are interactive: click a node to read about its topic. The site also has best-practice guides and interview questions, and it is made with its community (its README).</p>
+<p>TypeScript repository by nilbuild, created in 2017, with 371,768 stars and 45,855 forks. Starred on 2019-01-13.<br>
 Homepage: <a href="https://roadmap.sh" target="_blank" rel="noopener noreffer ">https://roadmap.sh</a><br>
-<a href="https://github.com/nilbuild/developer-roadmap" target="_blank" rel="noopener noreffer ">https://github.com/nilbuild/developer-roadmap</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-01-13: <a href="https://github.com/nilbuild/developer-roadmap" target="_blank" rel="noopener noreffer ">nilbuild/developer-roadmap</a>.</em></p>]]></description></item><item><title>JShell JEP 222: jshell: The Java Shell (Read-Eval-Print Loop)</title><link>https://blog.emecas.net/posts/2017-07-31-jshell-jep-222-jshell-the-java-shell-read-eval-print-loop/</link><pubDate>Mon, 31 Jul 2017 16:24:28 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-07-31-jshell-jep-222-jshell-the-java-shell-read-eval-print-loop/</guid><description><![CDATA[<p>JEP 222: jshell: The Java Shell (Read-Eval-Print Loop)<br>
+<a href="https://github.com/nilbuild/developer-roadmap" target="_blank" rel="noopener noreffer ">https://github.com/nilbuild/developer-roadmap</a></p>]]></description>
+</item>
+<item>
+    <title>JShell JEP 222: jshell: The Java Shell (Read-Eval-Print Loop)</title>
+    <link>http://localhost:1313/posts/2017-07-31-jshell-jep-222-jshell-the-java-shell-read-eval-print-loop/</link>
+    <pubDate>Mon, 31 Jul 2017 16:24:28 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-07-31-jshell-jep-222-jshell-the-java-shell-read-eval-print-loop/</guid>
+    <description><![CDATA[<p>JEP 222: jshell: The Java Shell (Read-Eval-Print Loop)<br>
 <a href="https://openjdk.org/jeps/222" target="_blank" rel="noopener noreffer ">https://openjdk.org/jeps/222</a><br>
 The JDK Enhancement Proposal behind <code>jshell</code>, Java&rsquo;s read-eval-print loop: type declarations, statements and expressions and see each result at once. Delivered in JDK 9 (2017).<br>
 openjdk.org (2017):</p>
@@ -30,19 +57,43 @@ openjdk.org (2017):</p>
 <p>Release 9</p>
 <p>Issue 8043364</p>
 <p>Summary: Provide an interactive tool to evaluate declarations, statements, and expressions of the Java programming language, together with an API so that other applications can leverage this functionality.</p>
-</blockquote>]]></description></item><item><title>JWT - JSON Web Tokens</title><link>https://blog.emecas.net/posts/2017-03-27-jwt-json-web-tokens/</link><pubDate>Mon, 27 Mar 2017 13:23:50 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-03-27-jwt-json-web-tokens/</guid><description><![CDATA[<p>JWT - JSON Web Tokens<br>
+</blockquote>]]></description>
+</item>
+<item>
+    <title>JWT - JSON Web Tokens</title>
+    <link>http://localhost:1313/posts/2017-03-27-jwt-json-web-tokens/</link>
+    <pubDate>Mon, 27 Mar 2017 13:23:50 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-03-27-jwt-json-web-tokens/</guid>
+    <description><![CDATA[<p>JWT - JSON Web Tokens<br>
 <a href="https://jwt.io/" target="_blank" rel="noopener noreffer ">https://jwt.io/</a><br>
 JSON Web Tokens are an open, industry standard RFC 7519 method for representing claims securely between two parties.</p>
 <p>JWT.IO allows you to decode, verify and generate JWT.</p>
 <p>JSON Web Token (JWT)<br>
 REF:  <a href="https://tools.ietf.org/html/rfc7519" target="_blank" rel="noopener noreffer ">https://tools.ietf.org/html/rfc7519</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/33584e71a4061470c2071f48ded3339ac599c4eb" target="_blank" rel="noopener noreffer "><code>33584e7</code></a> in My-Notes.</em></p>]]></description></item><item><title>KML Interactive Sampler</title><link>https://blog.emecas.net/posts/2014-04-14-kml-interactive-sampler/</link><pubDate>Mon, 14 Apr 2014 22:53:25 +0200</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2014-04-14-kml-interactive-sampler/</guid><description><![CDATA[<p>KML Interactive Sampler<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/33584e71a4061470c2071f48ded3339ac599c4eb" target="_blank" rel="noopener noreffer "><code>33584e7</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>KML Interactive Sampler</title>
+    <link>http://localhost:1313/posts/2014-04-14-kml-interactive-sampler/</link>
+    <pubDate>Mon, 14 Apr 2014 22:53:25 &#43;0200</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2014-04-14-kml-interactive-sampler/</guid>
+    <description><![CDATA[<p>KML Interactive Sampler<br>
 <a href="https://kml-samples.googlecode.com/svn/trunk/interactive/index.html" target="_blank" rel="noopener noreffer ">https://kml-samples.googlecode.com/svn/trunk/interactive/index.html</a><br>
 Explore the samples below or enter your own KML to get started. You can then make changes and see them in action by clicking &lsquo;Update Earth&rsquo;!<br>
 This sampler requires the Google Earth Plug-in.</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/ec0c43541ea3fb4db0518f37d24807e82c8421a6" target="_blank" rel="noopener noreffer "><code>ec0c435</code></a> in My-Notes.</em></p>]]></description></item><item><title>TileMill</title><link>https://blog.emecas.net/posts/2014-04-11-tilemill/</link><pubDate>Fri, 11 Apr 2014 12:17:19 +0200</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2014-04-11-tilemill/</guid><description><![CDATA[<p>TileMill<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/ec0c43541ea3fb4db0518f37d24807e82c8421a6" target="_blank" rel="noopener noreffer "><code>ec0c435</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>TileMill</title>
+    <link>http://localhost:1313/posts/2014-04-11-tilemill/</link>
+    <pubDate>Fri, 11 Apr 2014 12:17:19 &#43;0200</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2014-04-11-tilemill/</guid>
+    <description><![CDATA[<p>TileMill<br>
 Create beautiful interactive maps<br>
 TileMill is a desktop map design studio: it loads geographic data (Shapefile, KML, GeoJSON, GeoTIFF, PostGIS, CSV, SQLite), styles it with CartoCSS, renders it with Mapnik and exports maps as MBTiles. Mapbox made it; its page on mapbox.com now leads to Mapbox Studio, and TileMill goes on as an open source project on GitHub.<br>
 <del>https://www.mapbox.com/tilemill/</del><sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup><br>
@@ -51,16 +102,35 @@ Archived copy (2014-04-22): <a href="http://web.archive.org/web/20140422003702/h
 <p>Whether you&rsquo;re a journalist, web designer, researcher, or seasoned cartographer, TileMill is the design studio to create stunning interactive maps.</p>
 <p>At TileMill&rsquo;s core is Mapnik, a powerful, full-featured library including support for RGBA color, True Type fonts, rasters, patterns, and even SVG transforms.</p>
 <p>Export to the MBTiles format and every map you make in TileMill is desktop and mobile ready.</p>
-</blockquote>]]></description></item><item><title>Learning Theory interactive Map</title><link>https://blog.emecas.net/posts/2014-02-10-learning-theory-interactive-map/</link><pubDate>Mon, 10 Feb 2014 11:20:04 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2014-02-10-learning-theory-interactive-map/</guid><description><![CDATA[<p>Learning Theory interactive Map<br>
+</blockquote>]]></description>
+</item>
+<item>
+    <title>Learning Theory interactive Map</title>
+    <link>http://localhost:1313/posts/2014-02-10-learning-theory-interactive-map/</link>
+    <pubDate>Mon, 10 Feb 2014 11:20:04 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2014-02-10-learning-theory-interactive-map/</guid>
+    <description><![CDATA[<p>Learning Theory interactive Map<br>
 Richard Millwood&rsquo;s map of learning theories (2013-05-10): an A3 poster made for a report on learning theories for the HoTEL EU support action at Brunel University, with a live CmapTools version that linked each theory to Wikipedia and infed. His blog no longer answers; the post and the poster survive as archived copies.<br>
 <del>http://blog.richardmillwood.net/2013/05/10/learning-theory/</del><sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup><br>
 Archived copy (2014-01-17): <a href="http://web.archive.org/web/20140117153333/http://blog.richardmillwood.net:80/2013/05/10/learning-theory/" target="_blank" rel="noopener noreffer ">http://web.archive.org/web/20140117153333/http://blog.richardmillwood.net:80/2013/05/10/learning-theory/</a></p>
 <blockquote>
 <p>I have been working for the HoTEL EU Support Action recently at Brunel University and I was asked to produced a report on learning theories – a struggle, since there seem to be so many ‘isms’ and often I come across what seems to be the same theory, but from a different disciplinary or professional context.</p>
 <p>So, this A3 poster of Learning Theory was central to the outcome and I would welcome feedback, especially since I will use it as part of my theoretical and conceptual framework for my PhD by Retrospective Practice.</p>
-</blockquote>]]></description></item><item><title>Scratch</title><link>https://blog.emecas.net/posts/2013-03-19-scratch/</link><pubDate>Tue, 19 Mar 2013 00:32:33 +0100</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-03-19-scratch/</guid><description><![CDATA[<p>Scratch<br>
+</blockquote>]]></description>
+</item>
+<item>
+    <title>Scratch</title>
+    <link>http://localhost:1313/posts/2013-03-19-scratch/</link>
+    <pubDate>Tue, 19 Mar 2013 00:32:33 &#43;0100</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2013-03-19-scratch/</guid>
+    <description><![CDATA[<p>Scratch<br>
 <a href="http://scratch.mit.edu" target="_blank" rel="noopener noreffer ">http://scratch.mit.edu</a><br>
 Scratch is a programming language that makes it easy to create your own interactive stories, animations, games, music, and art -- and share your creations on the web.<br>
 As young people create and share Scratch projects, they learn important mathematical and computational ideas, while also learning to think creatively, reason systematically, and work collaboratively.</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/fa88d422ae1bb085bff8ab11a8b095cd6b645fd1" target="_blank" rel="noopener noreffer "><code>fa88d42</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/fa88d422ae1bb085bff8ab11a8b095cd6b645fd1" target="_blank" rel="noopener noreffer "><code>fa88d42</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

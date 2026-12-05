@@ -1,86 +1,437 @@
-<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name=robots content="noodp"><title>Local Kubernetes for development: Kind and Tilt - My Notes</title><meta name=Description content="Kind runs a Kubernetes cluster inside Docker containers; Tilt keeps your app running on a cluster while you edit. What each one does, with examples from their docs, how they compare, and k3s for Raspberry Pi clusters."><meta property="og:url" content="https://blog.emecas.net/posts/2026-11-29-local-kubernetes-for-development-kind-and-tilt/"><meta property="og:site_name" content="My Notes"><meta property="og:title" content="Local Kubernetes for development: Kind and Tilt"><meta property="og:description" content="Kind runs a Kubernetes cluster inside Docker containers; Tilt keeps your app running on a cluster while you edit. What each one does, with examples from their docs, how they compare, and k3s for Raspberry Pi clusters."><meta property="og:locale" content="en"><meta property="og:type" content="article"><meta property="article:section" content="posts"><meta property="article:published_time" content="2026-11-29T11:49:01-05:00"><meta property="article:modified_time" content="2026-11-29T11:49:01-05:00"><meta property="article:tag" content="Kubernetes"><meta property="article:tag" content="Kind"><meta property="article:tag" content="Tilt"><meta property="article:tag" content="Docker"><meta property="article:tag" content="K3s"><meta property="article:tag" content="Raspberry-Pi"><meta property="og:image" content="https://blog.emecas.net/cards/blog_hu_c8794e081ac2dd36.png"><meta name=twitter:card content="summary_large_image"><meta name=twitter:image content="https://blog.emecas.net/cards/blog_hu_c8794e081ac2dd36.png"><meta name=twitter:title content="Local Kubernetes for development: Kind and Tilt"><meta name=twitter:description content="Kind runs a Kubernetes cluster inside Docker containers; Tilt keeps your app running on a cluster while you edit. What each one does, with examples from their docs, how they compare, and k3s for Raspberry Pi clusters."><meta name=application-name content="My Notes"><meta name=apple-mobile-web-app-title content="My Notes"><meta name=referrer content="no-referrer"><meta name=theme-color content="#ffffff"><meta name=msapplication-TileColor content="#ffffff"><link rel="shortcut icon" type=image/x-icon href=/favicon.ico><link rel=icon type=image/png sizes=32x32 href=/favicon-32x32.png><link rel=icon type=image/png sizes=16x16 href=/favicon-16x16.png><link rel=apple-touch-icon sizes=180x180 href=/apple-touch-icon.png><link rel=manifest href=/site.webmanifest><link rel=canonical href=https://blog.emecas.net/posts/2026-11-29-local-kubernetes-for-development-kind-and-tilt/><link rel=prev href=https://blog.emecas.net/posts/2026-11-29-kubernetes-sigs-kind/><link rel=next href=https://blog.emecas.net/posts/2026-11-29-the-big-four-and-the-big-three-accountants-who-consult-consu/><link rel=stylesheet href=/css/style.min.css><link rel=preload href=https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css as=style onload='this.onload=null,this.rel="stylesheet"'><noscript><link rel=stylesheet href=https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css></noscript><link rel=preload href=https://cdn.jsdelivr.net/npm/animate.css@4.1.1/animate.min.css as=style onload='this.onload=null,this.rel="stylesheet"'><noscript><link rel=stylesheet href=https://cdn.jsdelivr.net/npm/animate.css@4.1.1/animate.min.css></noscript><script type=application/ld+json>{"@context":"http://schema.org","@type":"BlogPosting","headline":"Local Kubernetes for development: Kind and Tilt","inLanguage":"en","mainEntityOfPage":{"@type":"WebPage","@id":"https:\/\/blog.emecas.net\/posts\/2026-11-29-local-kubernetes-for-development-kind-and-tilt\/"},"image":["https:\/\/blog.emecas.net\/images\/social-card.png"],"genre":"posts","keywords":"Kubernetes, kind, tilt, Docker, k3s, raspberry-pi, local-development","wordcount":1054,"url":"https:\/\/blog.emecas.net\/posts\/2026-11-29-local-kubernetes-for-development-kind-and-tilt\/","datePublished":"2026-11-29T11:49:01-05:00","dateModified":"2026-11-29T11:49:01-05:00","publisher":{"@type":"Organization","name":"emecas","logo":"https:\/\/blog.emecas.net\/images\/avatar.jpg"},"author":{"@type":"Person","name":"emecas"},"description":"Kind runs a Kubernetes cluster inside Docker containers; Tilt keeps your app running on a cluster while you edit. What each one does, with examples from their docs, how they compare, and k3s for Raspberry Pi clusters."}</script></head><body data-header-desktop=fixed data-header-mobile=auto><script>const query=window.matchMedia("(prefers-color-scheme: dark)");function applyTheme(){let e=window.localStorage?.getItem("theme")||"auto",t=e==="dark"||e==="auto"&&query.matches;document.body.setAttribute("theme",t?"dark":"light"),document.body.setAttribute("cfg-theme",e)}applyTheme(),query.addEventListener("change",applyTheme)</script><div id=mask></div><div class=wrapper><header class=desktop id=header-desktop><div class=header-wrapper><div class=header-title><a href=/ title="My Notes">My Notes</a></div><div class=menu><div class=menu-inner><a class=menu-item href=/posts/>Posts </a><a class=menu-item href=/tags/>Tags </a><a class=menu-item href=/categories/>Categories </a><a class=menu-item href=/stats/>Stats </a><a class=menu-item href=/changelog/>Changelog </a><span class="menu-item delimiter"></span><span class="menu-item search" id=search-desktop>
-<input type=text placeholder="Search titles or contents..." id=search-input-desktop>
-<a href=javascript:void(0); class="search-button search-toggle" id=search-toggle-desktop title=Search><i class="fas fa-search" aria-hidden=true></i>
-</a><a href=javascript:void(0); class="search-button search-clear" id=search-clear-desktop title=Clear><i class="fas fa-times-circle" aria-hidden=true></i>
-</a><span class="search-button search-loading" id=search-loading-desktop><i class="fas fa-spinner fa-spin" aria-hidden=true></i>
-</span></span><a href=javascript:void(0); class="menu-item theme-switch" title="Switch Theme"><i class="fas fa-adjust" aria-hidden=true></i></a></div></div></div></header><header class=mobile id=header-mobile><div class=header-container><div class=header-wrapper><div class=header-title><a href=/ title="My Notes">My Notes</a></div><div class=menu-toggle id=menu-toggle-mobile><span></span><span></span><span></span></div></div><div class=menu id=menu-mobile><div class=search-wrapper><div class="search mobile" id=search-mobile><input type=text placeholder="Search titles or contents..." id=search-input-mobile>
-<a href=javascript:void(0); class="search-button search-toggle" id=search-toggle-mobile title=Search><i class="fas fa-search" aria-hidden=true></i>
-</a><a href=javascript:void(0); class="search-button search-clear" id=search-clear-mobile title=Clear><i class="fas fa-times-circle" aria-hidden=true></i>
-</a><span class="search-button search-loading" id=search-loading-mobile><i class="fas fa-spinner fa-spin" aria-hidden=true></i></span></div><a href=javascript:void(0); class=search-cancel id=search-cancel-mobile>Cancel</a></div><a class=menu-item href=/posts/ title>Posts</a><a class=menu-item href=/tags/ title>Tags</a><a class=menu-item href=/categories/ title>Categories</a><a class=menu-item href=/stats/ title>Stats</a><a class=menu-item href=/changelog/ title>Changelog</a><a href=javascript:void(0); class="menu-item theme-switch" title="Switch Theme">
-<i class="fas fa-adjust" aria-hidden=true></i></a></div></div></header><div class="search-dropdown desktop"><div id=search-dropdown-desktop></div></div><div class="search-dropdown mobile"><div id=search-dropdown-mobile></div></div><main class=main><div class=container><div class=toc id=toc-auto><h2 class=toc-title>Contents</h2><div class=toc-content id=toc-content-auto></div></div><article class="page single" data-pagefind-body><h1 class="single-title animate__animated animate__flipInX" data-pagefind-meta=title[data-title] data-title="Local Kubernetes for development: Kind and Tilt">Local Kubernetes for development: Kind and Tilt</h1><div class=post-meta data-pagefind-ignore><div class=post-meta-line><span class=post-author><a href=https://github.com/emecas title=Author target=_blank rel="noopener noreffer author" class=author><i class="fas fa-user-circle" aria-hidden=true></i>emecas</a></span>&nbsp;<span class=post-category>included in <a href=/categories/devops-and-containers/><i class="far fa-folder" aria-hidden=true></i>DevOps and Containers</a>&nbsp;<a href=/categories/developer-tools/><i class="far fa-folder" aria-hidden=true></i>Developer Tools</a></span></div><div class=post-meta-line><i class="far fa-calendar-alt" aria-hidden=true></i>&nbsp;<time datetime=2026-11-29>2026-11-29</time>&nbsp;<i class="fas fa-pencil-alt" aria-hidden=true></i>&nbsp;1054 words&nbsp;
-<i class="far fa-clock" aria-hidden=true></i>&nbsp;5 minutes&nbsp;</div></div><div class="details toc" id=toc-static data-pagefind-ignore data-kept><div class="details-summary toc-title"><span>Contents</span>
-<span><i class="details-icon fas fa-angle-right" aria-hidden=true></i></span></div><div class="details-content toc-content" id=toc-content-static><nav id=TableOfContents><ul><li><a href=#kind>Kind</a></li><li><a href=#tilt>Tilt</a></li><li><a href=#kind-and-tilt-compared>Kind and Tilt compared</a></li><li><a href=#raspberry-pi-clusters-k3s-instead-of-crusterio>Raspberry Pi clusters: k3s instead of Cruster.io</a></li><li><a href=#references>References</a></li></ul></nav></div></div><div class=content id=content><p>Two tools in my notes deal with the same problem from opposite ends: having Kubernetes on my own
+<!DOCTYPE html>
+<html lang="en">
+    <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="robots" content="noodp" />
+        <title>Local Kubernetes for development: Kind and Tilt - My Notes</title><meta name="Description" content="Kind runs a Kubernetes cluster inside Docker containers; Tilt keeps your app running on a cluster while you edit. What each one does, with examples from their docs, how they compare, and k3s for Raspberry Pi clusters."><meta property="og:url" content="http://localhost:1313/posts/2026-11-29-local-kubernetes-for-development-kind-and-tilt/">
+	<meta property="og:site_name" content="My Notes">
+	<meta property="og:title" content="Local Kubernetes for development: Kind and Tilt">
+	<meta property="og:description" content="Kind runs a Kubernetes cluster inside Docker containers; Tilt keeps your app running on a cluster while you edit. What each one does, with examples from their docs, how they compare, and k3s for Raspberry Pi clusters.">
+	<meta property="og:locale" content="en">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="posts">
+		<meta property="article:published_time" content="2026-11-29T11:49:01-05:00">
+		<meta property="article:modified_time" content="2026-11-29T11:49:01-05:00">
+		<meta property="article:tag" content="Kubernetes">
+		<meta property="article:tag" content="Kind">
+		<meta property="article:tag" content="Tilt">
+		<meta property="article:tag" content="Docker">
+		<meta property="article:tag" content="K3s">
+		<meta property="article:tag" content="Raspberry-Pi">
+		<meta property="og:image" content="http://localhost:1313/cards/blog_hu_c8794e081ac2dd36.png">
+
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:image" content="http://localhost:1313/cards/blog_hu_c8794e081ac2dd36.png">
+	<meta name="twitter:title" content="Local Kubernetes for development: Kind and Tilt">
+	<meta name="twitter:description" content="Kind runs a Kubernetes cluster inside Docker containers; Tilt keeps your app running on a cluster while you edit. What each one does, with examples from their docs, how they compare, and k3s for Raspberry Pi clusters.">
+<meta name="application-name" content="My Notes">
+<meta name="apple-mobile-web-app-title" content="My Notes">
+<meta name="referrer" content="no-referrer" /><meta name="theme-color" content="#ffffff"><meta name="msapplication-TileColor" content="#ffffff"><link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />
+        <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><link rel="canonical" href="http://localhost:1313/posts/2026-11-29-local-kubernetes-for-development-kind-and-tilt/" /><link rel="prev" href="http://localhost:1313/posts/2026-11-29-kubernetes-sigs-kind/" /><link rel="next" href="http://localhost:1313/posts/2026-11-29-the-big-four-and-the-big-three-accountants-who-consult-consu/" /><link rel="stylesheet" href="/css/style.min.css"><link rel="preload" href="/lib/fontawesome-free/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+        <noscript><link rel="stylesheet" href="/lib/fontawesome-free/css/all.min.css"></noscript><link rel="preload" href="/lib/animate/animate.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+        <noscript><link rel="stylesheet" href="/lib/animate/animate.min.css"></noscript><script type="application/ld+json">
+    {
+        "@context": "http://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Local Kubernetes for development: Kind and Tilt",
+        "inLanguage": "en",
+        "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "http:\/\/localhost:1313\/posts\/2026-11-29-local-kubernetes-for-development-kind-and-tilt\/"
+        },"image": ["http:\/\/localhost:1313\/images\/social-card.png"],"genre": "posts","keywords": "Kubernetes, kind, tilt, Docker, k3s, raspberry-pi, local-development","wordcount":  1054 ,
+        "url": "http:\/\/localhost:1313\/posts\/2026-11-29-local-kubernetes-for-development-kind-and-tilt\/","datePublished": "2026-11-29T11:49:01-05:00","dateModified": "2026-11-29T11:49:01-05:00","publisher": {
+            "@type": "Organization",
+            "name": "emecas","logo": "http:\/\/localhost:1313\/images\/avatar.jpg"},"author": {
+                "@type": "Person",
+                "name": "emecas"
+            },"description": "Kind runs a Kubernetes cluster inside Docker containers; Tilt keeps your app running on a cluster while you edit. What each one does, with examples from their docs, how they compare, and k3s for Raspberry Pi clusters."
+    }
+    </script></head>
+    <body data-header-desktop="fixed" data-header-mobile="auto"><script>
+          const query = window.matchMedia('(prefers-color-scheme: dark)');
+          function applyTheme() {
+            let theme = window.localStorage?.getItem('theme') || 'auto';
+            let isDark = theme === 'dark' || (theme === 'auto' && query.matches);
+            document.body.setAttribute('theme', isDark? 'dark' : 'light');
+            document.body.setAttribute('cfg-theme', theme);
+          }
+
+          applyTheme();
+          query.addEventListener('change', applyTheme);
+        </script>
+
+        <div id="mask"></div><div class="wrapper"><header class="desktop" id="header-desktop">
+    <div class="header-wrapper">
+        <div class="header-title">
+            <a href="/" title="My Notes">My Notes</a>
+        </div>
+        <div class="menu">
+            <div class="menu-inner"><a class="menu-item" href="/posts/"> Posts </a><a class="menu-item" href="/tags/"> Tags </a><a class="menu-item" href="/categories/"> Categories </a><a class="menu-item" href="/stats/"> Stats </a><a class="menu-item" href="/changelog/"> Changelog </a><span class="menu-item delimiter"></span><span class="menu-item search" id="search-desktop">
+                        <input type="text" placeholder="Search titles or contents..." id="search-input-desktop">
+                        <a href="javascript:void(0);" class="search-button search-toggle" id="search-toggle-desktop" title="Search">
+                            <i class="fas fa-search" aria-hidden="true"></i>
+                        </a>
+                        <a href="javascript:void(0);" class="search-button search-clear" id="search-clear-desktop" title="Clear">
+                            <i class="fas fa-times-circle" aria-hidden="true"></i>
+                        </a>
+                        <span class="search-button search-loading" id="search-loading-desktop">
+                            <i class="fas fa-spinner fa-spin" aria-hidden="true"></i>
+                        </span>
+                    </span><a href="javascript:void(0);" class="menu-item theme-switch" title="Switch Theme">
+                    <i class="fas fa-adjust" aria-hidden="true"></i>
+                </a></div>
+        </div>
+    </div>
+</header><header class="mobile" id="header-mobile">
+    <div class="header-container">
+        <div class="header-wrapper">
+            <div class="header-title">
+                <a href="/" title="My Notes">My Notes</a>
+            </div>
+            <div class="menu-toggle" id="menu-toggle-mobile">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+        <div class="menu" id="menu-mobile"><div class="search-wrapper">
+                    <div class="search mobile" id="search-mobile">
+                        <input type="text" placeholder="Search titles or contents..." id="search-input-mobile">
+                        <a href="javascript:void(0);" class="search-button search-toggle" id="search-toggle-mobile" title="Search">
+                            <i class="fas fa-search" aria-hidden="true"></i>
+                        </a>
+                        <a href="javascript:void(0);" class="search-button search-clear" id="search-clear-mobile" title="Clear">
+                            <i class="fas fa-times-circle" aria-hidden="true"></i>
+                        </a>
+                        <span class="search-button search-loading" id="search-loading-mobile">
+                            <i class="fas fa-spinner fa-spin" aria-hidden="true"></i>
+                        </span>
+                    </div>
+                    <a href="javascript:void(0);" class="search-cancel" id="search-cancel-mobile">
+                        Cancel
+                    </a>
+                </div><a class="menu-item" href="/posts/" title="">Posts</a><a class="menu-item" href="/tags/" title="">Tags</a><a class="menu-item" href="/categories/" title="">Categories</a><a class="menu-item" href="/stats/" title="">Stats</a><a class="menu-item" href="/changelog/" title="">Changelog</a><a href="javascript:void(0);" class="menu-item theme-switch" title="Switch Theme">
+                <i class="fas fa-adjust" aria-hidden="true"></i>
+            </a></div>
+    </div>
+</header><div class="search-dropdown desktop">
+        <div id="search-dropdown-desktop"></div>
+    </div>
+    <div class="search-dropdown mobile">
+        <div id="search-dropdown-mobile"></div>
+    </div><main class="main">
+                <div class="container"><div class="toc" id="toc-auto">
+            <h2 class="toc-title">Contents</h2>
+            <div class="toc-content" id="toc-content-auto"></div>
+        </div><article class="page single" data-pagefind-body><h1 class="single-title animate__animated animate__flipInX" data-pagefind-meta="title[data-title]" data-title="Local Kubernetes for development: Kind and Tilt">Local Kubernetes for development: Kind and Tilt</h1><div class="post-meta" data-pagefind-ignore>
+            <div class="post-meta-line"><span class="post-author"><a href="https://github.com/emecas" title="Author" target="_blank" rel="noopener noreffer author" class="author"><i class="fas fa-user-circle" aria-hidden="true"></i>emecas</a></span>&nbsp;<span class="post-category">included in <a href="/categories/devops-and-containers/"><i class="far fa-folder" aria-hidden="true"></i>DevOps and Containers</a>&nbsp;<a href="/categories/developer-tools/"><i class="far fa-folder" aria-hidden="true"></i>Developer Tools</a></span></div>
+            <div class="post-meta-line"><i class="far fa-calendar-alt" aria-hidden="true"></i>&nbsp;<time datetime="2026-11-29">2026-11-29</time>&nbsp;<i class="fas fa-pencil-alt" aria-hidden="true"></i>&nbsp;1054 words&nbsp;
+                <i class="far fa-clock" aria-hidden="true"></i>&nbsp;5 minutes&nbsp;</div>
+        </div><div class="details toc" id="toc-static" data-pagefind-ignore data-kept="">
+                <div class="details-summary toc-title">
+                    <span>Contents</span>
+                    <span><i class="details-icon fas fa-angle-right" aria-hidden="true"></i></span>
+                </div>
+                <div class="details-content toc-content" id="toc-content-static"><nav id="TableOfContents">
+  <ul>
+    <li><a href="#kind">Kind</a></li>
+    <li><a href="#tilt">Tilt</a></li>
+    <li><a href="#kind-and-tilt-compared">Kind and Tilt compared</a></li>
+    <li><a href="#raspberry-pi-clusters-k3s-instead-of-crusterio">Raspberry Pi clusters: k3s instead of Cruster.io</a></li>
+    <li><a href="#references">References</a></li>
+  </ul>
+</nav></div>
+            </div><div class="content" id="content"><p>Two tools in my notes deal with the same problem from opposite ends: having Kubernetes on my own
 machine while I develop. Kind gives me the cluster. Tilt keeps my app running on a cluster while I
-change the code.</p><h2 id=kind>Kind</h2><p><a href=https://kind.sigs.k8s.io/ target=_blank rel="noopener noreffer">Kind</a> (Kubernetes IN Docker) is &ldquo;a tool for running local Kubernetes
+change the code.</p>
+<h2 id="kind">Kind</h2>
+<p><a href="https://kind.sigs.k8s.io/" target="_blank" rel="noopener noreffer ">Kind</a> (Kubernetes IN Docker) is &ldquo;a tool for running local Kubernetes
 clusters using Docker container &rsquo;nodes&rsquo;&rdquo;. It was &ldquo;primarily designed for testing Kubernetes itself,
 but may be used for local development or CI&rdquo;. Each node is a container, bootstrapped with
 <code>kubeadm</code>, so a whole cluster, even one with several nodes, runs on one laptop and is gone when you
 delete it. It is a Kubernetes SIGs project, written in Go, under the Apache 2.0 license
-(<a href=https://github.com/kubernetes-sigs/kind target=_blank rel="noopener noreffer">kubernetes-sigs/kind</a> <a class=star-note-link href=/posts/2026-11-29-kubernetes-sigs-kind/ title="kubernetes-sigs/kind: my star note">★&nbsp;star&nbsp;note</a>, v0.33.0 the latest release).<sup id=fnref:1><a href=#fn:1 class=footnote-ref role=doc-noteref>1</a></sup></p><p>It needs Docker, Podman or nerdctl, and finds whichever is installed. <code>kubectl</code> is not required,
-but most examples use it.</p><p>Install it (on macOS with Homebrew, or with Go):</p><div class="code-block code-line-numbers open" style="counter-reset:code-block 0"><div class="code-header language-bash"><span class=code-title><i class="arrow fas fa-angle-right" aria-hidden=true></i></span>
-<span class=ellipses><i class="fas fa-ellipsis-h" aria-hidden=true></i></span>
-<span class=copy title="Copy to clipboard"><i class="far fa-copy" aria-hidden=true></i></span></div><div class=highlight><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>brew install kind
-</span></span><span class=line><span class=cl><span class=c1># or</span>
-</span></span><span class=line><span class=cl>go install sigs.k8s.io/kind@v0.33.0</span></span></code></pre></div></div><p>Create a cluster, talk to it, delete it:</p><div class="code-block code-line-numbers open" style="counter-reset:code-block 0"><div class="code-header language-bash"><span class=code-title><i class="arrow fas fa-angle-right" aria-hidden=true></i></span>
-<span class=ellipses><i class="fas fa-ellipsis-h" aria-hidden=true></i></span>
-<span class=copy title="Copy to clipboard"><i class="far fa-copy" aria-hidden=true></i></span></div><div class=highlight><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>kind create cluster                   <span class=c1># a cluster named &#34;kind&#34;</span>
-</span></span><span class=line><span class=cl>kind create cluster --name kind-2     <span class=c1># a second one</span>
-</span></span><span class=line><span class=cl>kind get clusters
-</span></span><span class=line><span class=cl>kubectl cluster-info --context kind-kind
-</span></span><span class=line><span class=cl>kind delete cluster                   <span class=c1># deleting one that doesn&#39;t exist is not an error</span></span></span></code></pre></div></div><p>Load an image you built locally, without a registry:</p><div class="code-block code-line-numbers open" style="counter-reset:code-block 0"><div class="code-header language-bash"><span class=code-title><i class="arrow fas fa-angle-right" aria-hidden=true></i></span>
-<span class=ellipses><i class="fas fa-ellipsis-h" aria-hidden=true></i></span>
-<span class=copy title="Copy to clipboard"><i class="far fa-copy" aria-hidden=true></i></span></div><div class=highlight><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>docker build -t my-custom-image:unique-tag ./my-image-dir
-</span></span><span class=line><span class=cl>kind load docker-image my-custom-image:unique-tag
-</span></span><span class=line><span class=cl>kubectl apply -f my-manifest-using-my-image.yaml</span></span></code></pre></div></div><p>A cluster with one control plane and two workers, from a config file
-(<code>kind create cluster --config kind-config.yaml</code>):</p><div class="code-block code-line-numbers open" style="counter-reset:code-block 0"><div class="code-header language-yaml"><span class=code-title><i class="arrow fas fa-angle-right" aria-hidden=true></i></span>
-<span class=ellipses><i class="fas fa-ellipsis-h" aria-hidden=true></i></span>
-<span class=copy title="Copy to clipboard"><i class="far fa-copy" aria-hidden=true></i></span></div><div class=highlight><pre tabindex=0 class=chroma><code class=language-yaml data-lang=yaml><span class=line><span class=cl><span class=c># three node (two workers) cluster config</span><span class=w>
-</span></span></span><span class=line><span class=cl><span class=nt>kind</span><span class=p>:</span><span class=w> </span><span class=l>Cluster</span><span class=w>
-</span></span></span><span class=line><span class=cl><span class=nt>apiVersion</span><span class=p>:</span><span class=w> </span><span class=l>kind.x-k8s.io/v1alpha4</span><span class=w>
-</span></span></span><span class=line><span class=cl><span class=nt>nodes</span><span class=p>:</span><span class=w>
-</span></span></span><span class=line><span class=cl>- <span class=nt>role</span><span class=p>:</span><span class=w> </span><span class=l>control-plane</span><span class=w>
-</span></span></span><span class=line><span class=cl>- <span class=nt>role</span><span class=p>:</span><span class=w> </span><span class=l>worker</span><span class=w>
-</span></span></span><span class=line><span class=cl>- <span class=nt>role</span><span class=p>:</span><span class=w> </span><span class=l>worker</span></span></span></code></pre></div></div><h2 id=tilt>Tilt</h2><p><a href=https://tilt.dev/ target=_blank rel="noopener noreffer">Tilt</a> works one level up. Its tagline is &ldquo;Kubernetes for Prod, Tilt for Dev&rdquo;:
+(<a href="https://github.com/kubernetes-sigs/kind" target="_blank" rel="noopener noreffer ">kubernetes-sigs/kind</a> <a class="star-note-link" href="/posts/2026-11-29-kubernetes-sigs-kind/" title="kubernetes-sigs/kind: my star note">★&nbsp;star&nbsp;note</a>, v0.33.0 the latest release).<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup></p>
+<p>It needs Docker, Podman or nerdctl, and finds whichever is installed. <code>kubectl</code> is not required,
+but most examples use it.</p>
+<p>Install it (on macOS with Homebrew, or with Go):</p>
+<div class="code-block code-line-numbers open" style="counter-reset: code-block 0">
+    <div class="code-header language-bash">
+        <span class="code-title"><i class="arrow fas fa-angle-right" aria-hidden="true"></i></span>
+        <span class="ellipses"><i class="fas fa-ellipsis-h" aria-hidden="true"></i></span>
+        <span class="copy" title="Copy to clipboard"><i class="far fa-copy" aria-hidden="true"></i></span>
+    </div><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">brew install kind
+</span></span><span class="line"><span class="cl"><span class="c1"># or</span>
+</span></span><span class="line"><span class="cl">go install sigs.k8s.io/kind@v0.33.0</span></span></code></pre></div></div>
+<p>Create a cluster, talk to it, delete it:</p>
+<div class="code-block code-line-numbers open" style="counter-reset: code-block 0">
+    <div class="code-header language-bash">
+        <span class="code-title"><i class="arrow fas fa-angle-right" aria-hidden="true"></i></span>
+        <span class="ellipses"><i class="fas fa-ellipsis-h" aria-hidden="true"></i></span>
+        <span class="copy" title="Copy to clipboard"><i class="far fa-copy" aria-hidden="true"></i></span>
+    </div><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">kind create cluster                   <span class="c1"># a cluster named &#34;kind&#34;</span>
+</span></span><span class="line"><span class="cl">kind create cluster --name kind-2     <span class="c1"># a second one</span>
+</span></span><span class="line"><span class="cl">kind get clusters
+</span></span><span class="line"><span class="cl">kubectl cluster-info --context kind-kind
+</span></span><span class="line"><span class="cl">kind delete cluster                   <span class="c1"># deleting one that doesn&#39;t exist is not an error</span></span></span></code></pre></div></div>
+<p>Load an image you built locally, without a registry:</p>
+<div class="code-block code-line-numbers open" style="counter-reset: code-block 0">
+    <div class="code-header language-bash">
+        <span class="code-title"><i class="arrow fas fa-angle-right" aria-hidden="true"></i></span>
+        <span class="ellipses"><i class="fas fa-ellipsis-h" aria-hidden="true"></i></span>
+        <span class="copy" title="Copy to clipboard"><i class="far fa-copy" aria-hidden="true"></i></span>
+    </div><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">docker build -t my-custom-image:unique-tag ./my-image-dir
+</span></span><span class="line"><span class="cl">kind load docker-image my-custom-image:unique-tag
+</span></span><span class="line"><span class="cl">kubectl apply -f my-manifest-using-my-image.yaml</span></span></code></pre></div></div>
+<p>A cluster with one control plane and two workers, from a config file
+(<code>kind create cluster --config kind-config.yaml</code>):</p>
+<div class="code-block code-line-numbers open" style="counter-reset: code-block 0">
+    <div class="code-header language-yaml">
+        <span class="code-title"><i class="arrow fas fa-angle-right" aria-hidden="true"></i></span>
+        <span class="ellipses"><i class="fas fa-ellipsis-h" aria-hidden="true"></i></span>
+        <span class="copy" title="Copy to clipboard"><i class="far fa-copy" aria-hidden="true"></i></span>
+    </div><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-yaml" data-lang="yaml"><span class="line"><span class="cl"><span class="c"># three node (two workers) cluster config</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="nt">kind</span><span class="p">:</span><span class="w"> </span><span class="l">Cluster</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="nt">apiVersion</span><span class="p">:</span><span class="w"> </span><span class="l">kind.x-k8s.io/v1alpha4</span><span class="w">
+</span></span></span><span class="line"><span class="cl"><span class="nt">nodes</span><span class="p">:</span><span class="w">
+</span></span></span><span class="line"><span class="cl">- <span class="nt">role</span><span class="p">:</span><span class="w"> </span><span class="l">control-plane</span><span class="w">
+</span></span></span><span class="line"><span class="cl">- <span class="nt">role</span><span class="p">:</span><span class="w"> </span><span class="l">worker</span><span class="w">
+</span></span></span><span class="line"><span class="cl">- <span class="nt">role</span><span class="p">:</span><span class="w"> </span><span class="l">worker</span></span></span></code></pre></div></div>
+<h2 id="tilt">Tilt</h2>
+<p><a href="https://tilt.dev/" target="_blank" rel="noopener noreffer ">Tilt</a> works one level up. Its tagline is &ldquo;Kubernetes for Prod, Tilt for Dev&rdquo;:
 you run <code>tilt up</code> and it &ldquo;automates all the steps from a code change to a new process: watching
 files, building container images, and bringing your environment up-to-date. Think
-<code>docker build && kubectl apply</code> or <code>docker-compose up</code>.&rdquo; It shows the status and logs of every
+<code>docker build &amp;&amp; kubectl apply</code> or <code>docker-compose up</code>.&rdquo; It shows the status and logs of every
 service in a web UI, and with <code>live_update</code> it copies changed files into a running container
 instead of rebuilding the image. It is open source (Apache 2.0,
-<a href=https://github.com/tilt-dev/tilt target=_blank rel="noopener noreffer">tilt-dev/tilt</a>, v0.37.9 the latest release) and maintained by
-Docker, Inc.<sup id=fnref:2><a href=#fn:2 class=footnote-ref role=doc-noteref>2</a></sup></p><p>Install it on macOS or Linux:</p><div class="code-block code-line-numbers open" style="counter-reset:code-block 0"><div class="code-header language-bash"><span class=code-title><i class="arrow fas fa-angle-right" aria-hidden=true></i></span>
-<span class=ellipses><i class="fas fa-ellipsis-h" aria-hidden=true></i></span>
-<span class=copy title="Copy to clipboard"><i class="far fa-copy" aria-hidden=true></i></span></div><div class=highlight><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>curl -fsSL https://raw.githubusercontent.com/tilt-dev/tilt/master/scripts/install.sh <span class=p>|</span> bash</span></span></code></pre></div></div><p>Everything about a project goes in a <code>Tiltfile</code>, written in Starlark, a dialect of Python. The
-smallest example in its docs serves static HTML: build the image, deploy the YAML, forward a port.</p><div class="code-block code-line-numbers open" style="counter-reset:code-block 0"><div class="code-header language-python"><span class=code-title><i class="arrow fas fa-angle-right" aria-hidden=true></i></span>
-<span class=ellipses><i class="fas fa-ellipsis-h" aria-hidden=true></i></span>
-<span class=copy title="Copy to clipboard"><i class="far fa-copy" aria-hidden=true></i></span></div><div class=highlight><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=n>docker_build</span><span class=p>(</span><span class=s1>&#39;example-html-image&#39;</span><span class=p>,</span> <span class=s1>&#39;.&#39;</span><span class=p>)</span>
-</span></span><span class=line><span class=cl><span class=n>k8s_yaml</span><span class=p>(</span><span class=s1>&#39;kubernetes.yaml&#39;</span><span class=p>)</span>
-</span></span><span class=line><span class=cl><span class=n>k8s_resource</span><span class=p>(</span><span class=s1>&#39;example-html&#39;</span><span class=p>,</span> <span class=n>port_forwards</span><span class=o>=</span><span class=mi>8000</span><span class=p>)</span></span></span></code></pre></div></div><div class="code-block code-line-numbers open" style="counter-reset:code-block 0"><div class="code-header language-bash"><span class=code-title><i class="arrow fas fa-angle-right" aria-hidden=true></i></span>
-<span class=ellipses><i class="fas fa-ellipsis-h" aria-hidden=true></i></span>
-<span class=copy title="Copy to clipboard"><i class="far fa-copy" aria-hidden=true></i></span></div><div class=highlight><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>git clone https://github.com/tilt-dev/tilt-example-html
-</span></span><span class=line><span class=cl><span class=nb>cd</span> tilt-example-html/0-base
-</span></span><span class=line><span class=cl>tilt up</span></span></code></pre></div></div><p>The same example then adds <code>live_update</code>, which syncs the files into the running container and runs
-a command there, and the docs measure the deploy going from 1–2 s to under a second:</p><div class="code-block code-line-numbers open" style="counter-reset:code-block 0"><div class="code-header language-python"><span class=code-title><i class="arrow fas fa-angle-right" aria-hidden=true></i></span>
-<span class=ellipses><i class="fas fa-ellipsis-h" aria-hidden=true></i></span>
-<span class=copy title="Copy to clipboard"><i class="far fa-copy" aria-hidden=true></i></span></div><div class=highlight><pre tabindex=0 class=chroma><code class=language-python data-lang=python><span class=line><span class=cl><span class=n>docker_build</span><span class=p>(</span><span class=s1>&#39;example-html-image&#39;</span><span class=p>,</span> <span class=s1>&#39;.&#39;</span><span class=p>,</span> <span class=n>live_update</span><span class=o>=</span><span class=p>[</span>
-</span></span><span class=line><span class=cl>    <span class=n>sync</span><span class=p>(</span><span class=s1>&#39;.&#39;</span><span class=p>,</span> <span class=s1>&#39;/app&#39;</span><span class=p>),</span>
-</span></span><span class=line><span class=cl>    <span class=n>run</span><span class=p>(</span><span class=s1>&#39;./report-deployment-time.sh&#39;</span><span class=p>),</span>
-</span></span><span class=line><span class=cl><span class=p>])</span></span></span></code></pre></div></div><p>For CI, <code>tilt ci</code> deploys everything in the Tiltfile and exits successfully once the services are
-healthy.</p><h2 id=kind-and-tilt-compared>Kind and Tilt compared</h2><p>They are not rivals: Kind makes a cluster, Tilt runs your app on one. Tilt&rsquo;s own guide to local
+<a href="https://github.com/tilt-dev/tilt" target="_blank" rel="noopener noreffer ">tilt-dev/tilt</a>, v0.37.9 the latest release) and maintained by
+Docker, Inc.<sup id="fnref:2"><a href="#fn:2" class="footnote-ref" role="doc-noteref">2</a></sup></p>
+<p>Install it on macOS or Linux:</p>
+<div class="code-block code-line-numbers open" style="counter-reset: code-block 0">
+    <div class="code-header language-bash">
+        <span class="code-title"><i class="arrow fas fa-angle-right" aria-hidden="true"></i></span>
+        <span class="ellipses"><i class="fas fa-ellipsis-h" aria-hidden="true"></i></span>
+        <span class="copy" title="Copy to clipboard"><i class="far fa-copy" aria-hidden="true"></i></span>
+    </div><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">curl -fsSL https://raw.githubusercontent.com/tilt-dev/tilt/master/scripts/install.sh <span class="p">|</span> bash</span></span></code></pre></div></div>
+<p>Everything about a project goes in a <code>Tiltfile</code>, written in Starlark, a dialect of Python. The
+smallest example in its docs serves static HTML: build the image, deploy the YAML, forward a port.</p>
+<div class="code-block code-line-numbers open" style="counter-reset: code-block 0">
+    <div class="code-header language-python">
+        <span class="code-title"><i class="arrow fas fa-angle-right" aria-hidden="true"></i></span>
+        <span class="ellipses"><i class="fas fa-ellipsis-h" aria-hidden="true"></i></span>
+        <span class="copy" title="Copy to clipboard"><i class="far fa-copy" aria-hidden="true"></i></span>
+    </div><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-python" data-lang="python"><span class="line"><span class="cl"><span class="n">docker_build</span><span class="p">(</span><span class="s1">&#39;example-html-image&#39;</span><span class="p">,</span> <span class="s1">&#39;.&#39;</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl"><span class="n">k8s_yaml</span><span class="p">(</span><span class="s1">&#39;kubernetes.yaml&#39;</span><span class="p">)</span>
+</span></span><span class="line"><span class="cl"><span class="n">k8s_resource</span><span class="p">(</span><span class="s1">&#39;example-html&#39;</span><span class="p">,</span> <span class="n">port_forwards</span><span class="o">=</span><span class="mi">8000</span><span class="p">)</span></span></span></code></pre></div></div>
+<div class="code-block code-line-numbers open" style="counter-reset: code-block 0">
+    <div class="code-header language-bash">
+        <span class="code-title"><i class="arrow fas fa-angle-right" aria-hidden="true"></i></span>
+        <span class="ellipses"><i class="fas fa-ellipsis-h" aria-hidden="true"></i></span>
+        <span class="copy" title="Copy to clipboard"><i class="far fa-copy" aria-hidden="true"></i></span>
+    </div><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">git clone https://github.com/tilt-dev/tilt-example-html
+</span></span><span class="line"><span class="cl"><span class="nb">cd</span> tilt-example-html/0-base
+</span></span><span class="line"><span class="cl">tilt up</span></span></code></pre></div></div>
+<p>The same example then adds <code>live_update</code>, which syncs the files into the running container and runs
+a command there, and the docs measure the deploy going from 1–2 s to under a second:</p>
+<div class="code-block code-line-numbers open" style="counter-reset: code-block 0">
+    <div class="code-header language-python">
+        <span class="code-title"><i class="arrow fas fa-angle-right" aria-hidden="true"></i></span>
+        <span class="ellipses"><i class="fas fa-ellipsis-h" aria-hidden="true"></i></span>
+        <span class="copy" title="Copy to clipboard"><i class="far fa-copy" aria-hidden="true"></i></span>
+    </div><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-python" data-lang="python"><span class="line"><span class="cl"><span class="n">docker_build</span><span class="p">(</span><span class="s1">&#39;example-html-image&#39;</span><span class="p">,</span> <span class="s1">&#39;.&#39;</span><span class="p">,</span> <span class="n">live_update</span><span class="o">=</span><span class="p">[</span>
+</span></span><span class="line"><span class="cl">    <span class="n">sync</span><span class="p">(</span><span class="s1">&#39;.&#39;</span><span class="p">,</span> <span class="s1">&#39;/app&#39;</span><span class="p">),</span>
+</span></span><span class="line"><span class="cl">    <span class="n">run</span><span class="p">(</span><span class="s1">&#39;./report-deployment-time.sh&#39;</span><span class="p">),</span>
+</span></span><span class="line"><span class="cl"><span class="p">])</span></span></span></code></pre></div></div>
+<p>For CI, <code>tilt ci</code> deploys everything in the Tiltfile and exits successfully once the services are
+healthy.</p>
+<h2 id="kind-and-tilt-compared">Kind and Tilt compared</h2>
+<p>They are not rivals: Kind makes a cluster, Tilt runs your app on one. Tilt&rsquo;s own guide to local
 clusters lists Kind among the clusters it works with, and its tool <code>ctlptl</code> creates a Kind cluster
-with a local image registry, which is the fast way for Tilt to get images into Kind:</p><div class="code-block code-line-numbers open" style="counter-reset:code-block 0"><div class="code-header language-bash"><span class=code-title><i class="arrow fas fa-angle-right" aria-hidden=true></i></span>
-<span class=ellipses><i class="fas fa-ellipsis-h" aria-hidden=true></i></span>
-<span class=copy title="Copy to clipboard"><i class="far fa-copy" aria-hidden=true></i></span></div><div class=highlight><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>ctlptl create cluster kind --registry<span class=o>=</span>ctlptl-registry</span></span></code></pre></div></div><div class=table-wrapper><table><thead><tr><th></th><th>Kind</th><th>Tilt</th></tr></thead><tbody><tr><td>What it gives you</td><td>a Kubernetes cluster in Docker containers</td><td>a dev loop: watch, build, deploy, logs</td></tr><tr><td>You describe</td><td>the cluster (a YAML config)</td><td>your services (a <code>Tiltfile</code>)</td></tr><tr><td>Needs</td><td>Docker, Podman or nerdctl</td><td>a cluster (Kind, Docker Desktop, minikube, k3d, …)</td></tr><tr><td>Made for</td><td>testing Kubernetes itself, CI, local clusters</td><td>developing microservices on Kubernetes</td></tr><tr><td>Maintained by</td><td>Kubernetes SIGs</td><td>Docker, Inc.</td></tr></tbody></table></div><p><strong>Kind, pros</strong></p><ul><li>A cluster in about 20 seconds, and deleting it is faster still, according to Tilt&rsquo;s guide; short-lived clusters tend to be more reliable.</li><li>Several clusters, and several nodes per cluster, on one machine.</li><li>Runs in most CI environments.</li><li>Nothing to learn beyond Kubernetes itself: a CLI and a small YAML config.</li></ul><p><strong>Kind, cons</strong></p><ul><li>Images must be loaded (<code>kind load</code>) or pushed to a local registry, which needs some setup.</li><li>It is a cluster, not a workflow: rebuilding and redeploying on every change is up to you.</li><li>Still before 1.0 (its README points to a 1.0 roadmap).</li></ul><p><strong>Tilt, pros</strong></p><ul><li>One command, <code>tilt up</code>, starts the whole app; new team members need nothing else.</li><li><code>live_update</code> makes changes show in seconds, without a full image build.</li><li>One UI for every service&rsquo;s status and logs.</li><li>Works with whatever cluster you already use.</li></ul><p><strong>Tilt, cons</strong></p><ul><li>Another file and language to maintain: the <code>Tiltfile</code>, in Starlark.</li><li>It needs a cluster first, so it doesn&rsquo;t replace Kind or anything like it.</li><li>It sends anonymized usage data by default (its README explains what is sent).</li></ul><h2 id=raspberry-pi-clusters-k3s-instead-of-crusterio>Raspberry Pi clusters: k3s instead of Cruster.io</h2><p>In 2020 I saved <a href=/posts/2020-11-07-kubernetes-clusters-on-raspberry-pi-https-cruster-io/ rel>Cruster.io</a>,
+with a local image registry, which is the fast way for Tilt to get images into Kind:</p>
+<div class="code-block code-line-numbers open" style="counter-reset: code-block 0">
+    <div class="code-header language-bash">
+        <span class="code-title"><i class="arrow fas fa-angle-right" aria-hidden="true"></i></span>
+        <span class="ellipses"><i class="fas fa-ellipsis-h" aria-hidden="true"></i></span>
+        <span class="copy" title="Copy to clipboard"><i class="far fa-copy" aria-hidden="true"></i></span>
+    </div><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">ctlptl create cluster kind --registry<span class="o">=</span>ctlptl-registry</span></span></code></pre></div></div>
+<div class="table-wrapper">
+  <table>
+    <thead>
+      <tr>
+        <th></th>
+        <th>Kind</th>
+        <th>Tilt</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>What it gives you</td>
+        <td>a Kubernetes cluster in Docker containers</td>
+        <td>a dev loop: watch, build, deploy, logs</td>
+      </tr>
+      <tr>
+        <td>You describe</td>
+        <td>the cluster (a YAML config)</td>
+        <td>your services (a <code>Tiltfile</code>)</td>
+      </tr>
+      <tr>
+        <td>Needs</td>
+        <td>Docker, Podman or nerdctl</td>
+        <td>a cluster (Kind, Docker Desktop, minikube, k3d, …)</td>
+      </tr>
+      <tr>
+        <td>Made for</td>
+        <td>testing Kubernetes itself, CI, local clusters</td>
+        <td>developing microservices on Kubernetes</td>
+      </tr>
+      <tr>
+        <td>Maintained by</td>
+        <td>Kubernetes SIGs</td>
+        <td>Docker, Inc.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<p><strong>Kind, pros</strong></p>
+<ul>
+<li>A cluster in about 20 seconds, and deleting it is faster still, according to Tilt&rsquo;s guide; short-lived clusters tend to be more reliable.</li>
+<li>Several clusters, and several nodes per cluster, on one machine.</li>
+<li>Runs in most CI environments.</li>
+<li>Nothing to learn beyond Kubernetes itself: a CLI and a small YAML config.</li>
+</ul>
+<p><strong>Kind, cons</strong></p>
+<ul>
+<li>Images must be loaded (<code>kind load</code>) or pushed to a local registry, which needs some setup.</li>
+<li>It is a cluster, not a workflow: rebuilding and redeploying on every change is up to you.</li>
+<li>Still before 1.0 (its README points to a 1.0 roadmap).</li>
+</ul>
+<p><strong>Tilt, pros</strong></p>
+<ul>
+<li>One command, <code>tilt up</code>, starts the whole app; new team members need nothing else.</li>
+<li><code>live_update</code> makes changes show in seconds, without a full image build.</li>
+<li>One UI for every service&rsquo;s status and logs.</li>
+<li>Works with whatever cluster you already use.</li>
+</ul>
+<p><strong>Tilt, cons</strong></p>
+<ul>
+<li>Another file and language to maintain: the <code>Tiltfile</code>, in Starlark.</li>
+<li>It needs a cluster first, so it doesn&rsquo;t replace Kind or anything like it.</li>
+<li>It sends anonymized usage data by default (its README explains what is sent).</li>
+</ul>
+<h2 id="raspberry-pi-clusters-k3s-instead-of-crusterio">Raspberry Pi clusters: k3s instead of Cruster.io</h2>
+<p>In 2020 I saved <a href="/posts/2020-11-07-kubernetes-clusters-on-raspberry-pi-https-cruster-io/" rel="">Cruster.io</a>,
 which promised to &ldquo;easily create and manage Kubernetes clusters on Raspberry Pis&rdquo;. Its address now
 shows only a parked page. An alternative that is alive and widely used is
-<a href=https://k3s.io/ target=_blank rel="noopener noreffer">k3s</a>, &ldquo;the certified Kubernetes distribution built for IoT & Edge computing&rdquo;: a
+<a href="https://k3s.io/" target="_blank" rel="noopener noreffer ">k3s</a>, &ldquo;the certified Kubernetes distribution built for IoT &amp; Edge computing&rdquo;: a
 single binary, ARM64 and ARMv7 builds, and in its own words it &ldquo;works great on something as small
 as a Raspberry Pi&rdquo;. A cluster takes two commands, one on the server and one on each Pi that joins
-it:</p><div class="code-block code-line-numbers open" style="counter-reset:code-block 0"><div class="code-header language-bash"><span class=code-title><i class="arrow fas fa-angle-right" aria-hidden=true></i></span>
-<span class=ellipses><i class="fas fa-ellipsis-h" aria-hidden=true></i></span>
-<span class=copy title="Copy to clipboard"><i class="far fa-copy" aria-hidden=true></i></span></div><div class=highlight><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl><span class=c1># on the server</span>
-</span></span><span class=line><span class=cl>curl -sfL https://get.k3s.io <span class=p>|</span> sh -
-</span></span><span class=line><span class=cl><span class=c1># on each agent; the token is in /var/lib/rancher/k3s/server/node-token on the server</span>
-</span></span><span class=line><span class=cl>curl -sfL https://get.k3s.io <span class=p>|</span> <span class=nv>K3S_URL</span><span class=o>=</span>https://myserver:6443 <span class=nv>K3S_TOKEN</span><span class=o>=</span>mynodetoken sh -</span></span></code></pre></div></div><h2 id=references>References</h2><ul><li>Kind: <a href=https://kind.sigs.k8s.io/ target=_blank rel="noopener noreffer">kind.sigs.k8s.io</a>, its <a href=https://kind.sigs.k8s.io/docs/user/quick-start/ target=_blank rel="noopener noreffer">Quick Start</a>, <a href=https://github.com/kubernetes-sigs/kind target=_blank rel="noopener noreffer">kubernetes-sigs/kind</a> <a class=star-note-link href=/posts/2026-11-29-kubernetes-sigs-kind/ title="kubernetes-sigs/kind: my star note">★&nbsp;star&nbsp;note</a>.</li><li>Tilt: <a href=https://tilt.dev/ target=_blank rel="noopener noreffer">tilt.dev</a>, <a href=https://docs.tilt.dev/ target=_blank rel="noopener noreffer">docs.tilt.dev</a>, the <a href=https://docs.tilt.dev/example_static_html.html target=_blank rel="noopener noreffer">static HTML example</a>, <a href=https://docs.tilt.dev/choosing_clusters.html target=_blank rel="noopener noreffer">Choosing a Local Dev Cluster</a>, <a href=https://github.com/tilt-dev/tilt target=_blank rel="noopener noreffer">tilt-dev/tilt</a>, <a href=https://github.com/tilt-dev/ctlptl target=_blank rel="noopener noreffer">tilt-dev/ctlptl</a>; my note <a href=/posts/2020-03-24-tilt/ rel>Tilt</a>.</li><li>k3s: <a href=https://k3s.io/ target=_blank rel="noopener noreffer">k3s.io</a>, its <a href=https://docs.k3s.io/quick-start target=_blank rel="noopener noreffer">Quick-Start Guide</a>, <a href=https://github.com/k3s-io/k3s target=_blank rel="noopener noreffer">k3s-io/k3s</a>.</li><li>Cruster.io: my note <a href=/posts/2020-11-07-kubernetes-clusters-on-raspberry-pi-https-cruster-io/ rel>Kubernetes Clusters on Raspberry Pi</a>, and its <a href=http://web.archive.org/web/20201107043059/https://cruster.io/ target=_blank rel="noopener noreffer">2020 page</a> in the Internet Archive.</li></ul><div class=footnotes role=doc-endnotes><hr><ol><li id=fn:1><p>I learned about Kind at an online event of GDG Chapel Hill, a Google Developer Group: &ldquo;<a href=https://gdg.community.dev/events/details/google-gdg-chapel-hill-presents-kubernetes-learning-series-session-1-your-first-cluster-and-first-deployment/ target=_blank rel="noopener noreffer">Kubernetes Learning Series, Session 1: Your First Cluster and First Deployment</a>&rdquo;, on 2026-11-28, organized and presented by <a href=https://x.com/aanpatel99 target=_blank rel="noopener noreffer">Aan Patel</a>. It was a one-hour hands-on session: build a Kubernetes cluster on your own laptop with Kind, deploy a web app to it, and watch Kubernetes heal it. I starred its repository right after.&#160;<a href=#fnref:1 class=footnote-backref role=doc-backlink>&#8617;&#xfe0e;</a></p></li><li id=fn:2><p>I learned about Tilt in 2020 while volunteering for <a href=https://github.com/code-for-charlottesville/housinghub target=_blank rel="noopener noreffer">HousingHub</a> <a class=star-note-link href=/posts/2020-03-11-code-for-charlottesville-housinghub/ title="code-for-charlottesville/housinghub: my star note">★&nbsp;star&nbsp;note</a>, a project of Code for Charlottesville, where <a href=https://github.com/thinkharderdev target=_blank rel="noopener noreffer">Dan Harris</a> introduced it and set it up for the project&rsquo;s local development. I saved it in my notes on 2020-03-24 (<a href=/posts/2020-03-24-tilt/ rel>Tilt</a>).&#160;<a href=#fnref:2 class=footnote-backref role=doc-backlink>&#8617;&#xfe0e;</a></p></li></ol></div></div><div data-pagefind-ignore><section class=note-links id=note-links><details class=toc open><summary class=nl-title>Connected notes · 2</summary><div class=toc-content><ul><li><a href=/posts/2026-11-29-kubernetes-sigs-kind/>★ kubernetes-sigs/kind</a>
-<span class=nl-meta>Star Note · starred 2026-11-29</span></li><li><a href=/posts/2020-03-11-code-for-charlottesville-housinghub/>★ code-for-charlottesville/housinghub</a>
-<span class=nl-meta>Star Note · starred 2020-03-11</span></li></ul></div></details></section><script>(function(){var e=document.getElementById("note-links"),t=window.matchMedia("(min-width: 961px)"),n=document.getElementById("TableOfContents"),o=!!(n&&n.querySelector("li"));function s(){var s=document.getElementById("toc-auto"),n=document.getElementById("toc-static");t.matches&&s?(s.appendChild(e),e.className="note-links in-toc"+(o?" with-contents":"")):n&&(n.parentNode.insertBefore(e,n.nextSibling),e.className="note-links in-top",e.querySelector("details").open=!1)}s(),t.addEventListener("change",s)})()</script><style>.note-links{margin:2rem 0 1rem}.note-links summary{cursor:pointer;list-style:none}.note-links summary::-webkit-details-marker{display:none}.note-links summary::after{content:" ▾";font-weight:400}.note-links details:not([open]) summary::after{content:" ▸"}.note-links .toc-content{font-size:.9rem}.note-links .toc-content ul{list-style:none;padding-left:.8rem;text-indent:-.85rem;margin:.5rem 0}.note-links .nl-meta{display:block;opacity:.7;font-size:.85em;text-indent:0}.note-links .nl-title{font-size:.9rem;font-weight:600;opacity:.75}.note-links .nl-more summary{font-size:.85rem;opacity:.7;margin:.2rem 0 0 .8rem}.note-links.in-toc{margin:.8rem 0}.note-links.in-toc.with-contents{border-top:1px solid rgba(127,127,127,.25);padding-top:.6rem}.note-links.in-top{margin:.5rem 0 1rem}</style><div class=post-footer id=post-footer><div class=post-info><div class=post-info-line><div class=post-info-mod><span>Updated on 2026-11-29</span></div></div><div class=post-info-line><div class=post-info-md></div><div class=post-info-share><span><a href=javascript:void(0); title="Share on X" data-sharer=x data-url=https://blog.emecas.net/posts/2026-11-29-local-kubernetes-for-development-kind-and-tilt/ data-title="Local Kubernetes for development: Kind and Tilt" data-hashtags=Kubernetes,kind,tilt,Docker,k3s,raspberry-pi,local-development><i class="fab fa-x-twitter" aria-hidden=true></i></a><a href=javascript:void(0); title="Share on Threads" data-sharer=threads data-url=https://blog.emecas.net/posts/2026-11-29-local-kubernetes-for-development-kind-and-tilt/ data-title="Local Kubernetes for development: Kind and Tilt"><i class="fab fa-threads" aria-hidden=true></i></a><a href=javascript:void(0); title="Share on Facebook" data-sharer=facebook data-url=https://blog.emecas.net/posts/2026-11-29-local-kubernetes-for-development-kind-and-tilt/ data-hashtag=Kubernetes><i class="fab fa-facebook-square" aria-hidden=true></i></a><a href=javascript:void(0); title="Share on Hacker News" data-sharer=hackernews data-url=https://blog.emecas.net/posts/2026-11-29-local-kubernetes-for-development-kind-and-tilt/ data-title="Local Kubernetes for development: Kind and Tilt"><i class="fab fa-hacker-news" aria-hidden=true></i></a><a href=javascript:void(0); title="Share on Line" data-sharer=line data-url=https://blog.emecas.net/posts/2026-11-29-local-kubernetes-for-development-kind-and-tilt/ data-title="Local Kubernetes for development: Kind and Tilt"><i data-svg-src=https://cdn.jsdelivr.net/npm/simple-icons@16.9.0/icons/line.svg aria-hidden=true></i></a><a href=javascript:void(0); title="Share on 微博" data-sharer=weibo data-url=https://blog.emecas.net/posts/2026-11-29-local-kubernetes-for-development-kind-and-tilt/ data-title="Local Kubernetes for development: Kind and Tilt"><i class="fab fa-weibo" aria-hidden=true></i></a><a href=javascript:void(0); title="Share on Diaspora" data-sharer=diaspora data-url=https://blog.emecas.net/posts/2026-11-29-local-kubernetes-for-development-kind-and-tilt/ data-title="Local Kubernetes for development: Kind and Tilt" data-description="Kind runs a Kubernetes cluster inside Docker containers; Tilt keeps your app running on a cluster while you edit. What each one does, with examples from their docs, how they compare, and k3s for Raspberry Pi clusters."><i class="fab fa-diaspora" aria-hidden=true></i></a><a href="https://t.me/share/url?url=https%3a%2f%2fblog.emecas.net%2fposts%2f2026-11-29-local-kubernetes-for-development-kind-and-tilt%2f&amp;text=Local%20Kubernetes%20for%20development%3a%20Kind%20and%20Tilt" target=_blank title="Share on Telegram"><i class="fab fa-telegram" aria-hidden=true></i></a></span></div></div></div><div class=post-info-more><section class=post-tags><i class="fas fa-tags" aria-hidden=true></i>&nbsp;<a href=/tags/kubernetes/>Kubernetes</a>,&nbsp;<a href=/tags/kind/>Kind</a>,&nbsp;<a href=/tags/tilt/>Tilt</a>,&nbsp;<a href=/tags/docker/>Docker</a>,&nbsp;<a href=/tags/k3s/>K3s</a>,&nbsp;<a href=/tags/raspberry-pi/>Raspberry-Pi</a>,&nbsp;<a href=/tags/local-development/>Local-Development</a></section><section><span><a href=javascript:void(0); onclick=window.history.back()>Back</a></span>&nbsp;|&nbsp;<span><a href=/>Home</a></span></section></div><div class=post-nav><a href=/posts/2026-11-29-kubernetes-sigs-kind/ class=prev rel=prev title=kubernetes-sigs/kind><i class="fas fa-angle-left" aria-hidden=true></i>kubernetes-sigs/kind</a>
-<a href=/posts/2026-11-29-the-big-four-and-the-big-three-accountants-who-consult-consu/ class=next rel=next title="The Big Four and the Big Three: accountants who consult, consultants who don't audit">The Big Four and the Big Three: accountants who consult, consultants who don't audit<i class="fas fa-angle-right" aria-hidden=true></i></a></div></div></div><div data-pagefind-ignore><div id=comments><div class=giscus></div><script>(function(){var t,s,n=function(){return document.body.getAttribute("theme")==="dark"?"dark":"light"},e=document.createElement("script");e.src="https://giscus.app/client.js",t={"data-category":"Comments","data-category-id":"DIC_kwDOA7bJIc4DLAIt","data-emit-metadata":"0","data-input-position":"top","data-lang":"en","data-loading":"lazy","data-mapping":"specific","data-reactions-enabled":"1","data-repo":"emecas/emecas.github.io","data-repo-id":"MDEwOlJlcG9zaXRvcnk2MjMxMDY4OQ==","data-strict":"1","data-term":"blog-78c2134e597a"};for(s in t)e.setAttribute(s,t[s]);e.setAttribute("data-theme",n()),e.crossOrigin="anonymous",e.async=!0,document.currentScript.parentNode.appendChild(e),new MutationObserver(function(){var e=document.querySelector("iframe.giscus-frame");e&&e.contentWindow.postMessage({giscus:{setConfig:{theme:n()}}},"https://giscus.app")}).observe(document.body,{attributes:!0,attributeFilter:["theme"]})})()</script><noscript>Comments need JavaScript; they are powered by <a href=https://giscus.app>giscus</a>.</noscript></div></div></article></div></main><footer class=footer><div class=footer-container><div class=footer-line>Powered by <a href=https://gohugo.io/ target=_blank rel="noopener noreffer" title="Hugo 0.169.0">Hugo</a> | Theme - <a href=https://github.com/dillonzq/LoveIt target=_blank rel="noopener noreffer" title="LoveIt 1.0.0"><i class="far fa-kiss-wink-heart" aria-hidden=true></i> LoveIt</a></div><div class=footer-line itemscope itemtype=http://schema.org/CreativeWork><i class="far fa-copyright" aria-hidden=true></i><span itemprop=copyrightYear>2013 - 2026</span><span class=author itemprop=copyrightHolder>&nbsp;<a href=https://github.com/emecas target=_blank>emecas</a></span></div></div></footer></div><div id=fixed-buttons><a href=# id=back-to-top class=fixed-button title="Back to Top"><i class="fas fa-arrow-up" aria-hidden=true></i></a></div><div id=fixed-buttons-hidden><a href=# id=view-comments class=fixed-button title="View Comments"><i class="fas fa-comment" aria-hidden=true></i></a></div><script src=https://cdn.jsdelivr.net/npm/autocomplete.js@0.38.1/dist/autocomplete.min.js></script><script src=https://cdn.jsdelivr.net/npm/fuse.js@7.0.0/dist/fuse.min.js></script><script src=https://cdn.jsdelivr.net/npm/lazysizes@5.3.2/lazysizes.min.js></script><script src=https://cdn.jsdelivr.net/npm/clipboard@2.0.11/dist/clipboard.min.js></script><script src=https://cdn.jsdelivr.net/npm/sharer.js@0.5.2/sharer.min.js></script><script>window.config={search:{fuseIndexURL:"/index.json",fuseOpts:{distance:100,findAllMatches:!1,ignoreLocation:!0,isCaseSensitive:!1,location:0,minMatchCharLength:2,threshold:.3},highlightTag:"em",maxResultLength:10,noResultsFound:"No results found",snippetLength:30,type:"fuse"}}</script><script src=/js/theme.js></script><script>let r=new XMLHttpRequest,views=document.getElementById("page-views");var get_path=function(){var e,n=location,s=document.querySelector('link[rel="canonical"][href]');s&&(e=document.createElement("a"),e.href=s.href,e.hostname.replace(/^www\./,"")===location.hostname.replace(/^www\./,"")&&(n=e));let t=n.pathname;return t.endsWith("/")&&(t=t.slice(0,-1)),t||"/"};views&&(r.addEventListener("load",function(){const e=JSON.parse(this.responseText);views.innerHTML=`${e.count_unique} views on this page (powered by <a href="https://www.goatcounter.com/">Goat Counter</a>)`}),r.open("GET","https://emecas.goatcounter.com/counter/"+encodeURIComponent(get_path())+".json"),r.send())</script><script data-goatcounter=https://emecas.goatcounter.com/count async src=//gc.zgo.at/count.js></script></body></html>
+it:</p>
+<div class="code-block code-line-numbers open" style="counter-reset: code-block 0">
+    <div class="code-header language-bash">
+        <span class="code-title"><i class="arrow fas fa-angle-right" aria-hidden="true"></i></span>
+        <span class="ellipses"><i class="fas fa-ellipsis-h" aria-hidden="true"></i></span>
+        <span class="copy" title="Copy to clipboard"><i class="far fa-copy" aria-hidden="true"></i></span>
+    </div><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl"><span class="c1"># on the server</span>
+</span></span><span class="line"><span class="cl">curl -sfL https://get.k3s.io <span class="p">|</span> sh -
+</span></span><span class="line"><span class="cl"><span class="c1"># on each agent; the token is in /var/lib/rancher/k3s/server/node-token on the server</span>
+</span></span><span class="line"><span class="cl">curl -sfL https://get.k3s.io <span class="p">|</span> <span class="nv">K3S_URL</span><span class="o">=</span>https://myserver:6443 <span class="nv">K3S_TOKEN</span><span class="o">=</span>mynodetoken sh -</span></span></code></pre></div></div>
+<h2 id="references">References</h2>
+<ul>
+<li>Kind: <a href="https://kind.sigs.k8s.io/" target="_blank" rel="noopener noreffer ">kind.sigs.k8s.io</a>, its <a href="https://kind.sigs.k8s.io/docs/user/quick-start/" target="_blank" rel="noopener noreffer ">Quick Start</a>, <a href="https://github.com/kubernetes-sigs/kind" target="_blank" rel="noopener noreffer ">kubernetes-sigs/kind</a> <a class="star-note-link" href="/posts/2026-11-29-kubernetes-sigs-kind/" title="kubernetes-sigs/kind: my star note">★&nbsp;star&nbsp;note</a>.</li>
+<li>Tilt: <a href="https://tilt.dev/" target="_blank" rel="noopener noreffer ">tilt.dev</a>, <a href="https://docs.tilt.dev/" target="_blank" rel="noopener noreffer ">docs.tilt.dev</a>, the <a href="https://docs.tilt.dev/example_static_html.html" target="_blank" rel="noopener noreffer ">static HTML example</a>, <a href="https://docs.tilt.dev/choosing_clusters.html" target="_blank" rel="noopener noreffer ">Choosing a Local Dev Cluster</a>, <a href="https://github.com/tilt-dev/tilt" target="_blank" rel="noopener noreffer ">tilt-dev/tilt</a>, <a href="https://github.com/tilt-dev/ctlptl" target="_blank" rel="noopener noreffer ">tilt-dev/ctlptl</a>; my note <a href="/posts/2020-03-24-tilt/" rel="">Tilt</a>.</li>
+<li>k3s: <a href="https://k3s.io/" target="_blank" rel="noopener noreffer ">k3s.io</a>, its <a href="https://docs.k3s.io/quick-start" target="_blank" rel="noopener noreffer ">Quick-Start Guide</a>, <a href="https://github.com/k3s-io/k3s" target="_blank" rel="noopener noreffer ">k3s-io/k3s</a>.</li>
+<li>Cruster.io: my note <a href="/posts/2020-11-07-kubernetes-clusters-on-raspberry-pi-https-cruster-io/" rel="">Kubernetes Clusters on Raspberry Pi</a>, and its <a href="http://web.archive.org/web/20201107043059/https://cruster.io/" target="_blank" rel="noopener noreffer ">2020 page</a> in the Internet Archive.</li>
+</ul>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>I learned about Kind at an online event of GDG Chapel Hill, a Google Developer Group: &ldquo;<a href="https://gdg.community.dev/events/details/google-gdg-chapel-hill-presents-kubernetes-learning-series-session-1-your-first-cluster-and-first-deployment/" target="_blank" rel="noopener noreffer ">Kubernetes Learning Series, Session 1: Your First Cluster and First Deployment</a>&rdquo;, on 2026-11-28, organized and presented by <a href="https://x.com/aanpatel99" target="_blank" rel="noopener noreffer ">Aan Patel</a>. It was a one-hour hands-on session: build a Kubernetes cluster on your own laptop with Kind, deploy a web app to it, and watch Kubernetes heal it. I starred its repository right after.&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:2">
+<p>I learned about Tilt in 2020 while volunteering for <a href="https://github.com/code-for-charlottesville/housinghub" target="_blank" rel="noopener noreffer ">HousingHub</a> <a class="star-note-link" href="/posts/2020-03-11-code-for-charlottesville-housinghub/" title="code-for-charlottesville/housinghub: my star note">★&nbsp;star&nbsp;note</a>, a project of Code for Charlottesville, where <a href="https://github.com/thinkharderdev" target="_blank" rel="noopener noreffer ">Dan Harris</a> introduced it and set it up for the project&rsquo;s local development. I saved it in my notes on 2020-03-24 (<a href="/posts/2020-03-24-tilt/" rel="">Tilt</a>).&#160;<a href="#fnref:2" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>
+</div><div data-pagefind-ignore><section class="note-links" id="note-links">
+    <details class="toc" open>
+        <summary class="nl-title">Connected notes · 2</summary>
+        <div class="toc-content"><ul><li><a href="/posts/2026-11-29-kubernetes-sigs-kind/">★ kubernetes-sigs/kind</a>
+    <span class="nl-meta">Star Note · starred 2026-11-29</span></li>
+<li><a href="/posts/2020-03-11-code-for-charlottesville-housinghub/">★ code-for-charlottesville/housinghub</a>
+    <span class="nl-meta">Star Note · starred 2020-03-11</span></li>
+</ul></div>
+    </details>
+</section>
+<script>
+(function () {
+    var box = document.getElementById('note-links'), wide = window.matchMedia('(min-width: 961px)');
+    var core = document.getElementById('TableOfContents'), hasToc = !!(core && core.querySelector('li'));
+    function place() {
+        var auto = document.getElementById('toc-auto'), stat = document.getElementById('toc-static');
+        if (wide.matches && auto) { auto.appendChild(box); box.className = 'note-links in-toc' + (hasToc ? ' with-contents' : ''); }
+        else if (stat) {
+            stat.parentNode.insertBefore(box, stat.nextSibling); box.className = 'note-links in-top';
+            box.querySelector('details').open = false;   
+        }
+    }
+    place();
+    wide.addEventListener('change', place);
+})();
+</script>
+<style>
+.note-links { margin: 2rem 0 1rem; }
+.note-links summary { cursor: pointer; list-style: none; }
+.note-links summary::-webkit-details-marker { display: none; }
+.note-links summary::after { content: " ▾"; font-weight: normal; }
+.note-links details:not([open]) summary::after { content: " ▸"; }
+.note-links .toc-content { font-size: .9rem; }
+.note-links .toc-content ul { list-style: none; padding-left: .8rem; text-indent: -.85rem; margin: .5rem 0; }
+.note-links .nl-meta { display: block; opacity: .7; font-size: .85em; text-indent: 0; }
+ 
+.note-links .nl-title { font-size: .9rem; font-weight: 600; opacity: .75; }
+.note-links .nl-more summary { font-size: .85rem; opacity: .7; margin: .2rem 0 0 .8rem; }
+.note-links.in-toc { margin: .8rem 0; }
+.note-links.in-toc.with-contents { border-top: 1px solid rgba(127,127,127,.25); padding-top: .6rem; }
+.note-links.in-top { margin: .5rem 0 1rem; }
+</style><div class="post-footer" id="post-footer">
+    <div class="post-info">
+        <div class="post-info-line">
+            <div class="post-info-mod">
+                <span>Updated on 2026-11-29</span>
+            </div></div>
+        <div class="post-info-line">
+            <div class="post-info-md"></div>
+            <div class="post-info-share">
+                <span><a href="javascript:void(0);" title="Share on X" data-sharer="x" data-url="http://localhost:1313/posts/2026-11-29-local-kubernetes-for-development-kind-and-tilt/" data-title="Local Kubernetes for development: Kind and Tilt" data-hashtags="Kubernetes,kind,tilt,Docker,k3s,raspberry-pi,local-development"><i class="fab fa-x-twitter" aria-hidden="true"></i></a><a href="javascript:void(0);" title="Share on Threads" data-sharer="threads" data-url="http://localhost:1313/posts/2026-11-29-local-kubernetes-for-development-kind-and-tilt/" data-title="Local Kubernetes for development: Kind and Tilt"><i class="fab fa-threads" aria-hidden="true"></i></a><a href="javascript:void(0);" title="Share on Facebook" data-sharer="facebook" data-url="http://localhost:1313/posts/2026-11-29-local-kubernetes-for-development-kind-and-tilt/" data-hashtag="Kubernetes"><i class="fab fa-facebook-square" aria-hidden="true"></i></a><a href="javascript:void(0);" title="Share on Hacker News" data-sharer="hackernews" data-url="http://localhost:1313/posts/2026-11-29-local-kubernetes-for-development-kind-and-tilt/" data-title="Local Kubernetes for development: Kind and Tilt"><i class="fab fa-hacker-news" aria-hidden="true"></i></a><a href="javascript:void(0);" title="Share on Line" data-sharer="line" data-url="http://localhost:1313/posts/2026-11-29-local-kubernetes-for-development-kind-and-tilt/" data-title="Local Kubernetes for development: Kind and Tilt"><i data-svg-src="/lib/simple-icons/icons/line.min.svg" aria-hidden="true"></i></a><a href="javascript:void(0);" title="Share on 微博" data-sharer="weibo" data-url="http://localhost:1313/posts/2026-11-29-local-kubernetes-for-development-kind-and-tilt/" data-title="Local Kubernetes for development: Kind and Tilt"><i class="fab fa-weibo" aria-hidden="true"></i></a><a href="javascript:void(0);" title="Share on Diaspora" data-sharer="diaspora" data-url="http://localhost:1313/posts/2026-11-29-local-kubernetes-for-development-kind-and-tilt/" data-title="Local Kubernetes for development: Kind and Tilt" data-description="Kind runs a Kubernetes cluster inside Docker containers; Tilt keeps your app running on a cluster while you edit. What each one does, with examples from their docs, how they compare, and k3s for Raspberry Pi clusters."><i class="fab fa-diaspora" aria-hidden="true"></i></a><a href="https://t.me/share/url?url=http%3a%2f%2flocalhost%3a1313%2fposts%2f2026-11-29-local-kubernetes-for-development-kind-and-tilt%2f&amp;text=Local%20Kubernetes%20for%20development%3a%20Kind%20and%20Tilt" target="_blank" title="Share on Telegram"><i class="fab fa-telegram" aria-hidden="true"></i></a></span>
+            </div>
+        </div>
+    </div>
+
+    <div class="post-info-more">
+        <section class="post-tags"><i class="fas fa-tags" aria-hidden="true"></i>&nbsp;<a href="/tags/kubernetes/">Kubernetes</a>,&nbsp;<a href="/tags/kind/">Kind</a>,&nbsp;<a href="/tags/tilt/">Tilt</a>,&nbsp;<a href="/tags/docker/">Docker</a>,&nbsp;<a href="/tags/k3s/">K3s</a>,&nbsp;<a href="/tags/raspberry-pi/">Raspberry-Pi</a>,&nbsp;<a href="/tags/local-development/">Local-Development</a></section>
+        <section>
+            <span><a href="javascript:void(0);" onclick="window.history.back();">Back</a></span>&nbsp;|&nbsp;<span><a href="/">Home</a></span>
+        </section>
+    </div>
+
+    <div class="post-nav"><a href="/posts/2026-11-29-kubernetes-sigs-kind/" class="prev" rel="prev" title="kubernetes-sigs/kind"><i class="fas fa-angle-left" aria-hidden="true"></i>kubernetes-sigs/kind</a>
+            <a href="/posts/2026-11-29-the-big-four-and-the-big-three-accountants-who-consult-consu/" class="next" rel="next" title="The Big Four and the Big Three: accountants who consult, consultants who don&#39;t audit">The Big Four and the Big Three: accountants who consult, consultants who don&#39;t audit<i class="fas fa-angle-right" aria-hidden="true"></i></a></div>
+</div>
+</div><div data-pagefind-ignore></div>
+    </article></div>
+            </main><footer class="footer">
+        <div class="footer-container"><div class="footer-line">Powered by <a href="https://gohugo.io/" target="_blank" rel="noopener noreffer" title="Hugo 0.169.0">Hugo</a> | Theme - <a href="https://github.com/dillonzq/LoveIt" target="_blank" rel="noopener noreffer" title="LoveIt 1.0.0"><i class="far fa-kiss-wink-heart" aria-hidden="true"></i> LoveIt</a>
+                </div><div class="footer-line" itemscope itemtype="http://schema.org/CreativeWork"><i class="far fa-copyright" aria-hidden="true"></i><span itemprop="copyrightYear">2013 - 2026</span><span class="author" itemprop="copyrightHolder">&nbsp;<a href="https://github.com/emecas" target="_blank">emecas</a></span></div>
+        </div>
+    </footer></div>
+
+        <div id="fixed-buttons"><a href="#" id="back-to-top" class="fixed-button" title="Back to Top">
+                <i class="fas fa-arrow-up" aria-hidden="true"></i>
+            </a>
+        </div>
+
+        <div id="fixed-buttons-hidden"><a href="#" id="view-comments" class="fixed-button" title="View Comments">
+                <i class="fas fa-comment" aria-hidden="true"></i>
+            </a>
+        </div><script src="/lib/autocomplete/autocomplete.min.js"></script><script src="/lib/fuse/fuse.min.js"></script><script src="/lib/lazysizes/lazysizes.min.js"></script><script src="/lib/clipboard/clipboard.min.js"></script><script src="/lib/sharer/sharer.min.js"></script><script>window.config={"search":{"fuseIndexURL":"/index.json","fuseOpts":{"distance":100,"findAllMatches":false,"ignoreLocation":true,"isCaseSensitive":false,"location":0,"minMatchCharLength":2,"threshold":0.3},"highlightTag":"em","maxResultLength":10,"noResultsFound":"No results found","snippetLength":30,"type":"fuse"}};</script><script src="/js/theme.js"></script></body>
+</html>

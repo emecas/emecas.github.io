@@ -1,35 +1,94 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Issues - Tag - My Notes</title><link>https://blog.emecas.net/tags/issues/</link><description>Issues - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 27 May 2024 17:15:44 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/issues/" rel="self" type="application/rss+xml"/><item><title>SWE-agent/SWE-agent</title><link>https://blog.emecas.net/posts/2024-05-27-swe-agent-swe-agent/</link><pubDate>Mon, 27 May 2024 17:15:44 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-05-27-swe-agent-swe-agent/</guid><description><![CDATA[<p>SWE-agent/SWE-agent<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Issues - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/issues/</link>
+        <description>Issues - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 27 May 2024 17:15:44 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/issues/" rel="self" type="application/rss+xml" /><item>
+    <title>SWE-agent/SWE-agent</title>
+    <link>http://localhost:1313/posts/2024-05-27-swe-agent-swe-agent/</link>
+    <pubDate>Mon, 27 May 2024 17:15:44 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-05-27-swe-agent-swe-agent/</guid>
+    <description><![CDATA[<p>SWE-agent/SWE-agent<br>
 SWE-agent takes a GitHub issue and tries to automatically fix it, using your LM of choice. It can also be employed for offensive cybersecurity or competitive coding challenges. [NeurIPS 2024]<br>
 Python repository by SWE-agent, created in 2024, with 20,779 stars and 2,265 forks. License: MIT. Starred on 2024-05-27.<br>
 Homepage: <a href="https://swe-agent.com" target="_blank" rel="noopener noreffer ">https://swe-agent.com</a><br>
 <a href="https://github.com/SWE-agent/SWE-agent" target="_blank" rel="noopener noreffer ">https://github.com/SWE-agent/SWE-agent</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2024-05-27: <a href="https://github.com/SWE-agent/SWE-agent" target="_blank" rel="noopener noreffer ">SWE-agent/SWE-agent</a>.</em></p>]]></description></item><item><title>The Jira Cloud platform REST API - Issue worklogs</title><link>https://blog.emecas.net/posts/2023-11-11-the-jira-cloud-platform-rest-api-issue-worklogs/</link><pubDate>Sat, 11 Nov 2023 16:12:50 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-11-11-the-jira-cloud-platform-rest-api-issue-worklogs/</guid><description><![CDATA[<p>The Jira Cloud platform REST API - Issue worklogs<br>
+<p><em>Source: starred on GitHub on 2024-05-27: <a href="https://github.com/SWE-agent/SWE-agent" target="_blank" rel="noopener noreffer ">SWE-agent/SWE-agent</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>The Jira Cloud platform REST API - Issue worklogs</title>
+    <link>http://localhost:1313/posts/2023-11-11-the-jira-cloud-platform-rest-api-issue-worklogs/</link>
+    <pubDate>Sat, 11 Nov 2023 16:12:50 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2023-11-11-the-jira-cloud-platform-rest-api-issue-worklogs/</guid>
+    <description><![CDATA[<p>The Jira Cloud platform REST API - Issue worklogs<br>
 <a href="https://developer.atlassian.com/cloud/jira/platform/rest/v3/api-group-issue-worklogs/#api-rest-api-3-worklog-list-post" target="_blank" rel="noopener noreffer ">https://developer.atlassian.com/cloud/jira/platform/rest/v3/api-group-issue-worklogs/#api-rest-api-3-worklog-list-post</a></p>
 <p>Issue #129 in emecas/commitit, open, opened on 2023-11-11.<br>
 <a href="https://github.com/emecas/commitit/issues/129" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/129</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/129" target="_blank" rel="noopener noreffer ">#129</a> in emecas/commitit, opened on 2023-11-11.</em></p>]]></description></item><item><title>Legal Hackers</title><link>https://blog.emecas.net/posts/2020-10-17-legal-hackers/</link><pubDate>Sat, 17 Oct 2020 14:05:38 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-17-legal-hackers/</guid><description><![CDATA[<p>Legal Hackers</p>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/129" target="_blank" rel="noopener noreffer ">#129</a> in emecas/commitit, opened on 2023-11-11.</em></p>]]></description>
+</item>
+<item>
+    <title>Legal Hackers</title>
+    <link>http://localhost:1313/posts/2020-10-17-legal-hackers/</link>
+    <pubDate>Sat, 17 Oct 2020 14:05:38 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-10-17-legal-hackers/</guid>
+    <description><![CDATA[<p>Legal Hackers</p>
 <p><a href="https://legalhackers.org/" target="_blank" rel="noopener noreffer ">https://legalhackers.org/</a></p>
-<p>Legal Hackers is a global movement of lawyers, policymakers, designers, technologists, and academics who explore and develop creative solutions to some of the most pressing issues at the intersection of law and technology. Through local meetups, hackathons, and workshops, Legal Hackers spot issues and opportunities where technology can improve and inform the practice of law and where law, legal practice, and policy can adapt to rapidly changing technology.</p>]]></description></item><item><title>OpenHospital API Project - 2020</title><link>https://blog.emecas.net/posts/2020-04-12-openhospital-api-project-2020/</link><pubDate>Sun, 12 Apr 2020 16:07:07 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-04-12-openhospital-api-project-2020/</guid><description><![CDATA[<p>OpenHospital API Project - 2020<br>
+<p>Legal Hackers is a global movement of lawyers, policymakers, designers, technologists, and academics who explore and develop creative solutions to some of the most pressing issues at the intersection of law and technology. Through local meetups, hackathons, and workshops, Legal Hackers spot issues and opportunities where technology can improve and inform the practice of law and where law, legal practice, and policy can adapt to rapidly changing technology.</p>]]></description>
+</item>
+<item>
+    <title>OpenHospital API Project - 2020</title>
+    <link>http://localhost:1313/posts/2020-04-12-openhospital-api-project-2020/</link>
+    <pubDate>Sun, 12 Apr 2020 16:07:07 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-04-12-openhospital-api-project-2020/</guid>
+    <description><![CDATA[<p>OpenHospital API Project - 2020<br>
 Issues &amp; PRs<br>
 ☐ [[OP-238] Fixing Compilation Issue](<a href="https://github.com/informatici/openhospital-api/pull/48" target="_blank" rel="noopener noreffer ">https://github.com/informatici/openhospital-api/pull/48</a>)</p>
 <p>Issue #45 in emecas/commitit, open, opened on 2020-04-12. Labels: EPIC.<br>
 <a href="https://github.com/emecas/commitit/issues/45" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/45</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/45" target="_blank" rel="noopener noreffer ">#45</a> in emecas/commitit, opened on 2020-04-12.</em></p>]]></description></item><item><title>GothenburgBitFactory/bugwarrior</title><link>https://blog.emecas.net/posts/2020-03-22-gothenburgbitfactory-bugwarrior/</link><pubDate>Sun, 22 Mar 2020 21:51:51 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-03-22-gothenburgbitfactory-bugwarrior/</guid><description><![CDATA[<p>GothenburgBitFactory/bugwarrior<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/45" target="_blank" rel="noopener noreffer ">#45</a> in emecas/commitit, opened on 2020-04-12.</em></p>]]></description>
+</item>
+<item>
+    <title>GothenburgBitFactory/bugwarrior</title>
+    <link>http://localhost:1313/posts/2020-03-22-gothenburgbitfactory-bugwarrior/</link>
+    <pubDate>Sun, 22 Mar 2020 21:51:51 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-03-22-gothenburgbitfactory-bugwarrior/</guid>
+    <description><![CDATA[<p>GothenburgBitFactory/bugwarrior<br>
 Pull github, bitbucket, and trac issues into taskwarrior<br>
 Python repository by GothenburgBitFactory, created in 2011, with 824 stars and 227 forks. License: GPL-3.0. Starred on 2020-03-22.<br>
 Homepage: <a href="http://pypi.python.org/pypi/bugwarrior" target="_blank" rel="noopener noreffer ">http://pypi.python.org/pypi/bugwarrior</a><br>
 <a href="https://github.com/GothenburgBitFactory/bugwarrior" target="_blank" rel="noopener noreffer ">https://github.com/GothenburgBitFactory/bugwarrior</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-03-22: <a href="https://github.com/GothenburgBitFactory/bugwarrior" target="_blank" rel="noopener noreffer ">GothenburgBitFactory/bugwarrior</a>.</em></p>]]></description></item><item><title>IQAndreas/github-issues-import</title><link>https://blog.emecas.net/posts/2020-02-13-iqandreas-github-issues-import/</link><pubDate>Thu, 13 Feb 2020 01:06:05 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-13-iqandreas-github-issues-import/</guid><description><![CDATA[<p>IQAndreas/github-issues-import<br>
+<p><em>Source: starred on GitHub on 2020-03-22: <a href="https://github.com/GothenburgBitFactory/bugwarrior" target="_blank" rel="noopener noreffer ">GothenburgBitFactory/bugwarrior</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>IQAndreas/github-issues-import</title>
+    <link>http://localhost:1313/posts/2020-02-13-iqandreas-github-issues-import/</link>
+    <pubDate>Thu, 13 Feb 2020 01:06:05 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-02-13-iqandreas-github-issues-import/</guid>
+    <description><![CDATA[<p>IQAndreas/github-issues-import<br>
 Python script to import issues from one repository into another, either one at a time or all of them at once.<br>
 Python repository by IQAndreas, created in 2013, with 429 stars and 171 forks. License: MIT. Starred on 2020-02-13.<br>
 Homepage: <a href="http://www.iqandreas.com/github-issues-import/" target="_blank" rel="noopener noreffer ">http://www.iqandreas.com/github-issues-import/</a><br>
 <a href="https://github.com/IQAndreas/github-issues-import" target="_blank" rel="noopener noreffer ">https://github.com/IQAndreas/github-issues-import</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-02-13: <a href="https://github.com/IQAndreas/github-issues-import" target="_blank" rel="noopener noreffer ">IQAndreas/github-issues-import</a>.</em></p>]]></description></item><item><title>How to Sync Issues to/from Mirror Repo?</title><link>https://blog.emecas.net/posts/2020-02-09-how-to-sync-issues-to-from-mirror-repo/</link><pubDate>Sun, 09 Feb 2020 17:12:24 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-09-how-to-sync-issues-to-from-mirror-repo/</guid><description><![CDATA[<p>How to Sync Issues to/from Mirror Repo?</p>
+<p><em>Source: starred on GitHub on 2020-02-13: <a href="https://github.com/IQAndreas/github-issues-import" target="_blank" rel="noopener noreffer ">IQAndreas/github-issues-import</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>How to Sync Issues to/from Mirror Repo?</title>
+    <link>http://localhost:1313/posts/2020-02-09-how-to-sync-issues-to-from-mirror-repo/</link>
+    <pubDate>Sun, 09 Feb 2020 17:12:24 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-02-09-how-to-sync-issues-to-from-mirror-repo/</guid>
+    <description><![CDATA[<p>How to Sync Issues to/from Mirror Repo?</p>
 <p>Comment on 2020-02-13:<br>
 github</p>
 <p>curl -i &ldquo;<a href="https://api.github.com/repos/" target="_blank" rel="noopener noreffer ">https://api.github.com/repos/</a>&lt;repo-owner&gt;/&lt;repo-name&gt;/issues&rdquo; -u &ldquo;&lt;user-name&gt;&rdquo;</p>
@@ -45,12 +104,30 @@ github</p>
 <p><a href="https://docs.gitlab.com/ee/api/issues.html#comments-on-issues" target="_blank" rel="noopener noreffer ">https://docs.gitlab.com/ee/api/issues.html#comments-on-issues</a></p>
 <p>Comments are done via the notes resource</p>
 <p><a href="https://docs.gitlab.com/ee/api/notes.html" target="_blank" rel="noopener noreffer ">https://docs.gitlab.com/ee/api/notes.html</a></p>
-<p>Create new issue note</p>]]></description></item><item><title>nats-io/nats-site</title><link>https://blog.emecas.net/posts/2019-06-11-nats-io-nats-site/</link><pubDate>Tue, 11 Jun 2019 20:11:27 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-06-11-nats-io-nats-site/</guid><description><![CDATA[<p>nats-io/nats-site<br>
-Website content for <a href="https://nats.io" target="_blank" rel="noopener noreffer ">https://nats.io</a>. For technical issues with NATS products, please log an issue in the proper repository.<br>
-Markdown repository by nats-io, created in 2015, with 106 stars and 169 forks. License: Apache-2.0. Starred on 2019-06-11.<br>
-<a href="https://github.com/nats-io/nats-site" target="_blank" rel="noopener noreffer ">https://github.com/nats-io/nats-site</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-06-11: <a href="https://github.com/nats-io/nats-site" target="_blank" rel="noopener noreffer ">nats-io/nats-site</a>.</em></p>]]></description></item><item><title>edgewall/trac</title><link>https://blog.emecas.net/posts/2017-06-10-edgewall-trac/</link><pubDate>Sat, 10 Jun 2017 04:55:09 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-06-10-edgewall-trac/</guid><description><![CDATA[<p>edgewall/trac</p>
+<p>Create new issue note</p>]]></description>
+</item>
+<item>
+    <title>nats-io/nats-site</title>
+    <link>http://localhost:1313/posts/2019-06-11-nats-io-nats-site/</link>
+    <pubDate>Tue, 11 Jun 2019 20:11:27 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-06-11-nats-io-nats-site/</guid>
+    <description><![CDATA[<p>nats-io/nats-site</p>
+<p>Website content for <a href="https://nats.io" target="_blank" rel="noopener noreffer ">https://nats.io</a>. For technical issues with NATS products, please log an issue in the proper repository.</p>
+<p>The NATS website is built with Hugo and a small Sass stylesheet, with no CSS framework; the documentation is kept in a separate repository, nats.docs.v2 (its README). The NATS server is another star: <a href="https://github.com/nats-io/nats-server" target="_blank" rel="noopener noreffer ">https://github.com/nats-io/nats-server</a> <a class="star-note-link" href="/posts/2019-06-11-nats-io-nats-server/" title="nats-io/nats-server: my star note">★&nbsp;star&nbsp;note</a>.</p>
+<p>Markdown repository by nats-io, created in 2015, with 106 stars and 169 forks. License: Apache-2.0. Starred on 2019-06-11.<br>
+<a href="https://github.com/nats-io/nats-site" target="_blank" rel="noopener noreffer ">https://github.com/nats-io/nats-site</a></p>]]></description>
+</item>
+<item>
+    <title>edgewall/trac</title>
+    <link>http://localhost:1313/posts/2017-06-10-edgewall-trac/</link>
+    <pubDate>Sat, 10 Jun 2017 04:55:09 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-06-10-edgewall-trac/</guid>
+    <description><![CDATA[<p>edgewall/trac</p>
 <p><a class="note-image note-image-logo" href="https://trac.edgewall.org/" title="https://trac.edgewall.org/"></a></p>
 <p>Trac is an enhanced wiki and issue tracking system for software development projects (mirror)</p>
-<p>Trac is a web-based project manager and issue tracker with a wiki, reports, and a view of Git and Subversion repositories, under a modified BSD license. This repository is a mirror; Trac is still released (its README). Related stars: <a href="https://github.com/trac-hacks/trac-code-comments-plugin" target="_blank" rel="noopener noreffer ">https://github.com/trac-hacks/trac-code-comments-plugin</a> <a class="star-note-link" href="/posts/2017-04-19-trac-hacks-trac-code-comments-plugin/" title="trac-hacks/trac-code-comments-plugin: my star note">★&nbsp;star&nbsp;note</a> and <a href="https://github.com/apache/bloodhound" target="_blank" rel="noopener noreffer ">https://github.com/apache/bloodhound</a> <a class="star-note-link" href="/posts/2017-11-19-apache-bloodhound/" title="apache/bloodhound: my star note">★&nbsp;star&nbsp;note</a>, built on Trac.</p>]]></description></item></channel></rss>
+<p>Trac is a web-based project manager and issue tracker with a wiki, reports, and a view of Git and Subversion repositories, under a modified BSD license. This repository is a mirror; Trac is still released (its README). Related stars: <a href="https://github.com/trac-hacks/trac-code-comments-plugin" target="_blank" rel="noopener noreffer ">https://github.com/trac-hacks/trac-code-comments-plugin</a> <a class="star-note-link" href="/posts/2017-04-19-trac-hacks-trac-code-comments-plugin/" title="trac-hacks/trac-code-comments-plugin: my star note">★&nbsp;star&nbsp;note</a> and <a href="https://github.com/apache/bloodhound" target="_blank" rel="noopener noreffer ">https://github.com/apache/bloodhound</a> <a class="star-note-link" href="/posts/2017-11-19-apache-bloodhound/" title="apache/bloodhound: my star note">★&nbsp;star&nbsp;note</a>, built on Trac.</p>]]></description>
+</item>
+</channel>
+</rss>

@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Exiftool - Tag - My Notes</title><link>https://blog.emecas.net/tags/exiftool/</link><description>Exiftool - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 30 Jan 2017 14:12:57 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/tags/exiftool/" rel="self" type="application/rss+xml"/><item><title>Metadata Extraction Tools</title><link>https://blog.emecas.net/posts/2017-01-30-metadata-extraction-tools/</link><pubDate>Mon, 30 Jan 2017 14:12:57 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-01-30-metadata-extraction-tools/</guid><description><![CDATA[<p>Metadata Extraction Tools</p>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Exiftool - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/exiftool/</link>
+        <description>Exiftool - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 30 Jan 2017 14:12:57 -0500</lastBuildDate><atom:link href="http://localhost:1313/tags/exiftool/" rel="self" type="application/rss+xml" /><item>
+    <title>Metadata Extraction Tools</title>
+    <link>http://localhost:1313/posts/2017-01-30-metadata-extraction-tools/</link>
+    <pubDate>Mon, 30 Jan 2017 14:12:57 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-01-30-metadata-extraction-tools/</guid>
+    <description><![CDATA[<p>Metadata Extraction Tools</p>
 <p>- ExifTool by Phil Harvey<br>
 Read, Write and Edit Meta Information!<br>
 <a href="http://owl.phy.queensu.ca/~phil/exiftool/" target="_blank" rel="noopener noreffer ">http://owl.phy.queensu.ca/~phil/exiftool/</a><br>
@@ -8,4 +19,7 @@ Introduction<br>
 The Metadata Extraction Tool was developed by the National Library of New Zealand to programmatically extract preservation metadata from a range of file formats like PDF documents, image files, sound files Microsoft office documents, and many others.<br>
 <a href="http://meta-extractor.sourceforge.net/" target="_blank" rel="noopener noreffer ">http://meta-extractor.sourceforge.net/</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/ef3c9a1f5fc3d4108810a0c6a1f520f68ee6e346" target="_blank" rel="noopener noreffer "><code>ef3c9a1</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/ef3c9a1f5fc3d4108810a0c6a1f520f68ee6e346" target="_blank" rel="noopener noreffer "><code>ef3c9a1</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

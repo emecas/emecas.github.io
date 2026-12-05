@@ -1,13 +1,35 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Apex - Tag - My Notes</title><link>https://blog.emecas.net/tags/apex/</link><description>Apex - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 12 Dec 2017 10:44:42 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/tags/apex/" rel="self" type="application/rss+xml"/><item><title>Oracle Database &amp; APEX Developer Docker Image</title><link>https://blog.emecas.net/posts/2017-12-12-oracle-database-apex-developer-docker-image/</link><pubDate>Tue, 12 Dec 2017 10:44:42 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-12-12-oracle-database-apex-developer-docker-image/</guid><description><![CDATA[<p>Oracle Database &amp; APEX Developer Docker Image<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Apex - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/apex/</link>
+        <description>Apex - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 12 Dec 2017 10:44:42 -0500</lastBuildDate><atom:link href="http://localhost:1313/tags/apex/" rel="self" type="application/rss+xml" /><item>
+    <title>Oracle Database &amp; APEX Developer Docker Image</title>
+    <link>http://localhost:1313/posts/2017-12-12-oracle-database-apex-developer-docker-image/</link>
+    <pubDate>Tue, 12 Dec 2017 10:44:42 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-12-12-oracle-database-apex-developer-docker-image/</guid>
+    <description><![CDATA[<p>Oracle Database &amp; APEX Developer Docker Image<br>
 <a href="https://github.com/Dani3lSun/docker-db-apex-dev/blob/master/README.md" target="_blank" rel="noopener noreffer ">https://github.com/Dani3lSun/docker-db-apex-dev/blob/master/README.md</a><br>
 By Daniel Hochleitner<br>
 <a href="https://danielhochleitner.de/ords/web/home/" target="_blank" rel="noopener noreffer ">https://danielhochleitner.de/ords/web/home/</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/09f2e81ead037fae7a9c5f06dd14a8cb693c3a1c" target="_blank" rel="noopener noreffer "><code>09f2e81</code></a> in My-Notes.</em></p>]]></description></item><item><title>araczkowski/docker-oracle-apex-ords</title><link>https://blog.emecas.net/posts/2017-07-27-araczkowski-docker-oracle-apex-ords/</link><pubDate>Thu, 27 Jul 2017 18:17:45 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-07-27-araczkowski-docker-oracle-apex-ords/</guid><description><![CDATA[<p>araczkowski/docker-oracle-apex-ords</p>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/09f2e81ead037fae7a9c5f06dd14a8cb693c3a1c" target="_blank" rel="noopener noreffer "><code>09f2e81</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>araczkowski/docker-oracle-apex-ords</title>
+    <link>http://localhost:1313/posts/2017-07-27-araczkowski-docker-oracle-apex-ords/</link>
+    <pubDate>Thu, 27 Jul 2017 18:17:45 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-07-27-araczkowski-docker-oracle-apex-ords/</guid>
+    <description><![CDATA[<p>araczkowski/docker-oracle-apex-ords</p>
 <p>Oracle Express Edition 11g Release 2 on Ubuntu 14.04.1 LTS with APEX 5.1.1 and ORDS 3.0.9 on Tomcat</p>
 <p>You can build the image yourself, with your own password, or pull it ready-made from Docker Hub (its README). Related star: <a href="https://github.com/krisrice/docker-ords-sqlcl-apex" target="_blank" rel="noopener noreffer ">https://github.com/krisrice/docker-ords-sqlcl-apex</a> <a class="star-note-link" href="/posts/2017-07-27-krisrice-docker-ords-sqlcl-apex/" title="krisrice/docker-ords-sqlcl-apex: my star note">★&nbsp;star&nbsp;note</a></p>
 <p>Shell repository by araczkowski, created in 2016, with 49 stars and 33 forks. Starred on 2017-07-27.<br>
 Homepage: <a href="https://hub.docker.com/r/araczkowski/oracle-apex-ords/" target="_blank" rel="noopener noreffer ">https://hub.docker.com/r/araczkowski/oracle-apex-ords/</a><br>
 <a href="https://github.com/araczkowski/docker-oracle-apex-ords" target="_blank" rel="noopener noreffer ">https://github.com/araczkowski/docker-oracle-apex-ords</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2017-07-27: <a href="https://github.com/araczkowski/docker-oracle-apex-ords" target="_blank" rel="noopener noreffer ">araczkowski/docker-oracle-apex-ords</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2017-07-27: <a href="https://github.com/araczkowski/docker-oracle-apex-ords" target="_blank" rel="noopener noreffer ">araczkowski/docker-oracle-apex-ords</a>.</em></p>]]></description>
+</item>
+</channel>
+</rss>

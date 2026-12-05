@@ -1,6 +1,19 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Bootiful - Tag - My Notes</title><link>https://blog.emecas.net/tags/bootiful/</link><description>Bootiful - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 05 Mar 2019 19:19:51 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/bootiful/" rel="self" type="application/rss+xml"/><item><title>joshlong-attic/bootiful-kotlin-online-training</title><link>https://blog.emecas.net/posts/2019-03-05-joshlong-attic-bootiful-kotlin-online-training/</link><pubDate>Tue, 05 Mar 2019 19:19:51 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-03-05-joshlong-attic-bootiful-kotlin-online-training/</guid><description><![CDATA[<p>joshlong-attic/bootiful-kotlin-online-training<br>
-the code for the &lsquo;Bootiful Kotlin&rsquo; online training first delivered July 30, 2018<br>
-Kotlin repository by joshlong-attic, created in 2018, with 35 stars and 10 forks. Starred on 2019-03-05.<br>
-<a href="https://github.com/joshlong-attic/bootiful-kotlin-online-training" target="_blank" rel="noopener noreffer ">https://github.com/joshlong-attic/bootiful-kotlin-online-training</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-03-05: <a href="https://github.com/joshlong-attic/bootiful-kotlin-online-training" target="_blank" rel="noopener noreffer ">joshlong-attic/bootiful-kotlin-online-training</a>.</em></p>]]></description></item></channel></rss>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Bootiful - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/bootiful/</link>
+        <description>Bootiful - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 05 Mar 2019 19:19:51 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/bootiful/" rel="self" type="application/rss+xml" /><item>
+    <title>joshlong-attic/bootiful-kotlin-online-training</title>
+    <link>http://localhost:1313/posts/2019-03-05-joshlong-attic-bootiful-kotlin-online-training/</link>
+    <pubDate>Tue, 05 Mar 2019 19:19:51 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-03-05-joshlong-attic-bootiful-kotlin-online-training/</guid>
+    <description><![CDATA[<p>joshlong-attic/bootiful-kotlin-online-training</p>
+<p>the code for the &lsquo;Bootiful Kotlin&rsquo; online training first delivered July 30, 2018</p>
+<p>Josh Long&rsquo;s outline for the training: Kotlin basics from the Spring Initializr, Kotlin with classic Spring APIs and with Kotlin ones such as Exposed, tests with JUnit 5, Kotlin extensions in Spring Framework 5, Gradle&rsquo;s Kotlin build files and Spring Fu (its README).</p>
+<p>Kotlin repository by joshlong-attic, created in 2018, with 35 stars and 10 forks. Starred on 2019-03-05.<br>
+<a href="https://github.com/joshlong-attic/bootiful-kotlin-online-training" target="_blank" rel="noopener noreffer ">https://github.com/joshlong-attic/bootiful-kotlin-online-training</a></p>]]></description>
+</item>
+</channel>
+</rss>

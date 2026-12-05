@@ -1,27 +1,78 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Principles - Tag - My Notes</title><link>https://blog.emecas.net/tags/principles/</link><description>Principles - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 17 Jun 2025 03:37:04 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/principles/" rel="self" type="application/rss+xml"/><item><title>romenrg/evergreen-skills-developers</title><link>https://blog.emecas.net/posts/2025-06-17-romenrg-evergreen-skills-developers/</link><pubDate>Tue, 17 Jun 2025 03:37:04 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2025-06-17-romenrg-evergreen-skills-developers/</guid><description><![CDATA[<p>romenrg/evergreen-skills-developers<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Principles - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/principles/</link>
+        <description>Principles - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 17 Jun 2025 03:37:04 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/principles/" rel="self" type="application/rss+xml" /><item>
+    <title>romenrg/evergreen-skills-developers</title>
+    <link>http://localhost:1313/posts/2025-06-17-romenrg-evergreen-skills-developers/</link>
+    <pubDate>Tue, 17 Jun 2025 03:37:04 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2025-06-17-romenrg-evergreen-skills-developers/</guid>
+    <description><![CDATA[<p>romenrg/evergreen-skills-developers<br>
 List of evergreen skills, based on software development best practices &amp; cross-framework principles, that should serve as a fair assessment of skilled software engineers / developers<br>
 Repository by romenrg, created in 2018, with 2,282 stars and 142 forks. License: MIT. Starred on 2025-06-17.<br>
 Homepage: <a href="https://www.romenrg.com/blog/2018/12/29/what-makes-a-great-software-engineer/" target="_blank" rel="noopener noreffer ">https://www.romenrg.com/blog/2018/12/29/what-makes-a-great-software-engineer/</a><br>
 <a href="https://github.com/romenrg/evergreen-skills-developers" target="_blank" rel="noopener noreffer ">https://github.com/romenrg/evergreen-skills-developers</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2025-06-17: <a href="https://github.com/romenrg/evergreen-skills-developers" target="_blank" rel="noopener noreffer ">romenrg/evergreen-skills-developers</a>.</em></p>]]></description></item><item><title>[Conf][Session][JavaZone] Offline-first Architecture - How to survive without internet? Ref: https://www.i-programmer.info/news/80-java/17575-javazone-the-conference-we-missed-.html</title><link>https://blog.emecas.net/posts/2024-11-03-conf-session-javazone-offline-first-architecture-how-to-surv/</link><pubDate>Sun, 03 Nov 2024 12:29:28 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-11-03-conf-session-javazone-offline-first-architecture-how-to-surv/</guid><description><![CDATA[<p>[Conf][Session][JavaZone] Offline-first Architecture - How to survive without internet? Ref: <a href="https://www.i-programmer.info/news/80-java/17575-javazone-the-conference-we-missed-.html" target="_blank" rel="noopener noreffer ">https://www.i-programmer.info/news/80-java/17575-javazone-the-conference-we-missed-.html</a><br>
-What is and why use a offline-first architecture, a design principle which assumes the lack of internet connectivity as the default state in software development. At Iprogrammer we&rsquo;ve looked at local first applications in the past, explaining their use cases, like in &ldquo;TinyBase And The Local First Movement&rdquo;, a in-memory reactive tabular data store&quot;. We pondered &ldquo;What&rsquo;s the deal with that kind of Store?&rdquo;. The answer is that :</p>]]></description></item><item><title>Microservice Principles: Decentralized Data Management</title><link>https://blog.emecas.net/posts/2019-03-01-microservice-principles-decentralized-data-management/</link><pubDate>Fri, 01 Mar 2019 14:14:36 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-03-01-microservice-principles-decentralized-data-management/</guid><description><![CDATA[<p>Microservice Principles: Decentralized Data Management<br>
+<p><em>Source: starred on GitHub on 2025-06-17: <a href="https://github.com/romenrg/evergreen-skills-developers" target="_blank" rel="noopener noreffer ">romenrg/evergreen-skills-developers</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>[Conf][Session][JavaZone] Offline-first Architecture - How to survive without internet? Ref: https://www.i-programmer.info/news/80-java/17575-javazone-the-conference-we-missed-.html</title>
+    <link>http://localhost:1313/posts/2024-11-03-conf-session-javazone-offline-first-architecture-how-to-surv/</link>
+    <pubDate>Sun, 03 Nov 2024 12:29:28 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-11-03-conf-session-javazone-offline-first-architecture-how-to-surv/</guid>
+    <description><![CDATA[<p>[Conf][Session][JavaZone] Offline-first Architecture - How to survive without internet? Ref: <a href="https://www.i-programmer.info/news/80-java/17575-javazone-the-conference-we-missed-.html" target="_blank" rel="noopener noreffer ">https://www.i-programmer.info/news/80-java/17575-javazone-the-conference-we-missed-.html</a><br>
+What is and why use a offline-first architecture, a design principle which assumes the lack of internet connectivity as the default state in software development. At Iprogrammer we&rsquo;ve looked at local first applications in the past, explaining their use cases, like in &ldquo;TinyBase And The Local First Movement&rdquo;, a in-memory reactive tabular data store&quot;. We pondered &ldquo;What&rsquo;s the deal with that kind of Store?&rdquo;. The answer is that :</p>]]></description>
+</item>
+<item>
+    <title>Microservice Principles: Decentralized Data Management</title>
+    <link>http://localhost:1313/posts/2019-03-01-microservice-principles-decentralized-data-management/</link>
+    <pubDate>Fri, 01 Mar 2019 14:14:36 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-03-01-microservice-principles-decentralized-data-management/</guid>
+    <description><![CDATA[<p>Microservice Principles: Decentralized Data Management<br>
 <a href="https://medium.com/@nathankpeck/microservice-principles-decentralized-data-management-4adaceea173f" target="_blank" rel="noopener noreffer ">https://medium.com/@nathankpeck/microservice-principles-decentralized-data-management-4adaceea173f</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/90c10f125e5345ae1bc1140c4430e99fdbe05810" target="_blank" rel="noopener noreffer "><code>90c10f1</code></a> in My-Notes.</em></p>]]></description></item><item><title>Golden Rule</title><link>https://blog.emecas.net/posts/2019-02-24-golden-rule/</link><pubDate>Sun, 24 Feb 2019 18:46:04 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-02-24-golden-rule/</guid><description><![CDATA[<p>Golden Rule<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/90c10f125e5345ae1bc1140c4430e99fdbe05810" target="_blank" rel="noopener noreffer "><code>90c10f1</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>Golden Rule</title>
+    <link>http://localhost:1313/posts/2019-02-24-golden-rule/</link>
+    <pubDate>Sun, 24 Feb 2019 18:46:04 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-02-24-golden-rule/</guid>
+    <description><![CDATA[<p>Golden Rule<br>
 <a href="https://en.wikipedia.org/wiki/Golden_Rule" target="_blank" rel="noopener noreffer ">https://en.wikipedia.org/wiki/Golden_Rule</a><br>
 <a href="https://es.wikipedia.org/wiki/Regla_de_oro_%28%C3%A9tica%29" target="_blank" rel="noopener noreffer ">https://es.wikipedia.org/wiki/Regla_de_oro_(%C3%A9tica)</a><br>
 The Golden Rule is the principle of treating others as one&rsquo;s self would wish to be treated. It is a maxim that is found in many religions and cultures.[1][2]</p>
 <p>The Golden Rule can be considered an ethic of reciprocity in some religions, although other religions treat it differently. The maxim may appear as either a positive or negative injunction governing conduct:</p>
 <p>One should treat others as one would like others to treat oneself (positive or directive form).<br>
 One should not treat others in ways that one would not like to be treated (negative or prohibitive form).[1]<br>
-What you wish upon others, you wish upon yourself (empathic or responsive form).[1]</p>]]></description></item><item><title>Design patterns implemented in Java</title><link>https://blog.emecas.net/posts/2019-02-11-design-patterns-implemented-in-java/</link><pubDate>Mon, 11 Feb 2019 11:03:25 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-02-11-design-patterns-implemented-in-java/</guid><description><![CDATA[<p>Design patterns implemented in Java<br>
+What you wish upon others, you wish upon yourself (empathic or responsive form).[1]</p>]]></description>
+</item>
+<item>
+    <title>Design patterns implemented in Java</title>
+    <link>http://localhost:1313/posts/2019-02-11-design-patterns-implemented-in-java/</link>
+    <pubDate>Mon, 11 Feb 2019 11:03:25 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-02-11-design-patterns-implemented-in-java/</guid>
+    <description><![CDATA[<p>Design patterns implemented in Java<br>
 <a href="https://java-design-patterns.com/" target="_blank" rel="noopener noreffer ">https://java-design-patterns.com/</a><br>
 Repo: <a href="https://github.com/iluwatar/java-design-patterns" target="_blank" rel="noopener noreffer ">https://github.com/iluwatar/java-design-patterns</a> <a class="star-note-link" href="/posts/2017-09-02-iluwatar-java-design-patterns/" title="iluwatar/java-design-patterns: my star note">★&nbsp;star&nbsp;note</a></p>
 <p>Introduction</p>
 <p>Design patterns are formalized best practices that the programmer can use to solve common problems when designing an application or system.</p>
 <p>Design patterns can speed up the development process by providing tested, proven development paradigms.</p>
-<p>Reusing design patterns helps to prevent subtle issues that can cause major problems, and it also improves code readability for coders and architects who are familiar with the patterns.</p>]]></description></item><item><title>List of Software Development Philosophies</title><link>https://blog.emecas.net/posts/2018-09-05-list-of-software-development-philosophies/</link><pubDate>Wed, 05 Sep 2018 16:09:21 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-09-05-list-of-software-development-philosophies/</guid><description><![CDATA[<p>List of Software Development Philosophies<br>
+<p>Reusing design patterns helps to prevent subtle issues that can cause major problems, and it also improves code readability for coders and architects who are familiar with the patterns.</p>]]></description>
+</item>
+<item>
+    <title>List of Software Development Philosophies</title>
+    <link>http://localhost:1313/posts/2018-09-05-list-of-software-development-philosophies/</link>
+    <pubDate>Wed, 05 Sep 2018 16:09:21 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2018-09-05-list-of-software-development-philosophies/</guid>
+    <description><![CDATA[<p>List of Software Development Philosophies<br>
 <a href="https://en.wikipedia.org/wiki/List_of_software_development_philosophies" target="_blank" rel="noopener noreffer ">https://en.wikipedia.org/wiki/List_of_software_development_philosophies</a><br>
 This is a list of approaches, styles, and philosophies in software development not included in the category tree of software development philosophies. It contains also software development processes, software development methodologies and single practices, principles and laws.</p>
 <p>Contents</p>
@@ -114,7 +165,15 @@ Transformation Priority Premise<br>
 Unix philosophy<br>
 Waterfall model<br>
 Worse is better<br>
-You aren&rsquo;t gonna need it</p>]]></description></item><item><title>Principles of Chaos Engineering</title><link>https://blog.emecas.net/posts/2017-01-04-principles-of-chaos-engineering/</link><pubDate>Wed, 04 Jan 2017 13:33:59 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-01-04-principles-of-chaos-engineering/</guid><description><![CDATA[<p>Principles of Chaos Engineering<br>
+You aren&rsquo;t gonna need it</p>]]></description>
+</item>
+<item>
+    <title>Principles of Chaos Engineering</title>
+    <link>http://localhost:1313/posts/2017-01-04-principles-of-chaos-engineering/</link>
+    <pubDate>Wed, 04 Jan 2017 13:33:59 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-01-04-principles-of-chaos-engineering/</guid>
+    <description><![CDATA[<p>Principles of Chaos Engineering<br>
 <a href="https://principlesofchaos.org/" target="_blank" rel="noopener noreffer ">https://principlesofchaos.org/</a><br>
 principlesofchaos.org (2017):</p>
 <blockquote>
@@ -125,11 +184,22 @@ principlesofchaos.org (2017):</p>
 <p>Chaos Engineering is the discipline of experimenting on a system in order to build confidence in the system’s capability to withstand turbulent conditions in production.</p>
 </blockquote>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/9c7716efdd174f5ec05f83d6aef027a7985b14a1" target="_blank" rel="noopener noreffer "><code>9c7716e</code></a> in My-Notes, improved in <a href="https://github.com/emecas/My-Notes/commit/d66c0e825fbb4e444c1e581b5b2a42232fa92cf7" target="_blank" rel="noopener noreffer "><code>d66c0e8</code></a> (2026-11-24).</em></p>]]></description></item><item><title>Apache Pig Philosophy</title><link>https://blog.emecas.net/posts/2013-06-06-apache-pig-philosophy/</link><pubDate>Thu, 06 Jun 2013 16:47:11 +0200</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-06-06-apache-pig-philosophy/</guid><description><![CDATA[<p>Apache Pig Philosophy<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/9c7716efdd174f5ec05f83d6aef027a7985b14a1" target="_blank" rel="noopener noreffer "><code>9c7716e</code></a> in My-Notes, improved in <a href="https://github.com/emecas/My-Notes/commit/d66c0e825fbb4e444c1e581b5b2a42232fa92cf7" target="_blank" rel="noopener noreffer "><code>d66c0e8</code></a> (2026-11-24).</em></p>]]></description>
+</item>
+<item>
+    <title>Apache Pig Philosophy</title>
+    <link>http://localhost:1313/posts/2013-06-06-apache-pig-philosophy/</link>
+    <pubDate>Thu, 06 Jun 2013 16:47:11 &#43;0200</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2013-06-06-apache-pig-philosophy/</guid>
+    <description><![CDATA[<p>Apache Pig Philosophy<br>
 <a href="https://pig.apache.org/philosophy.html" target="_blank" rel="noopener noreffer ">https://pig.apache.org/philosophy.html</a><sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup></p>
 <p>What does it mean to be a pig?<br>
 The Apache Pig Project has some founding principles that help pig developers decide how the system should grow over time. This page presents those principles.</p>
 <h2 id="pigs-eat-anything">Pigs Eat Anything</h2>
 <blockquote>
 <p>Pig can operate on data whether it has metadata or not. It can operate on data that is relational, nested, or unstructured. And it can easily be extended to operate on data beyond files, including key/value stores, databases, etc.</p>
-</blockquote>]]></description></item></channel></rss>
+</blockquote>]]></description>
+</item>
+</channel>
+</rss>

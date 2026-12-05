@@ -1,15 +1,42 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>User - Tag - My Notes</title><link>https://blog.emecas.net/tags/user/</link><description>User - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 10 Dec 2024 14:49:48 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/user/" rel="self" type="application/rss+xml"/><item><title>seatgeek/mailroom</title><link>https://blog.emecas.net/posts/2024-12-10-seatgeek-mailroom/</link><pubDate>Tue, 10 Dec 2024 14:49:48 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-12-10-seatgeek-mailroom/</guid><description><![CDATA[<p>seatgeek/mailroom<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>User - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/user/</link>
+        <description>User - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 10 Dec 2024 14:49:48 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/user/" rel="self" type="application/rss+xml" /><item>
+    <title>seatgeek/mailroom</title>
+    <link>http://localhost:1313/posts/2024-12-10-seatgeek-mailroom/</link>
+    <pubDate>Tue, 10 Dec 2024 14:49:48 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-12-10-seatgeek-mailroom/</guid>
+    <description><![CDATA[<p>seatgeek/mailroom<br>
 Framework for creating, routing, and delivering user notifications based on events from external systems<br>
 Go repository by seatgeek, created in 2024, with 576 stars and 19 forks. License: Apache-2.0. Archived by its owner. Starred on 2024-12-10.<br>
 Homepage: <a href="https://chairnerd.seatgeek.com/mailroom-notification-framework/" target="_blank" rel="noopener noreffer ">https://chairnerd.seatgeek.com/mailroom-notification-framework/</a><br>
 <a href="https://github.com/seatgeek/mailroom" target="_blank" rel="noopener noreffer ">https://github.com/seatgeek/mailroom</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2024-12-10: <a href="https://github.com/seatgeek/mailroom" target="_blank" rel="noopener noreffer ">seatgeek/mailroom</a>.</em></p>]]></description></item><item><title>happynear/caffe-windows</title><link>https://blog.emecas.net/posts/2020-11-01-happynear-caffe-windows/</link><pubDate>Sun, 01 Nov 2020 01:19:56 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-11-01-happynear-caffe-windows/</guid><description><![CDATA[<p>happynear/caffe-windows<br>
+<p><em>Source: starred on GitHub on 2024-12-10: <a href="https://github.com/seatgeek/mailroom" target="_blank" rel="noopener noreffer ">seatgeek/mailroom</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>happynear/caffe-windows</title>
+    <link>http://localhost:1313/posts/2020-11-01-happynear-caffe-windows/</link>
+    <pubDate>Sun, 01 Nov 2020 01:19:56 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-11-01-happynear-caffe-windows/</guid>
+    <description><![CDATA[<p>happynear/caffe-windows<br>
 Configure Caffe in one hour for Windows users.<br>
 C++ repository by happynear, created in 2015, with 1,310 stars and 637 forks. Starred on 2020-11-01.<br>
 <a href="https://github.com/happynear/caffe-windows" target="_blank" rel="noopener noreffer ">https://github.com/happynear/caffe-windows</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-11-01: <a href="https://github.com/happynear/caffe-windows" target="_blank" rel="noopener noreffer ">happynear/caffe-windows</a>.</em></p>]]></description></item><item><title>Architectural Katas</title><link>https://blog.emecas.net/posts/2020-07-22-architectural-katas/</link><pubDate>Wed, 22 Jul 2020 13:59:13 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-07-22-architectural-katas/</guid><description><![CDATA[<p>Architectural Katas<br>
+<p><em>Source: starred on GitHub on 2020-11-01: <a href="https://github.com/happynear/caffe-windows" target="_blank" rel="noopener noreffer ">happynear/caffe-windows</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Architectural Katas</title>
+    <link>http://localhost:1313/posts/2020-07-22-architectural-katas/</link>
+    <pubDate>Wed, 22 Jul 2020 13:59:13 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-07-22-architectural-katas/</guid>
+    <description><![CDATA[<p>Architectural Katas<br>
 <a href="http://nealford.com/katas/list.html" target="_blank" rel="noopener noreffer ">http://nealford.com/katas/list.html</a></p>
 <p>Agile Dead Trees<br>
 All Stuff, No Cruft<br>
@@ -32,7 +59,15 @@ Where&rsquo;s Fluffymon?<br>
 World of Webcraft<br>
 You Look Good In Print</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/dbad4e19e379436f156181393aba9ce852e7edb9" target="_blank" rel="noopener noreffer "><code>dbad4e1</code></a> in My-Notes.</em></p>]]></description></item><item><title>User Stories for APIs / Services / Backend / Microservices</title><link>https://blog.emecas.net/posts/2020-03-24-user-stories-for-apis-services-backend-microservices/</link><pubDate>Tue, 24 Mar 2020 04:29:19 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-03-24-user-stories-for-apis-services-backend-microservices/</guid><description><![CDATA[<p>User Stories for APIs / Services / Backend / Microservices<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/dbad4e19e379436f156181393aba9ce852e7edb9" target="_blank" rel="noopener noreffer "><code>dbad4e1</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>User Stories for APIs / Services / Backend / Microservices</title>
+    <link>http://localhost:1313/posts/2020-03-24-user-stories-for-apis-services-backend-microservices/</link>
+    <pubDate>Tue, 24 Mar 2020 04:29:19 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-03-24-user-stories-for-apis-services-backend-microservices/</guid>
+    <description><![CDATA[<p>User Stories for APIs / Services / Backend / Microservices<br>
 Agile Microservices in Minutes<br>
 <a href="https://dzone.com/articles/agile-microservices-in-minutes" target="_blank" rel="noopener noreffer ">https://dzone.com/articles/agile-microservices-in-minutes</a></p>
 <p>Be Good To Your Devs: Write User Stories That Are Easy To Understand<br>
@@ -44,13 +79,32 @@ Agile Microservices in Minutes<br>
 <p>Writing Great User Stories For Developing APIs<br>
 <a href="https://www.jeremyjarrell.com/user-stories-apis/" target="_blank" rel="noopener noreffer ">https://www.jeremyjarrell.com/user-stories-apis/</a></p>
 <p>Best Practices for Defining API Integration User Stories<br>
-<a href="https://blog.cloud-elements.com/best-practices-api-integration-user-stories" target="_blank" rel="noopener noreffer ">https://blog.cloud-elements.com/best-practices-api-integration-user-stories</a></p>]]></description></item><item><title>kids-first/kf-key-management</title><link>https://blog.emecas.net/posts/2019-03-14-kids-first-kf-key-management/</link><pubDate>Thu, 14 Mar 2019 12:14:50 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-03-14-kids-first-kf-key-management/</guid><description><![CDATA[<p>kids-first/kf-key-management<br>
-&#x1f3ed; Application for storing user api tokens from third party services.<br>
-Java repository by kids-first, created in 2018, with 3 stars and 4 forks. License: Apache-2.0. Starred on 2019-03-14.<br>
-<a href="https://github.com/kids-first/kf-key-management" target="_blank" rel="noopener noreffer ">https://github.com/kids-first/kf-key-management</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-03-14: <a href="https://github.com/kids-first/kf-key-management" target="_blank" rel="noopener noreffer ">kids-first/kf-key-management</a>.</em></p>]]></description></item><item><title>The Gowalla Dataset</title><link>https://blog.emecas.net/posts/2017-04-25-the-gowalla-dataset/</link><pubDate>Tue, 25 Apr 2017 18:17:32 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-04-25-the-gowalla-dataset/</guid><description><![CDATA[<p>The Gowalla Dataset<br>
+<a href="https://blog.cloud-elements.com/best-practices-api-integration-user-stories" target="_blank" rel="noopener noreffer ">https://blog.cloud-elements.com/best-practices-api-integration-user-stories</a></p>]]></description>
+</item>
+<item>
+    <title>kids-first/kf-key-management</title>
+    <link>http://localhost:1313/posts/2019-03-14-kids-first-kf-key-management/</link>
+    <pubDate>Thu, 14 Mar 2019 12:14:50 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-03-14-kids-first-kf-key-management/</guid>
+    <description><![CDATA[<p>kids-first/kf-key-management</p>
+<p><a class="note-image note-image-logo" href="https://github.com/kids-first/kf-key-management" title="https://github.com/kids-first/kf-key-management"></a></p>
+<p>&#x1f3ed; Application for storing user api tokens from third party services.</p>
+<p>A Spring Boot app of the Gabriella Miller Kids First Pediatric Research Program; to run it locally, Docker Compose starts it with Keycloak, for signing in, and DynamoDB Local (its README). Keycloak is another star: <a href="https://github.com/keycloak/keycloak" target="_blank" rel="noopener noreffer ">https://github.com/keycloak/keycloak</a> <a class="star-note-link" href="/posts/2019-03-14-keycloak-keycloak/" title="keycloak/keycloak: my star note">★&nbsp;star&nbsp;note</a>.</p>
+<p>Java repository by kids-first, created in 2018, with 3 stars and 4 forks. License: Apache-2.0. Starred on 2019-03-14.<br>
+<a href="https://github.com/kids-first/kf-key-management" target="_blank" rel="noopener noreffer ">https://github.com/kids-first/kf-key-management</a></p>]]></description>
+</item>
+<item>
+    <title>The Gowalla Dataset</title>
+    <link>http://localhost:1313/posts/2017-04-25-the-gowalla-dataset/</link>
+    <pubDate>Tue, 25 Apr 2017 18:17:32 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-04-25-the-gowalla-dataset/</guid>
+    <description><![CDATA[<p>The Gowalla Dataset<br>
 The dataset is available in from <a href="https://snap.stanford.edu/data/loc-gowalla.html" target="_blank" rel="noopener noreffer ">https://snap.stanford.edu/data/loc-gowalla.html</a><br>
 The Gowalla dataset provides the anonymozed users who are registering at a specific geolocated venue at a specific timestamp.</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/e85169dcca06104e5554391f4f7af4d349d2a863" target="_blank" rel="noopener noreffer "><code>e85169d</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/e85169dcca06104e5554391f4f7af4d349d2a863" target="_blank" rel="noopener noreffer "><code>e85169d</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

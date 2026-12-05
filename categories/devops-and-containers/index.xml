@@ -1,10 +1,29 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>DevOps and Containers - Category - My Notes</title><link>https://blog.emecas.net/categories/devops-and-containers/</link><description>DevOps and Containers - Category - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 03 Dec 2026 05:00:59 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/categories/devops-and-containers/" rel="self" type="application/rss+xml"/><item><title>HQarroum/docker-android</title><link>https://blog.emecas.net/posts/2026-12-03-hqarroum-docker-android/</link><pubDate>Thu, 03 Dec 2026 05:00:59 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-03-hqarroum-docker-android/</guid><description><![CDATA[<p>HQarroum/docker-android<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>DevOps and Containers - Category - My Notes</title>
+        <link>http://localhost:1313/categories/devops-and-containers/</link>
+        <description>DevOps and Containers - Category - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 03 Dec 2026 05:00:59 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/categories/devops-and-containers/" rel="self" type="application/rss+xml" /><item>
+    <title>HQarroum/docker-android</title>
+    <link>http://localhost:1313/posts/2026-12-03-hqarroum-docker-android/</link>
+    <pubDate>Thu, 03 Dec 2026 05:00:59 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-12-03-hqarroum-docker-android/</guid>
+    <description><![CDATA[<p>HQarroum/docker-android<br>
 <a class="note-image note-image-logo" href="https://github.com/HQarroum/docker-android" title="https://github.com/HQarroum/docker-android"></a><br>
 🤖 A minimal and customizable Docker image running the Android emulator as a service.<br>
 Shell repository by HQarroum, created in 2023, with 7,853 stars and 616 forks. License: MIT. Starred on 2026-12-03.<br>
 <a href="https://github.com/HQarroum/docker-android" target="_blank" rel="noopener noreffer ">https://github.com/HQarroum/docker-android</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-12-03: <a href="https://github.com/HQarroum/docker-android" target="_blank" rel="noopener noreffer ">HQarroum/docker-android</a>.</em></p>]]></description></item><item><title>Local Kubernetes for development: Kind and Tilt</title><link>https://blog.emecas.net/posts/2026-11-29-local-kubernetes-for-development-kind-and-tilt/</link><pubDate>Sun, 29 Nov 2026 11:49:01 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-29-local-kubernetes-for-development-kind-and-tilt/</guid><description><![CDATA[<p>Two tools in my notes deal with the same problem from opposite ends: having Kubernetes on my own
+<p><em>Source: starred on GitHub on 2026-12-03: <a href="https://github.com/HQarroum/docker-android" target="_blank" rel="noopener noreffer ">HQarroum/docker-android</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Local Kubernetes for development: Kind and Tilt</title>
+    <link>http://localhost:1313/posts/2026-11-29-local-kubernetes-for-development-kind-and-tilt/</link>
+    <pubDate>Sun, 29 Nov 2026 11:49:01 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-11-29-local-kubernetes-for-development-kind-and-tilt/</guid>
+    <description><![CDATA[<p>Two tools in my notes deal with the same problem from opposite ends: having Kubernetes on my own
 machine while I develop. Kind gives me the cluster. Tilt keeps my app running on a cluster while I
 change the code.</p>
 <h2 id="kind">Kind</h2>
@@ -13,37 +32,85 @@ clusters using Docker container &rsquo;nodes&rsquo;&rdquo;. It was &ldquo;primar
 but may be used for local development or CI&rdquo;. Each node is a container, bootstrapped with
 <code>kubeadm</code>, so a whole cluster, even one with several nodes, runs on one laptop and is gone when you
 delete it. It is a Kubernetes SIGs project, written in Go, under the Apache 2.0 license
-(<a href="https://github.com/kubernetes-sigs/kind" target="_blank" rel="noopener noreffer ">kubernetes-sigs/kind</a> <a class="star-note-link" href="/posts/2026-11-29-kubernetes-sigs-kind/" title="kubernetes-sigs/kind: my star note">★&nbsp;star&nbsp;note</a>, v0.33.0 the latest release).<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup></p>]]></description></item><item><title>kubernetes-sigs/kind</title><link>https://blog.emecas.net/posts/2026-11-29-kubernetes-sigs-kind/</link><pubDate>Sun, 29 Nov 2026 02:58:52 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-29-kubernetes-sigs-kind/</guid><description><![CDATA[<p>kubernetes-sigs/kind<br>
+(<a href="https://github.com/kubernetes-sigs/kind" target="_blank" rel="noopener noreffer ">kubernetes-sigs/kind</a> <a class="star-note-link" href="/posts/2026-11-29-kubernetes-sigs-kind/" title="kubernetes-sigs/kind: my star note">★&nbsp;star&nbsp;note</a>, v0.33.0 the latest release).<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup></p>]]></description>
+</item>
+<item>
+    <title>kubernetes-sigs/kind</title>
+    <link>http://localhost:1313/posts/2026-11-29-kubernetes-sigs-kind/</link>
+    <pubDate>Sun, 29 Nov 2026 02:58:52 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-11-29-kubernetes-sigs-kind/</guid>
+    <description><![CDATA[<p>kubernetes-sigs/kind<br>
 Kubernetes IN Docker - local clusters for testing Kubernetes<br>
 Go repository by kubernetes-sigs, created in 2018, with 15,655 stars and 1,836 forks. License: Apache-2.0. Starred on 2026-11-29.<br>
 Homepage: <a href="https://kind.sigs.k8s.io/" target="_blank" rel="noopener noreffer ">https://kind.sigs.k8s.io/</a><br>
 <a href="https://github.com/kubernetes-sigs/kind" target="_blank" rel="noopener noreffer ">https://github.com/kubernetes-sigs/kind</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-11-29: <a href="https://github.com/kubernetes-sigs/kind" target="_blank" rel="noopener noreffer ">kubernetes-sigs/kind</a>.</em></p>]]></description></item><item><title>Kiri : A Docker Desktop Replacement in Rust That Starts Containers in 2.5 Milliseconds</title><link>https://blog.emecas.net/posts/2026-11-17-kiri-a-docker-desktop-replacement-in-rust-that-starts-contai/</link><pubDate>Tue, 17 Nov 2026 18:08:06 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-17-kiri-a-docker-desktop-replacement-in-rust-that-starts-contai/</guid><description><![CDATA[<p>Kiri : A Docker Desktop Replacement in Rust That Starts Containers in 2.5 Milliseconds<br>
+<p><em>Source: starred on GitHub on 2026-11-29: <a href="https://github.com/kubernetes-sigs/kind" target="_blank" rel="noopener noreffer ">kubernetes-sigs/kind</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Kiri : A Docker Desktop Replacement in Rust That Starts Containers in 2.5 Milliseconds</title>
+    <link>http://localhost:1313/posts/2026-11-17-kiri-a-docker-desktop-replacement-in-rust-that-starts-contai/</link>
+    <pubDate>Tue, 17 Nov 2026 18:08:06 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-11-17-kiri-a-docker-desktop-replacement-in-rust-that-starts-contai/</guid>
+    <description><![CDATA[<p>Kiri : A Docker Desktop Replacement in Rust That Starts Containers in 2.5 Milliseconds<br>
 Project Description</p>
 <p>View on GitHub: <a href="https://github.com/libracoder/kiri?utm_source=opensourceprojects.dev&amp;ref=opensourceprojects.dev" target="_blank" rel="noopener noreffer ">https://github.com/libracoder/kiri?utm_source=opensourceprojects.dev&ref=opensourceprojects.dev</a> <a class="star-note-link" href="/posts/2026-11-17-libracoder-kiri/" title="libracoder/kiri: my star note">★&nbsp;star&nbsp;note</a></p>
 <p>A Docker Desktop Replacement in Rust That Starts Containers in 2.5 Milliseconds</p>
 <p>If you&rsquo;ve ever waited for Docker Desktop to wake up, spin up its VM, and finally get around to running your container, you know the feeling. You open a terminal, type</p>
 <p>docker run</p>
-<p>, and then sit there while your machine thinks about it. Kiri is a bet that this doesn&rsquo;t have to be how it works—it&rsquo;s a lightweight container runtime written in Rust that aims to replace Docker Desktop and OrbStack without the weight.</p>]]></description></item><item><title>libracoder/kiri</title><link>https://blog.emecas.net/posts/2026-11-17-libracoder-kiri/</link><pubDate>Tue, 17 Nov 2026 12:59:20 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-17-libracoder-kiri/</guid><description><![CDATA[<p>libracoder/kiri<br>
+<p>, and then sit there while your machine thinks about it. Kiri is a bet that this doesn&rsquo;t have to be how it works—it&rsquo;s a lightweight container runtime written in Rust that aims to replace Docker Desktop and OrbStack without the weight.</p>]]></description>
+</item>
+<item>
+    <title>libracoder/kiri</title>
+    <link>http://localhost:1313/posts/2026-11-17-libracoder-kiri/</link>
+    <pubDate>Tue, 17 Nov 2026 12:59:20 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-11-17-libracoder-kiri/</guid>
+    <description><![CDATA[<p>libracoder/kiri<br>
 A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative<br>
 Rust repository by libracoder, created in 2026, with 11,718 stars and 547 forks. License: Apache-2.0. Starred on 2026-11-17.<br>
 Homepage: <a href="https://runkiri.com" target="_blank" rel="noopener noreffer ">https://runkiri.com</a><br>
 <a href="https://github.com/libracoder/kiri" target="_blank" rel="noopener noreffer ">https://github.com/libracoder/kiri</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-11-17: <a href="https://github.com/libracoder/kiri" target="_blank" rel="noopener noreffer ">libracoder/kiri</a>.</em></p>]]></description></item><item><title>louislam/uptime-kuma</title><link>https://blog.emecas.net/posts/2026-09-18-louislam-uptime-kuma/</link><pubDate>Fri, 18 Sep 2026 16:09:04 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-09-18-louislam-uptime-kuma/</guid><description><![CDATA[<p>louislam/uptime-kuma<br>
+<p><em>Source: starred on GitHub on 2026-11-17: <a href="https://github.com/libracoder/kiri" target="_blank" rel="noopener noreffer ">libracoder/kiri</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>louislam/uptime-kuma</title>
+    <link>http://localhost:1313/posts/2026-09-18-louislam-uptime-kuma/</link>
+    <pubDate>Fri, 18 Sep 2026 16:09:04 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-09-18-louislam-uptime-kuma/</guid>
+    <description><![CDATA[<p>louislam/uptime-kuma<br>
 A fancy self-hosted monitoring tool<br>
 JavaScript repository by louislam, created in 2021, with 93,475 stars and 8,693 forks. License: MIT. Starred on 2026-09-18.<br>
 Homepage: <a href="https://uptime.kuma.pet" target="_blank" rel="noopener noreffer ">https://uptime.kuma.pet</a><br>
 <a href="https://github.com/louislam/uptime-kuma" target="_blank" rel="noopener noreffer ">https://github.com/louislam/uptime-kuma</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-09-18: <a href="https://github.com/louislam/uptime-kuma" target="_blank" rel="noopener noreffer ">louislam/uptime-kuma</a>.</em></p>]]></description></item><item><title>ripienaar/free-for-dev</title><link>https://blog.emecas.net/posts/2026-09-14-ripienaar-free-for-dev/</link><pubDate>Mon, 14 Sep 2026 23:05:26 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-09-14-ripienaar-free-for-dev/</guid><description><![CDATA[<p>ripienaar/free-for-dev<br>
+<p><em>Source: starred on GitHub on 2026-09-18: <a href="https://github.com/louislam/uptime-kuma" target="_blank" rel="noopener noreffer ">louislam/uptime-kuma</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>ripienaar/free-for-dev</title>
+    <link>http://localhost:1313/posts/2026-09-14-ripienaar-free-for-dev/</link>
+    <pubDate>Mon, 14 Sep 2026 23:05:26 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-09-14-ripienaar-free-for-dev/</guid>
+    <description><![CDATA[<p>ripienaar/free-for-dev<br>
 A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev<br>
 HTML repository by ripienaar, created in 2015, with 142,526 stars and 15,325 forks. Starred on 2026-09-14.<br>
 Homepage: <a href="https://free-for.dev/" target="_blank" rel="noopener noreffer ">https://free-for.dev/</a><br>
 <a href="https://github.com/ripienaar/free-for-dev" target="_blank" rel="noopener noreffer ">https://github.com/ripienaar/free-for-dev</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-09-14: <a href="https://github.com/ripienaar/free-for-dev" target="_blank" rel="noopener noreffer ">ripienaar/free-for-dev</a>.</em></p>]]></description></item><item><title>dobi</title><link>https://blog.emecas.net/posts/2026-04-27-dobi/</link><pubDate>Mon, 27 Apr 2026 09:07:05 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-04-27-dobi/</guid><description><![CDATA[<p>dobi Documentation<br>
+<p><em>Source: starred on GitHub on 2026-09-14: <a href="https://github.com/ripienaar/free-for-dev" target="_blank" rel="noopener noreffer ">ripienaar/free-for-dev</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>dobi</title>
+    <link>http://localhost:1313/posts/2026-04-27-dobi/</link>
+    <pubDate>Mon, 27 Apr 2026 09:07:05 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-04-27-dobi/</guid>
+    <description><![CDATA[<p>dobi Documentation<br>
 A build automation tool for Docker applications.<br>
 <a href="https://dnephin.github.io/dobi/" target="_blank" rel="noopener noreffer ">https://dnephin.github.io/dobi/</a></p>
 <p>A build automation tool for Docker applications.<br>
@@ -55,13 +122,29 @@ examples/project-setup - prompt users for configuration and generate a .env file
 examples/init-db-with-rails - load database tables and fixtures from rails models and create a database image and development environment.<br>
 examples/init-named-volume - create or update the files in a named docker volume.<br>
 examples/inline-dockerfile - inline Dockerfiles in the dobi.yaml to reduce the number of build files.<br>
-examples/env-vars - populate environment variables from job task output</p>]]></description></item><item><title>floci-io/floci</title><link>https://blog.emecas.net/posts/2026-03-31-floci-io-floci/</link><pubDate>Tue, 31 Mar 2026 00:15:10 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-03-31-floci-io-floci/</guid><description><![CDATA[<p>floci-io/floci<br>
+examples/env-vars - populate environment variables from job task output</p>]]></description>
+</item>
+<item>
+    <title>floci-io/floci</title>
+    <link>http://localhost:1313/posts/2026-03-31-floci-io-floci/</link>
+    <pubDate>Tue, 31 Mar 2026 00:15:10 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-03-31-floci-io-floci/</guid>
+    <description><![CDATA[<p>floci-io/floci<br>
 Light, fluffy, and always free - The AWS Local Emulator alternative<br>
 Java repository by floci-io, created in 2026, with 31,292 stars and 3,427 forks. License: MIT. Starred on 2026-03-31.<br>
 Homepage: <a href="https://floci.io/floci/" target="_blank" rel="noopener noreffer ">https://floci.io/floci/</a><br>
 <a href="https://github.com/floci-io/floci" target="_blank" rel="noopener noreffer ">https://github.com/floci-io/floci</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-03-31: <a href="https://github.com/floci-io/floci" target="_blank" rel="noopener noreffer ">floci-io/floci</a>.</em></p>]]></description></item><item><title>OpenTelemetri</title><link>https://blog.emecas.net/posts/2026-03-03-opentelemetri/</link><pubDate>Tue, 03 Mar 2026 14:24:49 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-03-03-opentelemetri/</guid><description><![CDATA[<p>OpenTelemetry<br>
+<p><em>Source: starred on GitHub on 2026-03-31: <a href="https://github.com/floci-io/floci" target="_blank" rel="noopener noreffer ">floci-io/floci</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>OpenTelemetri</title>
+    <link>http://localhost:1313/posts/2026-03-03-opentelemetri/</link>
+    <pubDate>Tue, 03 Mar 2026 14:24:49 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-03-03-opentelemetri/</guid>
+    <description><![CDATA[<p>OpenTelemetry<br>
 <a href="https://opentelemetry.io/" target="_blank" rel="noopener noreffer ">https://opentelemetry.io/</a><br>
 The open standard for telemetry</p>
 <p>OpenTelemetry (OTel) is a leading open-source framework designed to help developers monitor and understand the performance of complex, cloud-native applications. It was created by merging two major projects, **OpenTracing** and **OpenCensus**, under the Cloud Native Computing Foundation (CNCF).</p>
@@ -69,4 +152,7 @@ The open standard for telemetry</p>
 <p>### Core Benefits</p>
 <p>* **Vendor Neutrality:** You can instrument your code once and send your data to any backend (like Prometheus, Jaeger, or commercial tools). This prevents &ldquo;vendor lock-in,&rdquo; allowing you to switch providers without rewriting your application code.<br>
 * **Unified Signals:** It brings together **Traces** (the journey of a request), **Metrics** (performance data over time), and **Logs** (timestamped events) into a single, correlated view.<br>
-* **Broad Support:** It offers native SDKs for over 12 programming languages and features more than 900 integrations.</p>]]></description></item></channel></rss>
+* **Broad Support:** It offers native SDKs for over 12 programming languages and features more than 900 integrations.</p>]]></description>
+</item>
+</channel>
+</rss>

@@ -1,8 +1,22 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Grows - Tag - My Notes</title><link>https://blog.emecas.net/tags/grows/</link><description>Grows - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 04 Dec 2026 15:38:03 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/grows/" rel="self" type="application/rss+xml"/><item><title>NousResearch/hermes-agent</title><link>https://blog.emecas.net/posts/2026-12-04-nousresearch-hermes-agent/</link><pubDate>Fri, 04 Dec 2026 15:38:03 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-04-nousresearch-hermes-agent/</guid><description><![CDATA[<p>NousResearch/hermes-agent<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Grows - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/grows/</link>
+        <description>Grows - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 04 Dec 2026 15:38:03 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/grows/" rel="self" type="application/rss+xml" /><item>
+    <title>NousResearch/hermes-agent</title>
+    <link>http://localhost:1313/posts/2026-12-04-nousresearch-hermes-agent/</link>
+    <pubDate>Fri, 04 Dec 2026 15:38:03 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-12-04-nousresearch-hermes-agent/</guid>
+    <description><![CDATA[<p>NousResearch/hermes-agent<br>
 <a class="note-image note-image-logo" href="https://hermes-agent.nousresearch.com/" title="https://hermes-agent.nousresearch.com/"></a><br>
 The agent that grows with you<br>
 Python repository by NousResearch, created in 2025, with 268,271 stars and 61,132 forks. License: MIT. Starred on 2026-12-04.<br>
 Homepage: <a href="https://hermes-agent.nousresearch.com" target="_blank" rel="noopener noreffer ">https://hermes-agent.nousresearch.com</a><br>
 <a href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener noreffer ">https://github.com/NousResearch/hermes-agent</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-12-04: <a href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener noreffer ">NousResearch/hermes-agent</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2026-12-04: <a href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener noreffer ">NousResearch/hermes-agent</a>.</em></p>]]></description>
+</item>
+</channel>
+</rss>

@@ -1,46 +1,113 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Security and Privacy - Category - My Notes</title><link>https://blog.emecas.net/categories/security-and-privacy/</link><description>Security and Privacy - Category - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 26 Nov 2026 02:28:22 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/categories/security-and-privacy/" rel="self" type="application/rss+xml"/><item><title>dizitart/bcup2kdbx</title><link>https://blog.emecas.net/posts/2026-11-26-dizitart-bcup2kdbx/</link><pubDate>Thu, 26 Nov 2026 02:28:22 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-26-dizitart-bcup2kdbx/</guid><description><![CDATA[<p>dizitart/bcup2kdbx<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Security and Privacy - Category - My Notes</title>
+        <link>http://localhost:1313/categories/security-and-privacy/</link>
+        <description>Security and Privacy - Category - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 26 Nov 2026 02:28:22 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/categories/security-and-privacy/" rel="self" type="application/rss+xml" /><item>
+    <title>dizitart/bcup2kdbx</title>
+    <link>http://localhost:1313/posts/2026-11-26-dizitart-bcup2kdbx/</link>
+    <pubDate>Thu, 26 Nov 2026 02:28:22 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-11-26-dizitart-bcup2kdbx/</guid>
+    <description><![CDATA[<p>dizitart/bcup2kdbx<br>
 Convert a Buttercup vault (.bcup) into a KDBX 4 (KeePass) database, preserving groups, fields, attachments and trash<br>
 JavaScript repository by dizitart, created in 2026, with 1 stars and 1 forks. License: Apache-2.0. Starred on 2026-11-26.<br>
 Homepage: <a href="https://www.npmjs.com/package/@dizitart/bcup2kdbx" target="_blank" rel="noopener noreffer ">https://www.npmjs.com/package/@dizitart/bcup2kdbx</a><br>
 <a href="https://github.com/dizitart/bcup2kdbx" target="_blank" rel="noopener noreffer ">https://github.com/dizitart/bcup2kdbx</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-11-26: <a href="https://github.com/dizitart/bcup2kdbx" target="_blank" rel="noopener noreffer ">dizitart/bcup2kdbx</a>.</em></p>]]></description></item><item><title>bcup2kdbx: a security audit, a fix, and my vault converted</title><link>https://blog.emecas.net/posts/2026-11-25-bcup2kdbx-a-security-audit-a-fix-and-my-vault-converted/</link><pubDate>Wed, 25 Nov 2026 21:15:27 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-25-bcup2kdbx-a-security-audit-a-fix-and-my-vault-converted/</guid><description><![CDATA[<p>Yesterday I wrote about <a href="/posts/2026-11-24-moving-from-buttercup-to-keepassxc-not-by-choice-but-by-nece/" rel="">moving from Buttercup to KeePassXC</a>,
+<p><em>Source: starred on GitHub on 2026-11-26: <a href="https://github.com/dizitart/bcup2kdbx" target="_blank" rel="noopener noreffer ">dizitart/bcup2kdbx</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>bcup2kdbx: a security audit, a fix, and my vault converted</title>
+    <link>http://localhost:1313/posts/2026-11-25-bcup2kdbx-a-security-audit-a-fix-and-my-vault-converted/</link>
+    <pubDate>Wed, 25 Nov 2026 21:15:27 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-11-25-bcup2kdbx-a-security-audit-a-fix-and-my-vault-converted/</guid>
+    <description><![CDATA[<p>Yesterday I wrote about <a href="/posts/2026-11-24-moving-from-buttercup-to-keepassxc-not-by-choice-but-by-nece/" rel="">moving from Buttercup to KeePassXC</a>,
 and ended with <a href="https://github.com/dizitart/bcup2kdbx" target="_blank" rel="noopener noreffer ">bcup2kdbx</a> <a class="star-note-link" href="/posts/2026-11-26-dizitart-bcup2kdbx/" title="dizitart/bcup2kdbx: my star note">★&nbsp;star&nbsp;note</a>, a community tool that converts a
 Buttercup vault into a KDBX database: &ldquo;It&rsquo;s third-party and new, so check it before you use it.&rdquo; So
 before giving it my vault, I checked it, and fixed what I found along the way. Then I converted my
 vault.</p>
 <h2 id="what-i-wanted-to-know">What I wanted to know</h2>
 <p>Two things: that it doesn&rsquo;t reach the Internet while it runs, and that it writes nothing anywhere
-except the output file I name.</p>]]></description></item><item><title>Moving from Buttercup to KeePassXC: not by choice, but by necessity</title><link>https://blog.emecas.net/posts/2026-11-24-moving-from-buttercup-to-keepassxc-not-by-choice-but-by-nece/</link><pubDate>Tue, 24 Nov 2026 22:30:28 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-24-moving-from-buttercup-to-keepassxc-not-by-choice-but-by-nece/</guid><description><![CDATA[<p>For a long time <a href="https://github.com/buttercup" target="_blank" rel="noopener noreffer ">Buttercup</a> was my password manager. It was simple,
+except the output file I name.</p>]]></description>
+</item>
+<item>
+    <title>Moving from Buttercup to KeePassXC: not by choice, but by necessity</title>
+    <link>http://localhost:1313/posts/2026-11-24-moving-from-buttercup-to-keepassxc-not-by-choice-but-by-nece/</link>
+    <pubDate>Tue, 24 Nov 2026 22:30:28 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-11-24-moving-from-buttercup-to-keepassxc-not-by-choice-but-by-nece/</guid>
+    <description><![CDATA[<p>For a long time <a href="https://github.com/buttercup" target="_blank" rel="noopener noreffer ">Buttercup</a> was my password manager. It was simple,
 open source, and it fit the way I worked. So when its maintainer, Perry Mitchell, announced on
 March 3, 2025 that the project was ending, it wasn&rsquo;t something I could ignore. He explained that
 since co-founder Sallar left, he had been the only active maintainer, and that the project&rsquo;s scope,
 across operating systems, mobile platforms and third-party services, with ongoing security
 requirements, was too much for one person. On June 26, 2025 the desktop app&rsquo;s repository was
-archived and is now read-only, like the rest of the project.</p>]]></description></item><item><title>keepassxreboot/keepassxc</title><link>https://blog.emecas.net/posts/2026-11-24-keepassxreboot-keepassxc/</link><pubDate>Tue, 24 Nov 2026 02:36:33 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-24-keepassxreboot-keepassxc/</guid><description><![CDATA[<p>keepassxreboot/keepassxc<br>
+archived and is now read-only, like the rest of the project.</p>]]></description>
+</item>
+<item>
+    <title>keepassxreboot/keepassxc</title>
+    <link>http://localhost:1313/posts/2026-11-24-keepassxreboot-keepassxc/</link>
+    <pubDate>Tue, 24 Nov 2026 02:36:33 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-11-24-keepassxreboot-keepassxc/</guid>
+    <description><![CDATA[<p>keepassxreboot/keepassxc<br>
 KeePassXC is a cross-platform community-driven port of the Windows application “KeePass Password Safe”.<br>
 C++ repository by keepassxreboot, created in 2016, with 30,136 stars and 2,069 forks. Starred on 2026-11-24.<br>
 Homepage: <a href="https://keepassxc.org/" target="_blank" rel="noopener noreffer ">https://keepassxc.org/</a><br>
 <a href="https://github.com/keepassxreboot/keepassxc" target="_blank" rel="noopener noreffer ">https://github.com/keepassxreboot/keepassxc</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-11-24: <a href="https://github.com/keepassxreboot/keepassxc" target="_blank" rel="noopener noreffer ">keepassxreboot/keepassxc</a>.</em></p>]]></description></item><item><title>[Security] Finding Vulnerability Variants at Scale - file format vulnerability</title><link>https://blog.emecas.net/posts/2024-10-18-security-finding-vulnerability-variants-at-scale-file-format/</link><pubDate>Fri, 18 Oct 2024 13:12:30 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-10-18-security-finding-vulnerability-variants-at-scale-file-format/</guid><description><![CDATA[<p>[Security] Finding Vulnerability Variants at Scale - file format vulnerability<br>
+<p><em>Source: starred on GitHub on 2026-11-24: <a href="https://github.com/keepassxreboot/keepassxc" target="_blank" rel="noopener noreffer ">keepassxreboot/keepassxc</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>[Security] Finding Vulnerability Variants at Scale - file format vulnerability</title>
+    <link>http://localhost:1313/posts/2024-10-18-security-finding-vulnerability-variants-at-scale-file-format/</link>
+    <pubDate>Fri, 18 Oct 2024 13:12:30 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-10-18-security-finding-vulnerability-variants-at-scale-file-format/</guid>
+    <description><![CDATA[<p>[Security] Finding Vulnerability Variants at Scale - file format vulnerability<br>
 <a href="https://blackwinghq.com/blog/posts/finding-vulnerability-variants-at-scale/" target="_blank" rel="noopener noreffer ">https://blackwinghq.com/blog/posts/finding-vulnerability-variants-at-scale/</a></p>
 <p>While performing a security audit, I discovered a file format vulnerability that took me down an unexpected rabbit hole. The bug was fairly straightforward but what made it interesting was its origin and its variants found across numerous popular projects.</p>
 <p>Issue #183 in emecas/commitit, open, opened on 2024-10-18.<br>
 <a href="https://github.com/emecas/commitit/issues/183" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/183</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/183" target="_blank" rel="noopener noreffer ">#183</a> in emecas/commitit, opened on 2024-10-18.</em></p>]]></description></item><item><title>razi-rais/Zero-Trust-Security-Fundamentals</title><link>https://blog.emecas.net/posts/2024-07-12-razi-rais-zero-trust-security-fundamentals/</link><pubDate>Fri, 12 Jul 2024 16:10:45 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-07-12-razi-rais-zero-trust-security-fundamentals/</guid><description><![CDATA[<p>razi-rais/Zero-Trust-Security-Fundamentals<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/183" target="_blank" rel="noopener noreffer ">#183</a> in emecas/commitit, opened on 2024-10-18.</em></p>]]></description>
+</item>
+<item>
+    <title>razi-rais/Zero-Trust-Security-Fundamentals</title>
+    <link>http://localhost:1313/posts/2024-07-12-razi-rais-zero-trust-security-fundamentals/</link>
+    <pubDate>Fri, 12 Jul 2024 16:10:45 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-07-12-razi-rais-zero-trust-security-fundamentals/</guid>
+    <description><![CDATA[<p>razi-rais/Zero-Trust-Security-Fundamentals<br>
 Zero Trust Security Fundamentals Course Resources<br>
 Repository by razi-rais, created in 2024, with 4 stars and 2 forks. Starred on 2024-07-12.<br>
 <a href="https://github.com/razi-rais/Zero-Trust-Security-Fundamentals" target="_blank" rel="noopener noreffer ">https://github.com/razi-rais/Zero-Trust-Security-Fundamentals</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2024-07-12: <a href="https://github.com/razi-rais/Zero-Trust-Security-Fundamentals" target="_blank" rel="noopener noreffer ">razi-rais/Zero-Trust-Security-Fundamentals</a>.</em></p>]]></description></item><item><title>chanakaudaya/solution-architecture-patterns</title><link>https://blog.emecas.net/posts/2024-06-01-chanakaudaya-solution-architecture-patterns/</link><pubDate>Sat, 01 Jun 2024 15:28:29 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-06-01-chanakaudaya-solution-architecture-patterns/</guid><description><![CDATA[<p>chanakaudaya/solution-architecture-patterns<br>
+<p><em>Source: starred on GitHub on 2024-07-12: <a href="https://github.com/razi-rais/Zero-Trust-Security-Fundamentals" target="_blank" rel="noopener noreffer ">razi-rais/Zero-Trust-Security-Fundamentals</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>chanakaudaya/solution-architecture-patterns</title>
+    <link>http://localhost:1313/posts/2024-06-01-chanakaudaya-solution-architecture-patterns/</link>
+    <pubDate>Sat, 01 Jun 2024 15:28:29 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-06-01-chanakaudaya-solution-architecture-patterns/</guid>
+    <description><![CDATA[<p>chanakaudaya/solution-architecture-patterns<br>
 Reusable, vendor-neutral, industry-specific, vendor-specific solution architecture patterns for enterprise<br>
 Repository by chanakaudaya, created in 2019, with 3,479 stars and 674 forks. License: CC-BY-4.0. Starred on 2024-06-01.<br>
 Homepage: <a href="https://chanakaudaya.github.io/solution-architecture-patterns/" target="_blank" rel="noopener noreffer ">https://chanakaudaya.github.io/solution-architecture-patterns/</a><br>
 <a href="https://github.com/chanakaudaya/solution-architecture-patterns" target="_blank" rel="noopener noreffer ">https://github.com/chanakaudaya/solution-architecture-patterns</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2024-06-01: <a href="https://github.com/chanakaudaya/solution-architecture-patterns" target="_blank" rel="noopener noreffer ">chanakaudaya/solution-architecture-patterns</a>.</em></p>]]></description></item><item><title>Top Network Security Cheatsheet</title><link>https://blog.emecas.net/posts/2024-03-11-top-network-security-cheatsheet/</link><pubDate>Mon, 11 Mar 2024 11:48:55 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-03-11-top-network-security-cheatsheet/</guid><description><![CDATA[<p>Top Network Security Cheatsheet<br>
+<p><em>Source: starred on GitHub on 2024-06-01: <a href="https://github.com/chanakaudaya/solution-architecture-patterns" target="_blank" rel="noopener noreffer ">chanakaudaya/solution-architecture-patterns</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Top Network Security Cheatsheet</title>
+    <link>http://localhost:1313/posts/2024-03-11-top-network-security-cheatsheet/</link>
+    <pubDate>Mon, 11 Mar 2024 11:48:55 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-03-11-top-network-security-cheatsheet/</guid>
+    <description><![CDATA[<p>Top Network Security Cheatsheet<br>
 7 Layers</p>
 <p><a href="https://x.com/LetsDefendIO/status/1766765991822873005?t=5V16JBaQZ912Wg9EFYAsUg&amp;s=09" target="_blank" rel="noopener noreffer ">https://x.com/LetsDefendIO/status/1766765991822873005?t=5V16JBaQZ912Wg9EFYAsUg&s=09</a><span class="embed embed-x">
             <span class="embed-text">Top Network Security Cheatsheet pic.twitter.com/AqBf6HtGS0</span>
@@ -49,13 +116,32 @@ Homepage: <a href="https://chanakaudaya.github.io/solution-architecture-patterns
 <p>Issue #143 in emecas/commitit, open, opened on 2024-03-11.<br>
 <a href="https://github.com/emecas/commitit/issues/143" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/143</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/143" target="_blank" rel="noopener noreffer ">#143</a> in emecas/commitit, opened on 2024-03-11.</em></p>]]></description></item><item><title>microprofile/microprofile-jwt-auth</title><link>https://blog.emecas.net/posts/2023-06-15-microprofile-microprofile-jwt-auth/</link><pubDate>Thu, 15 Jun 2023 15:07:30 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-06-15-microprofile-microprofile-jwt-auth/</guid><description><![CDATA[<p>microprofile/microprofile-jwt-auth<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/143" target="_blank" rel="noopener noreffer ">#143</a> in emecas/commitit, opened on 2024-03-11.</em></p>]]></description>
+</item>
+<item>
+    <title>microprofile/microprofile-jwt-auth</title>
+    <link>http://localhost:1313/posts/2023-06-15-microprofile-microprofile-jwt-auth/</link>
+    <pubDate>Thu, 15 Jun 2023 15:07:30 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2023-06-15-microprofile-microprofile-jwt-auth/</guid>
+    <description><![CDATA[<p>microprofile/microprofile-jwt-auth<br>
 Java repository by microprofile, created in 2017, with 114 stars and 57 forks. License: Apache-2.0. Starred on 2023-06-15.<br>
 <a href="https://github.com/microprofile/microprofile-jwt-auth" target="_blank" rel="noopener noreffer ">https://github.com/microprofile/microprofile-jwt-auth</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2023-06-15: <a href="https://github.com/microprofile/microprofile-jwt-auth" target="_blank" rel="noopener noreffer ">microprofile/microprofile-jwt-auth</a>.</em></p>]]></description></item><item><title>Certificado con Vídeo Identificación - Sede</title><link>https://blog.emecas.net/posts/2023-06-07-certificado-con-video-identificacion-sede/</link><pubDate>Wed, 07 Jun 2023 10:54:09 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-06-07-certificado-con-video-identificacion-sede/</guid><description><![CDATA[<p>Certificado con Vídeo Identificación - Sede<br>
+<p><em>Source: starred on GitHub on 2023-06-15: <a href="https://github.com/microprofile/microprofile-jwt-auth" target="_blank" rel="noopener noreffer ">microprofile/microprofile-jwt-auth</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Certificado con Vídeo Identificación - Sede</title>
+    <link>http://localhost:1313/posts/2023-06-07-certificado-con-video-identificacion-sede/</link>
+    <pubDate>Wed, 07 Jun 2023 10:54:09 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2023-06-07-certificado-con-video-identificacion-sede/</guid>
+    <description><![CDATA[<p>Certificado con Vídeo Identificación - Sede<br>
 <a href="https://www.sede.fnmt.gob.es/certificados/persona-fisica/obtener-certificado-video-identificacion" target="_blank" rel="noopener noreffer ">https://www.sede.fnmt.gob.es/certificados/persona-fisica/obtener-certificado-video-identificacion</a></p>
 <p>Issue #123 in emecas/commitit, open, opened on 2023-06-07.<br>
 <a href="https://github.com/emecas/commitit/issues/123" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/123</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/123" target="_blank" rel="noopener noreffer ">#123</a> in emecas/commitit, opened on 2023-06-07.</em></p>]]></description></item></channel></rss>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/123" target="_blank" rel="noopener noreffer ">#123</a> in emecas/commitit, opened on 2023-06-07.</em></p>]]></description>
+</item>
+</channel>
+</rss>

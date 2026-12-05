@@ -1,9 +1,28 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Programming - Tag - My Notes</title><link>https://blog.emecas.net/tags/programming/</link><description>Programming - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sat, 14 Nov 2026 12:10:13 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/programming/" rel="self" type="application/rss+xml"/><item><title>aardappel/goose</title><link>https://blog.emecas.net/posts/2026-11-14-aardappel-goose/</link><pubDate>Sat, 14 Nov 2026 12:10:13 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-14-aardappel-goose/</guid><description><![CDATA[<p>aardappel/goose<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Programming - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/programming/</link>
+        <description>Programming - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sat, 14 Nov 2026 12:10:13 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/programming/" rel="self" type="application/rss+xml" /><item>
+    <title>aardappel/goose</title>
+    <link>http://localhost:1313/posts/2026-11-14-aardappel-goose/</link>
+    <pubDate>Sat, 14 Nov 2026 12:10:13 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-11-14-aardappel-goose/</guid>
+    <description><![CDATA[<p>aardappel/goose<br>
 The Goose Programming Language<br>
 C++ repository by aardappel, created in 2026, with 3,563 stars and 173 forks. License: Apache-2.0. Starred on 2026-11-14.<br>
 <a href="https://github.com/aardappel/goose" target="_blank" rel="noopener noreffer ">https://github.com/aardappel/goose</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-11-14: <a href="https://github.com/aardappel/goose" target="_blank" rel="noopener noreffer ">aardappel/goose</a>.</em></p>]]></description></item><item><title>Mojo 🔥: Programming language for all of AI</title><link>https://blog.emecas.net/posts/2024-04-11-mojo-programming-language-for-all-of-ai/</link><pubDate>Thu, 11 Apr 2024 15:52:52 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-04-11-mojo-programming-language-for-all-of-ai/</guid><description><![CDATA[<p>Mojo 🔥: Programming language for all of AI<br>
+<p><em>Source: starred on GitHub on 2026-11-14: <a href="https://github.com/aardappel/goose" target="_blank" rel="noopener noreffer ">aardappel/goose</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Mojo 🔥: Programming language for all of AI</title>
+    <link>http://localhost:1313/posts/2024-04-11-mojo-programming-language-for-all-of-ai/</link>
+    <pubDate>Thu, 11 Apr 2024 15:52:52 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-04-11-mojo-programming-language-for-all-of-ai/</guid>
+    <description><![CDATA[<p>Mojo 🔥: Programming language for all of AI<br>
 <a href="https://www.modular.com/max/mojo" target="_blank" rel="noopener noreffer ">https://www.modular.com/max/mojo</a></p>
 <p>MAX Platform<br>
 Mojo<br>
@@ -11,12 +30,28 @@ Mojo 🔥 — the programming language for all AI developers</p>
 <p>Issue #162 in emecas/commitit, open, opened on 2024-04-11.<br>
 <a href="https://github.com/emecas/commitit/issues/162" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/162</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/162" target="_blank" rel="noopener noreffer ">#162</a> in emecas/commitit, opened on 2024-04-11.</em></p>]]></description></item><item><title>A Retrospective on Paradigms of AI Programming</title><link>https://blog.emecas.net/posts/2024-04-06-a-retrospective-on-paradigms-of-ai-programming/</link><pubDate>Sat, 06 Apr 2024 20:38:31 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-04-06-a-retrospective-on-paradigms-of-ai-programming/</guid><description><![CDATA[<p>A Retrospective on Paradigms of AI Programming<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/162" target="_blank" rel="noopener noreffer ">#162</a> in emecas/commitit, opened on 2024-04-11.</em></p>]]></description>
+</item>
+<item>
+    <title>A Retrospective on Paradigms of AI Programming</title>
+    <link>http://localhost:1313/posts/2024-04-06-a-retrospective-on-paradigms-of-ai-programming/</link>
+    <pubDate>Sat, 06 Apr 2024 20:38:31 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-04-06-a-retrospective-on-paradigms-of-ai-programming/</guid>
+    <description><![CDATA[<p>A Retrospective on Paradigms of AI Programming<br>
 <a href="https://norvig.com/Lisp-retro.html" target="_blank" rel="noopener noreffer ">https://norvig.com/Lisp-retro.html</a></p>
 <p>Issue #155 in emecas/commitit, open, opened on 2024-04-06.<br>
 <a href="https://github.com/emecas/commitit/issues/155" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/155</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/155" target="_blank" rel="noopener noreffer ">#155</a> in emecas/commitit, opened on 2024-04-06.</em></p>]]></description></item><item><title>Processing</title><link>https://blog.emecas.net/posts/2022-08-16-processing/</link><pubDate>Tue, 16 Aug 2022 21:08:52 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-08-16-processing/</guid><description><![CDATA[<p>Processing<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/155" target="_blank" rel="noopener noreffer ">#155</a> in emecas/commitit, opened on 2024-04-06.</em></p>]]></description>
+</item>
+<item>
+    <title>Processing</title>
+    <link>http://localhost:1313/posts/2022-08-16-processing/</link>
+    <pubDate>Tue, 16 Aug 2022 21:08:52 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2022-08-16-processing/</guid>
+    <description><![CDATA[<p>Processing<br>
 <a href="https://processing.org/" target="_blank" rel="noopener noreffer ">https://processing.org/</a><br>
 Processing is a flexible software sketchbook and a language for learning how to code. Since 2001, Processing has promoted software literacy within the visual arts and visual literacy within technology. There are tens of thousands of students, artists, designers, researchers, and hobbyists who use Processing for learning and prototyping.</p>
 <p>Processing Foundation: <a href="https://processingfoundation.org/" target="_blank" rel="noopener noreffer ">https://processingfoundation.org/</a></p>
@@ -24,38 +59,91 @@ Processing is a flexible software sketchbook and a language for learning how to 
 <p>- Processing {tradicional] : <a href="https://processing.org/" target="_blank" rel="noopener noreffer ">https://processing.org/</a><br>
 - p5.js  : <a href="https://p5js.org/" target="_blank" rel="noopener noreffer ">https://p5js.org/</a><br>
 - Processing Android : <a href="https://android.processing.org/" target="_blank" rel="noopener noreffer ">https://android.processing.org/</a><br>
-- Processing Python : <a href="https://py.processing.org/" target="_blank" rel="noopener noreffer ">https://py.processing.org/</a></p>]]></description></item><item><title>codecrafters-io/build-your-own-x</title><link>https://blog.emecas.net/posts/2020-09-02-codecrafters-io-build-your-own-x/</link><pubDate>Wed, 02 Sep 2020 23:53:24 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-02-codecrafters-io-build-your-own-x/</guid><description><![CDATA[<p>codecrafters-io/build-your-own-x<br>
+- Processing Python : <a href="https://py.processing.org/" target="_blank" rel="noopener noreffer ">https://py.processing.org/</a></p>]]></description>
+</item>
+<item>
+    <title>codecrafters-io/build-your-own-x</title>
+    <link>http://localhost:1313/posts/2020-09-02-codecrafters-io-build-your-own-x/</link>
+    <pubDate>Wed, 02 Sep 2020 23:53:24 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-09-02-codecrafters-io-build-your-own-x/</guid>
+    <description><![CDATA[<p>codecrafters-io/build-your-own-x<br>
 Master programming by recreating your favorite technologies from scratch.<br>
 Markdown repository by codecrafters-io, created in 2018, with 561,637 stars and 52,548 forks. Starred on 2020-09-02.<br>
 Homepage: <a href="https://codecrafters.io" target="_blank" rel="noopener noreffer ">https://codecrafters.io</a><br>
 <a href="https://github.com/codecrafters-io/build-your-own-x" target="_blank" rel="noopener noreffer ">https://github.com/codecrafters-io/build-your-own-x</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-09-02: <a href="https://github.com/codecrafters-io/build-your-own-x" target="_blank" rel="noopener noreffer ">codecrafters-io/build-your-own-x</a>.</em></p>]]></description></item><item><title>The Byzantine Generals Problem</title><link>https://blog.emecas.net/posts/2020-03-06-the-byzantine-generals-problem/</link><pubDate>Fri, 06 Mar 2020 12:59:56 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-03-06-the-byzantine-generals-problem/</guid><description><![CDATA[<p>The Byzantine Generals Problem<br>
+<p><em>Source: starred on GitHub on 2020-09-02: <a href="https://github.com/codecrafters-io/build-your-own-x" target="_blank" rel="noopener noreffer ">codecrafters-io/build-your-own-x</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>The Byzantine Generals Problem</title>
+    <link>http://localhost:1313/posts/2020-03-06-the-byzantine-generals-problem/</link>
+    <pubDate>Fri, 06 Mar 2020 12:59:56 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-03-06-the-byzantine-generals-problem/</guid>
+    <description><![CDATA[<p>The Byzantine Generals Problem<br>
 ACM Transactions on Programming Language and Systems (TOPLAS), V4 N3 382-401 Jul 1982</p>
 <p><a href="https://people.eecs.berkeley.edu/~luca/cs174/byzantine.pdf" target="_blank" rel="noopener noreffer ">https://people.eecs.berkeley.edu/~luca/cs174/byzantine.pdf</a></p>
 <p>Issue #28 in emecas/commitit, open, opened on 2020-03-06.<br>
 <a href="https://github.com/emecas/commitit/issues/28" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/28</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/28" target="_blank" rel="noopener noreffer ">#28</a> in emecas/commitit, opened on 2020-03-06.</em></p>]]></description></item><item><title>analysis-tools-dev/dynamic-analysis</title><link>https://blog.emecas.net/posts/2020-02-18-analysis-tools-dev-dynamic-analysis/</link><pubDate>Tue, 18 Feb 2020 11:24:03 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-18-analysis-tools-dev-dynamic-analysis/</guid><description><![CDATA[<p>analysis-tools-dev/dynamic-analysis<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/28" target="_blank" rel="noopener noreffer ">#28</a> in emecas/commitit, opened on 2020-03-06.</em></p>]]></description>
+</item>
+<item>
+    <title>analysis-tools-dev/dynamic-analysis</title>
+    <link>http://localhost:1313/posts/2020-02-18-analysis-tools-dev-dynamic-analysis/</link>
+    <pubDate>Tue, 18 Feb 2020 11:24:03 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-02-18-analysis-tools-dev-dynamic-analysis/</guid>
+    <description><![CDATA[<p>analysis-tools-dev/dynamic-analysis<br>
 ⚙️ A curated list of dynamic analysis tools and linters for all programming languages, binaries, and more.<br>
 Rust repository by analysis-tools-dev, created in 2018, with 1,110 stars and 120 forks. License: MIT. Starred on 2020-02-18.<br>
 Homepage: <a href="https://analysis-tools.dev" target="_blank" rel="noopener noreffer ">https://analysis-tools.dev</a><br>
 <a href="https://github.com/analysis-tools-dev/dynamic-analysis" target="_blank" rel="noopener noreffer ">https://github.com/analysis-tools-dev/dynamic-analysis</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-02-18: <a href="https://github.com/analysis-tools-dev/dynamic-analysis" target="_blank" rel="noopener noreffer ">analysis-tools-dev/dynamic-analysis</a>.</em></p>]]></description></item><item><title>JetBrains/kotlin</title><link>https://blog.emecas.net/posts/2020-02-04-jetbrains-kotlin/</link><pubDate>Tue, 04 Feb 2020 18:01:49 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-04-jetbrains-kotlin/</guid><description><![CDATA[<p>JetBrains/kotlin<br>
+<p><em>Source: starred on GitHub on 2020-02-18: <a href="https://github.com/analysis-tools-dev/dynamic-analysis" target="_blank" rel="noopener noreffer ">analysis-tools-dev/dynamic-analysis</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>JetBrains/kotlin</title>
+    <link>http://localhost:1313/posts/2020-02-04-jetbrains-kotlin/</link>
+    <pubDate>Tue, 04 Feb 2020 18:01:49 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-02-04-jetbrains-kotlin/</guid>
+    <description><![CDATA[<p>JetBrains/kotlin<br>
 The Kotlin Programming Language.<br>
 Kotlin repository by JetBrains, created in 2012, with 53,562 stars and 6,460 forks. Starred on 2020-02-04.<br>
 Homepage: <a href="https://kotlinlang.org" target="_blank" rel="noopener noreffer ">https://kotlinlang.org</a><br>
 <a href="https://github.com/JetBrains/kotlin" target="_blank" rel="noopener noreffer ">https://github.com/JetBrains/kotlin</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-02-04: <a href="https://github.com/JetBrains/kotlin" target="_blank" rel="noopener noreffer ">JetBrains/kotlin</a>.</em></p>]]></description></item><item><title>CleanCut/rust_programming</title><link>https://blog.emecas.net/posts/2019-07-29-cleancut-rust-programming/</link><pubDate>Mon, 29 Jul 2019 17:05:28 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-07-29-cleancut-rust-programming/</guid><description><![CDATA[<p>CleanCut/rust_programming<br>
-Rust Programming: A Crash Course<br>
-Repository by CleanCut, created in 2018, with 68 stars and 20 forks. License: MIT. Starred on 2019-07-29.<br>
+<p><em>Source: starred on GitHub on 2020-02-04: <a href="https://github.com/JetBrains/kotlin" target="_blank" rel="noopener noreffer ">JetBrains/kotlin</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>CleanCut/rust_programming</title>
+    <link>http://localhost:1313/posts/2019-07-29-cleancut-rust-programming/</link>
+    <pubDate>Mon, 29 Jul 2019 17:05:28 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-07-29-cleancut-rust-programming/</guid>
+    <description><![CDATA[<p>CleanCut/rust_programming</p>
+<p>Rust Programming: A Crash Course</p>
+<p>Nathan Stocks&rsquo; Rust crash course has moved to the Ultimate Rust Crash Course repository (its README), the companion to his course, taught online and live at O&rsquo;Reilly events, with exercises to work through (that repository&rsquo;s README): <a href="https://github.com/cleancut/ultimate_rust_crash_course" target="_blank" rel="noopener noreffer ">https://github.com/cleancut/ultimate_rust_crash_course</a>.</p>
+<p>Repository by CleanCut, created in 2018, with 68 stars and 20 forks. License: MIT. Starred on 2019-07-29.<br>
 <a href="https://github.com/CleanCut/rust_programming" target="_blank" rel="noopener noreffer ">https://github.com/CleanCut/rust_programming</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2019-07-29: <a href="https://github.com/CleanCut/rust_programming" target="_blank" rel="noopener noreffer ">CleanCut/rust_programming</a>.</em></p>]]></description></item><item><title>milessabin/shapeless</title><link>https://blog.emecas.net/posts/2019-03-26-milessabin-shapeless/</link><pubDate>Tue, 26 Mar 2019 17:29:49 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-03-26-milessabin-shapeless/</guid><description><![CDATA[<p>milessabin/shapeless<br>
-Generic programming for Scala<br>
-Scala repository by milessabin, created in 2011, with 3,400 stars and 519 forks. License: Apache-2.0. Starred on 2019-03-26.<br>
+<p><em>Source: starred on GitHub on 2019-07-29: <a href="https://github.com/CleanCut/rust_programming" target="_blank" rel="noopener noreffer ">CleanCut/rust_programming</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>milessabin/shapeless</title>
+    <link>http://localhost:1313/posts/2019-03-26-milessabin-shapeless/</link>
+    <pubDate>Tue, 26 Mar 2019 17:29:49 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-03-26-milessabin-shapeless/</guid>
+    <description><![CDATA[<p>milessabin/shapeless</p>
+<p>Generic programming for Scala</p>
+<p>shapeless is a generic programming library based on type classes and dependent types. It started in 2011 with Miles Sabin&rsquo;s talks on &ldquo;scrap your boilerplate&rdquo; and higher-rank polymorphism in Scala, and grew from an experiment into a library used widely in production (its README).</p>
+<p>Scala repository by milessabin, created in 2011, with 3,400 stars and 519 forks. License: Apache-2.0. Starred on 2019-03-26.<br>
 <a href="https://github.com/milessabin/shapeless" target="_blank" rel="noopener noreffer ">https://github.com/milessabin/shapeless</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2019-03-26: <a href="https://github.com/milessabin/shapeless" target="_blank" rel="noopener noreffer ">milessabin/shapeless</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2019-03-26: <a href="https://github.com/milessabin/shapeless" target="_blank" rel="noopener noreffer ">milessabin/shapeless</a>.</em></p>]]></description>
+</item>
+</channel>
+</rss>

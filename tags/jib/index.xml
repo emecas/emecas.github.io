@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Jib - Tag - My Notes</title><link>https://blog.emecas.net/tags/jib/</link><description>Jib - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 25 Mar 2019 20:08:01 -0400</lastBuildDate><atom:link href="https://blog.emecas.net/tags/jib/" rel="self" type="application/rss+xml"/><item><title>jib - Build container images for your Java applications</title><link>https://blog.emecas.net/posts/2019-03-25-jib-build-container-images-for-your-java-applications/</link><pubDate>Mon, 25 Mar 2019 20:08:01 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-03-25-jib-build-container-images-for-your-java-applications/</guid><description><![CDATA[<p>Jib<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Jib - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/jib/</link>
+        <description>Jib - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 25 Mar 2019 20:08:01 -0400</lastBuildDate><atom:link href="http://localhost:1313/tags/jib/" rel="self" type="application/rss+xml" /><item>
+    <title>jib -  Build container images for your Java applications</title>
+    <link>http://localhost:1313/posts/2019-03-25-jib-build-container-images-for-your-java-applications/</link>
+    <pubDate>Mon, 25 Mar 2019 20:08:01 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-03-25-jib-build-container-images-for-your-java-applications/</guid>
+    <description><![CDATA[<p>Jib<br>
 <a href="https://github.com/GoogleContainerTools/jib" target="_blank" rel="noopener noreffer ">https://github.com/GoogleContainerTools/jib</a> <a class="star-note-link" href="/posts/2019-03-26-googlecontainertools-jib/" title="GoogleContainerTools/jib: my star note">★&nbsp;star&nbsp;note</a></p>
 <p>Jib builds optimized Docker and OCI images for your Java applications without a Docker daemon -<br>
 and without deep mastery of Docker best-practices.<br>
@@ -10,4 +21,7 @@ Gradle: See documentation for jib-gradle-plugin.<br>
 Jib Core: A general-purpose container-building library for Java.<br>
 <a href="https://github.com/GoogleContainerTools/jib/blob/master/jib-core" target="_blank" rel="noopener noreffer ">https://github.com/GoogleContainerTools/jib/blob/master/jib-core</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/c7c473f3561ba9eadbb16b4a8e81c0fa516780a4" target="_blank" rel="noopener noreffer "><code>c7c473f</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/c7c473f3561ba9eadbb16b4a8e81c0fa516780a4" target="_blank" rel="noopener noreffer "><code>c7c473f</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

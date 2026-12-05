@@ -1,13 +1,32 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Postman - Tag - My Notes</title><link>https://blog.emecas.net/tags/postman/</link><description>Postman - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 09 Apr 2019 15:49:55 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/postman/" rel="self" type="application/rss+xml"/><item><title>postmanlabs/newman</title><link>https://blog.emecas.net/posts/2019-04-09-postmanlabs-newman/</link><pubDate>Tue, 09 Apr 2019 15:49:55 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-04-09-postmanlabs-newman/</guid><description><![CDATA[<p>postmanlabs/newman<br>
-Newman is a command-line collection runner for Postman<br>
-JavaScript repository by postmanlabs, created in 2014, with 7,278 stars and 1,231 forks. License: Apache-2.0. Starred on 2019-04-09.<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Postman - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/postman/</link>
+        <description>Postman - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 09 Apr 2019 15:49:55 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/postman/" rel="self" type="application/rss+xml" /><item>
+    <title>postmanlabs/newman</title>
+    <link>http://localhost:1313/posts/2019-04-09-postmanlabs-newman/</link>
+    <pubDate>Tue, 09 Apr 2019 15:49:55 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-04-09-postmanlabs-newman/</guid>
+    <description><![CDATA[<p>postmanlabs/newman</p>
+<p><a class="note-image note-image-logo" href="https://www.postman.com" title="https://www.postman.com"></a></p>
+<p>Newman is a command-line collection runner for Postman</p>
+<p>Newman runs and tests a Postman collection from the command line, and fits into continuous integration servers and build systems. Postman now also offers the Postman CLI for the same work (its README). Postman&rsquo;s issue tracker is another star: <a href="https://github.com/postmanlabs/postman-app-support" target="_blank" rel="noopener noreffer ">https://github.com/postmanlabs/postman-app-support</a> <a class="star-note-link" href="/posts/2019-04-09-postmanlabs-postman-app-support/" title="postmanlabs/postman-app-support: my star note">★&nbsp;star&nbsp;note</a>.</p>
+<p>JavaScript repository by postmanlabs, created in 2014, with 7,278 stars and 1,231 forks. License: Apache-2.0. Starred on 2019-04-09.<br>
 Homepage: <a href="https://www.postman.com" target="_blank" rel="noopener noreffer ">https://www.postman.com</a><br>
-<a href="https://github.com/postmanlabs/newman" target="_blank" rel="noopener noreffer ">https://github.com/postmanlabs/newman</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-04-09: <a href="https://github.com/postmanlabs/newman" target="_blank" rel="noopener noreffer ">postmanlabs/newman</a>.</em></p>]]></description></item><item><title>postmanlabs/postman-app-support</title><link>https://blog.emecas.net/posts/2019-04-09-postmanlabs-postman-app-support/</link><pubDate>Tue, 09 Apr 2019 14:34:49 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-04-09-postmanlabs-postman-app-support/</guid><description><![CDATA[<p>postmanlabs/postman-app-support<br>
-Postman is an API platform for building and using APIs. Postman simplifies each step of the API lifecycle and streamlines collaboration so you can create better APIs—faster.<br>
-Repository by postmanlabs, created in 2011, with 6,028 stars and 897 forks. Starred on 2019-04-09.<br>
-Homepage: <a href="https://www.postman.com" target="_blank" rel="noopener noreffer ">https://www.postman.com</a><br>
-<a href="https://github.com/postmanlabs/postman-app-support" target="_blank" rel="noopener noreffer ">https://github.com/postmanlabs/postman-app-support</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-04-09: <a href="https://github.com/postmanlabs/postman-app-support" target="_blank" rel="noopener noreffer ">postmanlabs/postman-app-support</a>.</em></p>]]></description></item></channel></rss>
+<a href="https://github.com/postmanlabs/newman" target="_blank" rel="noopener noreffer ">https://github.com/postmanlabs/newman</a></p>]]></description>
+</item>
+<item>
+    <title>postmanlabs/postman-app-support</title>
+    <link>http://localhost:1313/posts/2019-04-09-postmanlabs-postman-app-support/</link>
+    <pubDate>Tue, 09 Apr 2019 14:34:49 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-04-09-postmanlabs-postman-app-support/</guid>
+    <description><![CDATA[<p>postmanlabs/postman-app-support</p>
+<p><a class="note-image note-image-logo" href="https://www.postman.com" title="https://www.postman.com"></a></p>
+<p>Postman is an API platform for building and using APIs. Postman simplifies each step of the API lifecycle and streamlines collaboration so you can create better APIs—faster.</p>
+<p>Not the app&rsquo;s code: this is where Postman&rsquo;s users file feature requests, integration ideas and bug reports, after searching for an existing one, with the steps, the Postman version and their OS (its README). Newman, its command-line runner, is another star: <a href="https://github.com/postmanlabs/newman" target="_blank" rel="noopener noreffer ">https://github.com/postmanlabs/newman</a> <a class="star-note-link" href="/posts/2019-04-09-postmanlabs-newman/" title="postmanlabs/newman: my star note">★&nbsp;star&nbsp;note</a>.</p>]]></description>
+</item>
+</channel>
+</rss>

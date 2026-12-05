@@ -1,14 +1,36 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Translator - Tag - My Notes</title><link>https://blog.emecas.net/tags/translator/</link><description>Translator - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 15 Oct 2024 08:45:53 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/translator/" rel="self" type="application/rss+xml"/><item><title>tolgee/tolgee-platform</title><link>https://blog.emecas.net/posts/2024-10-15-tolgee-tolgee-platform/</link><pubDate>Tue, 15 Oct 2024 08:45:53 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-10-15-tolgee-tolgee-platform/</guid><description><![CDATA[<p>tolgee/tolgee-platform<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Translator - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/translator/</link>
+        <description>Translator - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 15 Oct 2024 08:45:53 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/translator/" rel="self" type="application/rss+xml" /><item>
+    <title>tolgee/tolgee-platform</title>
+    <link>http://localhost:1313/posts/2024-10-15-tolgee-tolgee-platform/</link>
+    <pubDate>Tue, 15 Oct 2024 08:45:53 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-10-15-tolgee-tolgee-platform/</guid>
+    <description><![CDATA[<p>tolgee/tolgee-platform<br>
 Developer &amp; translator friendly web-based localization platform<br>
 TypeScript repository by tolgee, created in 2020, with 4,157 stars and 382 forks. Starred on 2024-10-15.<br>
 Homepage: <a href="https://tolgee.io" target="_blank" rel="noopener noreffer ">https://tolgee.io</a><br>
 <a href="https://github.com/tolgee/tolgee-platform" target="_blank" rel="noopener noreffer ">https://github.com/tolgee/tolgee-platform</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2024-10-15: <a href="https://github.com/tolgee/tolgee-platform" target="_blank" rel="noopener noreffer ">tolgee/tolgee-platform</a>.</em></p>]]></description></item><item><title>artetxem/mitzuli</title><link>https://blog.emecas.net/posts/2018-07-02-artetxem-mitzuli/</link><pubDate>Mon, 02 Jul 2018 16:08:58 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-07-02-artetxem-mitzuli/</guid><description><![CDATA[<p>artetxem/mitzuli</p>
+<p><em>Source: starred on GitHub on 2024-10-15: <a href="https://github.com/tolgee/tolgee-platform" target="_blank" rel="noopener noreffer ">tolgee/tolgee-platform</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>artetxem/mitzuli</title>
+    <link>http://localhost:1313/posts/2018-07-02-artetxem-mitzuli/</link>
+    <pubDate>Mon, 02 Jul 2018 16:08:58 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2018-07-02-artetxem-mitzuli/</guid>
+    <description><![CDATA[<p>artetxem/mitzuli</p>
 <p>The open, easy-to-use and powerful translator app for Android</p>
 <p>An open source translator app for Android that also works fully offline, with voice input, text from the camera and spoken output, written by Mikel Artetxe in 2014 and 2015 (its README).</p>
 <p>C repository by artetxem, created in 2014, with 170 stars and 63 forks. License: GPL-2.0. Starred on 2018-07-02.<br>
 Homepage: <a href="http://www.mitzuli.com" target="_blank" rel="noopener noreffer ">http://www.mitzuli.com</a><br>
 <a href="https://github.com/artetxem/mitzuli" target="_blank" rel="noopener noreffer ">https://github.com/artetxem/mitzuli</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2018-07-02: <a href="https://github.com/artetxem/mitzuli" target="_blank" rel="noopener noreffer ">artetxem/mitzuli</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2018-07-02: <a href="https://github.com/artetxem/mitzuli" target="_blank" rel="noopener noreffer ">artetxem/mitzuli</a>.</em></p>]]></description>
+</item>
+</channel>
+</rss>

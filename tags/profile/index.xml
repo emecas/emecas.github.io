@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Profile - Tag - My Notes</title><link>https://blog.emecas.net/tags/profile/</link><description>Profile - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 28 Jul 2022 02:10:38 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/profile/" rel="self" type="application/rss+xml"/><item><title>Complete Volunteering Section in Profile</title><link>https://blog.emecas.net/posts/2022-07-28-complete-volunteering-section-in-profile/</link><pubDate>Thu, 28 Jul 2022 02:10:38 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-07-28-complete-volunteering-section-in-profile/</guid><description><![CDATA[<p>Complete Volunteering Section in Profile<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Profile - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/profile/</link>
+        <description>Profile - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 28 Jul 2022 02:10:38 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/profile/" rel="self" type="application/rss+xml" /><item>
+    <title>Complete Volunteering Section in Profile</title>
+    <link>http://localhost:1313/posts/2022-07-28-complete-volunteering-section-in-profile/</link>
+    <pubDate>Thu, 28 Jul 2022 02:10:38 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2022-07-28-complete-volunteering-section-in-profile/</guid>
+    <description><![CDATA[<p>Complete Volunteering Section in Profile<br>
 ☐ Eclipse<br>
 ☐ IEEE<br>
 ☐ Hack for LA<br>
@@ -7,7 +18,15 @@
 <p>Issue #79 in emecas/commitit, open, opened on 2022-07-28. Labels: WIP.<br>
 <a href="https://github.com/emecas/commitit/issues/79" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/79</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/79" target="_blank" rel="noopener noreffer ">#79</a> in emecas/commitit, opened on 2022-07-28.</em></p>]]></description></item><item><title>README.md for Your GitHub Profile</title><link>https://blog.emecas.net/posts/2021-02-17-readme-md-for-your-github-profile/</link><pubDate>Wed, 17 Feb 2021 20:54:19 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2021-02-17-readme-md-for-your-github-profile/</guid><description><![CDATA[<p>README.md for Your GitHub Profile<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/79" target="_blank" rel="noopener noreffer ">#79</a> in emecas/commitit, opened on 2022-07-28.</em></p>]]></description>
+</item>
+<item>
+    <title>README.md for Your GitHub Profile</title>
+    <link>http://localhost:1313/posts/2021-02-17-readme-md-for-your-github-profile/</link>
+    <pubDate>Wed, 17 Feb 2021 20:54:19 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2021-02-17-readme-md-for-your-github-profile/</guid>
+    <description><![CDATA[<p>README.md for Your GitHub Profile<br>
 How to Create a Self-Updating README.md for Your GitHub Profile<br>
 A good tutorial to do your first steps with GitHub Actions<br>
 Thomas Guibert<br>
@@ -20,4 +39,7 @@ Aug 20, 2020·2 min read<br>
 <p>GitHub formatting for README.md section<br>
 <a href="https://medium.com/@syakirharis25/github-formatting-for-readme-md-section-ec212975adf4" target="_blank" rel="noopener noreffer ">https://medium.com/@syakirharis25/github-formatting-for-readme-md-section-ec212975adf4</a></p>
 <p>Issue #76 in emecas/commitit, open, opened on 2021-02-17. Labels: TODO.<br>
-<a href="https://github.com/emecas/commitit/issues/76" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/76</a></p>]]></description></item></channel></rss>
+<a href="https://github.com/emecas/commitit/issues/76" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/76</a></p>]]></description>
+</item>
+</channel>
+</rss>

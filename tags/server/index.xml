@@ -1,17 +1,44 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Server - Tag - My Notes</title><link>https://blog.emecas.net/tags/server/</link><description>Server - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 17 Mar 2024 19:25:50 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/server/" rel="self" type="application/rss+xml"/><item><title>Ktor: Build Asynchronous Servers and Clients in Kotlin | Ktor Framework</title><link>https://blog.emecas.net/posts/2024-03-17-ktor-build-asynchronous-servers-and-clients-in-kotlin-ktor-f/</link><pubDate>Sun, 17 Mar 2024 19:25:50 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-03-17-ktor-build-asynchronous-servers-and-clients-in-kotlin-ktor-f/</guid><description><![CDATA[<p>Ktor: Build Asynchronous Servers and Clients in Kotlin | Ktor Framework<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Server - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/server/</link>
+        <description>Server - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 17 Mar 2024 19:25:50 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/server/" rel="self" type="application/rss+xml" /><item>
+    <title>Ktor: Build Asynchronous Servers and Clients in Kotlin | Ktor Framework</title>
+    <link>http://localhost:1313/posts/2024-03-17-ktor-build-asynchronous-servers-and-clients-in-kotlin-ktor-f/</link>
+    <pubDate>Sun, 17 Mar 2024 19:25:50 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-03-17-ktor-build-asynchronous-servers-and-clients-in-kotlin-ktor-f/</guid>
+    <description><![CDATA[<p>Ktor: Build Asynchronous Servers and Clients in Kotlin | Ktor Framework<br>
 <a href="https://ktor.io/" target="_blank" rel="noopener noreffer ">https://ktor.io/</a></p>
 <p>2024  Ktor roadmap</p>
 <p><a href="https://blog.jetbrains.com/kotlin/2024/03/the-ktor-roadmap-for-2024/" target="_blank" rel="noopener noreffer ">https://blog.jetbrains.com/kotlin/2024/03/the-ktor-roadmap-for-2024/</a></p>
 <p>Issue #151 in emecas/commitit, open, opened on 2024-03-17.<br>
 <a href="https://github.com/emecas/commitit/issues/151" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/151</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/151" target="_blank" rel="noopener noreffer ">#151</a> in emecas/commitit, opened on 2024-03-17.</em></p>]]></description></item><item><title>payara/Payara</title><link>https://blog.emecas.net/posts/2020-09-30-payara-payara/</link><pubDate>Wed, 30 Sep 2020 10:31:42 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-30-payara-payara/</guid><description><![CDATA[<p>payara/Payara<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/151" target="_blank" rel="noopener noreffer ">#151</a> in emecas/commitit, opened on 2024-03-17.</em></p>]]></description>
+</item>
+<item>
+    <title>payara/Payara</title>
+    <link>http://localhost:1313/posts/2020-09-30-payara-payara/</link>
+    <pubDate>Wed, 30 Sep 2020 10:31:42 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-09-30-payara-payara/</guid>
+    <description><![CDATA[<p>payara/Payara<br>
 Payara Server is an open source middleware platform that supports reliable and secure deployments of Java EE (Jakarta EE) and MicroProfile applications in any environment: on premise, in the cloud or hybrid.<br>
 Java repository by payara, created in 2014, with 923 stars and 322 forks. Starred on 2020-09-30.<br>
 Homepage: <a href="http://www.payara.fish" target="_blank" rel="noopener noreffer ">http://www.payara.fish</a><br>
 <a href="https://github.com/payara/Payara" target="_blank" rel="noopener noreffer ">https://github.com/payara/Payara</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-09-30: <a href="https://github.com/payara/Payara" target="_blank" rel="noopener noreffer ">payara/Payara</a>.</em></p>]]></description></item><item><title>GraphQL - Serving over HTTP</title><link>https://blog.emecas.net/posts/2020-08-17-graphql-serving-over-http/</link><pubDate>Mon, 17 Aug 2020 21:58:23 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-08-17-graphql-serving-over-http/</guid><description><![CDATA[<p>GraphQL - Serving over HTTP<br>
+<p><em>Source: starred on GitHub on 2020-09-30: <a href="https://github.com/payara/Payara" target="_blank" rel="noopener noreffer ">payara/Payara</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>GraphQL - Serving over HTTP</title>
+    <link>http://localhost:1313/posts/2020-08-17-graphql-serving-over-http/</link>
+    <pubDate>Mon, 17 Aug 2020 21:58:23 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-08-17-graphql-serving-over-http/</guid>
+    <description><![CDATA[<p>GraphQL - Serving over HTTP<br>
 <a href="https://graphql.org/learn/serving-over-http/" target="_blank" rel="noopener noreffer ">https://graphql.org/learn/serving-over-http/</a><br>
 HTTP is the most common choice for client-server protocol when using GraphQL because of its ubiquity. Here are some guidelines for setting up a GraphQL server to operate over HTTP.</p>
 <p>CURL Call:<br>
@@ -19,7 +46,15 @@ $ curl -d &lsquo;{&ldquo;query&rdquo;:&quot;{people{ surname }}&quot;}&rsquo; -H
 <p>Reponse:<br>
 {&ldquo;data&rdquo;:{&ldquo;people&rdquo;:[{&ldquo;surname&rdquo;:&ldquo;Fahey&rdquo;},{&ldquo;surname&rdquo;:&ldquo;Kuhn&rdquo;},{&ldquo;surname&rdquo;:&ldquo;Marks&rdquo;},{&ldquo;surname&rdquo;:&ldquo;Runolfsdottir&rdquo;}]}}</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/5b74c13f15716b2c46c9b95139126cf2a8b05475" target="_blank" rel="noopener noreffer "><code>5b74c13</code></a> in My-Notes.</em></p>]]></description></item><item><title>Meecrowave</title><link>https://blog.emecas.net/posts/2020-05-25-meecrowave/</link><pubDate>Mon, 25 May 2020 12:18:19 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-05-25-meecrowave/</guid><description><![CDATA[<p>Meecrowave<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/5b74c13f15716b2c46c9b95139126cf2a8b05475" target="_blank" rel="noopener noreffer "><code>5b74c13</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>Meecrowave</title>
+    <link>http://localhost:1313/posts/2020-05-25-meecrowave/</link>
+    <pubDate>Mon, 25 May 2020 12:18:19 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-05-25-meecrowave/</guid>
+    <description><![CDATA[<p>Meecrowave<br>
 <a href="http://openwebbeans.apache.org/meecrowave/index.html" target="_blank" rel="noopener noreffer ">http://openwebbeans.apache.org/meecrowave/index.html</a><br>
 A light JAX-RS+CDI+JSON server!</p>
 <p>Community / Downloads<br>
@@ -35,7 +70,15 @@ A light JAX-RS+CDI+JSON server!</p>
 <p>Meecrowave Core</p>
 <p>Core component is the backbone of Meecrowave. It is based on Tomcat embedded for Servlet container, CXF for JAX-RS, OpenWebBeans for CDI and Log4j2 for the logging.</p>
 <p>Meecrowave JPA</p>
-<p>Meecrowave JPA provides a thin layer on top of JPA to make it easier to use JPA without requiring to use a full container like JavaEE or Spring. It is just a CDI extension.</p>]]></description></item><item><title>Windows Server 2019</title><link>https://blog.emecas.net/posts/2020-02-21-windows-server-2019/</link><pubDate>Fri, 21 Feb 2020 13:42:29 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-21-windows-server-2019/</guid><description><![CDATA[<p>Windows Server 2019<br>
+<p>Meecrowave JPA provides a thin layer on top of JPA to make it easier to use JPA without requiring to use a full container like JavaEE or Spring. It is just a CDI extension.</p>]]></description>
+</item>
+<item>
+    <title>Windows Server 2019</title>
+    <link>http://localhost:1313/posts/2020-02-21-windows-server-2019/</link>
+    <pubDate>Fri, 21 Feb 2020 13:42:29 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-02-21-windows-server-2019/</guid>
+    <description><![CDATA[<p>Windows Server 2019<br>
 <a href="https://en.m.wikipedia.org/wiki/Windows_Server_2019" target="_blank" rel="noopener noreffer ">https://en.m.wikipedia.org/wiki/Windows_Server_2019</a></p>
 <p>Advantages? Benchmarks?</p>
 <p>Ref:</p>
@@ -44,31 +87,68 @@ A light JAX-RS+CDI+JSON server!</p>
 <p>Issue #10 in emecas/commitit, open, opened on 2020-02-21.<br>
 <a href="https://github.com/emecas/commitit/issues/10" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/10</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/10" target="_blank" rel="noopener noreffer ">#10</a> in emecas/commitit, opened on 2020-02-21.</em></p>]]></description></item><item><title>OpenLiberty/open-liberty</title><link>https://blog.emecas.net/posts/2019-08-18-openliberty-open-liberty/</link><pubDate>Sun, 18 Aug 2019 02:23:45 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-08-18-openliberty-open-liberty/</guid><description><![CDATA[<p>OpenLiberty/open-liberty<br>
-Open Liberty is a highly composable, fast to start, dynamic application server runtime environment<br>
-Java repository by OpenLiberty, created in 2017, with 1,271 stars and 675 forks. License: EPL-2.0. Starred on 2019-08-18.<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/10" target="_blank" rel="noopener noreffer ">#10</a> in emecas/commitit, opened on 2020-02-21.</em></p>]]></description>
+</item>
+<item>
+    <title>OpenLiberty/open-liberty</title>
+    <link>http://localhost:1313/posts/2019-08-18-openliberty-open-liberty/</link>
+    <pubDate>Sun, 18 Aug 2019 02:23:45 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-08-18-openliberty-open-liberty/</guid>
+    <description><![CDATA[<p>OpenLiberty/open-liberty</p>
+<p><a class="note-image note-image-logo" href="https://openliberty.io" title="https://openliberty.io"></a></p>
+<p>Open Liberty is a highly composable, fast to start, dynamic application server runtime environment</p>
+<p>Fast to start, with a low memory footprint and live reload, it lets you add and remove features of the latest MicroProfile and Java EE; a sample app starts with one Maven command (its README).</p>
+<p>Java repository by OpenLiberty, created in 2017, with 1,271 stars and 675 forks. License: EPL-2.0. Starred on 2019-08-18.<br>
 Homepage: <a href="https://openliberty.io" target="_blank" rel="noopener noreffer ">https://openliberty.io</a><br>
-<a href="https://github.com/OpenLiberty/open-liberty" target="_blank" rel="noopener noreffer ">https://github.com/OpenLiberty/open-liberty</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-08-18: <a href="https://github.com/OpenLiberty/open-liberty" target="_blank" rel="noopener noreffer ">OpenLiberty/open-liberty</a>.</em></p>]]></description></item><item><title>nats-io/nats-server</title><link>https://blog.emecas.net/posts/2019-06-11-nats-io-nats-server/</link><pubDate>Tue, 11 Jun 2019 20:11:39 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-06-11-nats-io-nats-server/</guid><description><![CDATA[<p>nats-io/nats-server<br>
-High-Performance server for NATS.io, the cloud and edge native messaging system.<br>
-Go repository by nats-io, created in 2012, with 21,030 stars and 2,034 forks. License: Apache-2.0. Starred on 2019-06-11.<br>
-Homepage: <a href="https://nats.io" target="_blank" rel="noopener noreffer ">https://nats.io</a><br>
-<a href="https://github.com/nats-io/nats-server" target="_blank" rel="noopener noreffer ">https://github.com/nats-io/nats-server</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-06-11: <a href="https://github.com/nats-io/nats-server" target="_blank" rel="noopener noreffer ">nats-io/nats-server</a>.</em></p>]]></description></item><item><title>NATS</title><link>https://blog.emecas.net/posts/2019-06-11-nats/</link><pubDate>Tue, 11 Jun 2019 15:50:04 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-06-11-nats/</guid><description><![CDATA[<p>NATS<br>
+<a href="https://github.com/OpenLiberty/open-liberty" target="_blank" rel="noopener noreffer ">https://github.com/OpenLiberty/open-liberty</a></p>]]></description>
+</item>
+<item>
+    <title>nats-io/nats-server</title>
+    <link>http://localhost:1313/posts/2019-06-11-nats-io-nats-server/</link>
+    <pubDate>Tue, 11 Jun 2019 20:11:39 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-06-11-nats-io-nats-server/</guid>
+    <description><![CDATA[<p>nats-io/nats-server</p>
+<p><a class="note-image note-image-logo" href="https://nats.io" title="https://nats.io"></a></p>
+<p>High-Performance server for NATS.io, the cloud and edge native messaging system.</p>
+<p>NATS is a communications system for digital systems, services and devices, part of the Cloud Native Computing Foundation, with clients in over 40 languages; its server runs on premises, in the cloud, at the edge and even on a Raspberry Pi (its README). Its Java client and its website are other stars: <a href="https://github.com/nats-io/nats.java" target="_blank" rel="noopener noreffer ">https://github.com/nats-io/nats.java</a> <a class="star-note-link" href="/posts/2019-06-11-nats-io-nats-java/" title="nats-io/nats.java: my star note">★&nbsp;star&nbsp;note</a> and <a href="https://github.com/nats-io/nats-site" target="_blank" rel="noopener noreffer ">https://github.com/nats-io/nats-site</a> <a class="star-note-link" href="/posts/2019-06-11-nats-io-nats-site/" title="nats-io/nats-site: my star note">★&nbsp;star&nbsp;note</a>.</p>]]></description>
+</item>
+<item>
+    <title>NATS</title>
+    <link>http://localhost:1313/posts/2019-06-11-nats/</link>
+    <pubDate>Tue, 11 Jun 2019 15:50:04 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-06-11-nats/</guid>
+    <description><![CDATA[<p>NATS<br>
 <a href="https://nats.io/" target="_blank" rel="noopener noreffer ">https://nats.io/</a><br>
 NATS is a family of open source products that are tightly integrated but can be deployed independently. NATS is being deployed globally by thousands of companies, spanning innovative use-cases including: Mobile apps, Microservices and Cloud Native, and IoT.</p>
 <p>NATS is also available as a global communications system called NGS. Get Started today for free at NGS Signup.</p>
-<p>The core NATS Server acts as a central nervous system for building distributed applications. There are dozens of clients ranging from Java, .NET, to GO. NATS Streaming extends the platform to provide for real-time streaming &amp; big data use-cases.</p>]]></description></item><item><title>Open Liberty</title><link>https://blog.emecas.net/posts/2019-04-21-open-liberty/</link><pubDate>Sun, 21 Apr 2019 15:47:22 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-04-21-open-liberty/</guid><description><![CDATA[<p>Open Liberty<br>
+<p>The core NATS Server acts as a central nervous system for building distributed applications. There are dozens of clients ranging from Java, .NET, to GO. NATS Streaming extends the platform to provide for real-time streaming &amp; big data use-cases.</p>]]></description>
+</item>
+<item>
+    <title>Open Liberty</title>
+    <link>http://localhost:1313/posts/2019-04-21-open-liberty/</link>
+    <pubDate>Sun, 21 Apr 2019 15:47:22 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-04-21-open-liberty/</guid>
+    <description><![CDATA[<p>Open Liberty<br>
 <a href="https://openliberty.io" target="_blank" rel="noopener noreffer ">https://openliberty.io</a><br>
 Open Liberty is a highly composable, fast to start, dynamic application server runtime environment</p>
 <p>an IBM open source product</p>
 <p>© Copyright IBM Corp. 2017, 2019</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/fa971306120a33717cf286e4436bdd80d9dbc3b4" target="_blank" rel="noopener noreffer "><code>fa97130</code></a> in My-Notes.</em></p>]]></description></item><item><title>ivangfr/springboot-keycloak-openldap</title><link>https://blog.emecas.net/posts/2019-03-14-ivangfr-springboot-keycloak-openldap/</link><pubDate>Thu, 14 Mar 2019 12:23:05 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-03-14-ivangfr-springboot-keycloak-openldap/</guid><description><![CDATA[<p>ivangfr/springboot-keycloak-openldap<br>
-The goal of this project is to create a simple Spring Boot REST API, called simple-service, and secure it with Keycloak. Furthermore, the API users will be loaded into Keycloak from OpenLDAP server.<br>
-Java repository by ivangfr, created in 2018, with 174 stars and 70 forks. License: MIT. Starred on 2019-03-14.<br>
-<a href="https://github.com/ivangfr/springboot-keycloak-openldap" target="_blank" rel="noopener noreffer ">https://github.com/ivangfr/springboot-keycloak-openldap</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-03-14: <a href="https://github.com/ivangfr/springboot-keycloak-openldap" target="_blank" rel="noopener noreffer ">ivangfr/springboot-keycloak-openldap</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/fa971306120a33717cf286e4436bdd80d9dbc3b4" target="_blank" rel="noopener noreffer "><code>fa97130</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>ivangfr/springboot-keycloak-openldap</title>
+    <link>http://localhost:1313/posts/2019-03-14-ivangfr-springboot-keycloak-openldap/</link>
+    <pubDate>Thu, 14 Mar 2019 12:23:05 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-03-14-ivangfr-springboot-keycloak-openldap/</guid>
+    <description><![CDATA[<p>ivangfr/springboot-keycloak-openldap</p>
+<p>The goal of this project is to create a simple Spring Boot REST API, called simple-service, and secure it with Keycloak. Furthermore, the API users will be loaded into Keycloak from OpenLDAP server.</p>
+<p>Ivan Franchin&rsquo;s proof of concept. A related one, springboot-react-keycloak, builds a movies app with a Spring Boot backend and a React frontend signed in through Keycloak with PKCE; he lists his proofs of concept and articles at ivangfr.github.io (its README). Keycloak is another star: <a href="https://github.com/keycloak/keycloak" target="_blank" rel="noopener noreffer ">https://github.com/keycloak/keycloak</a> <a class="star-note-link" href="/posts/2019-03-14-keycloak-keycloak/" title="keycloak/keycloak: my star note">★&nbsp;star&nbsp;note</a>.</p>]]></description>
+</item>
+</channel>
+</rss>

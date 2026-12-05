@@ -1,15 +1,42 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Improve - Tag - My Notes</title><link>https://blog.emecas.net/tags/improve/</link><description>Improve - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 09 Apr 2024 18:25:50 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/improve/" rel="self" type="application/rss+xml"/><item><title>5 Ways to Improve Your Maven Projects Using Build Scans</title><link>https://blog.emecas.net/posts/2024-04-09-5-ways-to-improve-your-maven-projects-using-build-scans/</link><pubDate>Tue, 09 Apr 2024 18:25:50 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-04-09-5-ways-to-improve-your-maven-projects-using-build-scans/</guid><description><![CDATA[<p>5 Ways to Improve Your Maven Projects Using Build Scans<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Improve - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/improve/</link>
+        <description>Improve - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 09 Apr 2024 18:25:50 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/improve/" rel="self" type="application/rss+xml" /><item>
+    <title>5 Ways to Improve Your Maven Projects Using Build Scans</title>
+    <link>http://localhost:1313/posts/2024-04-09-5-ways-to-improve-your-maven-projects-using-build-scans/</link>
+    <pubDate>Tue, 09 Apr 2024 18:25:50 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-04-09-5-ways-to-improve-your-maven-projects-using-build-scans/</guid>
+    <description><![CDATA[<p>5 Ways to Improve Your Maven Projects Using Build Scans<br>
 <a href="https://blog.bdemers.io/presentations/2024/maven-build-scans-devnexus/" target="_blank" rel="noopener noreffer ">https://blog.bdemers.io/presentations/2024/maven-build-scans-devnexus/</a></p>
 <p>Issue #156 in emecas/commitit, open, opened on 2024-04-09.<br>
 <a href="https://github.com/emecas/commitit/issues/156" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/156</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/156" target="_blank" rel="noopener noreffer ">#156</a> in emecas/commitit, opened on 2024-04-09.</em></p>]]></description></item><item><title>The work is never just “the work”</title><link>https://blog.emecas.net/posts/2024-03-13-the-work-is-never-just-the-work/</link><pubDate>Wed, 13 Mar 2024 10:46:56 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-03-13-the-work-is-never-just-the-work/</guid><description><![CDATA[<p>The work is never just “the work”<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/156" target="_blank" rel="noopener noreffer ">#156</a> in emecas/commitit, opened on 2024-04-09.</em></p>]]></description>
+</item>
+<item>
+    <title>The work is never just “the work”</title>
+    <link>http://localhost:1313/posts/2024-03-13-the-work-is-never-just-the-work/</link>
+    <pubDate>Wed, 13 Mar 2024 10:46:56 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-03-13-the-work-is-never-just-the-work/</guid>
+    <description><![CDATA[<p>The work is never just “the work”<br>
 <a href="https://davestewart.co.uk/blog/the-work-is-never-just-the-work/" target="_blank" rel="noopener noreffer ">https://davestewart.co.uk/blog/the-work-is-never-just-the-work/</a></p>
 <p>A deep dive on why projects always take longer and a framework to improve future estimation</p>
 <p>Issue #146 in emecas/commitit, open, opened on 2024-03-13.<br>
 <a href="https://github.com/emecas/commitit/issues/146" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/146</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/146" target="_blank" rel="noopener noreffer ">#146</a> in emecas/commitit, opened on 2024-03-13.</em></p>]]></description></item><item><title>Don't Measure Unit Test Code Coverage</title><link>https://blog.emecas.net/posts/2019-02-02-don-t-measure-unit-test-code-coverage/</link><pubDate>Sat, 02 Feb 2019 14:53:12 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-02-02-don-t-measure-unit-test-code-coverage/</guid><description><![CDATA[<p>Don&rsquo;t Measure Unit Test Code Coverage<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/146" target="_blank" rel="noopener noreffer ">#146</a> in emecas/commitit, opened on 2024-03-13.</em></p>]]></description>
+</item>
+<item>
+    <title>Don&#39;t Measure Unit Test Code Coverage</title>
+    <link>http://localhost:1313/posts/2019-02-02-don-t-measure-unit-test-code-coverage/</link>
+    <pubDate>Sat, 02 Feb 2019 14:53:12 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-02-02-don-t-measure-unit-test-code-coverage/</guid>
+    <description><![CDATA[<p>Don&rsquo;t Measure Unit Test Code Coverage<br>
 By James Shore<br>
 01 Feb, 2019<br>
 <a href="https://www.jamesshore.com/v2/blog/2019/dont-measure-unit-test-code-coverage" target="_blank" rel="noopener noreffer ">https://www.jamesshore.com/v2/blog/2019/dont-measure-unit-test-code-coverage</a></p>
@@ -27,4 +54,7 @@ By James Shore<br>
 <li>(TDD reflexion) Here&rsquo;s the thing about TDD: any code you want to cover is ipso facto covered. If you&rsquo;re still getting defects, something else is wrong.</li>
 </ul>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/659e7c7d2383a4d347fc8f85f12272e48ffbaadc" target="_blank" rel="noopener noreffer "><code>659e7c7</code></a> in My-Notes, improved in <a href="https://github.com/emecas/My-Notes/commit/6cc6d0e312c3631b64e5bc52a4393e9a60787946" target="_blank" rel="noopener noreffer "><code>6cc6d0e</code></a> (2026-11-23).</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/659e7c7d2383a4d347fc8f85f12272e48ffbaadc" target="_blank" rel="noopener noreffer "><code>659e7c7</code></a> in My-Notes, improved in <a href="https://github.com/emecas/My-Notes/commit/6cc6d0e312c3631b64e5bc52a4393e9a60787946" target="_blank" rel="noopener noreffer "><code>6cc6d0e</code></a> (2026-11-23).</em></p>]]></description>
+</item>
+</channel>
+</rss>

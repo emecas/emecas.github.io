@@ -1,5 +1,19 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>School - Tag - My Notes</title><link>https://blog.emecas.net/tags/school/</link><description>School - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 12 Dec 2016 15:47:26 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/school/" rel="self" type="application/rss+xml"/><item><title>twitter/scala_school2</title><link>https://blog.emecas.net/posts/2016-12-12-twitter-scala-school2/</link><pubDate>Mon, 12 Dec 2016 15:47:26 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2016-12-12-twitter-scala-school2/</guid><description><![CDATA[<p>twitter/scala_school2</p>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>School - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/school/</link>
+        <description>School - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 12 Dec 2016 15:47:26 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/school/" rel="self" type="application/rss+xml" /><item>
+    <title>twitter/scala_school2</title>
+    <link>http://localhost:1313/posts/2016-12-12-twitter-scala-school2/</link>
+    <pubDate>Mon, 12 Dec 2016 15:47:26 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2016-12-12-twitter-scala-school2/</guid>
+    <description><![CDATA[<p>twitter/scala_school2</p>
 <p>Scala School 2</p>
 <p>Twitter&rsquo;s second Scala School: book-style lessons for learning Scala with live code you can edit and run, served by a web server on your own machine, for self-study or a classroom. Its README still says it has not been publicly announced, and to run it only locally, since its Scala interpreter is not sandboxed (its README).</p>
 <p>Scala repository by twitter, created in 2013, with 340 stars and 74 forks. License: Apache-2.0. Starred on 2016-12-12.<br>
-<a href="https://github.com/twitter/scala_school2" target="_blank" rel="noopener noreffer ">https://github.com/twitter/scala_school2</a></p>]]></description></item></channel></rss>
+<a href="https://github.com/twitter/scala_school2" target="_blank" rel="noopener noreffer ">https://github.com/twitter/scala_school2</a></p>]]></description>
+</item>
+</channel>
+</rss>

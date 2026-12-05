@@ -1,20 +1,55 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Microservices - Tag - My Notes</title><link>https://blog.emecas.net/tags/microservices/</link><description>Microservices - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 14 Sep 2026 13:59:10 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/microservices/" rel="self" type="application/rss+xml"/><item><title>thangchung/clean-architecture-dotnet</title><link>https://blog.emecas.net/posts/2026-09-14-thangchung-clean-architecture-dotnet/</link><pubDate>Mon, 14 Sep 2026 13:59:10 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-09-14-thangchung-clean-architecture-dotnet/</guid><description><![CDATA[<p>thangchung/clean-architecture-dotnet<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Microservices - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/microservices/</link>
+        <description>Microservices - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 14 Sep 2026 13:59:10 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/microservices/" rel="self" type="application/rss+xml" /><item>
+    <title>thangchung/clean-architecture-dotnet</title>
+    <link>http://localhost:1313/posts/2026-09-14-thangchung-clean-architecture-dotnet/</link>
+    <pubDate>Mon, 14 Sep 2026 13:59:10 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-09-14-thangchung-clean-architecture-dotnet/</guid>
+    <description><![CDATA[<p>thangchung/clean-architecture-dotnet<br>
 🕸 Yet Another .NET Clean Architecture, but for Microservices project. It uses Minimal Clean Architecture with DDD-lite, CQRS-lite, and just enough Cloud-native patterns apply on the simple eCommerce sample and run on Tye with Dapr extension 🍻<br>
 C# repository by thangchung, created in 2021, with 1,363 stars and 288 forks. License: MIT. Starred on 2026-09-14.<br>
 <a href="https://github.com/thangchung/clean-architecture-dotnet" target="_blank" rel="noopener noreffer ">https://github.com/thangchung/clean-architecture-dotnet</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-09-14: <a href="https://github.com/thangchung/clean-architecture-dotnet" target="_blank" rel="noopener noreffer ">thangchung/clean-architecture-dotnet</a>.</em></p>]]></description></item><item><title>rohitbhardwaj/MicroservicesAPIsBootcamp</title><link>https://blog.emecas.net/posts/2024-05-20-rohitbhardwaj-microservicesapisbootcamp/</link><pubDate>Mon, 20 May 2024 10:55:53 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-05-20-rohitbhardwaj-microservicesapisbootcamp/</guid><description><![CDATA[<p>rohitbhardwaj/MicroservicesAPIsBootcamp<br>
+<p><em>Source: starred on GitHub on 2026-09-14: <a href="https://github.com/thangchung/clean-architecture-dotnet" target="_blank" rel="noopener noreffer ">thangchung/clean-architecture-dotnet</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>rohitbhardwaj/MicroservicesAPIsBootcamp</title>
+    <link>http://localhost:1313/posts/2024-05-20-rohitbhardwaj-microservicesapisbootcamp/</link>
+    <pubDate>Mon, 20 May 2024 10:55:53 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-05-20-rohitbhardwaj-microservicesapisbootcamp/</guid>
+    <description><![CDATA[<p>rohitbhardwaj/MicroservicesAPIsBootcamp<br>
 RESTFul Microservices APIs Bootcamp<br>
 HTML repository by rohitbhardwaj, created in 2023, with 21 stars and 33 forks. Starred on 2024-05-20.<br>
 <a href="https://github.com/rohitbhardwaj/MicroservicesAPIsBootcamp" target="_blank" rel="noopener noreffer ">https://github.com/rohitbhardwaj/MicroservicesAPIsBootcamp</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2024-05-20: <a href="https://github.com/rohitbhardwaj/MicroservicesAPIsBootcamp" target="_blank" rel="noopener noreffer ">rohitbhardwaj/MicroservicesAPIsBootcamp</a>.</em></p>]]></description></item><item><title>Thorntail</title><link>https://blog.emecas.net/posts/2020-05-10-thorntail/</link><pubDate>Sun, 10 May 2020 21:19:55 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-05-10-thorntail/</guid><description><![CDATA[<p>Thorntail<br>
+<p><em>Source: starred on GitHub on 2024-05-20: <a href="https://github.com/rohitbhardwaj/MicroservicesAPIsBootcamp" target="_blank" rel="noopener noreffer ">rohitbhardwaj/MicroservicesAPIsBootcamp</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Thorntail</title>
+    <link>http://localhost:1313/posts/2020-05-10-thorntail/</link>
+    <pubDate>Sun, 10 May 2020 21:19:55 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-05-10-thorntail/</guid>
+    <description><![CDATA[<p>Thorntail<br>
 <a href="https://thorntail.io/" target="_blank" rel="noopener noreffer ">https://thorntail.io/</a><br>
 Evolution of Enterprise Java -  Optimised for microservice architectures<br>
 Thorntail offers an innovative approach to packaging and running Java EE applications by packaging them with just enough of the server runtime to &ldquo;java -jar&rdquo; your application. It&rsquo;s MicroProfile compatible, too. And, it&rsquo;s all much, much cooler than that<br>
 examples: <a href="https://github.com/thorntail/thorntail-examples" target="_blank" rel="noopener noreffer ">https://github.com/thorntail/thorntail-examples</a></p>
 <p>Mature<br>
-Develop services using the feature richness and maturity of the enterprise Java industry standard - Java EE</p>]]></description></item><item><title>User Stories for APIs / Services / Backend / Microservices</title><link>https://blog.emecas.net/posts/2020-03-24-user-stories-for-apis-services-backend-microservices/</link><pubDate>Tue, 24 Mar 2020 04:29:19 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-03-24-user-stories-for-apis-services-backend-microservices/</guid><description><![CDATA[<p>User Stories for APIs / Services / Backend / Microservices<br>
+Develop services using the feature richness and maturity of the enterprise Java industry standard - Java EE</p>]]></description>
+</item>
+<item>
+    <title>User Stories for APIs / Services / Backend / Microservices</title>
+    <link>http://localhost:1313/posts/2020-03-24-user-stories-for-apis-services-backend-microservices/</link>
+    <pubDate>Tue, 24 Mar 2020 04:29:19 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-03-24-user-stories-for-apis-services-backend-microservices/</guid>
+    <description><![CDATA[<p>User Stories for APIs / Services / Backend / Microservices<br>
 Agile Microservices in Minutes<br>
 <a href="https://dzone.com/articles/agile-microservices-in-minutes" target="_blank" rel="noopener noreffer ">https://dzone.com/articles/agile-microservices-in-minutes</a></p>
 <p>Be Good To Your Devs: Write User Stories That Are Easy To Understand<br>
@@ -26,7 +61,15 @@ Agile Microservices in Minutes<br>
 <p>Writing Great User Stories For Developing APIs<br>
 <a href="https://www.jeremyjarrell.com/user-stories-apis/" target="_blank" rel="noopener noreffer ">https://www.jeremyjarrell.com/user-stories-apis/</a></p>
 <p>Best Practices for Defining API Integration User Stories<br>
-<a href="https://blog.cloud-elements.com/best-practices-api-integration-user-stories" target="_blank" rel="noopener noreffer ">https://blog.cloud-elements.com/best-practices-api-integration-user-stories</a></p>]]></description></item><item><title>Collective Intelligence</title><link>https://blog.emecas.net/posts/2020-02-23-collective-intelligence/</link><pubDate>Sun, 23 Feb 2020 17:34:00 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-23-collective-intelligence/</guid><description><![CDATA[<p>A Stack to Build Collective Intelligence Technology<br>
+<a href="https://blog.cloud-elements.com/best-practices-api-integration-user-stories" target="_blank" rel="noopener noreffer ">https://blog.cloud-elements.com/best-practices-api-integration-user-stories</a></p>]]></description>
+</item>
+<item>
+    <title>Collective Intelligence</title>
+    <link>http://localhost:1313/posts/2020-02-23-collective-intelligence/</link>
+    <pubDate>Sun, 23 Feb 2020 17:34:00 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-02-23-collective-intelligence/</guid>
+    <description><![CDATA[<p>A Stack to Build Collective Intelligence Technology<br>
 <a href="https://www.welcometothejungle.com/en/articles/btc-collective-intelligence-stack-bluenove" target="_blank" rel="noopener noreffer ">https://www.welcometothejungle.com/en/articles/btc-collective-intelligence-stack-bluenove</a><br>
 January 29, 2020</p>
 <p>- a rich schema that models concepts such as themes, ideas, messages, reactions, sentiments<br>
@@ -38,7 +81,15 @@ January 29, 2020</p>
 - a semantic analysis clustering algorithm for on-site live debates. This uses a combination of unsupervised and then supervised learning in order to group and classify responses into topics<br>
 - an NLP algorithm designed to find actionable solutions in text<br>
 -<br>
-- precision, recall, and F1-score (harmonic average of precision and recall) as part of our scoring</p>]]></description></item><item><title>correlation-ids</title><link>https://blog.emecas.net/posts/2020-02-05-correlation-ids/</link><pubDate>Wed, 05 Feb 2020 19:53:46 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-05-correlation-ids/</guid><description><![CDATA[<p>correlation-ids</p>
+- precision, recall, and F1-score (harmonic average of precision and recall) as part of our scoring</p>]]></description>
+</item>
+<item>
+    <title>correlation-ids</title>
+    <link>http://localhost:1313/posts/2020-02-05-correlation-ids/</link>
+    <pubDate>Wed, 05 Feb 2020 19:53:46 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-02-05-correlation-ids/</guid>
+    <description><![CDATA[<p>correlation-ids</p>
 <p>- The Value of Correlation IDs<br>
 <a href="https://blog.rapid7.com/2016/12/23/the-value-of-correlation-ids/" target="_blank" rel="noopener noreffer ">https://blog.rapid7.com/2016/12/23/the-value-of-correlation-ids/</a><br>
 - Correlation IDs for microservices architectures<br>
@@ -48,13 +99,29 @@ January 29, 2020</p>
 - Best Practices for Building a Microservice Architecture (#correlation-ids)<br>
 <a href="https://www.vinaysahni.com/best-practices-for-building-a-microservice-architecture#correlation-ids" target="_blank" rel="noopener noreffer ">https://www.vinaysahni.com/best-practices-for-building-a-microservice-architecture#correlation-ids</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/34ecb3d8ae7642373efb8e1b27b2b4d222db3cf7" target="_blank" rel="noopener noreffer "><code>34ecb3d</code></a> in My-Notes.</em></p>]]></description></item><item><title>apache/dubbo</title><link>https://blog.emecas.net/posts/2020-01-22-apache-dubbo/</link><pubDate>Wed, 22 Jan 2020 03:43:08 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-01-22-apache-dubbo/</guid><description><![CDATA[<p>apache/dubbo<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/34ecb3d8ae7642373efb8e1b27b2b4d222db3cf7" target="_blank" rel="noopener noreffer "><code>34ecb3d</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>apache/dubbo</title>
+    <link>http://localhost:1313/posts/2020-01-22-apache-dubbo/</link>
+    <pubDate>Wed, 22 Jan 2020 03:43:08 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-01-22-apache-dubbo/</guid>
+    <description><![CDATA[<p>apache/dubbo<br>
 The java implementation of Apache Dubbo. An RPC and microservice framework.<br>
 Java repository by apache, created in 2012, with 41,579 stars and 26,306 forks. License: Apache-2.0. Starred on 2020-01-22.<br>
 Homepage: <a href="https://dubbo.apache.org/" target="_blank" rel="noopener noreffer ">https://dubbo.apache.org/</a><br>
 <a href="https://github.com/apache/dubbo" target="_blank" rel="noopener noreffer ">https://github.com/apache/dubbo</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-01-22: <a href="https://github.com/apache/dubbo" target="_blank" rel="noopener noreffer ">apache/dubbo</a>.</em></p>]]></description></item><item><title>Discovery Services Consul vs. Eureka vs. Zookeeper vs. Zuul</title><link>https://blog.emecas.net/posts/2019-08-11-discovery-services-consul-vs-eureka-vs-zookeeper-vs-zuul/</link><pubDate>Sun, 11 Aug 2019 14:29:00 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-08-11-discovery-services-consul-vs-eureka-vs-zookeeper-vs-zuul/</guid><description><![CDATA[<p>Discovery Services Consul vs. Eureka vs. Zookeeper vs. Zuul</p>
+<p><em>Source: starred on GitHub on 2020-01-22: <a href="https://github.com/apache/dubbo" target="_blank" rel="noopener noreffer ">apache/dubbo</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Discovery Services Consul vs. Eureka vs. Zookeeper vs. Zuul</title>
+    <link>http://localhost:1313/posts/2019-08-11-discovery-services-consul-vs-eureka-vs-zookeeper-vs-zuul/</link>
+    <pubDate>Sun, 11 Aug 2019 14:29:00 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-08-11-discovery-services-consul-vs-eureka-vs-zookeeper-vs-zuul/</guid>
+    <description><![CDATA[<p>Discovery Services Consul vs. Eureka vs. Zookeeper vs. Zuul</p>
 <p>Consul vs. Eureka<br>
 <a href="https://www.consul.io/intro/vs/eureka.html" target="_blank" rel="noopener noreffer ">https://www.consul.io/intro/vs/eureka.html</a></p>
 <p>Comparison of Spring Cloud with Eureka vs. Consul.io<br>
@@ -70,11 +137,27 @@ Homepage: <a href="https://dubbo.apache.org/" target="_blank" rel="noopener nore
 <p>What is the role of Zookeeper vs Eureka for microservices?<br>
 <a href="https://stackoverflow.com/questions/48635782/what-is-the-role-of-zookeeper-vs-eureka-for-microservices" target="_blank" rel="noopener noreffer ">https://stackoverflow.com/questions/48635782/what-is-the-role-of-zookeeper-vs-eureka-for-microservices</a></p>
 <p>Spring Cloud: use consul instead of eureka for service discovery with zuul<br>
-<a href="https://stackoverflow.com/questions/36859433/spring-cloud-use-consul-instead-of-eureka-for-service-discovery-with-zuul" target="_blank" rel="noopener noreffer ">https://stackoverflow.com/questions/36859433/spring-cloud-use-consul-instead-of-eureka-for-service-discovery-with-zuul</a></p>]]></description></item><item><title>NATS</title><link>https://blog.emecas.net/posts/2019-06-11-nats/</link><pubDate>Tue, 11 Jun 2019 15:50:04 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-06-11-nats/</guid><description><![CDATA[<p>NATS<br>
+<a href="https://stackoverflow.com/questions/36859433/spring-cloud-use-consul-instead-of-eureka-for-service-discovery-with-zuul" target="_blank" rel="noopener noreffer ">https://stackoverflow.com/questions/36859433/spring-cloud-use-consul-instead-of-eureka-for-service-discovery-with-zuul</a></p>]]></description>
+</item>
+<item>
+    <title>NATS</title>
+    <link>http://localhost:1313/posts/2019-06-11-nats/</link>
+    <pubDate>Tue, 11 Jun 2019 15:50:04 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-06-11-nats/</guid>
+    <description><![CDATA[<p>NATS<br>
 <a href="https://nats.io/" target="_blank" rel="noopener noreffer ">https://nats.io/</a><br>
 NATS is a family of open source products that are tightly integrated but can be deployed independently. NATS is being deployed globally by thousands of companies, spanning innovative use-cases including: Mobile apps, Microservices and Cloud Native, and IoT.</p>
 <p>NATS is also available as a global communications system called NGS. Get Started today for free at NGS Signup.</p>
-<p>The core NATS Server acts as a central nervous system for building distributed applications. There are dozens of clients ranging from Java, .NET, to GO. NATS Streaming extends the platform to provide for real-time streaming &amp; big data use-cases.</p>]]></description></item><item><title>Micronaut</title><link>https://blog.emecas.net/posts/2019-03-31-micronaut/</link><pubDate>Sun, 31 Mar 2019 10:14:45 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-03-31-micronaut/</guid><description><![CDATA[<p>Micronaut<br>
+<p>The core NATS Server acts as a central nervous system for building distributed applications. There are dozens of clients ranging from Java, .NET, to GO. NATS Streaming extends the platform to provide for real-time streaming &amp; big data use-cases.</p>]]></description>
+</item>
+<item>
+    <title>Micronaut</title>
+    <link>http://localhost:1313/posts/2019-03-31-micronaut/</link>
+    <pubDate>Sun, 31 Mar 2019 10:14:45 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-03-31-micronaut/</guid>
+    <description><![CDATA[<p>Micronaut<br>
 <a href="https://micronaut.io/" target="_blank" rel="noopener noreffer ">https://micronaut.io/</a></p>
 <p>micronaut.io (2019):</p>
 <blockquote>
@@ -87,4 +170,7 @@ NATS is a family of open source products that are tightly integrated but can be 
 <p>Organization: <a href="https://github.com/micronaut-projects/" target="_blank" rel="noopener noreffer ">https://github.com/micronaut-projects/</a><br>
 Core repository: <a href="https://github.com/micronaut-projects/micronaut-core" target="_blank" rel="noopener noreffer ">https://github.com/micronaut-projects/micronaut-core</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/7c554b4eeba04470edd606130edd13af30e8f1ab" target="_blank" rel="noopener noreffer "><code>7c554b4</code></a> in My-Notes, improved in <a href="https://github.com/emecas/My-Notes/commit/29fe86c1485d0498c7727143effc559749811301" target="_blank" rel="noopener noreffer "><code>29fe86c</code></a> (2026-11-23).</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/7c554b4eeba04470edd606130edd13af30e8f1ab" target="_blank" rel="noopener noreffer "><code>7c554b4</code></a> in My-Notes, improved in <a href="https://github.com/emecas/My-Notes/commit/29fe86c1485d0498c7727143effc559749811301" target="_blank" rel="noopener noreffer "><code>29fe86c</code></a> (2026-11-23).</em></p>]]></description>
+</item>
+</channel>
+</rss>

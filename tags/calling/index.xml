@@ -1,9 +1,28 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Calling - Tag - My Notes</title><link>https://blog.emecas.net/tags/calling/</link><description>Calling - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 04 Dec 2026 00:36:31 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/calling/" rel="self" type="application/rss+xml"/><item><title>langchain4j/langchain4j</title><link>https://blog.emecas.net/posts/2026-12-04-langchain4j-langchain4j/</link><pubDate>Fri, 04 Dec 2026 00:36:31 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-04-langchain4j-langchain4j/</guid><description><![CDATA[<p>langchain4j/langchain4j<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Calling - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/calling/</link>
+        <description>Calling - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 04 Dec 2026 00:36:31 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/calling/" rel="self" type="application/rss+xml" /><item>
+    <title>langchain4j/langchain4j</title>
+    <link>http://localhost:1313/posts/2026-12-04-langchain4j-langchain4j/</link>
+    <pubDate>Fri, 04 Dec 2026 00:36:31 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-12-04-langchain4j-langchain4j/</guid>
+    <description><![CDATA[<p>langchain4j/langchain4j<br>
 <a class="note-image note-image-logo" href="https://docs.langchain4j.dev/" title="https://docs.langchain4j.dev/"></a><br>
 LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agents and RAG easy. It integrates seamlessly with enterprise Java frameworks like Quarkus and Spring Boot.<br>
 Java repository by langchain4j, created in 2023, with 13,481 stars and 2,730 forks. License: Apache-2.0. Starred on 2026-12-04.<br>
 Homepage: <a href="https://docs.langchain4j.dev" target="_blank" rel="noopener noreffer ">https://docs.langchain4j.dev</a><br>
-<a href="https://github.com/langchain4j/langchain4j" target="_blank" rel="noopener noreffer ">https://github.com/langchain4j/langchain4j</a></p>]]></description></item><item><title>Universal Tool Calling Protocol (UTCP)</title><link>https://blog.emecas.net/posts/2026-11-21-universal-tool-calling-protocol-utcp/</link><pubDate>Sat, 21 Nov 2026 14:20:16 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-21-universal-tool-calling-protocol-utcp/</guid><description><![CDATA[<p>Universal Tool Calling Protocol (UTCP)<br>
+<a href="https://github.com/langchain4j/langchain4j" target="_blank" rel="noopener noreffer ">https://github.com/langchain4j/langchain4j</a></p>]]></description>
+</item>
+<item>
+    <title>Universal Tool Calling Protocol (UTCP)</title>
+    <link>http://localhost:1313/posts/2026-11-21-universal-tool-calling-protocol-utcp/</link>
+    <pubDate>Sat, 21 Nov 2026 14:20:16 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-11-21-universal-tool-calling-protocol-utcp/</guid>
+    <description><![CDATA[<p>Universal Tool Calling Protocol (UTCP)<br>
 Universal Tool Calling Protocol (UTCP)<br>
 <a href="https://www.utcp.io/" target="_blank" rel="noopener noreffer ">https://www.utcp.io/</a></p>
 <p>Spec: <a href="https://github.com/universal-tool-calling-protocol/utcp-specification" target="_blank" rel="noopener noreffer ">https://github.com/universal-tool-calling-protocol/utcp-specification</a> <a class="star-note-link" href="/posts/2026-11-21-universal-tool-calling-protocol-utcp-specification/" title="universal-tool-calling-protocol/utcp-specification: my star note">★&nbsp;star&nbsp;note</a></p>
@@ -11,10 +30,21 @@ Universal Tool Calling Protocol (UTCP)<br>
 Universal Tool Calling Protocol (UTCP)<br>
 Language Examples</p>
 <p>UTCP is available in multiple languages - see Python: <a href="https://github.com/universal-tool-calling-protocol/python-utcp" target="_blank" rel="noopener noreffer ">https://github.com/universal-tool-calling-protocol/python-utcp</a>, TypeScript: <a href="https://github.com/universal-tool-calling-protocol/typescript-utcp" target="_blank" rel="noopener noreffer ">https://github.com/universal-tool-calling-protocol/typescript-utcp</a>, Go: <a href="https://github.com/universal-tool-calling-protocol/go-utcp" target="_blank" rel="noopener noreffer ">https://github.com/universal-tool-calling-protocol/go-utcp</a>, and other implementations in the UTCP GitHub organization: <a href="https://github.com/universal-tool-calling-protocol" target="_blank" rel="noopener noreffer ">https://github.com/universal-tool-calling-protocol</a>.</p>
-<p>UTCP is a lightweight, secure, and scalable standard that enables AI agents and applications to discover and call tools directly using their native protocols - no wrapper servers required.</p>]]></description></item><item><title>universal-tool-calling-protocol/utcp-specification</title><link>https://blog.emecas.net/posts/2026-11-21-universal-tool-calling-protocol-utcp-specification/</link><pubDate>Sat, 21 Nov 2026 13:34:19 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-21-universal-tool-calling-protocol-utcp-specification/</guid><description><![CDATA[<p>universal-tool-calling-protocol/utcp-specification<br>
+<p>UTCP is a lightweight, secure, and scalable standard that enables AI agents and applications to discover and call tools directly using their native protocols - no wrapper servers required.</p>]]></description>
+</item>
+<item>
+    <title>universal-tool-calling-protocol/utcp-specification</title>
+    <link>http://localhost:1313/posts/2026-11-21-universal-tool-calling-protocol-utcp-specification/</link>
+    <pubDate>Sat, 21 Nov 2026 13:34:19 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-11-21-universal-tool-calling-protocol-utcp-specification/</guid>
+    <description><![CDATA[<p>universal-tool-calling-protocol/utcp-specification<br>
 The specification for the Universal Tool Calling Protocol<br>
 TypeScript repository by universal-tool-calling-protocol, created in 2025, with 339 stars and 33 forks. Starred on 2026-11-21.<br>
 Homepage: <a href="https://www.utcp.io/" target="_blank" rel="noopener noreffer ">https://www.utcp.io/</a><br>
 <a href="https://github.com/universal-tool-calling-protocol/utcp-specification" target="_blank" rel="noopener noreffer ">https://github.com/universal-tool-calling-protocol/utcp-specification</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-11-21: <a href="https://github.com/universal-tool-calling-protocol/utcp-specification" target="_blank" rel="noopener noreffer ">universal-tool-calling-protocol/utcp-specification</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2026-11-21: <a href="https://github.com/universal-tool-calling-protocol/utcp-specification" target="_blank" rel="noopener noreffer ">universal-tool-calling-protocol/utcp-specification</a>.</em></p>]]></description>
+</item>
+</channel>
+</rss>

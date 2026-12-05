@@ -1,34 +1,93 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Distributed - Tag - My Notes</title><link>https://blog.emecas.net/tags/distributed/</link><description>Distributed - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 04 Dec 2026 00:37:47 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/distributed/" rel="self" type="application/rss+xml"/><item><title>opensearch-project/OpenSearch</title><link>https://blog.emecas.net/posts/2026-12-04-opensearch-project-opensearch/</link><pubDate>Fri, 04 Dec 2026 00:37:47 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-04-opensearch-project-opensearch/</guid><description><![CDATA[<p>opensearch-project/OpenSearch<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Distributed - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/distributed/</link>
+        <description>Distributed - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 04 Dec 2026 00:37:47 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/distributed/" rel="self" type="application/rss+xml" /><item>
+    <title>opensearch-project/OpenSearch</title>
+    <link>http://localhost:1313/posts/2026-12-04-opensearch-project-opensearch/</link>
+    <pubDate>Fri, 04 Dec 2026 00:37:47 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-12-04-opensearch-project-opensearch/</guid>
+    <description><![CDATA[<p>opensearch-project/OpenSearch<br>
 <a class="note-image note-image-logo" href="https://opensearch.org/" title="https://opensearch.org/"></a><br>
 🔎 Open source distributed and RESTful search engine.<br>
 Java repository by opensearch-project, created in 2021, with 14,113 stars and 3,035 forks. License: Apache-2.0. Starred on 2026-12-04.<br>
 Homepage: <a href="https://opensearch.org/docs/latest/opensearch/index/" target="_blank" rel="noopener noreffer ">https://opensearch.org/docs/latest/opensearch/index/</a><br>
 <a href="https://github.com/opensearch-project/OpenSearch" target="_blank" rel="noopener noreffer ">https://github.com/opensearch-project/OpenSearch</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-12-04: <a href="https://github.com/opensearch-project/OpenSearch" target="_blank" rel="noopener noreffer ">opensearch-project/OpenSearch</a>.</em></p>]]></description></item><item><title>FabOS</title><link>https://blog.emecas.net/posts/2020-10-20-fabos/</link><pubDate>Tue, 20 Oct 2020 13:41:18 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-20-fabos/</guid><description><![CDATA[<p>FabOS<br>
+<p><em>Source: starred on GitHub on 2026-12-04: <a href="https://github.com/opensearch-project/OpenSearch" target="_blank" rel="noopener noreffer ">opensearch-project/OpenSearch</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>FabOS</title>
+    <link>http://localhost:1313/posts/2020-10-20-fabos/</link>
+    <pubDate>Tue, 20 Oct 2020 13:41:18 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-10-20-fabos/</guid>
+    <description><![CDATA[<p>FabOS<br>
 <a href="https://www.fab-os.org/en/" target="_blank" rel="noopener noreffer ">https://www.fab-os.org/en/</a><br>
 open, distributed, real-time capable and secure operating system for production.</p>
 <p>FabOS is the IT backbone for the versatile automation of the factory of the future and the foundation of an ecosystem for data-driven services and AI applications.<br>
 German companies can benefit from their deep domain knowledge and experience of industrial products, complex and high-quality manufacturing processes, and versatile and highly networked production systems (Internet of Things, Industry 4.0).<br>
-This strong industrial competence is essential to develop AI solutions for industrial applications and to drive AI technology beyond the state of the art.</p>]]></description></item><item><title>dapr/dapr</title><link>https://blog.emecas.net/posts/2020-10-14-dapr-dapr/</link><pubDate>Wed, 14 Oct 2020 13:24:16 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-14-dapr-dapr/</guid><description><![CDATA[<p>dapr/dapr<br>
+This strong industrial competence is essential to develop AI solutions for industrial applications and to drive AI technology beyond the state of the art.</p>]]></description>
+</item>
+<item>
+    <title>dapr/dapr</title>
+    <link>http://localhost:1313/posts/2020-10-14-dapr-dapr/</link>
+    <pubDate>Wed, 14 Oct 2020 13:24:16 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-10-14-dapr-dapr/</guid>
+    <description><![CDATA[<p>dapr/dapr<br>
 Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.<br>
 Go repository by dapr, created in 2019, with 26,183 stars and 2,178 forks. License: Apache-2.0. Starred on 2020-10-14.<br>
 Homepage: <a href="https://dapr.io" target="_blank" rel="noopener noreffer ">https://dapr.io</a><br>
 <a href="https://github.com/dapr/dapr" target="_blank" rel="noopener noreffer ">https://github.com/dapr/dapr</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-10-14: <a href="https://github.com/dapr/dapr" target="_blank" rel="noopener noreffer ">dapr/dapr</a>.</em></p>]]></description></item><item><title>zipkin</title><link>https://blog.emecas.net/posts/2020-10-02-zipkin/</link><pubDate>Fri, 02 Oct 2020 22:28:43 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-02-zipkin/</guid><description><![CDATA[<p>Zipkin<br>
+<p><em>Source: starred on GitHub on 2020-10-14: <a href="https://github.com/dapr/dapr" target="_blank" rel="noopener noreffer ">dapr/dapr</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>zipkin</title>
+    <link>http://localhost:1313/posts/2020-10-02-zipkin/</link>
+    <pubDate>Fri, 02 Oct 2020 22:28:43 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-10-02-zipkin/</guid>
+    <description><![CDATA[<p>Zipkin<br>
 <a href="https://zipkin.io/" target="_blank" rel="noopener noreffer ">https://zipkin.io/</a></p>
 <p>Zipkin is a distributed tracing system. It helps gather timing data needed to troubleshoot latency problems in service architectures. Features include both the collection and lookup of this data.</p>
-<p>If you have a trace ID in a log file, you can jump directly to it. Otherwise, you can query based on attributes such as service, operation name, tags and duration. Some interesting data will be summarized for you, such as the percentage of time spent in a service, and whether or not operations failed.</p>]]></description></item><item><title>jepsen-io/jepsen</title><link>https://blog.emecas.net/posts/2020-09-18-jepsen-io-jepsen/</link><pubDate>Fri, 18 Sep 2020 01:06:13 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-18-jepsen-io-jepsen/</guid><description><![CDATA[<p>jepsen-io/jepsen<br>
+<p>If you have a trace ID in a log file, you can jump directly to it. Otherwise, you can query based on attributes such as service, operation name, tags and duration. Some interesting data will be summarized for you, such as the percentage of time spent in a service, and whether or not operations failed.</p>]]></description>
+</item>
+<item>
+    <title>jepsen-io/jepsen</title>
+    <link>http://localhost:1313/posts/2020-09-18-jepsen-io-jepsen/</link>
+    <pubDate>Fri, 18 Sep 2020 01:06:13 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-09-18-jepsen-io-jepsen/</guid>
+    <description><![CDATA[<p>jepsen-io/jepsen<br>
 A framework for distributed systems verification, with fault injection<br>
 Clojure repository by jepsen-io, created in 2013, with 7,571 stars and 759 forks. Starred on 2020-09-18.<br>
 <a href="https://github.com/jepsen-io/jepsen" target="_blank" rel="noopener noreffer ">https://github.com/jepsen-io/jepsen</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-09-18: <a href="https://github.com/jepsen-io/jepsen" target="_blank" rel="noopener noreffer ">jepsen-io/jepsen</a>.</em></p>]]></description></item><item><title>Concurrency and Distributed Transactions</title><link>https://blog.emecas.net/posts/2020-04-12-concurrency-and-distributed-transactions/</link><pubDate>Sun, 12 Apr 2020 15:46:25 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-04-12-concurrency-and-distributed-transactions/</guid><description><![CDATA[<p>Concurrency and Distributed Transactions</p>
+<p><em>Source: starred on GitHub on 2020-09-18: <a href="https://github.com/jepsen-io/jepsen" target="_blank" rel="noopener noreffer ">jepsen-io/jepsen</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Concurrency and Distributed Transactions</title>
+    <link>http://localhost:1313/posts/2020-04-12-concurrency-and-distributed-transactions/</link>
+    <pubDate>Sun, 12 Apr 2020 15:46:25 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-04-12-concurrency-and-distributed-transactions/</guid>
+    <description><![CDATA[<p>Concurrency and Distributed Transactions</p>
 <p>Issue #44 in emecas/commitit, open, opened on 2020-04-12. Labels: EPIC.<br>
 <a href="https://github.com/emecas/commitit/issues/44" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/44</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/44" target="_blank" rel="noopener noreffer ">#44</a> in emecas/commitit, opened on 2020-04-12.</em></p>]]></description></item><item><title>correlation-ids</title><link>https://blog.emecas.net/posts/2020-02-05-correlation-ids/</link><pubDate>Wed, 05 Feb 2020 19:53:46 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-05-correlation-ids/</guid><description><![CDATA[<p>correlation-ids</p>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/44" target="_blank" rel="noopener noreffer ">#44</a> in emecas/commitit, opened on 2020-04-12.</em></p>]]></description>
+</item>
+<item>
+    <title>correlation-ids</title>
+    <link>http://localhost:1313/posts/2020-02-05-correlation-ids/</link>
+    <pubDate>Wed, 05 Feb 2020 19:53:46 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-02-05-correlation-ids/</guid>
+    <description><![CDATA[<p>correlation-ids</p>
 <p>- The Value of Correlation IDs<br>
 <a href="https://blog.rapid7.com/2016/12/23/the-value-of-correlation-ids/" target="_blank" rel="noopener noreffer ">https://blog.rapid7.com/2016/12/23/the-value-of-correlation-ids/</a><br>
 - Correlation IDs for microservices architectures<br>
@@ -38,20 +97,47 @@ Clojure repository by jepsen-io, created in 2013, with 7,571 stars and 759 forks
 - Best Practices for Building a Microservice Architecture (#correlation-ids)<br>
 <a href="https://www.vinaysahni.com/best-practices-for-building-a-microservice-architecture#correlation-ids" target="_blank" rel="noopener noreffer ">https://www.vinaysahni.com/best-practices-for-building-a-microservice-architecture#correlation-ids</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/34ecb3d8ae7642373efb8e1b27b2b4d222db3cf7" target="_blank" rel="noopener noreffer "><code>34ecb3d</code></a> in My-Notes.</em></p>]]></description></item><item><title>yugabyte/yugabyte-db</title><link>https://blog.emecas.net/posts/2019-09-11-yugabyte-yugabyte-db/</link><pubDate>Wed, 11 Sep 2019 11:02:49 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-09-11-yugabyte-yugabyte-db/</guid><description><![CDATA[<p>yugabyte/yugabyte-db<br>
-YugabyteDB - the cloud native distributed SQL database for mission-critical applications.<br>
-C repository by yugabyte, created in 2017, with 10,659 stars and 1,472 forks. Starred on 2019-09-11.<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/34ecb3d8ae7642373efb8e1b27b2b4d222db3cf7" target="_blank" rel="noopener noreffer "><code>34ecb3d</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>yugabyte/yugabyte-db</title>
+    <link>http://localhost:1313/posts/2019-09-11-yugabyte-yugabyte-db/</link>
+    <pubDate>Wed, 11 Sep 2019 11:02:49 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-09-11-yugabyte-yugabyte-db/</guid>
+    <description><![CDATA[<p>yugabyte/yugabyte-db</p>
+<p><a class="note-image note-image-logo" href="https://www.yugabyte.com" title="https://www.yugabyte.com"></a></p>
+<p>YugabyteDB - the cloud native distributed SQL database for mission-critical applications.</p>
+<p>YugabyteDB combines a relational database with the scalability of NoSQL systems and is compatible with PostgreSQL, for real-time, business-critical applications that need correct data and scalability, failure tolerance or global distribution (its README). PostgreSQL is another star: <a href="https://github.com/postgres/postgres" target="_blank" rel="noopener noreffer ">https://github.com/postgres/postgres</a> <a class="star-note-link" href="/posts/2019-09-11-postgres-postgres/" title="postgres/postgres: my star note">★&nbsp;star&nbsp;note</a>.</p>
+<p>C repository by yugabyte, created in 2017, with 10,659 stars and 1,472 forks. Starred on 2019-09-11.<br>
 Homepage: <a href="https://www.yugabyte.com" target="_blank" rel="noopener noreffer ">https://www.yugabyte.com</a><br>
-<a href="https://github.com/yugabyte/yugabyte-db" target="_blank" rel="noopener noreffer ">https://github.com/yugabyte/yugabyte-db</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-09-11: <a href="https://github.com/yugabyte/yugabyte-db" target="_blank" rel="noopener noreffer ">yugabyte/yugabyte-db</a>.</em></p>]]></description></item><item><title>NATS</title><link>https://blog.emecas.net/posts/2019-06-11-nats/</link><pubDate>Tue, 11 Jun 2019 15:50:04 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-06-11-nats/</guid><description><![CDATA[<p>NATS<br>
+<a href="https://github.com/yugabyte/yugabyte-db" target="_blank" rel="noopener noreffer ">https://github.com/yugabyte/yugabyte-db</a></p>]]></description>
+</item>
+<item>
+    <title>NATS</title>
+    <link>http://localhost:1313/posts/2019-06-11-nats/</link>
+    <pubDate>Tue, 11 Jun 2019 15:50:04 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-06-11-nats/</guid>
+    <description><![CDATA[<p>NATS<br>
 <a href="https://nats.io/" target="_blank" rel="noopener noreffer ">https://nats.io/</a><br>
 NATS is a family of open source products that are tightly integrated but can be deployed independently. NATS is being deployed globally by thousands of companies, spanning innovative use-cases including: Mobile apps, Microservices and Cloud Native, and IoT.</p>
 <p>NATS is also available as a global communications system called NGS. Get Started today for free at NGS Signup.</p>
-<p>The core NATS Server acts as a central nervous system for building distributed applications. There are dozens of clients ranging from Java, .NET, to GO. NATS Streaming extends the platform to provide for real-time streaming &amp; big data use-cases.</p>]]></description></item><item><title>apache/kafka</title><link>https://blog.emecas.net/posts/2019-04-30-apache-kafka/</link><pubDate>Tue, 30 Apr 2019 18:28:01 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-04-30-apache-kafka/</guid><description><![CDATA[<p>apache/kafka<br>
-Apache Kafka - A distributed event streaming platform<br>
-Java repository by apache, created in 2011, with 34,205 stars and 15,683 forks. License: Apache-2.0. Starred on 2019-04-30.<br>
+<p>The core NATS Server acts as a central nervous system for building distributed applications. There are dozens of clients ranging from Java, .NET, to GO. NATS Streaming extends the platform to provide for real-time streaming &amp; big data use-cases.</p>]]></description>
+</item>
+<item>
+    <title>apache/kafka</title>
+    <link>http://localhost:1313/posts/2019-04-30-apache-kafka/</link>
+    <pubDate>Tue, 30 Apr 2019 18:28:01 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-04-30-apache-kafka/</guid>
+    <description><![CDATA[<p>apache/kafka</p>
+<p><a class="note-image note-image-logo" href="https://kafka.apache.org/" title="https://kafka.apache.org/"></a></p>
+<p>Apache Kafka - A distributed event streaming platform</p>
+<p>Thousands of companies use Kafka for high-performance data pipelines, streaming analytics, data integration and mission-critical applications. It is built and tested with Java 17 and 25, and Scala 2.13 is the only Scala it supports (its README).</p>
+<p>Java repository by apache, created in 2011, with 34,205 stars and 15,683 forks. License: Apache-2.0. Starred on 2019-04-30.<br>
 Homepage: <a href="https://kafka.apache.org/" target="_blank" rel="noopener noreffer ">https://kafka.apache.org/</a><br>
-<a href="https://github.com/apache/kafka" target="_blank" rel="noopener noreffer ">https://github.com/apache/kafka</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-04-30: <a href="https://github.com/apache/kafka" target="_blank" rel="noopener noreffer ">apache/kafka</a>.</em></p>]]></description></item></channel></rss>
+<a href="https://github.com/apache/kafka" target="_blank" rel="noopener noreffer ">https://github.com/apache/kafka</a></p>]]></description>
+</item>
+</channel>
+</rss>

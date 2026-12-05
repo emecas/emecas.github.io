@@ -1,34 +1,88 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Helidon - Tag - My Notes</title><link>https://blog.emecas.net/tags/helidon/</link><description>Helidon - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sat, 08 Aug 2020 13:24:11 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/helidon/" rel="self" type="application/rss+xml"/><item><title>hareeshkg/jpa-helidon-sample</title><link>https://blog.emecas.net/posts/2020-08-08-hareeshkg-jpa-helidon-sample/</link><pubDate>Sat, 08 Aug 2020 13:24:11 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-08-08-hareeshkg-jpa-helidon-sample/</guid><description><![CDATA[<p>hareeshkg/jpa-helidon-sample<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Helidon - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/helidon/</link>
+        <description>Helidon - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sat, 08 Aug 2020 13:24:11 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/helidon/" rel="self" type="application/rss+xml" /><item>
+    <title>hareeshkg/jpa-helidon-sample</title>
+    <link>http://localhost:1313/posts/2020-08-08-hareeshkg-jpa-helidon-sample/</link>
+    <pubDate>Sat, 08 Aug 2020 13:24:11 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-08-08-hareeshkg-jpa-helidon-sample/</guid>
+    <description><![CDATA[<p>hareeshkg/jpa-helidon-sample<br>
 A Step by step tutorial for Helidon MP microservce creation with JPA(Hibernate)<br>
 Java repository by hareeshkg, created in 2020, with 5 stars and 1 forks. Starred on 2020-08-08.<br>
 <a href="https://github.com/hareeshkg/jpa-helidon-sample" target="_blank" rel="noopener noreffer ">https://github.com/hareeshkg/jpa-helidon-sample</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-08-08: <a href="https://github.com/hareeshkg/jpa-helidon-sample" target="_blank" rel="noopener noreffer ">hareeshkg/jpa-helidon-sample</a>.</em></p>]]></description></item><item><title>helidon-io/helidon-build-tools</title><link>https://blog.emecas.net/posts/2020-05-25-helidon-io-helidon-build-tools/</link><pubDate>Mon, 25 May 2020 02:54:15 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-05-25-helidon-io-helidon-build-tools/</guid><description><![CDATA[<p>helidon-io/helidon-build-tools<br>
+<p><em>Source: starred on GitHub on 2020-08-08: <a href="https://github.com/hareeshkg/jpa-helidon-sample" target="_blank" rel="noopener noreffer ">hareeshkg/jpa-helidon-sample</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>helidon-io/helidon-build-tools</title>
+    <link>http://localhost:1313/posts/2020-05-25-helidon-io-helidon-build-tools/</link>
+    <pubDate>Mon, 25 May 2020 02:54:15 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-05-25-helidon-io-helidon-build-tools/</guid>
+    <description><![CDATA[<p>helidon-io/helidon-build-tools<br>
 Build tools for the Helidon Project<br>
 Java repository by helidon-io, created in 2018, with 39 stars and 33 forks. License: Apache-2.0. Starred on 2020-05-25.<br>
 Homepage: <a href="https://helidon.io" target="_blank" rel="noopener noreffer ">https://helidon.io</a><br>
 <a href="https://github.com/helidon-io/helidon-build-tools" target="_blank" rel="noopener noreffer ">https://github.com/helidon-io/helidon-build-tools</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-05-25: <a href="https://github.com/helidon-io/helidon-build-tools" target="_blank" rel="noopener noreffer ">helidon-io/helidon-build-tools</a>.</em></p>]]></description></item><item><title>Helidon JPA POC</title><link>https://blog.emecas.net/posts/2020-04-12-helidon-jpa-poc/</link><pubDate>Sun, 12 Apr 2020 16:08:53 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-04-12-helidon-jpa-poc/</guid><description><![CDATA[<p>Helidon JPA POC</p>
+<p><em>Source: starred on GitHub on 2020-05-25: <a href="https://github.com/helidon-io/helidon-build-tools" target="_blank" rel="noopener noreffer ">helidon-io/helidon-build-tools</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Helidon JPA POC</title>
+    <link>http://localhost:1313/posts/2020-04-12-helidon-jpa-poc/</link>
+    <pubDate>Sun, 12 Apr 2020 16:08:53 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-04-12-helidon-jpa-poc/</guid>
+    <description><![CDATA[<p>Helidon JPA POC</p>
 <p>Comment on 2020-04-13:<br>
 Updated to 1.4.4 in:  <a href="https://github.com/emecas/helidon-poc/commit/dfa47818be5d1c411c194b0b038badb8a5c5baa6" target="_blank" rel="noopener noreffer ">https://github.com/emecas/helidon-poc/commit/dfa47818be5d1c411c194b0b038badb8a5c5baa6</a></p>
 <p>Issue #46 in emecas/commitit, open, opened on 2020-04-12. Labels: EPIC.<br>
 <a href="https://github.com/emecas/commitit/issues/46" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/46</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/46" target="_blank" rel="noopener noreffer ">#46</a> in emecas/commitit, opened on 2020-04-12.</em></p>]]></description></item><item><title>Metrics MP Guide</title><link>https://blog.emecas.net/posts/2020-01-21-metrics-mp-guide/</link><pubDate>Tue, 21 Jan 2020 14:04:07 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-01-21-metrics-mp-guide/</guid><description><![CDATA[<p>Metrics MP Guide<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/46" target="_blank" rel="noopener noreffer ">#46</a> in emecas/commitit, opened on 2020-04-12.</em></p>]]></description>
+</item>
+<item>
+    <title>Metrics MP Guide</title>
+    <link>http://localhost:1313/posts/2020-01-21-metrics-mp-guide/</link>
+    <pubDate>Tue, 21 Jan 2020 14:04:07 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-01-21-metrics-mp-guide/</guid>
+    <description><![CDATA[<p>Metrics MP Guide<br>
 <a href="https://helidon.io/docs/latest/index.html#/guides/09_metrics_mp_guide" target="_blank" rel="noopener noreffer ">https://helidon.io/docs/latest/index.html#/guides/09_metrics_mp_guide</a><br>
 This guide describes how to create a sample MicroProfile (MP) project that can be used to run some basic examples<br>
 using both built-in and custom metrics with Helidon MP.</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/68433d5c990d5c431bbd80e3d2ab4d872a17272d" target="_blank" rel="noopener noreffer "><code>68433d5</code></a> in My-Notes.</em></p>]]></description></item><item><title>Using JPA in Helidon MP</title><link>https://blog.emecas.net/posts/2020-01-16-using-jpa-in-helidon-mp/</link><pubDate>Thu, 16 Jan 2020 21:35:48 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-01-16-using-jpa-in-helidon-mp/</guid><description><![CDATA[<p>Using JPA in Helidon MP<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/68433d5c990d5c431bbd80e3d2ab4d872a17272d" target="_blank" rel="noopener noreffer "><code>68433d5</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>Using JPA in Helidon MP</title>
+    <link>http://localhost:1313/posts/2020-01-16-using-jpa-in-helidon-mp/</link>
+    <pubDate>Thu, 16 Jan 2020 21:35:48 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-01-16-using-jpa-in-helidon-mp/</guid>
+    <description><![CDATA[<p>Using JPA in Helidon MP<br>
 <a href="https://helidon.io/docs/latest/index.html#/guides/24_jpa" target="_blank" rel="noopener noreffer ">https://helidon.io/docs/latest/index.html#/guides/24_jpa</a><br>
 This guide shows how to configure and use the Java Persistence API (JPA) from within a Helidon MP application.<br>
 Ref: <a href="https://github.com/oracle/helidon/issues/205" target="_blank" rel="noopener noreffer ">https://github.com/oracle/helidon/issues/205</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/f5e6659ac05539586c884848eb9b8c616c0c44dd" target="_blank" rel="noopener noreffer "><code>f5e6659</code></a> in My-Notes.</em></p>]]></description></item><item><title>Project Helidon</title><link>https://blog.emecas.net/posts/2018-09-25-project-helidon/</link><pubDate>Tue, 25 Sep 2018 22:20:05 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-09-25-project-helidon/</guid><description><![CDATA[<p>Project Helidon<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/f5e6659ac05539586c884848eb9b8c616c0c44dd" target="_blank" rel="noopener noreffer "><code>f5e6659</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>Project Helidon</title>
+    <link>http://localhost:1313/posts/2018-09-25-project-helidon/</link>
+    <pubDate>Tue, 25 Sep 2018 22:20:05 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2018-09-25-project-helidon/</guid>
+    <description><![CDATA[<p>Project Helidon<br>
 Lightweight. Fast. Crafted for Microservices.<br>
 <a href="https://helidon.io" target="_blank" rel="noopener noreffer ">https://helidon.io</a><br>
 Helidon is a collection of Java libraries for writing microservices that run on a fast web core powered by Netty.</p>
 <p>Simple and fast<br>
 Helidon is designed to be simple to use, with tooling and examples to get you going quickly. Since Helidon is just a collection of libraries running on a fast Netty core, there is no extra overhead or bloat.<br>
-border_clear</p>]]></description></item></channel></rss>
+border_clear</p>]]></description>
+</item>
+</channel>
+</rss>

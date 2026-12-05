@@ -1,6 +1,19 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Microprofile-Metrics - Tag - My Notes</title><link>https://blog.emecas.net/tags/microprofile-metrics/</link><description>Microprofile-Metrics - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 09 Apr 2019 14:44:13 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/microprofile-metrics/" rel="self" type="application/rss+xml"/><item><title>microprofile/microprofile-metrics</title><link>https://blog.emecas.net/posts/2019-04-09-microprofile-microprofile-metrics/</link><pubDate>Tue, 09 Apr 2019 14:44:13 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-04-09-microprofile-microprofile-metrics/</guid><description><![CDATA[<p>microprofile/microprofile-metrics<br>
-microprofile-metrics<br>
-Java repository by microprofile, created in 2017, with 104 stars and 65 forks. License: Apache-2.0. Starred on 2019-04-09.<br>
-<a href="https://github.com/microprofile/microprofile-metrics" target="_blank" rel="noopener noreffer ">https://github.com/microprofile/microprofile-metrics</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-04-09: <a href="https://github.com/microprofile/microprofile-metrics" target="_blank" rel="noopener noreffer ">microprofile/microprofile-metrics</a>.</em></p>]]></description></item></channel></rss>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Microprofile-Metrics - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/microprofile-metrics/</link>
+        <description>Microprofile-Metrics - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 09 Apr 2019 14:44:13 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/microprofile-metrics/" rel="self" type="application/rss+xml" /><item>
+    <title>microprofile/microprofile-metrics</title>
+    <link>http://localhost:1313/posts/2019-04-09-microprofile-microprofile-metrics/</link>
+    <pubDate>Tue, 09 Apr 2019 14:44:13 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-04-09-microprofile-microprofile-metrics/</guid>
+    <description><![CDATA[<p>microprofile/microprofile-metrics</p>
+<p>microprofile-metrics</p>
+<p>The MicroProfile Metrics specification: one way for MicroProfile servers to export monitoring data to management agents, and one Java API for programs to expose their own; each release&rsquo;s specification is a PDF (its README). Another MicroProfile specification starred the same day: <a href="https://github.com/microprofile/microprofile-lra" target="_blank" rel="noopener noreffer ">https://github.com/microprofile/microprofile-lra</a> <a class="star-note-link" href="/posts/2019-04-09-microprofile-microprofile-lra/" title="microprofile/microprofile-lra: my star note">★&nbsp;star&nbsp;note</a>. Launcher implements it: <a href="https://github.com/fujitsu/launcher" target="_blank" rel="noopener noreffer ">https://github.com/fujitsu/launcher</a> <a class="star-note-link" href="/posts/2019-04-09-fujitsu-launcher/" title="fujitsu/launcher: my star note">★&nbsp;star&nbsp;note</a>.</p>
+<p>Java repository by microprofile, created in 2017, with 104 stars and 65 forks. License: Apache-2.0. Starred on 2019-04-09.<br>
+<a href="https://github.com/microprofile/microprofile-metrics" target="_blank" rel="noopener noreffer ">https://github.com/microprofile/microprofile-metrics</a></p>]]></description>
+</item>
+</channel>
+</rss>

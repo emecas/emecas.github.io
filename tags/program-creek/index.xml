@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Program-Creek - Tag - My Notes</title><link>https://blog.emecas.net/tags/program-creek/</link><description>Program-Creek - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 09 Feb 2017 15:42:07 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/tags/program-creek/" rel="self" type="application/rss+xml"/><item><title>Program Creek</title><link>https://blog.emecas.net/posts/2017-02-09-program-creek/</link><pubDate>Thu, 09 Feb 2017 15:42:07 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-02-09-program-creek/</guid><description><![CDATA[<p>Program Creek<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Program-Creek - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/program-creek/</link>
+        <description>Program-Creek - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 09 Feb 2017 15:42:07 -0500</lastBuildDate><atom:link href="http://localhost:1313/tags/program-creek/" rel="self" type="application/rss+xml" /><item>
+    <title>Program Creek</title>
+    <link>http://localhost:1313/posts/2017-02-09-program-creek/</link>
+    <pubDate>Thu, 09 Feb 2017 15:42:07 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-02-09-program-creek/</guid>
+    <description><![CDATA[<p>Program Creek<br>
 <a href="http://www.programcreek.com/" target="_blank" rel="noopener noreffer ">http://www.programcreek.com/</a><br>
 A place to submit articles</p>
 <p>Articles about:<br>
@@ -28,4 +39,7 @@ RCP<br>
 JDT<br>
 Python Examples</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/3465d5af2132f0d924c705aacdcebaac20643c68" target="_blank" rel="noopener noreffer "><code>3465d5a</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/3465d5af2132f0d924c705aacdcebaac20643c68" target="_blank" rel="noopener noreffer "><code>3465d5a</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

@@ -1,14 +1,41 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Integration - Tag - My Notes</title><link>https://blog.emecas.net/tags/integration/</link><description>Integration - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 01 Dec 2026 18:51:11 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/integration/" rel="self" type="application/rss+xml"/><item><title>apache/seatunnel</title><link>https://blog.emecas.net/posts/2026-12-01-apache-seatunnel/</link><pubDate>Tue, 01 Dec 2026 18:51:11 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-01-apache-seatunnel/</guid><description><![CDATA[<p>apache/seatunnel<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Integration - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/integration/</link>
+        <description>Integration - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 01 Dec 2026 18:51:11 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/integration/" rel="self" type="application/rss+xml" /><item>
+    <title>apache/seatunnel</title>
+    <link>http://localhost:1313/posts/2026-12-01-apache-seatunnel/</link>
+    <pubDate>Tue, 01 Dec 2026 18:51:11 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-12-01-apache-seatunnel/</guid>
+    <description><![CDATA[<p>apache/seatunnel<br>
 SeaTunnel is a multimodal, high-performance, distributed, massive data integration tool.<br>
 Java repository by apache, created in 2017, with 9,846 stars and 2,479 forks. License: Apache-2.0. Starred on 2026-12-01.<br>
 Homepage: <a href="https://seatunnel.apache.org/" target="_blank" rel="noopener noreffer ">https://seatunnel.apache.org/</a><br>
 <a href="https://github.com/apache/seatunnel" target="_blank" rel="noopener noreffer ">https://github.com/apache/seatunnel</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-12-01: <a href="https://github.com/apache/seatunnel" target="_blank" rel="noopener noreffer ">apache/seatunnel</a>.</em></p>]]></description></item><item><title>sinanuozdemir/pearson-llm-production-integration</title><link>https://blog.emecas.net/posts/2024-05-21-sinanuozdemir-pearson-llm-production-integration/</link><pubDate>Tue, 21 May 2024 17:35:56 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-05-21-sinanuozdemir-pearson-llm-production-integration/</guid><description><![CDATA[<p>sinanuozdemir/pearson-llm-production-integration<br>
+<p><em>Source: starred on GitHub on 2026-12-01: <a href="https://github.com/apache/seatunnel" target="_blank" rel="noopener noreffer ">apache/seatunnel</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>sinanuozdemir/pearson-llm-production-integration</title>
+    <link>http://localhost:1313/posts/2024-05-21-sinanuozdemir-pearson-llm-production-integration/</link>
+    <pubDate>Tue, 21 May 2024 17:35:56 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-05-21-sinanuozdemir-pearson-llm-production-integration/</guid>
+    <description><![CDATA[<p>sinanuozdemir/pearson-llm-production-integration<br>
 Jupyter Notebook repository by sinanuozdemir, created in 2023, with 27 stars and 19 forks. Starred on 2024-05-21.<br>
 <a href="https://github.com/sinanuozdemir/pearson-llm-production-integration" target="_blank" rel="noopener noreffer ">https://github.com/sinanuozdemir/pearson-llm-production-integration</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2024-05-21: <a href="https://github.com/sinanuozdemir/pearson-llm-production-integration" target="_blank" rel="noopener noreffer ">sinanuozdemir/pearson-llm-production-integration</a>.</em></p>]]></description></item><item><title>miro</title><link>https://blog.emecas.net/posts/2021-01-03-miro/</link><pubDate>Sun, 03 Jan 2021 19:16:23 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2021-01-03-miro/</guid><description><![CDATA[<p>miro<br>
+<p><em>Source: starred on GitHub on 2024-05-21: <a href="https://github.com/sinanuozdemir/pearson-llm-production-integration" target="_blank" rel="noopener noreffer ">sinanuozdemir/pearson-llm-production-integration</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>miro</title>
+    <link>http://localhost:1313/posts/2021-01-03-miro/</link>
+    <pubDate>Sun, 03 Jan 2021 19:16:23 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2021-01-03-miro/</guid>
+    <description><![CDATA[<p>miro<br>
 <a href="https://miro.com/" target="_blank" rel="noopener noreffer ">https://miro.com/</a><br>
 The online collaborative whiteboard platform to bring teams together, anytime, anywhere.</p>
 <p>Use Cases</p>
@@ -36,7 +63,15 @@ by Miro<br>
 Timebox your team activities.</p>
 <p>Clusterizer<br>
 by Refractive Strategy<br>
-Affinity-cluster your tagged stickies and cards in one click</p>]]></description></item><item><title>HackMD</title><link>https://blog.emecas.net/posts/2020-12-09-hackmd/</link><pubDate>Wed, 09 Dec 2020 15:17:16 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-12-09-hackmd/</guid><description><![CDATA[<p>HackMD<br>
+Affinity-cluster your tagged stickies and cards in one click</p>]]></description>
+</item>
+<item>
+    <title>HackMD</title>
+    <link>http://localhost:1313/posts/2020-12-09-hackmd/</link>
+    <pubDate>Wed, 09 Dec 2020 15:17:16 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-12-09-hackmd/</guid>
+    <description><![CDATA[<p>HackMD<br>
 <a href="https://hackmd.io/home#" target="_blank" rel="noopener noreffer ">https://hackmd.io/home#</a><br>
 Get everyone on the same page with Markdown<br>
 Real-time collaborate on [personal | team | professional | technical | project ] documentation in markdown. Capture fleeting ideas and formalize tribal knowledge. 44</p>
@@ -47,37 +82,84 @@ Blazing fast real-time collaboration breaks the space between members. Change no
 Sharing is caring<br>
 Team workspace for bird’s-eye view over all team documents. Shared templates keep format and styling consistent.<br>
 Keep your secret (while sharing it)<br>
-Granular note permission settings and private image storage give you full control over how and with whom you share.</p>]]></description></item><item><title>apache/camel-k</title><link>https://blog.emecas.net/posts/2020-10-13-apache-camel-k/</link><pubDate>Tue, 13 Oct 2020 16:12:50 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-13-apache-camel-k/</guid><description><![CDATA[<p>apache/camel-k<br>
+Granular note permission settings and private image storage give you full control over how and with whom you share.</p>]]></description>
+</item>
+<item>
+    <title>apache/camel-k</title>
+    <link>http://localhost:1313/posts/2020-10-13-apache-camel-k/</link>
+    <pubDate>Tue, 13 Oct 2020 16:12:50 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-10-13-apache-camel-k/</guid>
+    <description><![CDATA[<p>apache/camel-k<br>
 Apache Camel K is a lightweight integration platform, born on Kubernetes, with serverless superpowers<br>
 Go repository by apache, created in 2018, with 937 stars and 414 forks. License: Apache-2.0. Starred on 2020-10-13.<br>
 Homepage: <a href="https://camel.apache.org/camel-k" target="_blank" rel="noopener noreffer ">https://camel.apache.org/camel-k</a><br>
 <a href="https://github.com/apache/camel-k" target="_blank" rel="noopener noreffer ">https://github.com/apache/camel-k</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-10-13: <a href="https://github.com/apache/camel-k" target="_blank" rel="noopener noreffer ">apache/camel-k</a>.</em></p>]]></description></item><item><title>DbUnit</title><link>https://blog.emecas.net/posts/2020-06-10-dbunit/</link><pubDate>Wed, 10 Jun 2020 18:48:29 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-06-10-dbunit/</guid><description><![CDATA[<p>DbUnit<br>
+<p><em>Source: starred on GitHub on 2020-10-13: <a href="https://github.com/apache/camel-k" target="_blank" rel="noopener noreffer ">apache/camel-k</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>DbUnit</title>
+    <link>http://localhost:1313/posts/2020-06-10-dbunit/</link>
+    <pubDate>Wed, 10 Jun 2020 18:48:29 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-06-10-dbunit/</guid>
+    <description><![CDATA[<p>DbUnit<br>
 <a href="http://www.dbunit.org/" target="_blank" rel="noopener noreffer ">http://www.dbunit.org/</a><br>
 DbUnit is a JUnit extension (also usable with Ant) targeted at database-driven projects that, among other things, puts your database into a known state between test runs. This is an excellent way to avoid the myriad of problems that can occur when one test case corrupts the database and causes subsequent tests to fail or exacerbate the damage.</p>
-<p>DbUnit has the ability to export and import your database data to and from XML datasets. Since version 2.0, DbUnit can also work with very large datasets when used in streaming mode. DbUnit can also help you to verify that your database data match an expected set of values.</p>]]></description></item><item><title>Thorntail</title><link>https://blog.emecas.net/posts/2020-05-10-thorntail/</link><pubDate>Sun, 10 May 2020 21:19:55 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-05-10-thorntail/</guid><description><![CDATA[<p>Thorntail<br>
+<p>DbUnit has the ability to export and import your database data to and from XML datasets. Since version 2.0, DbUnit can also work with very large datasets when used in streaming mode. DbUnit can also help you to verify that your database data match an expected set of values.</p>]]></description>
+</item>
+<item>
+    <title>Thorntail</title>
+    <link>http://localhost:1313/posts/2020-05-10-thorntail/</link>
+    <pubDate>Sun, 10 May 2020 21:19:55 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-05-10-thorntail/</guid>
+    <description><![CDATA[<p>Thorntail<br>
 <a href="https://thorntail.io/" target="_blank" rel="noopener noreffer ">https://thorntail.io/</a><br>
 Evolution of Enterprise Java -  Optimised for microservice architectures<br>
 Thorntail offers an innovative approach to packaging and running Java EE applications by packaging them with just enough of the server runtime to &ldquo;java -jar&rdquo; your application. It&rsquo;s MicroProfile compatible, too. And, it&rsquo;s all much, much cooler than that<br>
 examples: <a href="https://github.com/thorntail/thorntail-examples" target="_blank" rel="noopener noreffer ">https://github.com/thorntail/thorntail-examples</a></p>
 <p>Mature<br>
-Develop services using the feature richness and maturity of the enterprise Java industry standard - Java EE</p>]]></description></item><item><title>Testcontainers</title><link>https://blog.emecas.net/posts/2019-03-26-testcontainers/</link><pubDate>Tue, 26 Mar 2019 20:43:00 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-03-26-testcontainers/</guid><description><![CDATA[<p>Testcontainers<br>
+Develop services using the feature richness and maturity of the enterprise Java industry standard - Java EE</p>]]></description>
+</item>
+<item>
+    <title>Testcontainers</title>
+    <link>http://localhost:1313/posts/2019-03-26-testcontainers/</link>
+    <pubDate>Tue, 26 Mar 2019 20:43:00 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-03-26-testcontainers/</guid>
+    <description><![CDATA[<p>Testcontainers<br>
 Testcontainers is a Java library that supports JUnit tests, providing lightweight, throwaway instances of common databases, Selenium web browsers, or anything else that can run in a Docker container.<br>
 <a href="https://www.testcontainers.org/" target="_blank" rel="noopener noreffer ">https://www.testcontainers.org/</a><br>
 Testcontainers make the following kinds of tests easier:</p>
 <p>Data access layer integration tests: use a containerized instance of a MySQL, PostgreSQL or Oracle database to test your data access layer code for complete compatibility, but without requiring complex setup on developers&rsquo; machines and safe in the knowledge that your tests will always start with a known DB state. Any other database type that can be containerized can also be used.<br>
 Application integration tests: for running your application in a short-lived test mode with dependencies, such as databases, message queues or web servers.<br>
-UI/Acceptance tests: use containerized web browsers, compatible with Selenium, for conducting automated UI tests. Each test can get a fresh instance of the browser, with no browser state, plugin variations or automated browser upgrades to worry about. And you get a video recording of each test session, or just each session where tests failed.</p>]]></description></item><item><title>3scale-labs/3scale_ws_api_for_java</title><link>https://blog.emecas.net/posts/2019-03-14-3scale-labs-3scale-ws-api-for-java/</link><pubDate>Thu, 14 Mar 2019 12:22:01 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-03-14-3scale-labs-3scale-ws-api-for-java/</guid><description><![CDATA[<p>3scale-labs/3scale_ws_api_for_java<br>
-3scale integration plugin for Java applications. 3scale is an API Infrastructure service which handles API Keys, Rate Limiting, Analytics, Billing Payments and Developer Management. Includes a configurable API dashboard and developer portal CMS. More product stuff at <a href="http://www.3scale.net/" target="_blank" rel="noopener noreffer ">http://www.3scale.net/</a>, support information at <a href="http://support.3scale.net/" target="_blank" rel="noopener noreffer ">http://support.3scale.net/</a>.<br>
-Java repository by 3scale-labs, created in 2008, with 28 stars and 32 forks. License: MIT. Starred on 2019-03-14.<br>
-Homepage: <a href="http://www.3scale.net/" target="_blank" rel="noopener noreffer ">http://www.3scale.net/</a><br>
-<a href="https://github.com/3scale-labs/3scale_ws_api_for_java" target="_blank" rel="noopener noreffer ">https://github.com/3scale-labs/3scale_ws_api_for_java</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-03-14: <a href="https://github.com/3scale-labs/3scale_ws_api_for_java" target="_blank" rel="noopener noreffer ">3scale-labs/3scale_ws_api_for_java</a>.</em></p>]]></description></item><item><title>Separating Unit from Integration tests in Java using Gradle</title><link>https://blog.emecas.net/posts/2017-08-17-separating-unit-from-integration-tests-in-java-using-gradle/</link><pubDate>Thu, 17 Aug 2017 13:34:03 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-08-17-separating-unit-from-integration-tests-in-java-using-gradle/</guid><description><![CDATA[<p>Modeling Web APIs: your best choices<br>
+UI/Acceptance tests: use containerized web browsers, compatible with Selenium, for conducting automated UI tests. Each test can get a fresh instance of the browser, with no browser state, plugin variations or automated browser upgrades to worry about. And you get a video recording of each test session, or just each session where tests failed.</p>]]></description>
+</item>
+<item>
+    <title>3scale-labs/3scale_ws_api_for_java</title>
+    <link>http://localhost:1313/posts/2019-03-14-3scale-labs-3scale-ws-api-for-java/</link>
+    <pubDate>Thu, 14 Mar 2019 12:22:01 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-03-14-3scale-labs-3scale-ws-api-for-java/</guid>
+    <description><![CDATA[<p>3scale-labs/3scale_ws_api_for_java</p>
+<p>3scale integration plugin for Java applications. 3scale is an API Infrastructure service which handles API Keys, Rate Limiting, Analytics, Billing Payments and Developer Management. Includes a configurable API dashboard and developer portal CMS. More product stuff at <a href="http://www.3scale.net/" target="_blank" rel="noopener noreffer ">http://www.3scale.net/</a>, support information at <a href="http://support.3scale.net/" target="_blank" rel="noopener noreffer ">http://support.3scale.net/</a>.</p>
+<p>Version 3 of the plugin, from March 2013, supports the three main calls to 3scale&rsquo;s backend: authrep, which grants access and reports traffic in one call, authorize, and report, with App Id, User Key and OAuth authentication (its README). 3scale is now Red Hat&rsquo;s: its website leads to Red Hat&rsquo;s 3scale API Management page.</p>]]></description>
+</item>
+<item>
+    <title>Separating Unit from Integration tests in Java using Gradle</title>
+    <link>http://localhost:1313/posts/2017-08-17-separating-unit-from-integration-tests-in-java-using-gradle/</link>
+    <pubDate>Thu, 17 Aug 2017 13:34:03 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-08-17-separating-unit-from-integration-tests-in-java-using-gradle/</guid>
+    <description><![CDATA[<p>Modeling Web APIs: your best choices<br>
 Comparing  : API Blueprint vs RAML vs Swagger<br>
 <a href="http://modeling-languages.com/modeling-web-api-comparing/" target="_blank" rel="noopener noreffer ">http://modeling-languages.com/modeling-web-api-comparing/</a></p>
 <p>Separating Unit from Integration tests in Java using Gradle<br>
 <a href="http://www.stuartingram.com/2016/09/15/separating-unit-from-integration-tests-in-java-using-gradle/" target="_blank" rel="noopener noreffer ">http://www.stuartingram.com/2016/09/15/separating-unit-from-integration-tests-in-java-using-gradle/</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/afa8f998bae1ec2bdf6e3b42351d53f413b357e8" target="_blank" rel="noopener noreffer "><code>afa8f99</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/afa8f998bae1ec2bdf6e3b42351d53f413b357e8" target="_blank" rel="noopener noreffer "><code>afa8f99</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

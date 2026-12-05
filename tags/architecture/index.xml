@@ -1,49 +1,135 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Architecture - Tag - My Notes</title><link>https://blog.emecas.net/tags/architecture/</link><description>Architecture - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 14 Sep 2026 13:59:10 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/architecture/" rel="self" type="application/rss+xml"/><item><title>thangchung/clean-architecture-dotnet</title><link>https://blog.emecas.net/posts/2026-09-14-thangchung-clean-architecture-dotnet/</link><pubDate>Mon, 14 Sep 2026 13:59:10 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-09-14-thangchung-clean-architecture-dotnet/</guid><description><![CDATA[<p>thangchung/clean-architecture-dotnet<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Architecture - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/architecture/</link>
+        <description>Architecture - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 14 Sep 2026 13:59:10 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/architecture/" rel="self" type="application/rss+xml" /><item>
+    <title>thangchung/clean-architecture-dotnet</title>
+    <link>http://localhost:1313/posts/2026-09-14-thangchung-clean-architecture-dotnet/</link>
+    <pubDate>Mon, 14 Sep 2026 13:59:10 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-09-14-thangchung-clean-architecture-dotnet/</guid>
+    <description><![CDATA[<p>thangchung/clean-architecture-dotnet<br>
 🕸 Yet Another .NET Clean Architecture, but for Microservices project. It uses Minimal Clean Architecture with DDD-lite, CQRS-lite, and just enough Cloud-native patterns apply on the simple eCommerce sample and run on Tye with Dapr extension 🍻<br>
 C# repository by thangchung, created in 2021, with 1,363 stars and 288 forks. License: MIT. Starred on 2026-09-14.<br>
 <a href="https://github.com/thangchung/clean-architecture-dotnet" target="_blank" rel="noopener noreffer ">https://github.com/thangchung/clean-architecture-dotnet</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-09-14: <a href="https://github.com/thangchung/clean-architecture-dotnet" target="_blank" rel="noopener noreffer ">thangchung/clean-architecture-dotnet</a>.</em></p>]]></description></item><item><title>[Conf][Session][JavaZone] Offline-first Architecture - How to survive without internet? Ref: https://www.i-programmer.info/news/80-java/17575-javazone-the-conference-we-missed-.html</title><link>https://blog.emecas.net/posts/2024-11-03-conf-session-javazone-offline-first-architecture-how-to-surv/</link><pubDate>Sun, 03 Nov 2024 12:29:28 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-11-03-conf-session-javazone-offline-first-architecture-how-to-surv/</guid><description><![CDATA[<p>[Conf][Session][JavaZone] Offline-first Architecture - How to survive without internet? Ref: <a href="https://www.i-programmer.info/news/80-java/17575-javazone-the-conference-we-missed-.html" target="_blank" rel="noopener noreffer ">https://www.i-programmer.info/news/80-java/17575-javazone-the-conference-we-missed-.html</a><br>
-What is and why use a offline-first architecture, a design principle which assumes the lack of internet connectivity as the default state in software development. At Iprogrammer we&rsquo;ve looked at local first applications in the past, explaining their use cases, like in &ldquo;TinyBase And The Local First Movement&rdquo;, a in-memory reactive tabular data store&quot;. We pondered &ldquo;What&rsquo;s the deal with that kind of Store?&rdquo;. The answer is that :</p>]]></description></item><item><title>nanoapi-io/napi</title><link>https://blog.emecas.net/posts/2024-10-30-nanoapi-io-napi/</link><pubDate>Wed, 30 Oct 2024 02:02:19 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-10-30-nanoapi-io-napi/</guid><description><![CDATA[<p>nanoapi-io/napi<br>
+<p><em>Source: starred on GitHub on 2026-09-14: <a href="https://github.com/thangchung/clean-architecture-dotnet" target="_blank" rel="noopener noreffer ">thangchung/clean-architecture-dotnet</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>[Conf][Session][JavaZone] Offline-first Architecture - How to survive without internet? Ref: https://www.i-programmer.info/news/80-java/17575-javazone-the-conference-we-missed-.html</title>
+    <link>http://localhost:1313/posts/2024-11-03-conf-session-javazone-offline-first-architecture-how-to-surv/</link>
+    <pubDate>Sun, 03 Nov 2024 12:29:28 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-11-03-conf-session-javazone-offline-first-architecture-how-to-surv/</guid>
+    <description><![CDATA[<p>[Conf][Session][JavaZone] Offline-first Architecture - How to survive without internet? Ref: <a href="https://www.i-programmer.info/news/80-java/17575-javazone-the-conference-we-missed-.html" target="_blank" rel="noopener noreffer ">https://www.i-programmer.info/news/80-java/17575-javazone-the-conference-we-missed-.html</a><br>
+What is and why use a offline-first architecture, a design principle which assumes the lack of internet connectivity as the default state in software development. At Iprogrammer we&rsquo;ve looked at local first applications in the past, explaining their use cases, like in &ldquo;TinyBase And The Local First Movement&rdquo;, a in-memory reactive tabular data store&quot;. We pondered &ldquo;What&rsquo;s the deal with that kind of Store?&rdquo;. The answer is that :</p>]]></description>
+</item>
+<item>
+    <title>nanoapi-io/napi</title>
+    <link>http://localhost:1313/posts/2024-10-30-nanoapi-io-napi/</link>
+    <pubDate>Wed, 30 Oct 2024 02:02:19 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-10-30-nanoapi-io-napi/</guid>
+    <description><![CDATA[<p>nanoapi-io/napi<br>
 Software architecture tooling for the AI age<br>
 TypeScript repository by nanoapi-io, created in 2022, with 324 stars and 13 forks. Starred on 2024-10-30.<br>
 Homepage: <a href="https://nanoapi.io" target="_blank" rel="noopener noreffer ">https://nanoapi.io</a><br>
 <a href="https://github.com/nanoapi-io/napi" target="_blank" rel="noopener noreffer ">https://github.com/nanoapi-io/napi</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2024-10-30: <a href="https://github.com/nanoapi-io/napi" target="_blank" rel="noopener noreffer ">nanoapi-io/napi</a>.</em></p>]]></description></item><item><title>MicroProfile Booth Experience at DevNexus 2024</title><link>https://blog.emecas.net/posts/2024-09-05-microprofile-booth-experience-at-devnexus-2024/</link><pubDate>Thu, 05 Sep 2024 23:01:12 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-09-05-microprofile-booth-experience-at-devnexus-2024/</guid><description><![CDATA[<p>MicroProfile Booth Experience at DevNexus 2024<br>
+<p><em>Source: starred on GitHub on 2024-10-30: <a href="https://github.com/nanoapi-io/napi" target="_blank" rel="noopener noreffer ">nanoapi-io/napi</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>MicroProfile Booth Experience at DevNexus 2024</title>
+    <link>http://localhost:1313/posts/2024-09-05-microprofile-booth-experience-at-devnexus-2024/</link>
+    <pubDate>Thu, 05 Sep 2024 23:01:12 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-09-05-microprofile-booth-experience-at-devnexus-2024/</guid>
+    <description><![CDATA[<p>MicroProfile Booth Experience at DevNexus 2024<br>
 I&rsquo;m currently serving as the Committer Representative for the MicroProfile Working Group (MPWG). At…<br>
 Article on dev.to, published on 2024-09-05, 6 min read. Tags: #development, #community, #architecture, #career.<br>
 Read it on dev.to: <a href="https://dev.to/emecas/microprofile-booth-experience-at-devnexus-2024-3jm4" target="_blank" rel="noopener noreffer ">https://dev.to/emecas/microprofile-booth-experience-at-devnexus-2024-3jm4</a></p>
 <hr>
-<p><em>Source: article on dev.to, published on 2024-09-05: <a href="https://dev.to/emecas/microprofile-booth-experience-at-devnexus-2024-3jm4" target="_blank" rel="noopener noreffer ">MicroProfile Booth Experience at DevNexus 2024</a>.</em></p>]]></description></item><item><title>adoble/adr-j</title><link>https://blog.emecas.net/posts/2024-06-13-adoble-adr-j/</link><pubDate>Thu, 13 Jun 2024 00:26:50 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-06-13-adoble-adr-j/</guid><description><![CDATA[<p>adoble/adr-j<br>
+<p><em>Source: article on dev.to, published on 2024-09-05: <a href="https://dev.to/emecas/microprofile-booth-experience-at-devnexus-2024-3jm4" target="_blank" rel="noopener noreffer ">MicroProfile Booth Experience at DevNexus 2024</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>adoble/adr-j</title>
+    <link>http://localhost:1313/posts/2024-06-13-adoble-adr-j/</link>
+    <pubDate>Thu, 13 Jun 2024 00:26:50 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-06-13-adoble-adr-j/</guid>
+    <description><![CDATA[<p>adoble/adr-j<br>
 Java based command-line tool for working with Architecture Decision Records<br>
 Java repository by adoble, created in 2017, with 70 stars and 20 forks. License: MIT. Starred on 2024-06-13.<br>
 <a href="https://github.com/adoble/adr-j" target="_blank" rel="noopener noreffer ">https://github.com/adoble/adr-j</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2024-06-13: <a href="https://github.com/adoble/adr-j" target="_blank" rel="noopener noreffer ">adoble/adr-j</a>.</em></p>]]></description></item><item><title>chanakaudaya/solution-architecture-patterns</title><link>https://blog.emecas.net/posts/2024-06-01-chanakaudaya-solution-architecture-patterns/</link><pubDate>Sat, 01 Jun 2024 15:28:29 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-06-01-chanakaudaya-solution-architecture-patterns/</guid><description><![CDATA[<p>chanakaudaya/solution-architecture-patterns<br>
+<p><em>Source: starred on GitHub on 2024-06-13: <a href="https://github.com/adoble/adr-j" target="_blank" rel="noopener noreffer ">adoble/adr-j</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>chanakaudaya/solution-architecture-patterns</title>
+    <link>http://localhost:1313/posts/2024-06-01-chanakaudaya-solution-architecture-patterns/</link>
+    <pubDate>Sat, 01 Jun 2024 15:28:29 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-06-01-chanakaudaya-solution-architecture-patterns/</guid>
+    <description><![CDATA[<p>chanakaudaya/solution-architecture-patterns<br>
 Reusable, vendor-neutral, industry-specific, vendor-specific solution architecture patterns for enterprise<br>
 Repository by chanakaudaya, created in 2019, with 3,479 stars and 674 forks. License: CC-BY-4.0. Starred on 2024-06-01.<br>
 Homepage: <a href="https://chanakaudaya.github.io/solution-architecture-patterns/" target="_blank" rel="noopener noreffer ">https://chanakaudaya.github.io/solution-architecture-patterns/</a><br>
 <a href="https://github.com/chanakaudaya/solution-architecture-patterns" target="_blank" rel="noopener noreffer ">https://github.com/chanakaudaya/solution-architecture-patterns</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2024-06-01: <a href="https://github.com/chanakaudaya/solution-architecture-patterns" target="_blank" rel="noopener noreffer ">chanakaudaya/solution-architecture-patterns</a>.</em></p>]]></description></item><item><title>Solution Architecture Patterns | solution-architecture-patterns</title><link>https://blog.emecas.net/posts/2024-06-01-solution-architecture-patterns-solution-architecture-pattern/</link><pubDate>Sat, 01 Jun 2024 15:26:53 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-06-01-solution-architecture-patterns-solution-architecture-pattern/</guid><description><![CDATA[<p>Solution Architecture Patterns | solution-architecture-patterns<br>
+<p><em>Source: starred on GitHub on 2024-06-01: <a href="https://github.com/chanakaudaya/solution-architecture-patterns" target="_blank" rel="noopener noreffer ">chanakaudaya/solution-architecture-patterns</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Solution Architecture Patterns | solution-architecture-patterns</title>
+    <link>http://localhost:1313/posts/2024-06-01-solution-architecture-patterns-solution-architecture-pattern/</link>
+    <pubDate>Sat, 01 Jun 2024 15:26:53 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-06-01-solution-architecture-patterns-solution-architecture-pattern/</guid>
+    <description><![CDATA[<p>Solution Architecture Patterns | solution-architecture-patterns<br>
 <a href="https://chanakaudaya.github.io/solution-architecture-patterns/" target="_blank" rel="noopener noreffer ">https://chanakaudaya.github.io/solution-architecture-patterns/</a> <a class="star-note-link" href="/posts/2024-06-01-chanakaudaya-solution-architecture-patterns/" title="chanakaudaya/solution-architecture-patterns: my star note">★&nbsp;star&nbsp;note</a></p>
 <p>Issue #176 in emecas/commitit, open, opened on 2024-06-01.<br>
 <a href="https://github.com/emecas/commitit/issues/176" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/176</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/176" target="_blank" rel="noopener noreffer ">#176</a> in emecas/commitit, opened on 2024-06-01.</em></p>]]></description></item><item><title>architecture-decision-record/architecture-decision-record</title><link>https://blog.emecas.net/posts/2024-05-10-architecture-decision-record-architecture-decision-record/</link><pubDate>Fri, 10 May 2024 19:52:36 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-05-10-architecture-decision-record-architecture-decision-record/</guid><description><![CDATA[<p>architecture-decision-record/architecture-decision-record<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/176" target="_blank" rel="noopener noreffer ">#176</a> in emecas/commitit, opened on 2024-06-01.</em></p>]]></description>
+</item>
+<item>
+    <title>architecture-decision-record/architecture-decision-record</title>
+    <link>http://localhost:1313/posts/2024-05-10-architecture-decision-record-architecture-decision-record/</link>
+    <pubDate>Fri, 10 May 2024 19:52:36 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-05-10-architecture-decision-record-architecture-decision-record/</guid>
+    <description><![CDATA[<p>architecture-decision-record/architecture-decision-record<br>
 Architecture decision record (ADR) examples for software planning, IT leadership, and template documentation<br>
 CSS repository by architecture-decision-record, created in 2016, with 17,446 stars and 2,822 forks. Starred on 2024-05-10.<br>
 <a href="https://github.com/architecture-decision-record/architecture-decision-record" target="_blank" rel="noopener noreffer ">https://github.com/architecture-decision-record/architecture-decision-record</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2024-05-10: <a href="https://github.com/architecture-decision-record/architecture-decision-record" target="_blank" rel="noopener noreffer ">architecture-decision-record/architecture-decision-record</a>.</em></p>]]></description></item><item><title>rohitbhardwaj/ChatGPTSoftwareArchitecture</title><link>https://blog.emecas.net/posts/2024-01-24-rohitbhardwaj-chatgptsoftwarearchitecture/</link><pubDate>Wed, 24 Jan 2024 16:58:57 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-01-24-rohitbhardwaj-chatgptsoftwarearchitecture/</guid><description><![CDATA[<p>rohitbhardwaj/ChatGPTSoftwareArchitecture<br>
+<p><em>Source: starred on GitHub on 2024-05-10: <a href="https://github.com/architecture-decision-record/architecture-decision-record" target="_blank" rel="noopener noreffer ">architecture-decision-record/architecture-decision-record</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>rohitbhardwaj/ChatGPTSoftwareArchitecture</title>
+    <link>http://localhost:1313/posts/2024-01-24-rohitbhardwaj-chatgptsoftwarearchitecture/</link>
+    <pubDate>Wed, 24 Jan 2024 16:58:57 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-01-24-rohitbhardwaj-chatgptsoftwarearchitecture/</guid>
+    <description><![CDATA[<p>rohitbhardwaj/ChatGPTSoftwareArchitecture<br>
 Revolutionizing Design—ChatGPT&rsquo;s Role in Next-Generation Software Architecture<br>
 Repository by rohitbhardwaj, created in 2024, with 12 stars and 8 forks. Starred on 2024-01-24.<br>
 <a href="https://github.com/rohitbhardwaj/ChatGPTSoftwareArchitecture" target="_blank" rel="noopener noreffer ">https://github.com/rohitbhardwaj/ChatGPTSoftwareArchitecture</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2024-01-24: <a href="https://github.com/rohitbhardwaj/ChatGPTSoftwareArchitecture" target="_blank" rel="noopener noreffer ">rohitbhardwaj/ChatGPTSoftwareArchitecture</a>.</em></p>]]></description></item><item><title>Check Hackernoon and Project That's why we decided to take a step back and really focus on software architecture. We dug deep into Hexagonal Architecture, Event Driven Architecture, and other patterns like CQRS and Event Sourcing. We also dove into Domain Driven Design and Behaviour Driven Development.</title><link>https://blog.emecas.net/posts/2023-04-24-check-hackernoon-and-project-that-s-why-we-decided-to-take-a/</link><pubDate>Mon, 24 Apr 2023 01:34:12 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-04-24-check-hackernoon-and-project-that-s-why-we-decided-to-take-a/</guid><description><![CDATA[<p>Check Hackernoon and Project That&rsquo;s why we decided to take a step back and really focus on software architecture. We dug deep into Hexagonal Architecture, Event Driven Architecture, and other patterns like CQRS and Event Sourcing. We also dove into Domain Driven Design and Behaviour Driven Development.<br>
+<p><em>Source: starred on GitHub on 2024-01-24: <a href="https://github.com/rohitbhardwaj/ChatGPTSoftwareArchitecture" target="_blank" rel="noopener noreffer ">rohitbhardwaj/ChatGPTSoftwareArchitecture</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Check Hackernoon and Project That&#39;s why we decided to take a step back and really focus on software architecture. We dug deep into Hexagonal Architecture, Event Driven Architecture, and other patterns like CQRS and Event Sourcing. We also dove into Domain Driven Design and Behaviour Driven Development.</title>
+    <link>http://localhost:1313/posts/2023-04-24-check-hackernoon-and-project-that-s-why-we-decided-to-take-a/</link>
+    <pubDate>Mon, 24 Apr 2023 01:34:12 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2023-04-24-check-hackernoon-and-project-that-s-why-we-decided-to-take-a/</guid>
+    <description><![CDATA[<p>Check Hackernoon and Project That&rsquo;s why we decided to take a step back and really focus on software architecture. We dug deep into Hexagonal Architecture, Event Driven Architecture, and other patterns like CQRS and Event Sourcing. We also dove into Domain Driven Design and Behaviour Driven Development.<br>
 <a href="https://hackernoon.com/how-to-boost-your-dev-skills-with-the-ultimate-todo-app-level-up-from-padawan-to-jedi" target="_blank" rel="noopener noreffer ">https://hackernoon.com/how-to-boost-your-dev-skills-with-the-ultimate-todo-app-level-up-from-padawan-to-jedi</a></p>
 <p>Issue #118 in emecas/commitit, open, opened on 2023-04-24.<br>
 <a href="https://github.com/emecas/commitit/issues/118" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/118</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/118" target="_blank" rel="noopener noreffer ">#118</a> in emecas/commitit, opened on 2023-04-24.</em></p>]]></description></item></channel></rss>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/118" target="_blank" rel="noopener noreffer ">#118</a> in emecas/commitit, opened on 2023-04-24.</em></p>]]></description>
+</item>
+</channel>
+</rss>

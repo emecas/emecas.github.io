@@ -1,7 +1,21 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Transportation - Tag - My Notes</title><link>https://blog.emecas.net/tags/transportation/</link><description>Transportation - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 27 Jan 2017 16:27:03 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/tags/transportation/" rel="self" type="application/rss+xml"/><item><title>Hyperloop</title><link>https://blog.emecas.net/posts/2017-01-27-hyperloop/</link><pubDate>Fri, 27 Jan 2017 16:27:03 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-01-27-hyperloop/</guid><description><![CDATA[<p>Hyperloop<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Transportation - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/transportation/</link>
+        <description>Transportation - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 27 Jan 2017 16:27:03 -0500</lastBuildDate><atom:link href="http://localhost:1313/tags/transportation/" rel="self" type="application/rss+xml" /><item>
+    <title>Hyperloop</title>
+    <link>http://localhost:1313/posts/2017-01-27-hyperloop/</link>
+    <pubDate>Fri, 27 Jan 2017 16:27:03 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-01-27-hyperloop/</guid>
+    <description><![CDATA[<p>Hyperloop<br>
 BE ANYWHERE, MOVE EVERYTHING, CONNECT EVERYONE<br>
 <a href="https://hyperloop-one.com/" target="_blank" rel="noopener noreffer ">https://hyperloop-one.com/</a></p>
 <p><a href="https://en.wikipedia.org/wiki/Hyperloop" target="_blank" rel="noopener noreffer ">https://en.wikipedia.org/wiki/Hyperloop</a><br>
 Hyperloop is a proposed mode of passenger and freight transportation that propels a pod-like vehicle through a near-vacuum tube at more than airline speed.</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/6eee5182527d9858eca9a57c313b0c99c4de3e8b" target="_blank" rel="noopener noreffer "><code>6eee518</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/6eee5182527d9858eca9a57c313b0c99c4de3e8b" target="_blank" rel="noopener noreffer "><code>6eee518</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

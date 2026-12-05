@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Retry - Tag - My Notes</title><link>https://blog.emecas.net/tags/retry/</link><description>Retry - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 28 Jun 2020 13:04:29 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/retry/" rel="self" type="application/rss+xml"/><item><title>Explore Posibilities for Keeping retry simple with: BlockingQueue or/and PriorityQueue</title><link>https://blog.emecas.net/posts/2020-06-28-explore-posibilities-for-keeping-retry-simple-with-blockingq/</link><pubDate>Sun, 28 Jun 2020 13:04:29 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-06-28-explore-posibilities-for-keeping-retry-simple-with-blockingq/</guid><description><![CDATA[<p>Explore Posibilities for Keeping retry simple with: BlockingQueue or/and PriorityQueue<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Retry - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/retry/</link>
+        <description>Retry - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 28 Jun 2020 13:04:29 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/retry/" rel="self" type="application/rss+xml" /><item>
+    <title>Explore Posibilities for Keeping retry simple with: BlockingQueue or/and PriorityQueue</title>
+    <link>http://localhost:1313/posts/2020-06-28-explore-posibilities-for-keeping-retry-simple-with-blockingq/</link>
+    <pubDate>Sun, 28 Jun 2020 13:04:29 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-06-28-explore-posibilities-for-keeping-retry-simple-with-blockingq/</guid>
+    <description><![CDATA[<p>Explore Posibilities for Keeping retry simple with: BlockingQueue or/and PriorityQueue<br>
 10 Collection classes every Java programmer should learn<br>
 1. List<br>
 2. Set<br>
@@ -15,4 +26,7 @@ learn more:<br>
 <p><a href="https://twitter.com/javinpaul/status/1276747683030425600?s=19" target="_blank" rel="noopener noreffer ">https://twitter.com/javinpaul/status/1276747683030425600?s=19</a><span class="embed embed-x">
             <span class="embed-text">10 Collection classes every Java programmer should learn<br>1. List<br>2. Set<br>3. Map<br>4. ArrayList<br>5. LinkedList<br>6. HashSet<br>7. HashMap<br>8. ConcurrentHashMap<br>9. BlockingQueue<br>10. PriorityQueue<br>learn more:https://t.co/hdDp9WdAeB #Java #programming via @javarevisited #100DaysOfCode</span>
             <span class="embed-meta">— javinpaul (@javinpaul) · June 27, 2020 · copied 2026-11-20</span>
-        </span></p>]]></description></item></channel></rss>
+        </span></p>]]></description>
+</item>
+</channel>
+</rss>

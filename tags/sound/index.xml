@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Sound - Tag - My Notes</title><link>https://blog.emecas.net/tags/sound/</link><description>Sound - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 07 Aug 2020 19:04:05 -0400</lastBuildDate><atom:link href="https://blog.emecas.net/tags/sound/" rel="self" type="application/rss+xml"/><item><title>Evostar and EvoMUSART 2021 (Sevilla, Spain)</title><link>https://blog.emecas.net/posts/2020-08-07-evostar-and-evomusart-2021-sevilla-spain/</link><pubDate>Fri, 07 Aug 2020 19:04:05 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-08-07-evostar-and-evomusart-2021-sevilla-spain/</guid><description><![CDATA[<p>Evostar and EvoMUSART 2021 (Sevilla, Spain)<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Sound - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/sound/</link>
+        <description>Sound - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 07 Aug 2020 19:04:05 -0400</lastBuildDate><atom:link href="http://localhost:1313/tags/sound/" rel="self" type="application/rss+xml" /><item>
+    <title>Evostar and EvoMUSART 2021 (Sevilla, Spain)</title>
+    <link>http://localhost:1313/posts/2020-08-07-evostar-and-evomusart-2021-sevilla-spain/</link>
+    <pubDate>Fri, 07 Aug 2020 19:04:05 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-08-07-evostar-and-evomusart-2021-sevilla-spain/</guid>
+    <description><![CDATA[<p>Evostar and EvoMUSART 2021 (Sevilla, Spain)<br>
 <a href="http://www.evostar.org/2021/important-dates/" target="_blank" rel="noopener noreffer ">http://www.evostar.org/2021/important-dates/</a></p>
 <p>Important Dates</p>
 <p>EvoApplications Special Session proposals: 10 September, 2020<br>
@@ -8,8 +19,19 @@ EvoStar Conference: 7-9 April, 2021</p>
 <a href="http://www.evostar.org/2021/evomusart/" target="_blank" rel="noopener noreffer ">http://www.evostar.org/2021/evomusart/</a></p>
 <p>Areas of Interest and Contributions</p>
 <p>Submissions should concern the use of Artificial Intelligence techniques (e.g. Evolutionary Computation, Artificial Neural Networks, Artificial Life, Machine Learning, Deep Learning, Swarm Intelligence) in the generation, analysis and interpretation of Art, Music, Design, Architecture and other artistic fields. Topics of interest include, but are not limited to:<br>
-Generation</p>]]></description></item><item><title>daaain/JSSoundRecorder</title><link>https://blog.emecas.net/posts/2018-03-26-daaain-jssoundrecorder/</link><pubDate>Mon, 26 Mar 2018 22:24:13 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-03-26-daaain-jssoundrecorder/</guid><description><![CDATA[<p>daaain/JSSoundRecorder</p>
+Generation</p>]]></description>
+</item>
+<item>
+    <title>daaain/JSSoundRecorder</title>
+    <link>http://localhost:1313/posts/2018-03-26-daaain-jssoundrecorder/</link>
+    <pubDate>Mon, 26 Mar 2018 22:24:13 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2018-03-26-daaain-jssoundrecorder/</guid>
+    <description><![CDATA[<p>daaain/JSSoundRecorder</p>
 <p>A simple JavaScript sound recorder and editor</p>
 <p>It records sound from your microphone straight in the browser, lets you edit the clips and save them as WAV files, and has a small sequencer for loops over a drone synth, using only the Web Audio API, with no server. Its author updated it in November 2025 to work with current browsers (its README).</p>
 <p>JavaScript repository by daaain, created in 2012, with 346 stars and 82 forks. License: MIT. Starred on 2018-03-26.<br>
-<a href="https://github.com/daaain/JSSoundRecorder" target="_blank" rel="noopener noreffer ">https://github.com/daaain/JSSoundRecorder</a></p>]]></description></item></channel></rss>
+<a href="https://github.com/daaain/JSSoundRecorder" target="_blank" rel="noopener noreffer ">https://github.com/daaain/JSSoundRecorder</a></p>]]></description>
+</item>
+</channel>
+</rss>

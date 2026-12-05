@@ -1,6 +1,20 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Hermes - Tag - My Notes</title><link>https://blog.emecas.net/tags/hermes/</link><description>Hermes - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 04 Dec 2026 12:56:37 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/hermes/" rel="self" type="application/rss+xml"/><item><title>EnkrateiaLucca/hermes-course</title><link>https://blog.emecas.net/posts/2026-12-04-enkrateialucca-hermes-course/</link><pubDate>Fri, 04 Dec 2026 12:56:37 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-04-enkrateialucca-hermes-course/</guid><description><![CDATA[<p>EnkrateiaLucca/hermes-course</p>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Hermes - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/hermes/</link>
+        <description>Hermes - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 04 Dec 2026 12:56:37 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/hermes/" rel="self" type="application/rss+xml" /><item>
+    <title>EnkrateiaLucca/hermes-course</title>
+    <link>http://localhost:1313/posts/2026-12-04-enkrateialucca-hermes-course/</link>
+    <pubDate>Fri, 04 Dec 2026 12:56:37 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-12-04-enkrateialucca-hermes-course/</guid>
+    <description><![CDATA[<p>EnkrateiaLucca/hermes-course</p>
 <p>Lessons of &ldquo;Local Agents with Hermes&rdquo;, a live training on Hermes Agent: <a href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener noreffer ">https://github.com/NousResearch/hermes-agent</a> <a class="star-note-link" href="/posts/2026-12-04-nousresearch-hermes-agent/" title="NousResearch/hermes-agent: my star note">★&nbsp;star&nbsp;note</a></p>
 <p>HTML repository by EnkrateiaLucca, created in 2026, with 14 stars and 10 forks. Starred on 2026-12-04.<br>
 <a href="https://github.com/EnkrateiaLucca/hermes-course" target="_blank" rel="noopener noreffer ">https://github.com/EnkrateiaLucca/hermes-course</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-12-04: <a href="https://github.com/EnkrateiaLucca/hermes-course" target="_blank" rel="noopener noreffer ">EnkrateiaLucca/hermes-course</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2026-12-04: <a href="https://github.com/EnkrateiaLucca/hermes-course" target="_blank" rel="noopener noreffer ">EnkrateiaLucca/hermes-course</a>.</em></p>]]></description>
+</item>
+</channel>
+</rss>

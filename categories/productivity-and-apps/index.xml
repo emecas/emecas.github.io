@@ -1,14 +1,41 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Productivity and Apps - Category - My Notes</title><link>https://blog.emecas.net/categories/productivity-and-apps/</link><description>Productivity and Apps - Category - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 24 Nov 2026 22:30:28 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/categories/productivity-and-apps/" rel="self" type="application/rss+xml"/><item><title>Moving from Buttercup to KeePassXC: not by choice, but by necessity</title><link>https://blog.emecas.net/posts/2026-11-24-moving-from-buttercup-to-keepassxc-not-by-choice-but-by-nece/</link><pubDate>Tue, 24 Nov 2026 22:30:28 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-24-moving-from-buttercup-to-keepassxc-not-by-choice-but-by-nece/</guid><description><![CDATA[<p>For a long time <a href="https://github.com/buttercup" target="_blank" rel="noopener noreffer ">Buttercup</a> was my password manager. It was simple,
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Productivity and Apps - Category - My Notes</title>
+        <link>http://localhost:1313/categories/productivity-and-apps/</link>
+        <description>Productivity and Apps - Category - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 24 Nov 2026 22:30:28 -0500</lastBuildDate><atom:link href="http://localhost:1313/categories/productivity-and-apps/" rel="self" type="application/rss+xml" /><item>
+    <title>Moving from Buttercup to KeePassXC: not by choice, but by necessity</title>
+    <link>http://localhost:1313/posts/2026-11-24-moving-from-buttercup-to-keepassxc-not-by-choice-but-by-nece/</link>
+    <pubDate>Tue, 24 Nov 2026 22:30:28 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-11-24-moving-from-buttercup-to-keepassxc-not-by-choice-but-by-nece/</guid>
+    <description><![CDATA[<p>For a long time <a href="https://github.com/buttercup" target="_blank" rel="noopener noreffer ">Buttercup</a> was my password manager. It was simple,
 open source, and it fit the way I worked. So when its maintainer, Perry Mitchell, announced on
 March 3, 2025 that the project was ending, it wasn&rsquo;t something I could ignore. He explained that
 since co-founder Sallar left, he had been the only active maintainer, and that the project&rsquo;s scope,
 across operating systems, mobile platforms and third-party services, with ongoing security
 requirements, was too much for one person. On June 26, 2025 the desktop app&rsquo;s repository was
-archived and is now read-only, like the rest of the project.</p>]]></description></item><item><title>Measuring and improving the quality of my notes</title><link>https://blog.emecas.net/posts/2026-11-22-measuring-and-improving-the-quality-of-my-notes/</link><pubDate>Sun, 22 Nov 2026 20:31:20 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-22-measuring-and-improving-the-quality-of-my-notes/</guid><description>&lt;p>This blog started as a text file. For more than ten years I kept short notes in one file, &lt;code>Index.txt&lt;/code>,
+archived and is now read-only, like the rest of the project.</p>]]></description>
+</item>
+<item>
+    <title>Measuring and improving the quality of my notes</title>
+    <link>http://localhost:1313/posts/2026-11-22-measuring-and-improving-the-quality-of-my-notes/</link>
+    <pubDate>Sun, 22 Nov 2026 20:31:20 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-11-22-measuring-and-improving-the-quality-of-my-notes/</guid>
+    <description><![CDATA[<p>This blog started as a text file. For more than ten years I kept short notes in one file, <code>Index.txt</code>,
 in a Git repository: a title, a link, sometimes a line or two about why it mattered. Later came notes
 from the repositories I star on GitHub, from issues I open as reminders, and from articles. Today
 there are 1,432 of them on this site, and more are coming: I have more than 20 other data sources still
-to process and include, such as bookmarks, podcast notes, notes on my favorite blogs and the books I read.&lt;/p></description></item><item><title>knlb.dev | Resisting Cognitive Surrender</title><link>https://blog.emecas.net/posts/2026-11-15-knlb-dev-resisting-cognitive-surrender/</link><pubDate>Sun, 15 Nov 2026 14:09:36 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-15-knlb-dev-resisting-cognitive-surrender/</guid><description><![CDATA[<p>knlb.dev | Resisting Cognitive Surrender<br>
+to process and include, such as bookmarks, podcast notes, notes on my favorite blogs and the books I read.</p>]]></description>
+</item>
+<item>
+    <title>knlb.dev | Resisting Cognitive Surrender</title>
+    <link>http://localhost:1313/posts/2026-11-15-knlb-dev-resisting-cognitive-surrender/</link>
+    <pubDate>Sun, 15 Nov 2026 14:09:36 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-11-15-knlb-dev-resisting-cognitive-surrender/</guid>
+    <description><![CDATA[<p>knlb.dev | Resisting Cognitive Surrender<br>
 Url: <a href="https://knlb.dev/essays/surrender" target="_blank" rel="noopener noreffer ">https://knlb.dev/essays/surrender</a></p>
 <p>Author: Kunal<br>
 Type: blogpost</p>
@@ -36,40 +63,99 @@ notes/positive_intelligence<br>
 notes/software_design<br>
 notes/how/engineer/planning<br>
 notes/writing/approaches<br>
-notes/tech_talks_ideas</p>]]></description></item><item><title>tehtbl/awesome-note-taking</title><link>https://blog.emecas.net/posts/2026-03-15-tehtbl-awesome-note-taking/</link><pubDate>Sun, 15 Mar 2026 14:19:50 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-03-15-tehtbl-awesome-note-taking/</guid><description><![CDATA[<p>tehtbl/awesome-note-taking<br>
+notes/tech_talks_ideas</p>]]></description>
+</item>
+<item>
+    <title>tehtbl/awesome-note-taking</title>
+    <link>http://localhost:1313/posts/2026-03-15-tehtbl-awesome-note-taking/</link>
+    <pubDate>Sun, 15 Mar 2026 14:19:50 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-03-15-tehtbl-awesome-note-taking/</guid>
+    <description><![CDATA[<p>tehtbl/awesome-note-taking<br>
 A curated list of 100+ awesome note-taking apps, PKM tools &amp; knowledge management software — open source and proprietary. Updated regularly.<br>
 Repository by tehtbl, created in 2020, with 1,023 stars and 176 forks. License: CC0-1.0. Starred on 2026-03-15.<br>
 <a href="https://github.com/tehtbl/awesome-note-taking" target="_blank" rel="noopener noreffer ">https://github.com/tehtbl/awesome-note-taking</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-03-15: <a href="https://github.com/tehtbl/awesome-note-taking" target="_blank" rel="noopener noreffer ">tehtbl/awesome-note-taking</a>.</em></p>]]></description></item><item><title>kanboard/kanboard</title><link>https://blog.emecas.net/posts/2026-02-19-kanboard-kanboard/</link><pubDate>Thu, 19 Feb 2026 04:28:26 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-02-19-kanboard-kanboard/</guid><description><![CDATA[<p>kanboard/kanboard<br>
+<p><em>Source: starred on GitHub on 2026-03-15: <a href="https://github.com/tehtbl/awesome-note-taking" target="_blank" rel="noopener noreffer ">tehtbl/awesome-note-taking</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>kanboard/kanboard</title>
+    <link>http://localhost:1313/posts/2026-02-19-kanboard-kanboard/</link>
+    <pubDate>Thu, 19 Feb 2026 04:28:26 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-02-19-kanboard-kanboard/</guid>
+    <description><![CDATA[<p>kanboard/kanboard<br>
 Kanban project management software<br>
 PHP repository by kanboard, created in 2014, with 9,953 stars and 2,024 forks. License: MIT. Starred on 2026-02-19.<br>
 Homepage: <a href="https://kanboard.org" target="_blank" rel="noopener noreffer ">https://kanboard.org</a><br>
 <a href="https://github.com/kanboard/kanboard" target="_blank" rel="noopener noreffer ">https://github.com/kanboard/kanboard</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-02-19: <a href="https://github.com/kanboard/kanboard" target="_blank" rel="noopener noreffer ">kanboard/kanboard</a>.</em></p>]]></description></item><item><title>AbstractSpoon ToDoList</title><link>https://blog.emecas.net/posts/2025-08-24-abstractspoon-todolist/</link><pubDate>Sun, 24 Aug 2025 15:21:22 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2025-08-24-abstractspoon-todolist/</guid><description><![CDATA[<p>AbstractSpoon ToDoList<br>
+<p><em>Source: starred on GitHub on 2026-02-19: <a href="https://github.com/kanboard/kanboard" target="_blank" rel="noopener noreffer ">kanboard/kanboard</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>AbstractSpoon ToDoList</title>
+    <link>http://localhost:1313/posts/2025-08-24-abstractspoon-todolist/</link>
+    <pubDate>Sun, 24 Aug 2025 15:21:22 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2025-08-24-abstractspoon-todolist/</guid>
+    <description><![CDATA[<p>AbstractSpoon ToDoList<br>
 <a href="http://abstractspoon.com/" target="_blank" rel="noopener noreffer ">http://abstractspoon.com/</a></p>
 <p>Issue #195 in emecas/commitit, open, opened on 2025-08-24.<br>
 <a href="https://github.com/emecas/commitit/issues/195" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/195</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/195" target="_blank" rel="noopener noreffer ">#195</a> in emecas/commitit, opened on 2025-08-24.</em></p>]]></description></item><item><title>Open Source ToDoList Alternatives: Todo List Managers</title><link>https://blog.emecas.net/posts/2025-08-24-open-source-todolist-alternatives-todo-list-managers/</link><pubDate>Sun, 24 Aug 2025 15:19:58 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2025-08-24-open-source-todolist-alternatives-todo-list-managers/</guid><description><![CDATA[<p>Open Source ToDoList Alternatives: Todo List Managers<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/195" target="_blank" rel="noopener noreffer ">#195</a> in emecas/commitit, opened on 2025-08-24.</em></p>]]></description>
+</item>
+<item>
+    <title>Open Source ToDoList Alternatives: Todo List Managers</title>
+    <link>http://localhost:1313/posts/2025-08-24-open-source-todolist-alternatives-todo-list-managers/</link>
+    <pubDate>Sun, 24 Aug 2025 15:19:58 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2025-08-24-open-source-todolist-alternatives-todo-list-managers/</guid>
+    <description><![CDATA[<p>Open Source ToDoList Alternatives: Todo List Managers<br>
 <a href="https://alternativeto.net/software/todolist/?license=opensource" target="_blank" rel="noopener noreffer ">https://alternativeto.net/software/todolist/?license=opensource</a></p>
 <p>Issue #194 in emecas/commitit, open, opened on 2025-08-24.<br>
 <a href="https://github.com/emecas/commitit/issues/194" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/194</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/194" target="_blank" rel="noopener noreffer ">#194</a> in emecas/commitit, opened on 2025-08-24.</em></p>]]></description></item><item><title>Discover 500+ open source alternatives to popular SaaS products</title><link>https://blog.emecas.net/posts/2024-05-21-discover-500-open-source-alternatives-to-popular-saas-produc/</link><pubDate>Tue, 21 May 2024 11:34:55 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-05-21-discover-500-open-source-alternatives-to-popular-saas-produc/</guid><description><![CDATA[<p>Discover 500+ open source alternatives to popular SaaS products<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/194" target="_blank" rel="noopener noreffer ">#194</a> in emecas/commitit, opened on 2025-08-24.</em></p>]]></description>
+</item>
+<item>
+    <title>Discover 500&#43; open source alternatives to popular SaaS products</title>
+    <link>http://localhost:1313/posts/2024-05-21-discover-500-open-source-alternatives-to-popular-saas-produc/</link>
+    <pubDate>Tue, 21 May 2024 11:34:55 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-05-21-discover-500-open-source-alternatives-to-popular-saas-produc/</guid>
+    <description><![CDATA[<p>Discover 500+ open source alternatives to popular SaaS products<br>
 <a href="https://www.opensourcealternative.to" target="_blank" rel="noopener noreffer ">https://www.opensourcealternative.to</a></p>
 <p>Issue #174 in emecas/commitit, open, opened on 2024-05-21.<br>
 <a href="https://github.com/emecas/commitit/issues/174" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/174</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/174" target="_blank" rel="noopener noreffer ">#174</a> in emecas/commitit, opened on 2024-05-21.</em></p>]]></description></item><item><title>The Jira Cloud platform REST API</title><link>https://blog.emecas.net/posts/2024-02-29-the-jira-cloud-platform-rest-api/</link><pubDate>Thu, 29 Feb 2024 18:42:43 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-02-29-the-jira-cloud-platform-rest-api/</guid><description><![CDATA[<p>The Jira Cloud platform REST API<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/174" target="_blank" rel="noopener noreffer ">#174</a> in emecas/commitit, opened on 2024-05-21.</em></p>]]></description>
+</item>
+<item>
+    <title>The Jira Cloud platform REST API</title>
+    <link>http://localhost:1313/posts/2024-02-29-the-jira-cloud-platform-rest-api/</link>
+    <pubDate>Thu, 29 Feb 2024 18:42:43 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-02-29-the-jira-cloud-platform-rest-api/</guid>
+    <description><![CDATA[<p>The Jira Cloud platform REST API<br>
 <a href="https://developer.atlassian.com/cloud/jira/platform/rest/v3/api-group-issue-worklogs/#api-rest-api-3-issue-issueidorkey-worklog-post" target="_blank" rel="noopener noreffer ">https://developer.atlassian.com/cloud/jira/platform/rest/v3/api-group-issue-worklogs/#api-rest-api-3-issue-issueidorkey-worklog-post</a></p>
 <p>Issue #137 in emecas/commitit, open, opened on 2024-02-29.<br>
 <a href="https://github.com/emecas/commitit/issues/137" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/137</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/137" target="_blank" rel="noopener noreffer ">#137</a> in emecas/commitit, opened on 2024-02-29.</em></p>]]></description></item><item><title>The Jira Cloud platform REST API - Issue worklogs</title><link>https://blog.emecas.net/posts/2023-11-11-the-jira-cloud-platform-rest-api-issue-worklogs/</link><pubDate>Sat, 11 Nov 2023 16:12:50 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-11-11-the-jira-cloud-platform-rest-api-issue-worklogs/</guid><description><![CDATA[<p>The Jira Cloud platform REST API - Issue worklogs<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/137" target="_blank" rel="noopener noreffer ">#137</a> in emecas/commitit, opened on 2024-02-29.</em></p>]]></description>
+</item>
+<item>
+    <title>The Jira Cloud platform REST API - Issue worklogs</title>
+    <link>http://localhost:1313/posts/2023-11-11-the-jira-cloud-platform-rest-api-issue-worklogs/</link>
+    <pubDate>Sat, 11 Nov 2023 16:12:50 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2023-11-11-the-jira-cloud-platform-rest-api-issue-worklogs/</guid>
+    <description><![CDATA[<p>The Jira Cloud platform REST API - Issue worklogs<br>
 <a href="https://developer.atlassian.com/cloud/jira/platform/rest/v3/api-group-issue-worklogs/#api-rest-api-3-worklog-list-post" target="_blank" rel="noopener noreffer ">https://developer.atlassian.com/cloud/jira/platform/rest/v3/api-group-issue-worklogs/#api-rest-api-3-worklog-list-post</a></p>
 <p>Issue #129 in emecas/commitit, open, opened on 2023-11-11.<br>
 <a href="https://github.com/emecas/commitit/issues/129" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/129</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/129" target="_blank" rel="noopener noreffer ">#129</a> in emecas/commitit, opened on 2023-11-11.</em></p>]]></description></item></channel></rss>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/129" target="_blank" rel="noopener noreffer ">#129</a> in emecas/commitit, opened on 2023-11-11.</em></p>]]></description>
+</item>
+</channel>
+</rss>

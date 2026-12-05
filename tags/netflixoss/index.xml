@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Netflixoss - Tag - My Notes</title><link>https://blog.emecas.net/tags/netflixoss/</link><description>Netflixoss - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 08 Mar 2017 16:27:05 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/tags/netflixoss/" rel="self" type="application/rss+xml"/><item><title>Netflixoss Eureka</title><link>https://blog.emecas.net/posts/2017-03-08-netflixoss-eureka/</link><pubDate>Wed, 08 Mar 2017 16:27:05 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-03-08-netflixoss-eureka/</guid><description><![CDATA[<p>Eureka</p>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Netflixoss - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/netflixoss/</link>
+        <description>Netflixoss - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 08 Mar 2017 16:27:05 -0500</lastBuildDate><atom:link href="http://localhost:1313/tags/netflixoss/" rel="self" type="application/rss+xml" /><item>
+    <title>Netflixoss Eureka</title>
+    <link>http://localhost:1313/posts/2017-03-08-netflixoss-eureka/</link>
+    <pubDate>Wed, 08 Mar 2017 16:27:05 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-03-08-netflixoss-eureka/</guid>
+    <description><![CDATA[<p>Eureka</p>
 <p>Docker image:<br>
 <a href="https://store.docker.com/community/images/netflixoss/eureka" target="_blank" rel="noopener noreffer ">https://store.docker.com/community/images/netflixoss/eureka</a></p>
 <p>docker pull netflixoss/eureka:1.3.1</p>
@@ -6,4 +17,7 @@
 <p>Running images:<br>
 <a href="https://github.com/Netflix-Skunkworks/zerotodocker/wiki/Running-the-Images" target="_blank" rel="noopener noreffer ">https://github.com/Netflix-Skunkworks/zerotodocker/wiki/Running-the-Images</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/ea2fa4a19829c830645b68496fb3c0d4935eb739" target="_blank" rel="noopener noreffer "><code>ea2fa4a</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/ea2fa4a19829c830645b68496fb3c0d4935eb739" target="_blank" rel="noopener noreffer "><code>ea2fa4a</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

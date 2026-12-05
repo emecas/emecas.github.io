@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>M-Audio49 - Tag - My Notes</title><link>https://blog.emecas.net/tags/m-audio49/</link><description>M-Audio49 - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 13 Jun 2013 16:36:54 +0200</lastBuildDate><atom:link href="https://blog.emecas.net/tags/m-audio49/" rel="self" type="application/rss+xml"/><item><title>IGNITE for M-Audio49</title><link>https://blog.emecas.net/posts/2013-06-13-ignite-for-m-audio49/</link><pubDate>Thu, 13 Jun 2013 16:36:54 +0200</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-06-13-ignite-for-m-audio49/</guid><description><![CDATA[<p>IGNITE for M-Audio49<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>M-Audio49 - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/m-audio49/</link>
+        <description>M-Audio49 - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 13 Jun 2013 16:36:54 &#43;0200</lastBuildDate><atom:link href="http://localhost:1313/tags/m-audio49/" rel="self" type="application/rss+xml" /><item>
+    <title>IGNITE for M-Audio49</title>
+    <link>http://localhost:1313/posts/2013-06-13-ignite-for-m-audio49/</link>
+    <pubDate>Thu, 13 Jun 2013 16:36:54 &#43;0200</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2013-06-13-ignite-for-m-audio49/</guid>
+    <description><![CDATA[<p>IGNITE for M-Audio49<br>
 <del>http://www.m-audio.com/products/en_us/AxiomPro49.html</del><sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup><br>
 <del>http://www.airmusictech.com/product/ignite</del><sup id="fnref:2"><a href="#fn:2" class="footnote-ref" role="doc-noteref">2</a></sup><br>
 <del>http://www.airmusictech.com/download-ignite</del><sup id="fnref:3"><a href="#fn:3" class="footnote-ref" role="doc-noteref">3</a></sup></p>
@@ -17,4 +28,7 @@
 <p>Link found broken on 2026-11-27.&#160;<a href="#fnref:3" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
 </li>
 </ol>
-</div>]]></description></item></channel></rss>
+</div>]]></description>
+</item>
+</channel>
+</rss>

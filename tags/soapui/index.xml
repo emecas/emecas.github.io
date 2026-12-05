@@ -1,10 +1,29 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Soapui - Tag - My Notes</title><link>https://blog.emecas.net/tags/soapui/</link><description>Soapui - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 23 Jun 2020 13:44:26 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/soapui/" rel="self" type="application/rss+xml"/><item><title>SmartBear/soapui</title><link>https://blog.emecas.net/posts/2020-06-23-smartbear-soapui/</link><pubDate>Tue, 23 Jun 2020 13:44:26 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-06-23-smartbear-soapui/</guid><description><![CDATA[<p>SmartBear/soapui<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Soapui - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/soapui/</link>
+        <description>Soapui - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 23 Jun 2020 13:44:26 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/soapui/" rel="self" type="application/rss+xml" /><item>
+    <title>SmartBear/soapui</title>
+    <link>http://localhost:1313/posts/2020-06-23-smartbear-soapui/</link>
+    <pubDate>Tue, 23 Jun 2020 13:44:26 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-06-23-smartbear-soapui/</guid>
+    <description><![CDATA[<p>SmartBear/soapui<br>
 SoapUI is a free and open source cross-platform functional testing solution for APIs and web services.<br>
 Java repository by SmartBear, created in 2012, with 1,720 stars and 631 forks. Starred on 2020-06-23.<br>
 Homepage: <a href="http://www.soapui.org" target="_blank" rel="noopener noreffer ">http://www.soapui.org</a><br>
 <a href="https://github.com/SmartBear/soapui" target="_blank" rel="noopener noreffer ">https://github.com/SmartBear/soapui</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-06-23: <a href="https://github.com/SmartBear/soapui" target="_blank" rel="noopener noreffer ">SmartBear/soapui</a>.</em></p>]]></description></item><item><title>SoapUI</title><link>https://blog.emecas.net/posts/2020-06-22-soapui/</link><pubDate>Mon, 22 Jun 2020 19:36:20 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-06-22-soapui/</guid><description><![CDATA[<p>SoapUI<br>
+<p><em>Source: starred on GitHub on 2020-06-23: <a href="https://github.com/SmartBear/soapui" target="_blank" rel="noopener noreffer ">SmartBear/soapui</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>SoapUI</title>
+    <link>http://localhost:1313/posts/2020-06-22-soapui/</link>
+    <pubDate>Mon, 22 Jun 2020 19:36:20 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-06-22-soapui/</guid>
+    <description><![CDATA[<p>SoapUI<br>
 <a href="https://www.soapui.org/" target="_blank" rel="noopener noreffer ">https://www.soapui.org/</a><br>
 Build Better | Test Smarter<br>
 The Most Advanced REST, SOAP and GraphQL<br>
@@ -12,7 +31,15 @@ API Testing Tool in the World<br>
 Get the open source version of the most widely used API testing tool in the world. Read about the latest release</p>
 <p>github: <a href="https://github.com/SmartBear/soapui" target="_blank" rel="noopener noreffer ">https://github.com/SmartBear/soapui</a> <a class="star-note-link" href="/posts/2020-06-23-smartbear-soapui/" title="SmartBear/soapui: my star note">★&nbsp;star&nbsp;note</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/fe1ac6b775142c661820cd1a9fd4d4efaa92a514" target="_blank" rel="noopener noreffer "><code>fe1ac6b</code></a> in My-Notes.</em></p>]]></description></item><item><title>SoapUI, Insomnia, HTTPie 3 Open Source REST API Testing tools</title><link>https://blog.emecas.net/posts/2018-02-14-soapui-insomnia-httpie-3-open-source-rest-api-testing-tools/</link><pubDate>Wed, 14 Feb 2018 14:55:35 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-02-14-soapui-insomnia-httpie-3-open-source-rest-api-testing-tools/</guid><description><![CDATA[<p>SoapUI<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/fe1ac6b775142c661820cd1a9fd4d4efaa92a514" target="_blank" rel="noopener noreffer "><code>fe1ac6b</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>SoapUI, Insomnia, HTTPie 3 Open Source REST API Testing tools</title>
+    <link>http://localhost:1313/posts/2018-02-14-soapui-insomnia-httpie-3-open-source-rest-api-testing-tools/</link>
+    <pubDate>Wed, 14 Feb 2018 14:55:35 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2018-02-14-soapui-insomnia-httpie-3-open-source-rest-api-testing-tools/</guid>
+    <description><![CDATA[<p>SoapUI<br>
 <a href="https://www.soapui.org/" target="_blank" rel="noopener noreffer ">https://www.soapui.org/</a><br>
 Build Better | Test Smarter<br>
 The Most Advanced REST &amp; SOAP Testing Tool in the World</p>
@@ -24,4 +51,7 @@ Powerful HTTP toolbelt, in one intuitive app<br>
 Free and open source on Mac, Windows, and Linux</p>
 <p>HTTPie<br>
 <a href="https://httpie.org/" target="_blank" rel="noopener noreffer ">https://httpie.org/</a><br>
-HTTPie consists of a single http command designed for painless debugging and interaction with HTTP servers, RESTful APIs, and web services:</p>]]></description></item></channel></rss>
+HTTPie consists of a single http command designed for painless debugging and interaction with HTTP servers, RESTful APIs, and web services:</p>]]></description>
+</item>
+</channel>
+</rss>

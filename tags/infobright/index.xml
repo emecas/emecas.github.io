@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Infobright - Tag - My Notes</title><link>https://blog.emecas.net/tags/infobright/</link><description>Infobright - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 21 May 2013 12:55:47 +0200</lastBuildDate><atom:link href="https://blog.emecas.net/tags/infobright/" rel="self" type="application/rss+xml"/><item><title>Infobright</title><link>https://blog.emecas.net/posts/2013-05-21-infobright/</link><pubDate>Tue, 21 May 2013 12:55:47 +0200</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-05-21-infobright/</guid><description><![CDATA[<p>Infobright Community Edition (ICE)<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Infobright - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/infobright/</link>
+        <description>Infobright - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 21 May 2013 12:55:47 &#43;0200</lastBuildDate><atom:link href="http://localhost:1313/tags/infobright/" rel="self" type="application/rss+xml" /><item>
+    <title>Infobright</title>
+    <link>http://localhost:1313/posts/2013-05-21-infobright/</link>
+    <pubDate>Tue, 21 May 2013 12:55:47 &#43;0200</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2013-05-21-infobright/</guid>
+    <description><![CDATA[<p>Infobright Community Edition (ICE)<br>
 The Open-Source Database for Ad hoc Analytics<br>
 <a href="http://www.infobright.org/" target="_blank" rel="noopener noreffer ">http://www.infobright.org/</a><br>
 Forums<br>
@@ -7,4 +18,7 @@ Forums<br>
 Hadoop &amp; Distributed Load Processor (DLP)<br>
 <a href="http://www.infobright.org/Forums/viewthread/3298/" target="_blank" rel="noopener noreffer ">http://www.infobright.org/Forums/viewthread/3298/</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/1b11eb4962cc3eb52837067464810c14d198c658" target="_blank" rel="noopener noreffer "><code>1b11eb4</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/1b11eb4962cc3eb52837067464810c14d198c658" target="_blank" rel="noopener noreffer "><code>1b11eb4</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

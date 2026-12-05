@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Remote-Friendly - Tag - My Notes</title><link>https://blog.emecas.net/tags/remote-friendly/</link><description>Remote-Friendly - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 10 Aug 2018 15:17:15 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/remote-friendly/" rel="self" type="application/rss+xml"/><item><title>remoteintech/remote-jobs</title><link>https://blog.emecas.net/posts/2018-08-10-remoteintech-remote-jobs/</link><pubDate>Fri, 10 Aug 2018 15:17:15 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-08-10-remoteintech-remote-jobs/</guid><description><![CDATA[<p>remoteintech/remote-jobs</p>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Remote-Friendly - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/remote-friendly/</link>
+        <description>Remote-Friendly - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 10 Aug 2018 15:17:15 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/remote-friendly/" rel="self" type="application/rss+xml" /><item>
+    <title>remoteintech/remote-jobs</title>
+    <link>http://localhost:1313/posts/2018-08-10-remoteintech-remote-jobs/</link>
+    <pubDate>Fri, 10 Aug 2018 15:17:15 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2018-08-10-remoteintech-remote-jobs/</guid>
+    <description><![CDATA[<p>remoteintech/remote-jobs</p>
 <p><a class="note-image note-image-logo" href="https://remoteintech.company/" title="https://remoteintech.company/"></a></p>
 <p>Source for remoteintech.company — a community-maintained directory of remote-friendly tech companies</p>
 <p>Each company in the directory is a Markdown file in this repository, added through a pull request that a bot checks; the site is built with Eleventy (its README).</p>
@@ -6,4 +17,7 @@
 Homepage: <a href="https://remoteintech.company/?utm_campaign=GitHub&#43;bio&amp;utm_source=github&amp;utm_medium=bio&amp;utm_content=textlink" target="_blank" rel="noopener noreffer ">https://remoteintech.company/?utm_campaign=GitHub+bio&utm_source=github&utm_medium=bio&utm_content=textlink</a><br>
 <a href="https://github.com/remoteintech/remote-jobs" target="_blank" rel="noopener noreffer ">https://github.com/remoteintech/remote-jobs</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2018-08-10: <a href="https://github.com/remoteintech/remote-jobs" target="_blank" rel="noopener noreffer ">remoteintech/remote-jobs</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2018-08-10: <a href="https://github.com/remoteintech/remote-jobs" target="_blank" rel="noopener noreffer ">remoteintech/remote-jobs</a>.</em></p>]]></description>
+</item>
+</channel>
+</rss>

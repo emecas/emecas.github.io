@@ -1,6 +1,20 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Orion - Tag - My Notes</title><link>https://blog.emecas.net/tags/orion/</link><description>Orion - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 21 Apr 2016 04:39:36 +0200</lastBuildDate><atom:link href="https://blog.emecas.net/tags/orion/" rel="self" type="application/rss+xml"/><item><title>ORION PROJECT ECLIPSE</title><link>https://blog.emecas.net/posts/2016-04-21-orion-project-eclipse/</link><pubDate>Thu, 21 Apr 2016 04:39:36 +0200</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2016-04-21-orion-project-eclipse/</guid><description><![CDATA[<p>ORION<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Orion - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/orion/</link>
+        <description>Orion - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 21 Apr 2016 04:39:36 &#43;0200</lastBuildDate><atom:link href="http://localhost:1313/tags/orion/" rel="self" type="application/rss+xml" /><item>
+    <title>ORION PROJECT ECLIPSE</title>
+    <link>http://localhost:1313/posts/2016-04-21-orion-project-eclipse/</link>
+    <pubDate>Thu, 21 Apr 2016 04:39:36 &#43;0200</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2016-04-21-orion-project-eclipse/</guid>
+    <description><![CDATA[<p>ORION<br>
 <del>https://orionhub.org/</del><sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup><br>
 A modern, open source software development environment that runs in the cloud.<br>
 Eclipse Orion was a development environment in the browser: an editor and tools written in JavaScript, for developing for the web in the web, with orionhub.org as its home (in 2016 eclipse.org/orion moved there). The Eclipse project is archived, its code is read-only on GitHub, and orionhub.org now belongs to an unrelated blog.<br>
 Archived copy (2016-04-22): <a href="http://web.archive.org/web/20160422025610/https://orionhub.org/" target="_blank" rel="noopener noreffer ">http://web.archive.org/web/20160422025610/https://orionhub.org/</a><br>
-The Eclipse project: <a href="https://projects.eclipse.org/projects/ecd.orion" target="_blank" rel="noopener noreffer ">https://projects.eclipse.org/projects/ecd.orion</a></p>]]></description></item></channel></rss>
+The Eclipse project: <a href="https://projects.eclipse.org/projects/ecd.orion" target="_blank" rel="noopener noreffer ">https://projects.eclipse.org/projects/ecd.orion</a></p>]]></description>
+</item>
+</channel>
+</rss>

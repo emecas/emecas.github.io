@@ -1,4 +1,18 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>What-Have-You-Tried - Tag - My Notes</title><link>https://blog.emecas.net/tags/what-have-you-tried/</link><description>What-Have-You-Tried - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 12 Mar 2013 03:06:09 +0100</lastBuildDate><atom:link href="https://blog.emecas.net/tags/what-have-you-tried/" rel="self" type="application/rss+xml"/><item><title>What have you tried? (Matt Gemmell, 2008)</title><link>https://blog.emecas.net/posts/2013-03-12-new-link/</link><pubDate>Tue, 12 Mar 2013 03:06:09 +0100</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-03-12-new-link/</guid><description><![CDATA[<p>What have you tried?<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>What-Have-You-Tried - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/what-have-you-tried/</link>
+        <description>What-Have-You-Tried - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 12 Mar 2013 03:06:09 &#43;0100</lastBuildDate><atom:link href="http://localhost:1313/tags/what-have-you-tried/" rel="self" type="application/rss+xml" /><item>
+    <title>What have you tried? (Matt Gemmell, 2008)</title>
+    <link>http://localhost:1313/posts/2013-03-12-new-link/</link>
+    <pubDate>Tue, 12 Mar 2013 03:06:09 &#43;0100</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2013-03-12-new-link/</guid>
+    <description><![CDATA[<p>What have you tried?<br>
 Matt Gemmell&rsquo;s essay (2008-12-08) on asking other developers for help: be ready to answer &ldquo;What have you tried?&rdquo;, because asking for finished code is not problem solving, and willingness to learn is what earns help. whathaveyoutried.com was a short address for it (in 2012 it redirected to the essay). Both addresses have moved on: mattgemmell.com now leads to his books, and whathaveyoutried.com is a parked domain.<br>
 <del>http://mattgemmell.com/2008/12/08/what-have-you-tried/</del><sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup><br>
-Archived copy (2013-03-11): <a href="http://web.archive.org/web/20130311222449/http://mattgemmell.com/2008/12/08/what-have-you-tried/" target="_blank" rel="noopener noreffer ">http://web.archive.org/web/20130311222449/http://mattgemmell.com/2008/12/08/what-have-you-tried/</a></p>]]></description></item></channel></rss>
+Archived copy (2013-03-11): <a href="http://web.archive.org/web/20130311222449/http://mattgemmell.com/2008/12/08/what-have-you-tried/" target="_blank" rel="noopener noreffer ">http://web.archive.org/web/20130311222449/http://mattgemmell.com/2008/12/08/what-have-you-tried/</a></p>]]></description>
+</item>
+</channel>
+</rss>

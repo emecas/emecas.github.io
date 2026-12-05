@@ -1,47 +1,130 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Software Architecture - Category - My Notes</title><link>https://blog.emecas.net/categories/software-architecture/</link><description>Software Architecture - Category - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 14 Sep 2026 13:59:10 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/categories/software-architecture/" rel="self" type="application/rss+xml"/><item><title>thangchung/clean-architecture-dotnet</title><link>https://blog.emecas.net/posts/2026-09-14-thangchung-clean-architecture-dotnet/</link><pubDate>Mon, 14 Sep 2026 13:59:10 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-09-14-thangchung-clean-architecture-dotnet/</guid><description><![CDATA[<p>thangchung/clean-architecture-dotnet<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Software Architecture - Category - My Notes</title>
+        <link>http://localhost:1313/categories/software-architecture/</link>
+        <description>Software Architecture - Category - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 14 Sep 2026 13:59:10 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/categories/software-architecture/" rel="self" type="application/rss+xml" /><item>
+    <title>thangchung/clean-architecture-dotnet</title>
+    <link>http://localhost:1313/posts/2026-09-14-thangchung-clean-architecture-dotnet/</link>
+    <pubDate>Mon, 14 Sep 2026 13:59:10 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-09-14-thangchung-clean-architecture-dotnet/</guid>
+    <description><![CDATA[<p>thangchung/clean-architecture-dotnet<br>
 🕸 Yet Another .NET Clean Architecture, but for Microservices project. It uses Minimal Clean Architecture with DDD-lite, CQRS-lite, and just enough Cloud-native patterns apply on the simple eCommerce sample and run on Tye with Dapr extension 🍻<br>
 C# repository by thangchung, created in 2021, with 1,363 stars and 288 forks. License: MIT. Starred on 2026-09-14.<br>
 <a href="https://github.com/thangchung/clean-architecture-dotnet" target="_blank" rel="noopener noreffer ">https://github.com/thangchung/clean-architecture-dotnet</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-09-14: <a href="https://github.com/thangchung/clean-architecture-dotnet" target="_blank" rel="noopener noreffer ">thangchung/clean-architecture-dotnet</a>.</em></p>]]></description></item><item><title>About the OMG System Modeling Language Specification Version 2.0 beta 2</title><link>https://blog.emecas.net/posts/2025-02-25-about-the-omg-system-modeling-language-specification-version/</link><pubDate>Tue, 25 Feb 2025 13:55:20 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2025-02-25-about-the-omg-system-modeling-language-specification-version/</guid><description><![CDATA[<p>About the OMG System Modeling Language Specification Version 2.0 beta 2<br>
+<p><em>Source: starred on GitHub on 2026-09-14: <a href="https://github.com/thangchung/clean-architecture-dotnet" target="_blank" rel="noopener noreffer ">thangchung/clean-architecture-dotnet</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>About the OMG System Modeling Language Specification Version 2.0 beta 2</title>
+    <link>http://localhost:1313/posts/2025-02-25-about-the-omg-system-modeling-language-specification-version/</link>
+    <pubDate>Tue, 25 Feb 2025 13:55:20 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2025-02-25-about-the-omg-system-modeling-language-specification-version/</guid>
+    <description><![CDATA[<p>About the OMG System Modeling Language Specification Version 2.0 beta 2<br>
 <a href="https://www.omg.org/spec/SysML" target="_blank" rel="noopener noreffer ">https://www.omg.org/spec/SysML</a></p>
 <p>Issue #190 in emecas/commitit, open, opened on 2025-02-25.<br>
 <a href="https://github.com/emecas/commitit/issues/190" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/190</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/190" target="_blank" rel="noopener noreffer ">#190</a> in emecas/commitit, opened on 2025-02-25.</em></p>]]></description></item><item><title>About the Unified Modeling Language Specification Version 2.5.1</title><link>https://blog.emecas.net/posts/2025-02-25-about-the-unified-modeling-language-specification-version-2/</link><pubDate>Tue, 25 Feb 2025 13:53:27 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2025-02-25-about-the-unified-modeling-language-specification-version-2/</guid><description><![CDATA[<p>About the Unified Modeling Language Specification Version 2.5.1<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/190" target="_blank" rel="noopener noreffer ">#190</a> in emecas/commitit, opened on 2025-02-25.</em></p>]]></description>
+</item>
+<item>
+    <title>About the Unified Modeling Language Specification Version 2.5.1</title>
+    <link>http://localhost:1313/posts/2025-02-25-about-the-unified-modeling-language-specification-version-2/</link>
+    <pubDate>Tue, 25 Feb 2025 13:53:27 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2025-02-25-about-the-unified-modeling-language-specification-version-2/</guid>
+    <description><![CDATA[<p>About the Unified Modeling Language Specification Version 2.5.1<br>
 <a href="https://www.omg.org/spec/UML" target="_blank" rel="noopener noreffer ">https://www.omg.org/spec/UML</a></p>
 <p>Issue #189 in emecas/commitit, open, opened on 2025-02-25.<br>
 <a href="https://github.com/emecas/commitit/issues/189" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/189</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/189" target="_blank" rel="noopener noreffer ">#189</a> in emecas/commitit, opened on 2025-02-25.</em></p>]]></description></item><item><title>The Limits of SysML v1 and how SysML v2 addresses them (2) | KnowGravity</title><link>https://blog.emecas.net/posts/2025-02-23-the-limits-of-sysml-v1-and-how-sysml-v2-addresses-them-2-kno/</link><pubDate>Sun, 23 Feb 2025 20:16:25 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2025-02-23-the-limits-of-sysml-v1-and-how-sysml-v2-addresses-them-2-kno/</guid><description><![CDATA[<p>The Limits of SysML v1 and how SysML v2 addresses them (2) | KnowGravity<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/189" target="_blank" rel="noopener noreffer ">#189</a> in emecas/commitit, opened on 2025-02-25.</em></p>]]></description>
+</item>
+<item>
+    <title>The Limits of SysML v1 and how SysML v2 addresses them (2) | KnowGravity</title>
+    <link>http://localhost:1313/posts/2025-02-23-the-limits-of-sysml-v1-and-how-sysml-v2-addresses-them-2-kno/</link>
+    <pubDate>Sun, 23 Feb 2025 20:16:25 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2025-02-23-the-limits-of-sysml-v1-and-how-sysml-v2-addresses-them-2-kno/</guid>
+    <description><![CDATA[<p>The Limits of SysML v1 and how SysML v2 addresses them (2) | KnowGravity<br>
 <a href="https://www.knowgravity.com/the-limits-of-sysml-v1-and-how-sysml-v2-addresses-them-2" target="_blank" rel="noopener noreffer ">https://www.knowgravity.com/the-limits-of-sysml-v1-and-how-sysml-v2-addresses-them-2</a></p>
 <p>Issue #188 in emecas/commitit, open, opened on 2025-02-23.<br>
 <a href="https://github.com/emecas/commitit/issues/188" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/188</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/188" target="_blank" rel="noopener noreffer ">#188</a> in emecas/commitit, opened on 2025-02-23.</em></p>]]></description></item><item><title>nilbuild/design-patterns-for-humans</title><link>https://blog.emecas.net/posts/2025-02-19-nilbuild-design-patterns-for-humans/</link><pubDate>Wed, 19 Feb 2025 01:52:55 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2025-02-19-nilbuild-design-patterns-for-humans/</guid><description><![CDATA[<p>nilbuild/design-patterns-for-humans<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/188" target="_blank" rel="noopener noreffer ">#188</a> in emecas/commitit, opened on 2025-02-23.</em></p>]]></description>
+</item>
+<item>
+    <title>nilbuild/design-patterns-for-humans</title>
+    <link>http://localhost:1313/posts/2025-02-19-nilbuild-design-patterns-for-humans/</link>
+    <pubDate>Wed, 19 Feb 2025 01:52:55 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2025-02-19-nilbuild-design-patterns-for-humans/</guid>
+    <description><![CDATA[<p>nilbuild/design-patterns-for-humans<br>
 An ultra-simplified explanation to design patterns<br>
 Repository by nilbuild, created in 2017, with 48,944 stars and 5,572 forks. Starred on 2025-02-19.<br>
 <a href="https://github.com/nilbuild/design-patterns-for-humans" target="_blank" rel="noopener noreffer ">https://github.com/nilbuild/design-patterns-for-humans</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2025-02-19: <a href="https://github.com/nilbuild/design-patterns-for-humans" target="_blank" rel="noopener noreffer ">nilbuild/design-patterns-for-humans</a>.</em></p>]]></description></item><item><title>[Conf][Session][JavaZone] Offline-first Architecture - How to survive without internet? Ref: https://www.i-programmer.info/news/80-java/17575-javazone-the-conference-we-missed-.html</title><link>https://blog.emecas.net/posts/2024-11-03-conf-session-javazone-offline-first-architecture-how-to-surv/</link><pubDate>Sun, 03 Nov 2024 12:29:28 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-11-03-conf-session-javazone-offline-first-architecture-how-to-surv/</guid><description><![CDATA[<p>[Conf][Session][JavaZone] Offline-first Architecture - How to survive without internet? Ref: <a href="https://www.i-programmer.info/news/80-java/17575-javazone-the-conference-we-missed-.html" target="_blank" rel="noopener noreffer ">https://www.i-programmer.info/news/80-java/17575-javazone-the-conference-we-missed-.html</a><br>
-What is and why use a offline-first architecture, a design principle which assumes the lack of internet connectivity as the default state in software development. At Iprogrammer we&rsquo;ve looked at local first applications in the past, explaining their use cases, like in &ldquo;TinyBase And The Local First Movement&rdquo;, a in-memory reactive tabular data store&quot;. We pondered &ldquo;What&rsquo;s the deal with that kind of Store?&rdquo;. The answer is that :</p>]]></description></item><item><title>adoble/adr-j</title><link>https://blog.emecas.net/posts/2024-06-13-adoble-adr-j/</link><pubDate>Thu, 13 Jun 2024 00:26:50 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-06-13-adoble-adr-j/</guid><description><![CDATA[<p>adoble/adr-j<br>
+<p><em>Source: starred on GitHub on 2025-02-19: <a href="https://github.com/nilbuild/design-patterns-for-humans" target="_blank" rel="noopener noreffer ">nilbuild/design-patterns-for-humans</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>[Conf][Session][JavaZone] Offline-first Architecture - How to survive without internet? Ref: https://www.i-programmer.info/news/80-java/17575-javazone-the-conference-we-missed-.html</title>
+    <link>http://localhost:1313/posts/2024-11-03-conf-session-javazone-offline-first-architecture-how-to-surv/</link>
+    <pubDate>Sun, 03 Nov 2024 12:29:28 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-11-03-conf-session-javazone-offline-first-architecture-how-to-surv/</guid>
+    <description><![CDATA[<p>[Conf][Session][JavaZone] Offline-first Architecture - How to survive without internet? Ref: <a href="https://www.i-programmer.info/news/80-java/17575-javazone-the-conference-we-missed-.html" target="_blank" rel="noopener noreffer ">https://www.i-programmer.info/news/80-java/17575-javazone-the-conference-we-missed-.html</a><br>
+What is and why use a offline-first architecture, a design principle which assumes the lack of internet connectivity as the default state in software development. At Iprogrammer we&rsquo;ve looked at local first applications in the past, explaining their use cases, like in &ldquo;TinyBase And The Local First Movement&rdquo;, a in-memory reactive tabular data store&quot;. We pondered &ldquo;What&rsquo;s the deal with that kind of Store?&rdquo;. The answer is that :</p>]]></description>
+</item>
+<item>
+    <title>adoble/adr-j</title>
+    <link>http://localhost:1313/posts/2024-06-13-adoble-adr-j/</link>
+    <pubDate>Thu, 13 Jun 2024 00:26:50 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-06-13-adoble-adr-j/</guid>
+    <description><![CDATA[<p>adoble/adr-j<br>
 Java based command-line tool for working with Architecture Decision Records<br>
 Java repository by adoble, created in 2017, with 70 stars and 20 forks. License: MIT. Starred on 2024-06-13.<br>
 <a href="https://github.com/adoble/adr-j" target="_blank" rel="noopener noreffer ">https://github.com/adoble/adr-j</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2024-06-13: <a href="https://github.com/adoble/adr-j" target="_blank" rel="noopener noreffer ">adoble/adr-j</a>.</em></p>]]></description></item><item><title>Solution Architecture Patterns | solution-architecture-patterns</title><link>https://blog.emecas.net/posts/2024-06-01-solution-architecture-patterns-solution-architecture-pattern/</link><pubDate>Sat, 01 Jun 2024 15:26:53 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-06-01-solution-architecture-patterns-solution-architecture-pattern/</guid><description><![CDATA[<p>Solution Architecture Patterns | solution-architecture-patterns<br>
+<p><em>Source: starred on GitHub on 2024-06-13: <a href="https://github.com/adoble/adr-j" target="_blank" rel="noopener noreffer ">adoble/adr-j</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Solution Architecture Patterns | solution-architecture-patterns</title>
+    <link>http://localhost:1313/posts/2024-06-01-solution-architecture-patterns-solution-architecture-pattern/</link>
+    <pubDate>Sat, 01 Jun 2024 15:26:53 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-06-01-solution-architecture-patterns-solution-architecture-pattern/</guid>
+    <description><![CDATA[<p>Solution Architecture Patterns | solution-architecture-patterns<br>
 <a href="https://chanakaudaya.github.io/solution-architecture-patterns/" target="_blank" rel="noopener noreffer ">https://chanakaudaya.github.io/solution-architecture-patterns/</a> <a class="star-note-link" href="/posts/2024-06-01-chanakaudaya-solution-architecture-patterns/" title="chanakaudaya/solution-architecture-patterns: my star note">★&nbsp;star&nbsp;note</a></p>
 <p>Issue #176 in emecas/commitit, open, opened on 2024-06-01.<br>
 <a href="https://github.com/emecas/commitit/issues/176" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/176</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/176" target="_blank" rel="noopener noreffer ">#176</a> in emecas/commitit, opened on 2024-06-01.</em></p>]]></description></item><item><title>adr-viewer</title><link>https://blog.emecas.net/posts/2024-05-14-adr-viewer/</link><pubDate>Tue, 14 May 2024 12:13:58 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-05-14-adr-viewer/</guid><description><![CDATA[<p>adr-viewer<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/176" target="_blank" rel="noopener noreffer ">#176</a> in emecas/commitit, opened on 2024-06-01.</em></p>]]></description>
+</item>
+<item>
+    <title>adr-viewer</title>
+    <link>http://localhost:1313/posts/2024-05-14-adr-viewer/</link>
+    <pubDate>Tue, 14 May 2024 12:13:58 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-05-14-adr-viewer/</guid>
+    <description><![CDATA[<p>adr-viewer<br>
 Generate easy-to-read web pages for your Architecture Decision Records<br>
 <a href="https://formulae.brew.sh/formula/adr-viewer" target="_blank" rel="noopener noreffer ">https://formulae.brew.sh/formula/adr-viewer</a><br>
 repo: <a href="https://github.com/mrwilson/adr-viewer" target="_blank" rel="noopener noreffer ">https://github.com/mrwilson/adr-viewer</a><br>
 demo: <a href="https://mrwilson.github.io/adr-viewer/index.html" target="_blank" rel="noopener noreffer ">https://mrwilson.github.io/adr-viewer/index.html</a></p>
 <p>Ref: in <a href="https://formulae.brew.sh/formula/" target="_blank" rel="noopener noreffer ">https://formulae.brew.sh/formula/</a> index</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/ed9f24c0d047a498fd2d537a0dca09f285816802" target="_blank" rel="noopener noreffer "><code>ed9f24c</code></a> in My-Notes.</em></p>]]></description></item><item><title>adr-tools</title><link>https://blog.emecas.net/posts/2024-05-11-adr-tools/</link><pubDate>Sat, 11 May 2024 21:06:37 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-05-11-adr-tools/</guid><description><![CDATA[<p>adr-tools<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/ed9f24c0d047a498fd2d537a0dca09f285816802" target="_blank" rel="noopener noreffer "><code>ed9f24c</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>adr-tools</title>
+    <link>http://localhost:1313/posts/2024-05-11-adr-tools/</link>
+    <pubDate>Sat, 11 May 2024 21:06:37 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-05-11-adr-tools/</guid>
+    <description><![CDATA[<p>adr-tools<br>
 CLI tool for working with Architecture Decision Records<br>
 Keeps a project&rsquo;s architecture decisions as numbered Markdown files (in <code>doc/adr</code> by default), with commands to create them and to supersede earlier ones.<br>
 <a href="https://formulae.brew.sh/formula/adr-tools" target="_blank" rel="noopener noreffer ">https://formulae.brew.sh/formula/adr-tools</a><br>
@@ -56,4 +139,7 @@ repo : <a href="https://github.com/npryce/adr-tools" target="_blank" rel="noopen
 <p>Originally linked as <a href="https://github.com/joelparkerhenderson/architecture-decision-record/issues/51#issuecomment-944221133" target="_blank" rel="noopener noreffer ">https://github.com/joelparkerhenderson/architecture-decision-record/issues/51#issuecomment-944221133</a>.&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
 </li>
 </ol>
-</div>]]></description></item></channel></rss>
+</div>]]></description>
+</item>
+</channel>
+</rss>

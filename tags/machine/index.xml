@@ -1,60 +1,146 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Machine - Tag - My Notes</title><link>https://blog.emecas.net/tags/machine/</link><description>Machine - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 14 Dec 2025 11:04:52 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/machine/" rel="self" type="application/rss+xml"/><item><title>harvard-edge/cs249r_book</title><link>https://blog.emecas.net/posts/2025-12-14-harvard-edge-cs249r-book/</link><pubDate>Sun, 14 Dec 2025 11:04:52 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2025-12-14-harvard-edge-cs249r-book/</guid><description><![CDATA[<p>harvard-edge/cs249r_book<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Machine - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/machine/</link>
+        <description>Machine - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 14 Dec 2025 11:04:52 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/machine/" rel="self" type="application/rss+xml" /><item>
+    <title>harvard-edge/cs249r_book</title>
+    <link>http://localhost:1313/posts/2025-12-14-harvard-edge-cs249r-book/</link>
+    <pubDate>Sun, 14 Dec 2025 11:04:52 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2025-12-14-harvard-edge-cs249r-book/</guid>
+    <description><![CDATA[<p>harvard-edge/cs249r_book<br>
 Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI (Vols I–IV) • Harvard CS249r | <a href="https://mlsysbook.ai" target="_blank" rel="noopener noreffer ">https://mlsysbook.ai</a><br>
 Python repository by harvard-edge, created in 2023, with 30,132 stars and 3,738 forks. Starred on 2025-12-14.<br>
 Homepage: <a href="https://mlsysbook.ai" target="_blank" rel="noopener noreffer ">https://mlsysbook.ai</a><br>
 <a href="https://github.com/harvard-edge/cs249r_book" target="_blank" rel="noopener noreffer ">https://github.com/harvard-edge/cs249r_book</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2025-12-14: <a href="https://github.com/harvard-edge/cs249r_book" target="_blank" rel="noopener noreffer ">harvard-edge/cs249r_book</a>.</em></p>]]></description></item><item><title>Waikato/moa</title><link>https://blog.emecas.net/posts/2024-09-29-waikato-moa/</link><pubDate>Sun, 29 Sep 2024 18:18:43 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-09-29-waikato-moa/</guid><description><![CDATA[<p>Waikato/moa<br>
+<p><em>Source: starred on GitHub on 2025-12-14: <a href="https://github.com/harvard-edge/cs249r_book" target="_blank" rel="noopener noreffer ">harvard-edge/cs249r_book</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Waikato/moa</title>
+    <link>http://localhost:1313/posts/2024-09-29-waikato-moa/</link>
+    <pubDate>Sun, 29 Sep 2024 18:18:43 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-09-29-waikato-moa/</guid>
+    <description><![CDATA[<p>Waikato/moa<br>
 MOA is an open source framework for Big Data stream mining. It includes a collection of machine learning algorithms (classification, regression, clustering, outlier detection, concept drift detection and recommender systems) and tools for evaluation.<br>
 Java repository by Waikato, created in 2014, with 671 stars and 370 forks. License: GPL-3.0. Starred on 2024-09-29.<br>
 Homepage: <a href="http://moa.cms.waikato.ac.nz/" target="_blank" rel="noopener noreffer ">http://moa.cms.waikato.ac.nz/</a><br>
 <a href="https://github.com/Waikato/moa" target="_blank" rel="noopener noreffer ">https://github.com/Waikato/moa</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2024-09-29: <a href="https://github.com/Waikato/moa" target="_blank" rel="noopener noreffer ">Waikato/moa</a>.</em></p>]]></description></item><item><title>thomasnield/oreilly_machine_learning_from_scratch</title><link>https://blog.emecas.net/posts/2023-06-26-thomasnield-oreilly-machine-learning-from-scratch/</link><pubDate>Mon, 26 Jun 2023 13:08:06 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-06-26-thomasnield-oreilly-machine-learning-from-scratch/</guid><description><![CDATA[<p>thomasnield/oreilly_machine_learning_from_scratch<br>
+<p><em>Source: starred on GitHub on 2024-09-29: <a href="https://github.com/Waikato/moa" target="_blank" rel="noopener noreffer ">Waikato/moa</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>thomasnield/oreilly_machine_learning_from_scratch</title>
+    <link>http://localhost:1313/posts/2023-06-26-thomasnield-oreilly-machine-learning-from-scratch/</link>
+    <pubDate>Mon, 26 Jun 2023 13:08:06 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2023-06-26-thomasnield-oreilly-machine-learning-from-scratch/</guid>
+    <description><![CDATA[<p>thomasnield/oreilly_machine_learning_from_scratch<br>
 Resources for the O&rsquo;Reilly Online Training &ldquo;Machine Learning from Scratch&rdquo;<br>
 Python repository by thomasnield, created in 2019, with 318 stars and 284 forks. Starred on 2023-06-26.<br>
 Homepage: <a href="https://learning.oreilly.com/search/?query=machine%20learning%20from%20scratch&amp;extended_publisher_data=true&amp;highlight=true&amp;include_assessments=false&amp;include_case_studies=true&amp;include_courses=true&amp;include_orioles=true&amp;include_playlists=true&amp;include_collect" target="_blank" rel="noopener noreffer ">https://learning.oreilly.com/search/?query=machine%20learning%20from%20scratch&extended_publisher_data=true&highlight=true&include_assessments=false&include_case_studies=true&include_courses=true&include_orioles=true&include_playlists=true&include_collect</a><br>
 <a href="https://github.com/thomasnield/oreilly_machine_learning_from_scratch" target="_blank" rel="noopener noreffer ">https://github.com/thomasnield/oreilly_machine_learning_from_scratch</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2023-06-26: <a href="https://github.com/thomasnield/oreilly_machine_learning_from_scratch" target="_blank" rel="noopener noreffer ">thomasnield/oreilly_machine_learning_from_scratch</a>.</em></p>]]></description></item><item><title>eugeneyan/applied-ml</title><link>https://blog.emecas.net/posts/2021-01-19-eugeneyan-applied-ml/</link><pubDate>Tue, 19 Jan 2021 03:43:40 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2021-01-19-eugeneyan-applied-ml/</guid><description><![CDATA[<p>eugeneyan/applied-ml<br>
+<p><em>Source: starred on GitHub on 2023-06-26: <a href="https://github.com/thomasnield/oreilly_machine_learning_from_scratch" target="_blank" rel="noopener noreffer ">thomasnield/oreilly_machine_learning_from_scratch</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>eugeneyan/applied-ml</title>
+    <link>http://localhost:1313/posts/2021-01-19-eugeneyan-applied-ml/</link>
+    <pubDate>Tue, 19 Jan 2021 03:43:40 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2021-01-19-eugeneyan-applied-ml/</guid>
+    <description><![CDATA[<p>eugeneyan/applied-ml<br>
 📚 Papers &amp; tech blogs by companies sharing their work on data science &amp; machine learning in production.<br>
 Repository by eugeneyan, created in 2020, with 30,893 stars and 4,059 forks. License: MIT. Starred on 2021-01-19.<br>
 <a href="https://github.com/eugeneyan/applied-ml" target="_blank" rel="noopener noreffer ">https://github.com/eugeneyan/applied-ml</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2021-01-19: <a href="https://github.com/eugeneyan/applied-ml" target="_blank" rel="noopener noreffer ">eugeneyan/applied-ml</a>.</em></p>]]></description></item><item><title>soulmachine/machine-learning-cheat-sheet</title><link>https://blog.emecas.net/posts/2020-11-10-soulmachine-machine-learning-cheat-sheet/</link><pubDate>Tue, 10 Nov 2020 17:54:15 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-11-10-soulmachine-machine-learning-cheat-sheet/</guid><description><![CDATA[<p>soulmachine/machine-learning-cheat-sheet<br>
+<p><em>Source: starred on GitHub on 2021-01-19: <a href="https://github.com/eugeneyan/applied-ml" target="_blank" rel="noopener noreffer ">eugeneyan/applied-ml</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>soulmachine/machine-learning-cheat-sheet</title>
+    <link>http://localhost:1313/posts/2020-11-10-soulmachine-machine-learning-cheat-sheet/</link>
+    <pubDate>Tue, 10 Nov 2020 17:54:15 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-11-10-soulmachine-machine-learning-cheat-sheet/</guid>
+    <description><![CDATA[<p>soulmachine/machine-learning-cheat-sheet<br>
 Classical equations and diagrams in machine learning<br>
 TeX repository by soulmachine, created in 2013, with 8,044 stars and 1,325 forks. Starred on 2020-11-10.<br>
 Homepage: <a href="http://soulmachine.me" target="_blank" rel="noopener noreffer ">http://soulmachine.me</a><br>
 <a href="https://github.com/soulmachine/machine-learning-cheat-sheet" target="_blank" rel="noopener noreffer ">https://github.com/soulmachine/machine-learning-cheat-sheet</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-11-10: <a href="https://github.com/soulmachine/machine-learning-cheat-sheet" target="_blank" rel="noopener noreffer ">soulmachine/machine-learning-cheat-sheet</a>.</em></p>]]></description></item><item><title>nidhaloff/igel</title><link>https://blog.emecas.net/posts/2020-11-03-nidhaloff-igel/</link><pubDate>Tue, 03 Nov 2020 03:43:10 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-11-03-nidhaloff-igel/</guid><description><![CDATA[<p>nidhaloff/igel<br>
+<p><em>Source: starred on GitHub on 2020-11-10: <a href="https://github.com/soulmachine/machine-learning-cheat-sheet" target="_blank" rel="noopener noreffer ">soulmachine/machine-learning-cheat-sheet</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>nidhaloff/igel</title>
+    <link>http://localhost:1313/posts/2020-11-03-nidhaloff-igel/</link>
+    <pubDate>Tue, 03 Nov 2020 03:43:10 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-11-03-nidhaloff-igel/</guid>
+    <description><![CDATA[<p>nidhaloff/igel<br>
 a delightful machine learning tool that allows you to train, test, and use models without writing code<br>
 Python repository by nidhaloff, created in 2020, with 3,140 stars and 210 forks. License: MIT. Starred on 2020-11-03.<br>
 Homepage: <a href="https://igel.readthedocs.io/en/latest/" target="_blank" rel="noopener noreffer ">https://igel.readthedocs.io/en/latest/</a><br>
 <a href="https://github.com/nidhaloff/igel" target="_blank" rel="noopener noreffer ">https://github.com/nidhaloff/igel</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-11-03: <a href="https://github.com/nidhaloff/igel" target="_blank" rel="noopener noreffer ">nidhaloff/igel</a>.</em></p>]]></description></item><item><title>oracle/tribuo</title><link>https://blog.emecas.net/posts/2020-09-18-oracle-tribuo/</link><pubDate>Fri, 18 Sep 2020 06:31:30 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-18-oracle-tribuo/</guid><description><![CDATA[<p>oracle/tribuo<br>
+<p><em>Source: starred on GitHub on 2020-11-03: <a href="https://github.com/nidhaloff/igel" target="_blank" rel="noopener noreffer ">nidhaloff/igel</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>oracle/tribuo</title>
+    <link>http://localhost:1313/posts/2020-09-18-oracle-tribuo/</link>
+    <pubDate>Fri, 18 Sep 2020 06:31:30 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-09-18-oracle-tribuo/</guid>
+    <description><![CDATA[<p>oracle/tribuo<br>
 Tribuo - A Java machine learning library<br>
 Java repository by oracle, created in 2020, with 1,416 stars and 196 forks. License: Apache-2.0. Starred on 2020-09-18.<br>
 Homepage: <a href="https://tribuo.org" target="_blank" rel="noopener noreffer ">https://tribuo.org</a><br>
 <a href="https://github.com/oracle/tribuo" target="_blank" rel="noopener noreffer ">https://github.com/oracle/tribuo</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-09-18: <a href="https://github.com/oracle/tribuo" target="_blank" rel="noopener noreffer ">oracle/tribuo</a>.</em></p>]]></description></item><item><title>utmapp/UTM</title><link>https://blog.emecas.net/posts/2020-09-14-utmapp-utm/</link><pubDate>Mon, 14 Sep 2020 12:58:42 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-14-utmapp-utm/</guid><description><![CDATA[<p>utmapp/UTM<br>
+<p><em>Source: starred on GitHub on 2020-09-18: <a href="https://github.com/oracle/tribuo" target="_blank" rel="noopener noreffer ">oracle/tribuo</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>utmapp/UTM</title>
+    <link>http://localhost:1313/posts/2020-09-14-utmapp-utm/</link>
+    <pubDate>Mon, 14 Sep 2020 12:58:42 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-09-14-utmapp-utm/</guid>
+    <description><![CDATA[<p>utmapp/UTM<br>
 Virtual machines for iOS and macOS<br>
 Swift repository by utmapp, created in 2019, with 36,829 stars and 1,914 forks. License: Apache-2.0. Starred on 2020-09-14.<br>
 Homepage: <a href="https://getutm.app" target="_blank" rel="noopener noreffer ">https://getutm.app</a><br>
 <a href="https://github.com/utmapp/UTM" target="_blank" rel="noopener noreffer ">https://github.com/utmapp/UTM</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-09-14: <a href="https://github.com/utmapp/UTM" target="_blank" rel="noopener noreffer ">utmapp/UTM</a>.</em></p>]]></description></item><item><title>NirantK/awesome-project-ideas</title><link>https://blog.emecas.net/posts/2020-09-06-nirantk-awesome-project-ideas/</link><pubDate>Sun, 06 Sep 2020 19:41:23 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-06-nirantk-awesome-project-ideas/</guid><description><![CDATA[<p>NirantK/awesome-project-ideas<br>
+<p><em>Source: starred on GitHub on 2020-09-14: <a href="https://github.com/utmapp/UTM" target="_blank" rel="noopener noreffer ">utmapp/UTM</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>NirantK/awesome-project-ideas</title>
+    <link>http://localhost:1313/posts/2020-09-06-nirantk-awesome-project-ideas/</link>
+    <pubDate>Sun, 06 Sep 2020 19:41:23 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-09-06-nirantk-awesome-project-ideas/</guid>
+    <description><![CDATA[<p>NirantK/awesome-project-ideas<br>
 Curated list of Machine Learning, NLP, Vision, Recommender Systems Project Ideas<br>
 Repository by NirantK, created in 2017, with 9,381 stars and 1,288 forks. License: MIT. Starred on 2020-09-06.<br>
 Homepage: <a href="http://www.nirantk.com/awesome-project-ideas/" target="_blank" rel="noopener noreffer ">http://www.nirantk.com/awesome-project-ideas/</a><br>
 <a href="https://github.com/NirantK/awesome-project-ideas" target="_blank" rel="noopener noreffer ">https://github.com/NirantK/awesome-project-ideas</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-09-06: <a href="https://github.com/NirantK/awesome-project-ideas" target="_blank" rel="noopener noreffer ">NirantK/awesome-project-ideas</a>.</em></p>]]></description></item><item><title>gorgonia/gorgonia</title><link>https://blog.emecas.net/posts/2020-09-05-gorgonia-gorgonia/</link><pubDate>Sat, 05 Sep 2020 23:22:45 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-05-gorgonia-gorgonia/</guid><description><![CDATA[<p>gorgonia/gorgonia<br>
+<p><em>Source: starred on GitHub on 2020-09-06: <a href="https://github.com/NirantK/awesome-project-ideas" target="_blank" rel="noopener noreffer ">NirantK/awesome-project-ideas</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>gorgonia/gorgonia</title>
+    <link>http://localhost:1313/posts/2020-09-05-gorgonia-gorgonia/</link>
+    <pubDate>Sat, 05 Sep 2020 23:22:45 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-09-05-gorgonia-gorgonia/</guid>
+    <description><![CDATA[<p>gorgonia/gorgonia<br>
 Gorgonia is a library that helps facilitate machine learning in Go.<br>
 Go repository by gorgonia, created in 2016, with 5,927 stars and 450 forks. License: Apache-2.0. Starred on 2020-09-05.<br>
 Homepage: <a href="https://gorgonia.org/" target="_blank" rel="noopener noreffer ">https://gorgonia.org/</a><br>
 <a href="https://github.com/gorgonia/gorgonia" target="_blank" rel="noopener noreffer ">https://github.com/gorgonia/gorgonia</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-09-05: <a href="https://github.com/gorgonia/gorgonia" target="_blank" rel="noopener noreffer ">gorgonia/gorgonia</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2020-09-05: <a href="https://github.com/gorgonia/gorgonia" target="_blank" rel="noopener noreffer ">gorgonia/gorgonia</a>.</em></p>]]></description>
+</item>
+</channel>
+</rss>

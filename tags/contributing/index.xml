@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Contributing - Tag - My Notes</title><link>https://blog.emecas.net/tags/contributing/</link><description>Contributing - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 18 Mar 2020 11:52:54 -0400</lastBuildDate><atom:link href="https://blog.emecas.net/tags/contributing/" rel="self" type="application/rss+xml"/><item><title>Papers with Code</title><link>https://blog.emecas.net/posts/2020-03-18-papers-with-code/</link><pubDate>Wed, 18 Mar 2020 11:52:54 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-03-18-papers-with-code/</guid><description><![CDATA[<p>Papers with Code<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Contributing - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/contributing/</link>
+        <description>Contributing - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 18 Mar 2020 11:52:54 -0400</lastBuildDate><atom:link href="http://localhost:1313/tags/contributing/" rel="self" type="application/rss+xml" /><item>
+    <title>Papers with Code</title>
+    <link>http://localhost:1313/posts/2020-03-18-papers-with-code/</link>
+    <pubDate>Wed, 18 Mar 2020 11:52:54 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-03-18-papers-with-code/</guid>
+    <description><![CDATA[<p>Papers with Code<br>
 @paperswithcode<br>
 <a href="https://paperswithcode.com/" target="_blank" rel="noopener noreffer ">https://paperswithcode.com/</a><br>
 Our mission</p>
@@ -6,9 +17,20 @@ Our mission</p>
 <p>We believe this is best done together with the community and powered by automation.</p>
 <p>We&rsquo;ve already automated the linking of code to papers, and we are now working on automating the extraction of evaluation metrics from papers.</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/37c127a777e4d494edaf1c0b597b97c94774a6b6" target="_blank" rel="noopener noreffer "><code>37c127a</code></a> in My-Notes.</em></p>]]></description></item><item><title>testdouble/contributing-tests</title><link>https://blog.emecas.net/posts/2018-01-10-testdouble-contributing-tests/</link><pubDate>Wed, 10 Jan 2018 12:05:16 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-01-10-testdouble-contributing-tests/</guid><description><![CDATA[<p>testdouble/contributing-tests</p>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/37c127a777e4d494edaf1c0b597b97c94774a6b6" target="_blank" rel="noopener noreffer "><code>37c127a</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>testdouble/contributing-tests</title>
+    <link>http://localhost:1313/posts/2018-01-10-testdouble-contributing-tests/</link>
+    <pubDate>Wed, 10 Jan 2018 12:05:16 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2018-01-10-testdouble-contributing-tests/</guid>
+    <description><![CDATA[<p>testdouble/contributing-tests</p>
 <p>The repository is there for its wiki: Justin Searls&rsquo; notes on software testing, started in 2015 for a five-day training. Its main subject is the trade-off between regression safety and design in tests, and it sets out to explain the Detroit and London schools of test-driven development (its wiki).</p>
 <p>Repository by testdouble, created in 2015, with 1,126 stars and 49 forks. Starred on 2018-01-10.<br>
 <a href="https://github.com/testdouble/contributing-tests" target="_blank" rel="noopener noreffer ">https://github.com/testdouble/contributing-tests</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2018-01-10: <a href="https://github.com/testdouble/contributing-tests" target="_blank" rel="noopener noreffer ">testdouble/contributing-tests</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2018-01-10: <a href="https://github.com/testdouble/contributing-tests" target="_blank" rel="noopener noreffer ">testdouble/contributing-tests</a>.</em></p>]]></description>
+</item>
+</channel>
+</rss>

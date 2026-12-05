@@ -1,11 +1,30 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Blog Notes - Source - My Notes</title><link>https://blog.emecas.net/sources/blog-notes/</link><description>Blog Notes - Source - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 29 Nov 2026 16:27:37 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/sources/blog-notes/" rel="self" type="application/rss+xml"/><item><title>The Big Four and the Big Three: accountants who consult, consultants who don't audit</title><link>https://blog.emecas.net/posts/2026-11-29-the-big-four-and-the-big-three-accountants-who-consult-consu/</link><pubDate>Sun, 29 Nov 2026 16:27:37 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-29-the-big-four-and-the-big-three-accountants-who-consult-consu/</guid><description><![CDATA[<p>Two names come up whenever large companies need outside help: the Big Four, the accounting
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Blog Notes - Source - My Notes</title>
+        <link>http://localhost:1313/sources/blog-notes/</link>
+        <description>Blog Notes - Source - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 29 Nov 2026 16:27:37 -0500</lastBuildDate><atom:link href="http://localhost:1313/sources/blog-notes/" rel="self" type="application/rss+xml" /><item>
+    <title>The Big Four and the Big Three: accountants who consult, consultants who don&#39;t audit</title>
+    <link>http://localhost:1313/posts/2026-11-29-the-big-four-and-the-big-three-accountants-who-consult-consu/</link>
+    <pubDate>Sun, 29 Nov 2026 16:27:37 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-11-29-the-big-four-and-the-big-three-accountants-who-consult-consu/</guid>
+    <description><![CDATA[<p>Two names come up whenever large companies need outside help: the Big Four, the accounting
 networks, and the Big Three, the strategy consultancies, also called MBB. They are often
 mentioned together, and both sell consulting, but they are very different businesses.</p>
 <h2 id="the-big-four">The Big Four</h2>
 <p>The Big Four are &ldquo;the four largest professional services networks in the world: Deloitte, EY, KPMG,
 and PwC&rdquo;. They offer &ldquo;audit, assurance, taxation, management consulting, valuation, market
 research, actuarial, corporate finance, and legal services&rdquo;, and they audit most large public
-companies: in 2011 they audited 99% of the FTSE 100 and 96% of the FTSE 250.</p>]]></description></item><item><title>Local Kubernetes for development: Kind and Tilt</title><link>https://blog.emecas.net/posts/2026-11-29-local-kubernetes-for-development-kind-and-tilt/</link><pubDate>Sun, 29 Nov 2026 11:49:01 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-29-local-kubernetes-for-development-kind-and-tilt/</guid><description><![CDATA[<p>Two tools in my notes deal with the same problem from opposite ends: having Kubernetes on my own
+companies: in 2011 they audited 99% of the FTSE 100 and 96% of the FTSE 250.</p>]]></description>
+</item>
+<item>
+    <title>Local Kubernetes for development: Kind and Tilt</title>
+    <link>http://localhost:1313/posts/2026-11-29-local-kubernetes-for-development-kind-and-tilt/</link>
+    <pubDate>Sun, 29 Nov 2026 11:49:01 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-11-29-local-kubernetes-for-development-kind-and-tilt/</guid>
+    <description><![CDATA[<p>Two tools in my notes deal with the same problem from opposite ends: having Kubernetes on my own
 machine while I develop. Kind gives me the cluster. Tilt keeps my app running on a cluster while I
 change the code.</p>
 <h2 id="kind">Kind</h2>
@@ -14,21 +33,48 @@ clusters using Docker container &rsquo;nodes&rsquo;&rdquo;. It was &ldquo;primar
 but may be used for local development or CI&rdquo;. Each node is a container, bootstrapped with
 <code>kubeadm</code>, so a whole cluster, even one with several nodes, runs on one laptop and is gone when you
 delete it. It is a Kubernetes SIGs project, written in Go, under the Apache 2.0 license
-(<a href="https://github.com/kubernetes-sigs/kind" target="_blank" rel="noopener noreffer ">kubernetes-sigs/kind</a> <a class="star-note-link" href="/posts/2026-11-29-kubernetes-sigs-kind/" title="kubernetes-sigs/kind: my star note">★&nbsp;star&nbsp;note</a>, v0.33.0 the latest release).<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup></p>]]></description></item><item><title>bcup2kdbx: a security audit, a fix, and my vault converted</title><link>https://blog.emecas.net/posts/2026-11-25-bcup2kdbx-a-security-audit-a-fix-and-my-vault-converted/</link><pubDate>Wed, 25 Nov 2026 21:15:27 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-25-bcup2kdbx-a-security-audit-a-fix-and-my-vault-converted/</guid><description><![CDATA[<p>Yesterday I wrote about <a href="/posts/2026-11-24-moving-from-buttercup-to-keepassxc-not-by-choice-but-by-nece/" rel="">moving from Buttercup to KeePassXC</a>,
+(<a href="https://github.com/kubernetes-sigs/kind" target="_blank" rel="noopener noreffer ">kubernetes-sigs/kind</a> <a class="star-note-link" href="/posts/2026-11-29-kubernetes-sigs-kind/" title="kubernetes-sigs/kind: my star note">★&nbsp;star&nbsp;note</a>, v0.33.0 the latest release).<sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup></p>]]></description>
+</item>
+<item>
+    <title>bcup2kdbx: a security audit, a fix, and my vault converted</title>
+    <link>http://localhost:1313/posts/2026-11-25-bcup2kdbx-a-security-audit-a-fix-and-my-vault-converted/</link>
+    <pubDate>Wed, 25 Nov 2026 21:15:27 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-11-25-bcup2kdbx-a-security-audit-a-fix-and-my-vault-converted/</guid>
+    <description><![CDATA[<p>Yesterday I wrote about <a href="/posts/2026-11-24-moving-from-buttercup-to-keepassxc-not-by-choice-but-by-nece/" rel="">moving from Buttercup to KeePassXC</a>,
 and ended with <a href="https://github.com/dizitart/bcup2kdbx" target="_blank" rel="noopener noreffer ">bcup2kdbx</a> <a class="star-note-link" href="/posts/2026-11-26-dizitart-bcup2kdbx/" title="dizitart/bcup2kdbx: my star note">★&nbsp;star&nbsp;note</a>, a community tool that converts a
 Buttercup vault into a KDBX database: &ldquo;It&rsquo;s third-party and new, so check it before you use it.&rdquo; So
 before giving it my vault, I checked it, and fixed what I found along the way. Then I converted my
 vault.</p>
 <h2 id="what-i-wanted-to-know">What I wanted to know</h2>
 <p>Two things: that it doesn&rsquo;t reach the Internet while it runs, and that it writes nothing anywhere
-except the output file I name.</p>]]></description></item><item><title>Moving from Buttercup to KeePassXC: not by choice, but by necessity</title><link>https://blog.emecas.net/posts/2026-11-24-moving-from-buttercup-to-keepassxc-not-by-choice-but-by-nece/</link><pubDate>Tue, 24 Nov 2026 22:30:28 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-24-moving-from-buttercup-to-keepassxc-not-by-choice-but-by-nece/</guid><description><![CDATA[<p>For a long time <a href="https://github.com/buttercup" target="_blank" rel="noopener noreffer ">Buttercup</a> was my password manager. It was simple,
+except the output file I name.</p>]]></description>
+</item>
+<item>
+    <title>Moving from Buttercup to KeePassXC: not by choice, but by necessity</title>
+    <link>http://localhost:1313/posts/2026-11-24-moving-from-buttercup-to-keepassxc-not-by-choice-but-by-nece/</link>
+    <pubDate>Tue, 24 Nov 2026 22:30:28 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-11-24-moving-from-buttercup-to-keepassxc-not-by-choice-but-by-nece/</guid>
+    <description><![CDATA[<p>For a long time <a href="https://github.com/buttercup" target="_blank" rel="noopener noreffer ">Buttercup</a> was my password manager. It was simple,
 open source, and it fit the way I worked. So when its maintainer, Perry Mitchell, announced on
 March 3, 2025 that the project was ending, it wasn&rsquo;t something I could ignore. He explained that
 since co-founder Sallar left, he had been the only active maintainer, and that the project&rsquo;s scope,
 across operating systems, mobile platforms and third-party services, with ongoing security
 requirements, was too much for one person. On June 26, 2025 the desktop app&rsquo;s repository was
-archived and is now read-only, like the rest of the project.</p>]]></description></item><item><title>Measuring and improving the quality of my notes</title><link>https://blog.emecas.net/posts/2026-11-22-measuring-and-improving-the-quality-of-my-notes/</link><pubDate>Sun, 22 Nov 2026 20:31:20 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-22-measuring-and-improving-the-quality-of-my-notes/</guid><description>&lt;p>This blog started as a text file. For more than ten years I kept short notes in one file, &lt;code>Index.txt&lt;/code>,
+archived and is now read-only, like the rest of the project.</p>]]></description>
+</item>
+<item>
+    <title>Measuring and improving the quality of my notes</title>
+    <link>http://localhost:1313/posts/2026-11-22-measuring-and-improving-the-quality-of-my-notes/</link>
+    <pubDate>Sun, 22 Nov 2026 20:31:20 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-11-22-measuring-and-improving-the-quality-of-my-notes/</guid>
+    <description><![CDATA[<p>This blog started as a text file. For more than ten years I kept short notes in one file, <code>Index.txt</code>,
 in a Git repository: a title, a link, sometimes a line or two about why it mattered. Later came notes
 from the repositories I star on GitHub, from issues I open as reminders, and from articles. Today
 there are 1,432 of them on this site, and more are coming: I have more than 20 other data sources still
-to process and include, such as bookmarks, podcast notes, notes on my favorite blogs and the books I read.&lt;/p></description></item></channel></rss>
+to process and include, such as bookmarks, podcast notes, notes on my favorite blogs and the books I read.</p>]]></description>
+</item>
+</channel>
+</rss>

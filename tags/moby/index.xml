@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Moby - Tag - My Notes</title><link>https://blog.emecas.net/tags/moby/</link><description>Moby - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 19 Jun 2017 20:27:25 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/moby/" rel="self" type="application/rss+xml"/><item><title>moby/mobywebsite</title><link>https://blog.emecas.net/posts/2017-06-19-moby-mobywebsite/</link><pubDate>Mon, 19 Jun 2017 20:27:25 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-06-19-moby-mobywebsite/</guid><description><![CDATA[<p>moby/mobywebsite</p>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Moby - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/moby/</link>
+        <description>Moby - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 19 Jun 2017 20:27:25 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/moby/" rel="self" type="application/rss+xml" /><item>
+    <title>moby/mobywebsite</title>
+    <link>http://localhost:1313/posts/2017-06-19-moby-mobywebsite/</link>
+    <pubDate>Mon, 19 Jun 2017 20:27:25 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-06-19-moby-mobywebsite/</guid>
+    <description><![CDATA[<p>moby/mobywebsite</p>
 <p><a class="note-image note-image-logo" href="https://mobyproject.org" title="https://mobyproject.org"></a></p>
 <p>website for the moby project</p>
 <p>The Moby Project&rsquo;s website, built with Jekyll and published on GitHub Pages (its README). Moby itself: <a href="https://github.com/moby/moby" target="_blank" rel="noopener noreffer ">https://github.com/moby/moby</a> <a class="star-note-link" href="/posts/2017-04-18-moby-moby/" title="moby/moby: my star note">★&nbsp;star&nbsp;note</a>.</p>
@@ -6,7 +17,18 @@
 Homepage: <a href="https://mobyproject.org" target="_blank" rel="noopener noreffer ">https://mobyproject.org</a><br>
 <a href="https://github.com/moby/mobywebsite" target="_blank" rel="noopener noreffer ">https://github.com/moby/mobywebsite</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2017-06-19: <a href="https://github.com/moby/mobywebsite" target="_blank" rel="noopener noreffer ">moby/mobywebsite</a>.</em></p>]]></description></item><item><title>moby/moby</title><link>https://blog.emecas.net/posts/2017-04-18-moby-moby/</link><pubDate>Tue, 18 Apr 2017 15:52:03 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-04-18-moby-moby/</guid><description><![CDATA[<p>moby/moby</p>
+<p><em>Source: starred on GitHub on 2017-06-19: <a href="https://github.com/moby/mobywebsite" target="_blank" rel="noopener noreffer ">moby/mobywebsite</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>moby/moby</title>
+    <link>http://localhost:1313/posts/2017-04-18-moby-moby/</link>
+    <pubDate>Tue, 18 Apr 2017 15:52:03 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-04-18-moby-moby/</guid>
+    <description><![CDATA[<p>moby/moby</p>
 <p><a class="note-image note-image-logo" href="https://mobyproject.org/" title="https://mobyproject.org/"></a></p>
 <p>The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems</p>
-<p>Moby is the open-source project Docker created in 2017 out of its own engine: a set of parts (build tools, registry, runtime, orchestration) to assemble container systems. Docker Engine is built from this repository (its README). Its website&rsquo;s repository: <a href="https://github.com/moby/mobywebsite" target="_blank" rel="noopener noreffer ">https://github.com/moby/mobywebsite</a> <a class="star-note-link" href="/posts/2017-06-19-moby-mobywebsite/" title="moby/mobywebsite: my star note">★&nbsp;star&nbsp;note</a>; the Docker CE repository that packaged it until 2020: <a href="https://github.com/docker-archive/docker-ce" target="_blank" rel="noopener noreffer ">https://github.com/docker-archive/docker-ce</a> <a class="star-note-link" href="/posts/2017-06-19-docker-archive-docker-ce/" title="docker-archive/docker-ce: my star note">★&nbsp;star&nbsp;note</a>.</p>]]></description></item></channel></rss>
+<p>Moby is the open-source project Docker created in 2017 out of its own engine: a set of parts (build tools, registry, runtime, orchestration) to assemble container systems. Docker Engine is built from this repository (its README). Its website&rsquo;s repository: <a href="https://github.com/moby/mobywebsite" target="_blank" rel="noopener noreffer ">https://github.com/moby/mobywebsite</a> <a class="star-note-link" href="/posts/2017-06-19-moby-mobywebsite/" title="moby/mobywebsite: my star note">★&nbsp;star&nbsp;note</a>; the Docker CE repository that packaged it until 2020: <a href="https://github.com/docker-archive/docker-ce" target="_blank" rel="noopener noreffer ">https://github.com/docker-archive/docker-ce</a> <a class="star-note-link" href="/posts/2017-06-19-docker-archive-docker-ce/" title="docker-archive/docker-ce: my star note">★&nbsp;star&nbsp;note</a>.</p>]]></description>
+</item>
+</channel>
+</rss>

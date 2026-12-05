@@ -1,21 +1,59 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Utilities - Tag - My Notes</title><link>https://blog.emecas.net/tags/utilities/</link><description>Utilities - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 02 Sep 2020 14:51:12 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/utilities/" rel="self" type="application/rss+xml"/><item><title>smallrye/smallrye-common</title><link>https://blog.emecas.net/posts/2020-09-02-smallrye-smallrye-common/</link><pubDate>Wed, 02 Sep 2020 14:51:12 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-02-smallrye-smallrye-common/</guid><description><![CDATA[<p>smallrye/smallrye-common<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Utilities - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/utilities/</link>
+        <description>Utilities - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 02 Sep 2020 14:51:12 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/utilities/" rel="self" type="application/rss+xml" /><item>
+    <title>smallrye/smallrye-common</title>
+    <link>http://localhost:1313/posts/2020-09-02-smallrye-smallrye-common/</link>
+    <pubDate>Wed, 02 Sep 2020 14:51:12 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-09-02-smallrye-smallrye-common/</guid>
+    <description><![CDATA[<p>smallrye/smallrye-common<br>
 Common utilities for SmallRye<br>
 Java repository by smallrye, created in 2019, with 31 stars and 34 forks. License: Apache-2.0. Starred on 2020-09-02.<br>
 <a href="https://github.com/smallrye/smallrye-common" target="_blank" rel="noopener noreffer ">https://github.com/smallrye/smallrye-common</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-09-02: <a href="https://github.com/smallrye/smallrye-common" target="_blank" rel="noopener noreffer ">smallrye/smallrye-common</a>.</em></p>]]></description></item><item><title>microsoft/PowerToys</title><link>https://blog.emecas.net/posts/2020-08-24-microsoft-powertoys/</link><pubDate>Mon, 24 Aug 2020 12:57:25 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-08-24-microsoft-powertoys/</guid><description><![CDATA[<p>microsoft/PowerToys<br>
+<p><em>Source: starred on GitHub on 2020-09-02: <a href="https://github.com/smallrye/smallrye-common" target="_blank" rel="noopener noreffer ">smallrye/smallrye-common</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>microsoft/PowerToys</title>
+    <link>http://localhost:1313/posts/2020-08-24-microsoft-powertoys/</link>
+    <pubDate>Mon, 24 Aug 2020 12:57:25 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-08-24-microsoft-powertoys/</guid>
+    <description><![CDATA[<p>microsoft/PowerToys<br>
 Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows<br>
 C repository by microsoft, created in 2019, with 140,851 stars and 8,727 forks. License: MIT. Starred on 2020-08-24.<br>
 <a href="https://github.com/microsoft/PowerToys" target="_blank" rel="noopener noreffer ">https://github.com/microsoft/PowerToys</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-08-24: <a href="https://github.com/microsoft/PowerToys" target="_blank" rel="noopener noreffer ">microsoft/PowerToys</a>.</em></p>]]></description></item><item><title>Handle</title><link>https://blog.emecas.net/posts/2019-05-15-handle/</link><pubDate>Wed, 15 May 2019 14:51:54 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-05-15-handle/</guid><description><![CDATA[<p>Handle<br>
+<p><em>Source: starred on GitHub on 2020-08-24: <a href="https://github.com/microsoft/PowerToys" target="_blank" rel="noopener noreffer ">microsoft/PowerToys</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Handle</title>
+    <link>http://localhost:1313/posts/2019-05-15-handle/</link>
+    <pubDate>Wed, 15 May 2019 14:51:54 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-05-15-handle/</guid>
+    <description><![CDATA[<p>Handle<br>
 <a href="https://docs.microsoft.com/en-us/sysinternals/downloads/handle" target="_blank" rel="noopener noreffer ">https://docs.microsoft.com/en-us/sysinternals/downloads/handle</a><br>
 Ever wondered which program has a particular file or directory open? Now you can find out. Handle is a utility that displays information about open handles for any process in the system. You can use it to see the programs that have a file open, or to see the object types and names of all the handles of a program.</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/af26d65855b91950a8013cd86c5cc872e80eee9d" target="_blank" rel="noopener noreffer "><code>af26d65</code></a> in My-Notes.</em></p>]]></description></item><item><title>umiddelb/armhf</title><link>https://blog.emecas.net/posts/2017-05-29-umiddelb-armhf/</link><pubDate>Mon, 29 May 2017 15:55:24 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-05-29-umiddelb-armhf/</guid><description><![CDATA[<p>umiddelb/armhf</p>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/af26d65855b91950a8013cd86c5cc872e80eee9d" target="_blank" rel="noopener noreffer "><code>af26d65</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>umiddelb/armhf</title>
+    <link>http://localhost:1313/posts/2017-05-29-umiddelb-armhf/</link>
+    <pubDate>Mon, 29 May 2017 15:55:24 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-05-29-umiddelb-armhf/</guid>
+    <description><![CDATA[<p>umiddelb/armhf</p>
 <p>interesting stuff about arm devices (Utilite, SolidRun, Odroid)</p>
 <p>Notes and how-tos for ARM boards (Utilite, CuBox-i, ODROID): compiling a custom kernel, getting more from U-Boot, and running Docker on ARMv7 boards and on the Raspberry Pi (its README and wiki).</p>
 <p>Shell repository by umiddelb, created in 2014, with 733 stars and 113 forks. Starred on 2017-05-29.<br>
 <a href="https://github.com/umiddelb/armhf" target="_blank" rel="noopener noreffer ">https://github.com/umiddelb/armhf</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2017-05-29: <a href="https://github.com/umiddelb/armhf" target="_blank" rel="noopener noreffer ">umiddelb/armhf</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2017-05-29: <a href="https://github.com/umiddelb/armhf" target="_blank" rel="noopener noreffer ">umiddelb/armhf</a>.</em></p>]]></description>
+</item>
+</channel>
+</rss>

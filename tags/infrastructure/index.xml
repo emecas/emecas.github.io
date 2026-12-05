@@ -1,33 +1,81 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Infrastructure - Tag - My Notes</title><link>https://blog.emecas.net/tags/infrastructure/</link><description>Infrastructure - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 04 Jul 2025 16:33:47 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/infrastructure/" rel="self" type="application/rss+xml"/><item><title>firecrawl/firecrawl</title><link>https://blog.emecas.net/posts/2025-07-04-firecrawl-firecrawl/</link><pubDate>Fri, 04 Jul 2025 16:33:47 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2025-07-04-firecrawl-firecrawl/</guid><description><![CDATA[<p>firecrawl/firecrawl<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Infrastructure - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/infrastructure/</link>
+        <description>Infrastructure - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 04 Jul 2025 16:33:47 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/infrastructure/" rel="self" type="application/rss+xml" /><item>
+    <title>firecrawl/firecrawl</title>
+    <link>http://localhost:1313/posts/2025-07-04-firecrawl-firecrawl/</link>
+    <pubDate>Fri, 04 Jul 2025 16:33:47 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2025-07-04-firecrawl-firecrawl/</guid>
+    <description><![CDATA[<p>firecrawl/firecrawl<br>
 Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.<br>
 TypeScript repository by firecrawl, created in 2024, with 214,461 stars and 11,429 forks. License: AGPL-3.0. Starred on 2025-07-04.<br>
 Homepage: <a href="https://firecrawl.dev" target="_blank" rel="noopener noreffer ">https://firecrawl.dev</a><br>
 <a href="https://github.com/firecrawl/firecrawl" target="_blank" rel="noopener noreffer ">https://github.com/firecrawl/firecrawl</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2025-07-04: <a href="https://github.com/firecrawl/firecrawl" target="_blank" rel="noopener noreffer ">firecrawl/firecrawl</a>.</em></p>]]></description></item><item><title>AWS Cloud Development Kit - AWS CDK</title><link>https://blog.emecas.net/posts/2020-03-31-aws-cloud-development-kit-aws-cdk/</link><pubDate>Tue, 31 Mar 2020 19:06:57 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-03-31-aws-cloud-development-kit-aws-cdk/</guid><description><![CDATA[<p>AWS Cloud Development Kit - AWS CDK<br>
+<p><em>Source: starred on GitHub on 2025-07-04: <a href="https://github.com/firecrawl/firecrawl" target="_blank" rel="noopener noreffer ">firecrawl/firecrawl</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>AWS Cloud Development Kit - AWS CDK</title>
+    <link>http://localhost:1313/posts/2020-03-31-aws-cloud-development-kit-aws-cdk/</link>
+    <pubDate>Tue, 31 Mar 2020 19:06:57 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-03-31-aws-cloud-development-kit-aws-cdk/</guid>
+    <description><![CDATA[<p>AWS Cloud Development Kit - AWS CDK<br>
 <a href="https://cdkworkshop.com/" target="_blank" rel="noopener noreffer ">https://cdkworkshop.com/</a><br>
 The AWS CDK is a new software development framework from AWS with the sole purpose of making it fun<br>
 and easy to define cloud infrastructure in your favorite programming language and deploy it using AWS CloudFormation.</p>
 <p>Next, we’ll introduce the powerful concept of CDK constructs.<br>
 Constructs allow you to bundle up a bunch of infrastructure into reusable components which<br>
-anyone can compose into their apps. We’ll walk you through writing your own construct.</p>]]></description></item><item><title>saltstack/salt</title><link>https://blog.emecas.net/posts/2020-01-27-saltstack-salt/</link><pubDate>Mon, 27 Jan 2020 19:03:29 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-01-27-saltstack-salt/</guid><description><![CDATA[<p>saltstack/salt<br>
+anyone can compose into their apps. We’ll walk you through writing your own construct.</p>]]></description>
+</item>
+<item>
+    <title>saltstack/salt</title>
+    <link>http://localhost:1313/posts/2020-01-27-saltstack-salt/</link>
+    <pubDate>Mon, 27 Jan 2020 19:03:29 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-01-27-saltstack-salt/</guid>
+    <description><![CDATA[<p>saltstack/salt<br>
 Software to automate the management and configuration of infrastructure and applications at scale.<br>
 Python repository by saltstack, created in 2011, with 15,752 stars and 5,613 forks. License: Apache-2.0. Starred on 2020-01-27.<br>
 Homepage: <a href="https://docs.saltproject.io/salt/install-guide/en/latest/" target="_blank" rel="noopener noreffer ">https://docs.saltproject.io/salt/install-guide/en/latest/</a><br>
 <a href="https://github.com/saltstack/salt" target="_blank" rel="noopener noreffer ">https://github.com/saltstack/salt</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-01-27: <a href="https://github.com/saltstack/salt" target="_blank" rel="noopener noreffer ">saltstack/salt</a>.</em></p>]]></description></item><item><title>PacktPublishing/Infrastructure-as-Code-IAC-Cookbook</title><link>https://blog.emecas.net/posts/2019-05-06-packtpublishing-infrastructure-as-code-iac-cookbook/</link><pubDate>Mon, 06 May 2019 15:52:02 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-05-06-packtpublishing-infrastructure-as-code-iac-cookbook/</guid><description><![CDATA[<p>PacktPublishing/Infrastructure-as-Code-IAC-Cookbook<br>
-Infrastructure as Code (IAC) Cookbook by Packt<br>
-Ruby repository by PacktPublishing, created in 2017, with 39 stars and 25 forks. Starred on 2019-05-06.<br>
+<p><em>Source: starred on GitHub on 2020-01-27: <a href="https://github.com/saltstack/salt" target="_blank" rel="noopener noreffer ">saltstack/salt</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>PacktPublishing/Infrastructure-as-Code-IAC-Cookbook</title>
+    <link>http://localhost:1313/posts/2019-05-06-packtpublishing-infrastructure-as-code-iac-cookbook/</link>
+    <pubDate>Mon, 06 May 2019 15:52:02 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-05-06-packtpublishing-infrastructure-as-code-iac-cookbook/</guid>
+    <description><![CDATA[<p>PacktPublishing/Infrastructure-as-Code-IAC-Cookbook</p>
+<p>Infrastructure as Code (IAC) Cookbook by Packt</p>
+<p>The code of Packt&rsquo;s Infrastructure as Code (IAC) Cookbook: over 90 recipes for treating infrastructure as software, with Vagrant, Terraform, the Chef Development Kit and Docker, and accounts on GitHub, Travis CI, Docker Hub, Quay.io, Hosted Chef and StatusCake (its README).</p>
+<p>Ruby repository by PacktPublishing, created in 2017, with 39 stars and 25 forks. Starred on 2019-05-06.<br>
 <a href="https://github.com/PacktPublishing/Infrastructure-as-Code-IAC-Cookbook" target="_blank" rel="noopener noreffer ">https://github.com/PacktPublishing/Infrastructure-as-Code-IAC-Cookbook</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2019-05-06: <a href="https://github.com/PacktPublishing/Infrastructure-as-Code-IAC-Cookbook" target="_blank" rel="noopener noreffer ">PacktPublishing/Infrastructure-as-Code-IAC-Cookbook</a>.</em></p>]]></description></item><item><title>3scale-labs/3scale_ws_api_for_java</title><link>https://blog.emecas.net/posts/2019-03-14-3scale-labs-3scale-ws-api-for-java/</link><pubDate>Thu, 14 Mar 2019 12:22:01 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-03-14-3scale-labs-3scale-ws-api-for-java/</guid><description><![CDATA[<p>3scale-labs/3scale_ws_api_for_java<br>
-3scale integration plugin for Java applications. 3scale is an API Infrastructure service which handles API Keys, Rate Limiting, Analytics, Billing Payments and Developer Management. Includes a configurable API dashboard and developer portal CMS. More product stuff at <a href="http://www.3scale.net/" target="_blank" rel="noopener noreffer ">http://www.3scale.net/</a>, support information at <a href="http://support.3scale.net/" target="_blank" rel="noopener noreffer ">http://support.3scale.net/</a>.<br>
-Java repository by 3scale-labs, created in 2008, with 28 stars and 32 forks. License: MIT. Starred on 2019-03-14.<br>
-Homepage: <a href="http://www.3scale.net/" target="_blank" rel="noopener noreffer ">http://www.3scale.net/</a><br>
-<a href="https://github.com/3scale-labs/3scale_ws_api_for_java" target="_blank" rel="noopener noreffer ">https://github.com/3scale-labs/3scale_ws_api_for_java</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-03-14: <a href="https://github.com/3scale-labs/3scale_ws_api_for_java" target="_blank" rel="noopener noreffer ">3scale-labs/3scale_ws_api_for_java</a>.</em></p>]]></description></item><item><title>Layered Architecture</title><link>https://blog.emecas.net/posts/2017-02-16-layered-architecture/</link><pubDate>Thu, 16 Feb 2017 13:46:12 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-02-16-layered-architecture/</guid><description><![CDATA[<p>Layered Architecture Is Good<br>
+<p><em>Source: starred on GitHub on 2019-05-06: <a href="https://github.com/PacktPublishing/Infrastructure-as-Code-IAC-Cookbook" target="_blank" rel="noopener noreffer ">PacktPublishing/Infrastructure-as-Code-IAC-Cookbook</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>3scale-labs/3scale_ws_api_for_java</title>
+    <link>http://localhost:1313/posts/2019-03-14-3scale-labs-3scale-ws-api-for-java/</link>
+    <pubDate>Thu, 14 Mar 2019 12:22:01 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-03-14-3scale-labs-3scale-ws-api-for-java/</guid>
+    <description><![CDATA[<p>3scale-labs/3scale_ws_api_for_java</p>
+<p>3scale integration plugin for Java applications. 3scale is an API Infrastructure service which handles API Keys, Rate Limiting, Analytics, Billing Payments and Developer Management. Includes a configurable API dashboard and developer portal CMS. More product stuff at <a href="http://www.3scale.net/" target="_blank" rel="noopener noreffer ">http://www.3scale.net/</a>, support information at <a href="http://support.3scale.net/" target="_blank" rel="noopener noreffer ">http://support.3scale.net/</a>.</p>
+<p>Version 3 of the plugin, from March 2013, supports the three main calls to 3scale&rsquo;s backend: authrep, which grants access and reports traffic in one call, authorize, and report, with App Id, User Key and OAuth authentication (its README). 3scale is now Red Hat&rsquo;s: its website leads to Red Hat&rsquo;s 3scale API Management page.</p>]]></description>
+</item>
+<item>
+    <title>Layered Architecture</title>
+    <link>http://localhost:1313/posts/2017-02-16-layered-architecture/</link>
+    <pubDate>Thu, 16 Feb 2017 13:46:12 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-02-16-layered-architecture/</guid>
+    <description><![CDATA[<p>Layered Architecture Is Good<br>
 <a href="https://dzone.com/articles/layered-architecture-is-good" target="_blank" rel="noopener noreffer ">https://dzone.com/articles/layered-architecture-is-good</a><br>
 By   Grzegorz Ziemoński<br>
 Layered Architecture is about organizing code for separation of concerns and nothing else. See what it implies for a project like Spring Pet Clinic.<br>
@@ -36,4 +84,7 @@ The application layer<br>
 The domain layer<br>
 The infrastructure layer (also known as the persistence layer)</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/cb78b8e9a5ef1f739d86a4c4e34e9c21004215ca" target="_blank" rel="noopener noreffer "><code>cb78b8e</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/cb78b8e9a5ef1f739d86a4c4e34e9c21004215ca" target="_blank" rel="noopener noreffer "><code>cb78b8e</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

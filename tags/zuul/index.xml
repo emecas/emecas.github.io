@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Zuul - Tag - My Notes</title><link>https://blog.emecas.net/tags/zuul/</link><description>Zuul - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 11 Aug 2019 14:29:00 -0400</lastBuildDate><atom:link href="https://blog.emecas.net/tags/zuul/" rel="self" type="application/rss+xml"/><item><title>Discovery Services Consul vs. Eureka vs. Zookeeper vs. Zuul</title><link>https://blog.emecas.net/posts/2019-08-11-discovery-services-consul-vs-eureka-vs-zookeeper-vs-zuul/</link><pubDate>Sun, 11 Aug 2019 14:29:00 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-08-11-discovery-services-consul-vs-eureka-vs-zookeeper-vs-zuul/</guid><description><![CDATA[<p>Discovery Services Consul vs. Eureka vs. Zookeeper vs. Zuul</p>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Zuul - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/zuul/</link>
+        <description>Zuul - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 11 Aug 2019 14:29:00 -0400</lastBuildDate><atom:link href="http://localhost:1313/tags/zuul/" rel="self" type="application/rss+xml" /><item>
+    <title>Discovery Services Consul vs. Eureka vs. Zookeeper vs. Zuul</title>
+    <link>http://localhost:1313/posts/2019-08-11-discovery-services-consul-vs-eureka-vs-zookeeper-vs-zuul/</link>
+    <pubDate>Sun, 11 Aug 2019 14:29:00 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-08-11-discovery-services-consul-vs-eureka-vs-zookeeper-vs-zuul/</guid>
+    <description><![CDATA[<p>Discovery Services Consul vs. Eureka vs. Zookeeper vs. Zuul</p>
 <p>Consul vs. Eureka<br>
 <a href="https://www.consul.io/intro/vs/eureka.html" target="_blank" rel="noopener noreffer ">https://www.consul.io/intro/vs/eureka.html</a></p>
 <p>Comparison of Spring Cloud with Eureka vs. Consul.io<br>
@@ -14,9 +25,20 @@
 <p>What is the role of Zookeeper vs Eureka for microservices?<br>
 <a href="https://stackoverflow.com/questions/48635782/what-is-the-role-of-zookeeper-vs-eureka-for-microservices" target="_blank" rel="noopener noreffer ">https://stackoverflow.com/questions/48635782/what-is-the-role-of-zookeeper-vs-eureka-for-microservices</a></p>
 <p>Spring Cloud: use consul instead of eureka for service discovery with zuul<br>
-<a href="https://stackoverflow.com/questions/36859433/spring-cloud-use-consul-instead-of-eureka-for-service-discovery-with-zuul" target="_blank" rel="noopener noreffer ">https://stackoverflow.com/questions/36859433/spring-cloud-use-consul-instead-of-eureka-for-service-discovery-with-zuul</a></p>]]></description></item><item><title>Netflix/zuul</title><link>https://blog.emecas.net/posts/2017-05-15-netflix-zuul/</link><pubDate>Mon, 15 May 2017 14:59:49 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-05-15-netflix-zuul/</guid><description><![CDATA[<p>Netflix/zuul</p>
+<a href="https://stackoverflow.com/questions/36859433/spring-cloud-use-consul-instead-of-eureka-for-service-discovery-with-zuul" target="_blank" rel="noopener noreffer ">https://stackoverflow.com/questions/36859433/spring-cloud-use-consul-instead-of-eureka-for-service-discovery-with-zuul</a></p>]]></description>
+</item>
+<item>
+    <title>Netflix/zuul</title>
+    <link>http://localhost:1313/posts/2017-05-15-netflix-zuul/</link>
+    <pubDate>Mon, 15 May 2017 14:59:49 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-05-15-netflix-zuul/</guid>
+    <description><![CDATA[<p>Netflix/zuul</p>
 <p><a class="note-image note-image-logo" href="https://github.com/Netflix/zuul" title="https://github.com/Netflix/zuul"></a></p>
 <p>Zuul is a gateway service that provides dynamic routing, monitoring, resiliency, security, and more.</p>
 <p>Zuul is the gateway that sits in front of Netflix&rsquo;s services: it routes requests and adds monitoring, resilience and security. Zuul 2 rebuilt it as asynchronous and non-blocking (its README). Related stars: <a href="https://github.com/spring-cloud/spring-cloud-netflix" target="_blank" rel="noopener noreffer ">https://github.com/spring-cloud/spring-cloud-netflix</a> <a class="star-note-link" href="/posts/2017-05-20-spring-cloud-spring-cloud-netflix/" title="spring-cloud/spring-cloud-netflix: my star note">★&nbsp;star&nbsp;note</a> and <a href="https://github.com/ExampleDriven/spring-cloud-zuul-example" target="_blank" rel="noopener noreffer ">https://github.com/ExampleDriven/spring-cloud-zuul-example</a> <a class="star-note-link" href="/posts/2017-05-15-exampledriven-spring-cloud-zuul-example/" title="ExampleDriven/spring-cloud-zuul-example: my star note">★&nbsp;star&nbsp;note</a>.</p>
 <p>Java repository by Netflix, created in 2013, with 14,099 stars and 2,441 forks. License: Apache-2.0. Starred on 2017-05-15.<br>
-<a href="https://github.com/Netflix/zuul" target="_blank" rel="noopener noreffer ">https://github.com/Netflix/zuul</a></p>]]></description></item></channel></rss>
+<a href="https://github.com/Netflix/zuul" target="_blank" rel="noopener noreffer ">https://github.com/Netflix/zuul</a></p>]]></description>
+</item>
+</channel>
+</rss>

@@ -1,24 +1,63 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Atom - Tag - My Notes</title><link>https://blog.emecas.net/tags/atom/</link><description>Atom - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 03 Dec 2019 21:33:15 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/atom/" rel="self" type="application/rss+xml"/><item><title>atom/atom</title><link>https://blog.emecas.net/posts/2019-12-03-atom-atom/</link><pubDate>Tue, 03 Dec 2019 21:33:15 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-12-03-atom-atom/</guid><description><![CDATA[<p>atom/atom<br>
-:atom: The hackable text editor<br>
-JavaScript repository by atom, created in 2012, with 60,692 stars and 17,166 forks. License: MIT. Archived by its owner. Starred on 2019-12-03.<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Atom - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/atom/</link>
+        <description>Atom - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 03 Dec 2019 21:33:15 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/atom/" rel="self" type="application/rss+xml" /><item>
+    <title>atom/atom</title>
+    <link>http://localhost:1313/posts/2019-12-03-atom-atom/</link>
+    <pubDate>Tue, 03 Dec 2019 21:33:15 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-12-03-atom-atom/</guid>
+    <description><![CDATA[<p>atom/atom</p>
+<p><a class="note-image note-image-logo" href="https://atom.io" title="https://atom.io"></a></p>
+<p>:atom: The hackable text editor</p>
+<p>GitHub&rsquo;s hackable text editor, built on Electron: deeply customizable, yet approachable as it comes. GitHub archived Atom and all its repositories on December 15, 2022, and atom.io now leads to the announcement (its README).</p>
+<p>JavaScript repository by atom, created in 2012, with 60,692 stars and 17,166 forks. License: MIT. Archived by its owner. Starred on 2019-12-03.<br>
 Homepage: <a href="https://atom.io" target="_blank" rel="noopener noreffer ">https://atom.io</a><br>
-<a href="https://github.com/atom/atom" target="_blank" rel="noopener noreffer ">https://github.com/atom/atom</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-12-03: <a href="https://github.com/atom/atom" target="_blank" rel="noopener noreffer ">atom/atom</a>.</em></p>]]></description></item><item><title>rometools/rome</title><link>https://blog.emecas.net/posts/2019-05-13-rometools-rome/</link><pubDate>Mon, 13 May 2019 23:20:34 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-05-13-rometools-rome/</guid><description><![CDATA[<p>rometools/rome<br>
-Java library for RSS and Atom feeds<br>
-Java repository by rometools, created in 2013, with 955 stars and 169 forks. License: Apache-2.0. Starred on 2019-05-13.<br>
+<a href="https://github.com/atom/atom" target="_blank" rel="noopener noreffer ">https://github.com/atom/atom</a></p>]]></description>
+</item>
+<item>
+    <title>rometools/rome</title>
+    <link>http://localhost:1313/posts/2019-05-13-rometools-rome/</link>
+    <pubDate>Mon, 13 May 2019 23:20:34 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-05-13-rometools-rome/</guid>
+    <description><![CDATA[<p>rometools/rome</p>
+<p>Java library for RSS and Atom feeds</p>
+<p>ROME parses and generates RSS and Atom feeds, with modules for extensions such as MediaRSS and GeoRSS, and for OPML; version 2 needs Java 8 or later (its README).</p>
+<p>Java repository by rometools, created in 2013, with 955 stars and 169 forks. License: Apache-2.0. Starred on 2019-05-13.<br>
 Homepage: <a href="https://rometools.github.io/rome" target="_blank" rel="noopener noreffer ">https://rometools.github.io/rome</a><br>
 <a href="https://github.com/rometools/rome" target="_blank" rel="noopener noreffer ">https://github.com/rometools/rome</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2019-05-13: <a href="https://github.com/rometools/rome" target="_blank" rel="noopener noreffer ">rometools/rome</a>.</em></p>]]></description></item><item><title>ROME</title><link>https://blog.emecas.net/posts/2019-05-13-rome/</link><pubDate>Mon, 13 May 2019 19:03:12 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-05-13-rome/</guid><description><![CDATA[<p>ROME<br>
+<p><em>Source: starred on GitHub on 2019-05-13: <a href="https://github.com/rometools/rome" target="_blank" rel="noopener noreffer ">rometools/rome</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>ROME</title>
+    <link>http://localhost:1313/posts/2019-05-13-rome/</link>
+    <pubDate>Mon, 13 May 2019 19:03:12 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-05-13-rome/</guid>
+    <description><![CDATA[<p>ROME<br>
 <a href="https://rometools.github.io/rome/" target="_blank" rel="noopener noreffer ">https://rometools.github.io/rome/</a> <a class="star-note-link" href="/posts/2019-05-13-rometools-rome/" title="rometools/rome: my star note">★&nbsp;star&nbsp;note</a><br>
 ROME is a Java framework for RSS and Atom feeds. It&rsquo;s open source and licensed under the Apache 2.0 license.<br>
 <a href="https://github.com/rometools/rome" target="_blank" rel="noopener noreffer ">https://github.com/rometools/rome</a> <a class="star-note-link" href="/posts/2019-05-13-rometools-rome/" title="rometools/rome: my star note">★&nbsp;star&nbsp;note</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/cb141a0f2bd573b899755de2cfd14025d0339312" target="_blank" rel="noopener noreffer "><code>cb141a0</code></a> in My-Notes.</em></p>]]></description></item><item><title>ATOM</title><link>https://blog.emecas.net/posts/2014-02-28-atom/</link><pubDate>Fri, 28 Feb 2014 09:38:53 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2014-02-28-atom/</guid><description><![CDATA[<p>ATOM<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/cb141a0f2bd573b899755de2cfd14025d0339312" target="_blank" rel="noopener noreffer "><code>cb141a0</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>ATOM</title>
+    <link>http://localhost:1313/posts/2014-02-28-atom/</link>
+    <pubDate>Fri, 28 Feb 2014 09:38:53 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2014-02-28-atom/</guid>
+    <description><![CDATA[<p>ATOM<br>
 <a href="http://atom.io" target="_blank" rel="noopener noreffer ">http://atom.io</a><br>
 A hackable text editor<br>
 for the 21st Century</p>
 <p>At GitHub, we&rsquo;re building the text editor we&rsquo;ve always wanted. A tool you can customize to do anything, but also use productively on the first day without ever touching a config file. Atom is modern, approachable, and hackable to the core. We can&rsquo;t wait to see what you build with it.</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/763e35261de62498c00e6fec5c8233e4060626cc" target="_blank" rel="noopener noreffer "><code>763e352</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/763e35261de62498c00e6fec5c8233e4060626cc" target="_blank" rel="noopener noreffer "><code>763e352</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

@@ -1,8 +1,22 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Deep-Dive - Tag - My Notes</title><link>https://blog.emecas.net/tags/deep-dive/</link><description>Deep-Dive - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 31 Jan 2019 12:16:23 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/tags/deep-dive/" rel="self" type="application/rss+xml"/><item><title>Deep Dive into Microsoft Configuration</title><link>https://blog.emecas.net/posts/2019-01-31-deep-dive-into-microsoft-configuration/</link><pubDate>Thu, 31 Jan 2019 12:16:23 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-01-31-deep-dive-into-microsoft-configuration/</guid><description><![CDATA[<p>Deep Dive into Microsoft Configuration<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Deep-Dive - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/deep-dive/</link>
+        <description>Deep-Dive - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 31 Jan 2019 12:16:23 -0500</lastBuildDate><atom:link href="http://localhost:1313/tags/deep-dive/" rel="self" type="application/rss+xml" /><item>
+    <title>Deep Dive into Microsoft Configuration</title>
+    <link>http://localhost:1313/posts/2019-01-31-deep-dive-into-microsoft-configuration/</link>
+    <pubDate>Thu, 31 Jan 2019 12:16:23 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-01-31-deep-dive-into-microsoft-configuration/</guid>
+    <description><![CDATA[<p>Deep Dive into Microsoft Configuration<br>
 By Travis Illig<br>
 June 20, 2018<br>
 REF: <a href="https://stackoverflow.com/a/909712/833336" target="_blank" rel="noopener noreffer ">https://stackoverflow.com/a/909712/833336</a><br>
 Ref: <a href="https://github.com/aspnet/Configuration" target="_blank" rel="noopener noreffer ">https://github.com/aspnet/Configuration</a><br>
 Ref: <a href="https://docs.microsoft.com/en-us/aspnet/core/fundamentals/configuration/?view=aspnetcore-2.1&amp;tabs=basicconfiguration" target="_blank" rel="noopener noreffer ">https://docs.microsoft.com/en-us/aspnet/core/fundamentals/configuration/?view=aspnetcore-2.1&tabs=basicconfiguration</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/680733600eac73c7fd87f64a4a34b3e26f1e9b4e" target="_blank" rel="noopener noreffer "><code>6807336</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/680733600eac73c7fd87f64a4a34b3e26f1e9b4e" target="_blank" rel="noopener noreffer "><code>6807336</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Grails - Tag - My Notes</title><link>https://blog.emecas.net/tags/grails/</link><description>Grails - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 26 Apr 2016 04:46:56 +0200</lastBuildDate><atom:link href="https://blog.emecas.net/tags/grails/" rel="self" type="application/rss+xml"/><item><title>Groovy Saving Objects Stuff</title><link>https://blog.emecas.net/posts/2016-04-26-groovy-saving-objects-stuff/</link><pubDate>Tue, 26 Apr 2016 04:46:56 +0200</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2016-04-26-groovy-saving-objects-stuff/</guid><description><![CDATA[<p>Groovy Saving Objects Stuff</p>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Grails - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/grails/</link>
+        <description>Grails - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 26 Apr 2016 04:46:56 &#43;0200</lastBuildDate><atom:link href="http://localhost:1313/tags/grails/" rel="self" type="application/rss+xml" /><item>
+    <title>Groovy Saving Objects Stuff</title>
+    <link>http://localhost:1313/posts/2016-04-26-groovy-saving-objects-stuff/</link>
+    <pubDate>Tue, 26 Apr 2016 04:46:56 &#43;0200</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2016-04-26-groovy-saving-objects-stuff/</guid>
+    <description><![CDATA[<p>Groovy Saving Objects Stuff</p>
 <p>1.	JSON approach</p>
 <p>Groovy. Write objects to file (json) and read them back<br>
 <a href="https://gist.github.com/keyle/723181f3a9a59a3f7652" target="_blank" rel="noopener noreffer ">https://gist.github.com/keyle/723181f3a9a59a3f7652</a></p>
@@ -16,4 +27,7 @@
 <p>GORM Tutorial: Recipes for using GORM with Grails<br>
 <a href="http://timsporcic.github.io/GORM-Recipes/#" target="_blank" rel="noopener noreffer ">http://timsporcic.github.io/GORM-Recipes/#</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/ade16cf79a7830ee9c3350420df03b20c17b7630" target="_blank" rel="noopener noreffer "><code>ade16cf</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/ade16cf79a7830ee9c3350420df03b20c17b7630" target="_blank" rel="noopener noreffer "><code>ade16cf</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

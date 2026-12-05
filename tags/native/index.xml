@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Native - Tag - My Notes</title><link>https://blog.emecas.net/tags/native/</link><description>Native - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 24 Feb 2025 23:49:33 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/tags/native/" rel="self" type="application/rss+xml"/><item><title>Apache Shenyu</title><link>https://blog.emecas.net/posts/2025-02-24-apache-shenyu/</link><pubDate>Mon, 24 Feb 2025 23:49:33 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2025-02-24-apache-shenyu/</guid><description><![CDATA[<p>Apache Shenyu<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Native - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/native/</link>
+        <description>Native - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 24 Feb 2025 23:49:33 -0500</lastBuildDate><atom:link href="http://localhost:1313/tags/native/" rel="self" type="application/rss+xml" /><item>
+    <title>Apache Shenyu</title>
+    <link>http://localhost:1313/posts/2025-02-24-apache-shenyu/</link>
+    <pubDate>Mon, 24 Feb 2025 23:49:33 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2025-02-24-apache-shenyu/</guid>
+    <description><![CDATA[<p>Apache Shenyu<br>
 Java native API Gateway for service proxy, protocol conversion and API governance.<br>
 <a href="https://shenyu.apache.org/" target="_blank" rel="noopener noreffer ">https://shenyu.apache.org/</a></p>
 <p><a href="https://github.com/apache/shenyu" target="_blank" rel="noopener noreffer ">https://github.com/apache/shenyu</a> <a class="star-note-link" href="/posts/2021-01-16-apache-shenyu/" title="apache/shenyu: my star note">★&nbsp;star&nbsp;note</a></p>
@@ -10,27 +21,56 @@ Java native API Gateway for service proxy, protocol conversion and API governanc
 - Observability: Tracing, metrics, logging plugin<br>
 - Extensions: Plugin hot-swapping, dynamic loading<br>
 - Dashboard: Dynamic traffic control, visual backend for user menu permissions<br>
-- Cluster: NGINX, Docker, Kubernetes</p>]]></description></item><item><title>yugabyte/yugabyte-db</title><link>https://blog.emecas.net/posts/2019-09-11-yugabyte-yugabyte-db/</link><pubDate>Wed, 11 Sep 2019 11:02:49 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-09-11-yugabyte-yugabyte-db/</guid><description><![CDATA[<p>yugabyte/yugabyte-db<br>
-YugabyteDB - the cloud native distributed SQL database for mission-critical applications.<br>
-C repository by yugabyte, created in 2017, with 10,659 stars and 1,472 forks. Starred on 2019-09-11.<br>
+- Cluster: NGINX, Docker, Kubernetes</p>]]></description>
+</item>
+<item>
+    <title>yugabyte/yugabyte-db</title>
+    <link>http://localhost:1313/posts/2019-09-11-yugabyte-yugabyte-db/</link>
+    <pubDate>Wed, 11 Sep 2019 11:02:49 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-09-11-yugabyte-yugabyte-db/</guid>
+    <description><![CDATA[<p>yugabyte/yugabyte-db</p>
+<p><a class="note-image note-image-logo" href="https://www.yugabyte.com" title="https://www.yugabyte.com"></a></p>
+<p>YugabyteDB - the cloud native distributed SQL database for mission-critical applications.</p>
+<p>YugabyteDB combines a relational database with the scalability of NoSQL systems and is compatible with PostgreSQL, for real-time, business-critical applications that need correct data and scalability, failure tolerance or global distribution (its README). PostgreSQL is another star: <a href="https://github.com/postgres/postgres" target="_blank" rel="noopener noreffer ">https://github.com/postgres/postgres</a> <a class="star-note-link" href="/posts/2019-09-11-postgres-postgres/" title="postgres/postgres: my star note">★&nbsp;star&nbsp;note</a>.</p>
+<p>C repository by yugabyte, created in 2017, with 10,659 stars and 1,472 forks. Starred on 2019-09-11.<br>
 Homepage: <a href="https://www.yugabyte.com" target="_blank" rel="noopener noreffer ">https://www.yugabyte.com</a><br>
-<a href="https://github.com/yugabyte/yugabyte-db" target="_blank" rel="noopener noreffer ">https://github.com/yugabyte/yugabyte-db</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-09-11: <a href="https://github.com/yugabyte/yugabyte-db" target="_blank" rel="noopener noreffer ">yugabyte/yugabyte-db</a>.</em></p>]]></description></item><item><title>nats-io/nats-server</title><link>https://blog.emecas.net/posts/2019-06-11-nats-io-nats-server/</link><pubDate>Tue, 11 Jun 2019 20:11:39 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-06-11-nats-io-nats-server/</guid><description><![CDATA[<p>nats-io/nats-server<br>
-High-Performance server for NATS.io, the cloud and edge native messaging system.<br>
-Go repository by nats-io, created in 2012, with 21,030 stars and 2,034 forks. License: Apache-2.0. Starred on 2019-06-11.<br>
-Homepage: <a href="https://nats.io" target="_blank" rel="noopener noreffer ">https://nats.io</a><br>
-<a href="https://github.com/nats-io/nats-server" target="_blank" rel="noopener noreffer ">https://github.com/nats-io/nats-server</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-06-11: <a href="https://github.com/nats-io/nats-server" target="_blank" rel="noopener noreffer ">nats-io/nats-server</a>.</em></p>]]></description></item><item><title>arangodb/arangodb</title><link>https://blog.emecas.net/posts/2019-01-31-arangodb-arangodb/</link><pubDate>Thu, 31 Jan 2019 04:17:30 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-01-31-arangodb-arangodb/</guid><description><![CDATA[<p>arangodb/arangodb<br>
-🥑 ArangoDB is a native multi-model database with flexible data models for documents, graphs, and key-values. Build high performance applications using a convenient SQL-like query language or JavaScript extensions.<br>
-C++ repository by arangodb, created in 2011, with 14,297 stars and 988 forks. Starred on 2019-01-31.<br>
-Homepage: <a href="https://www.arangodb.com" target="_blank" rel="noopener noreffer ">https://www.arangodb.com</a><br>
-<a href="https://github.com/arangodb/arangodb" target="_blank" rel="noopener noreffer ">https://github.com/arangodb/arangodb</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-01-31: <a href="https://github.com/arangodb/arangodb" target="_blank" rel="noopener noreffer ">arangodb/arangodb</a>.</em></p>]]></description></item><item><title>oracle/graal</title><link>https://blog.emecas.net/posts/2018-12-07-oracle-graal/</link><pubDate>Fri, 07 Dec 2018 11:48:29 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-12-07-oracle-graal/</guid><description><![CDATA[<p>oracle/graal</p>
+<a href="https://github.com/yugabyte/yugabyte-db" target="_blank" rel="noopener noreffer ">https://github.com/yugabyte/yugabyte-db</a></p>]]></description>
+</item>
+<item>
+    <title>nats-io/nats-server</title>
+    <link>http://localhost:1313/posts/2019-06-11-nats-io-nats-server/</link>
+    <pubDate>Tue, 11 Jun 2019 20:11:39 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-06-11-nats-io-nats-server/</guid>
+    <description><![CDATA[<p>nats-io/nats-server</p>
+<p><a class="note-image note-image-logo" href="https://nats.io" title="https://nats.io"></a></p>
+<p>High-Performance server for NATS.io, the cloud and edge native messaging system.</p>
+<p>NATS is a communications system for digital systems, services and devices, part of the Cloud Native Computing Foundation, with clients in over 40 languages; its server runs on premises, in the cloud, at the edge and even on a Raspberry Pi (its README). Its Java client and its website are other stars: <a href="https://github.com/nats-io/nats.java" target="_blank" rel="noopener noreffer ">https://github.com/nats-io/nats.java</a> <a class="star-note-link" href="/posts/2019-06-11-nats-io-nats-java/" title="nats-io/nats.java: my star note">★&nbsp;star&nbsp;note</a> and <a href="https://github.com/nats-io/nats-site" target="_blank" rel="noopener noreffer ">https://github.com/nats-io/nats-site</a> <a class="star-note-link" href="/posts/2019-06-11-nats-io-nats-site/" title="nats-io/nats-site: my star note">★&nbsp;star&nbsp;note</a>.</p>]]></description>
+</item>
+<item>
+    <title>arangodb/arangodb</title>
+    <link>http://localhost:1313/posts/2019-01-31-arangodb-arangodb/</link>
+    <pubDate>Thu, 31 Jan 2019 04:17:30 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-01-31-arangodb-arangodb/</guid>
+    <description><![CDATA[<p>arangodb/arangodb</p>
+<p><a class="note-image note-image-logo" href="https://arango.ai/" title="https://arango.ai/"></a></p>
+<p>🥑 ArangoDB is a native multi-model database with flexible data models for documents, graphs, and key-values. Build high performance applications using a convenient SQL-like query language or JavaScript extensions.</p>
+<p>ArangoDB now presents itself as a scalable graph database, with an integrated search engine and JSON support through one query language, run on premises or in the cloud; the Arango Managed Platform runs it on all major clouds, and it starts in Docker with one command (its README).</p>]]></description>
+</item>
+<item>
+    <title>oracle/graal</title>
+    <link>http://localhost:1313/posts/2018-12-07-oracle-graal/</link>
+    <pubDate>Fri, 07 Dec 2018 11:48:29 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2018-12-07-oracle-graal/</guid>
+    <description><![CDATA[<p>oracle/graal</p>
 <p>GraalVM compiles applications into native executables that start instantly, scale fast, and use fewer compute resources 🚀</p>
 <p>GraalVM is a Java Development Kit that also compiles applications ahead of time into standalone binaries that start at once, run at full speed without warm-up and use fewer resources; you use it in your IDE like any other JDK (its README).</p>
 <p>Java repository by oracle, created in 2016, with 21,747 stars and 1,838 forks. Starred on 2018-12-07.<br>
 Homepage: <a href="https://www.graalvm.org" target="_blank" rel="noopener noreffer ">https://www.graalvm.org</a><br>
-<a href="https://github.com/oracle/graal" target="_blank" rel="noopener noreffer ">https://github.com/oracle/graal</a></p>]]></description></item></channel></rss>
+<a href="https://github.com/oracle/graal" target="_blank" rel="noopener noreffer ">https://github.com/oracle/graal</a></p>]]></description>
+</item>
+</channel>
+</rss>

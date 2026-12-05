@@ -1,23 +1,58 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Reliable - Tag - My Notes</title><link>https://blog.emecas.net/tags/reliable/</link><description>Reliable - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 24 Aug 2026 19:55:20 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/reliable/" rel="self" type="application/rss+xml"/><item><title>aeron-io/aeron</title><link>https://blog.emecas.net/posts/2026-08-24-aeron-io-aeron/</link><pubDate>Mon, 24 Aug 2026 19:55:20 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-08-24-aeron-io-aeron/</guid><description><![CDATA[<p>aeron-io/aeron<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Reliable - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/reliable/</link>
+        <description>Reliable - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 24 Aug 2026 19:55:20 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/reliable/" rel="self" type="application/rss+xml" /><item>
+    <title>aeron-io/aeron</title>
+    <link>http://localhost:1313/posts/2026-08-24-aeron-io-aeron/</link>
+    <pubDate>Mon, 24 Aug 2026 19:55:20 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-08-24-aeron-io-aeron/</guid>
+    <description><![CDATA[<p>aeron-io/aeron<br>
 Efficient reliable UDP unicast, UDP multicast, and IPC message transport<br>
 Java repository by aeron-io, created in 2014, with 8,961 stars and 1,116 forks. License: Apache-2.0. Starred on 2026-08-24.<br>
 Homepage: <a href="https://aeron.io" target="_blank" rel="noopener noreffer ">https://aeron.io</a><br>
 <a href="https://github.com/aeron-io/aeron" target="_blank" rel="noopener noreffer ">https://github.com/aeron-io/aeron</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-08-24: <a href="https://github.com/aeron-io/aeron" target="_blank" rel="noopener noreffer ">aeron-io/aeron</a>.</em></p>]]></description></item><item><title>Predictive test selection to ensure reliable code changes - Engineering at Meta</title><link>https://blog.emecas.net/posts/2024-04-09-predictive-test-selection-to-ensure-reliable-code-changes-en/</link><pubDate>Tue, 09 Apr 2024 18:45:52 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-04-09-predictive-test-selection-to-ensure-reliable-code-changes-en/</guid><description><![CDATA[<p>Predictive test selection to ensure reliable code changes - Engineering at Meta<br>
+<p><em>Source: starred on GitHub on 2026-08-24: <a href="https://github.com/aeron-io/aeron" target="_blank" rel="noopener noreffer ">aeron-io/aeron</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Predictive test selection to ensure reliable code changes - Engineering at Meta</title>
+    <link>http://localhost:1313/posts/2024-04-09-predictive-test-selection-to-ensure-reliable-code-changes-en/</link>
+    <pubDate>Tue, 09 Apr 2024 18:45:52 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-04-09-predictive-test-selection-to-ensure-reliable-code-changes-en/</guid>
+    <description><![CDATA[<p>Predictive test selection to ensure reliable code changes - Engineering at Meta<br>
 <a href="https://engineering.fb.com/2018/11/21/developer-tools/predictive-test-selection/" target="_blank" rel="noopener noreffer ">https://engineering.fb.com/2018/11/21/developer-tools/predictive-test-selection/</a></p>
 <p>Comment on 2024-04-09:<br>
 Paper: <a href="https://arxiv.org/abs/1810.05286" target="_blank" rel="noopener noreffer ">https://arxiv.org/abs/1810.05286</a></p>
 <p>Issue #157 in emecas/commitit, open, opened on 2024-04-09.<br>
 <a href="https://github.com/emecas/commitit/issues/157" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/157</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/157" target="_blank" rel="noopener noreffer ">#157</a> in emecas/commitit, opened on 2024-04-09.</em></p>]]></description></item><item><title>cypress-io/cypress</title><link>https://blog.emecas.net/posts/2020-12-13-cypress-io-cypress/</link><pubDate>Sun, 13 Dec 2020 00:02:16 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-12-13-cypress-io-cypress/</guid><description><![CDATA[<p>cypress-io/cypress<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/157" target="_blank" rel="noopener noreffer ">#157</a> in emecas/commitit, opened on 2024-04-09.</em></p>]]></description>
+</item>
+<item>
+    <title>cypress-io/cypress</title>
+    <link>http://localhost:1313/posts/2020-12-13-cypress-io-cypress/</link>
+    <pubDate>Sun, 13 Dec 2020 00:02:16 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-12-13-cypress-io-cypress/</guid>
+    <description><![CDATA[<p>cypress-io/cypress<br>
 Fast, easy and reliable testing for anything that runs in a browser.<br>
 TypeScript repository by cypress-io, created in 2015, with 51,063 stars and 3,596 forks. License: MIT. Starred on 2020-12-13.<br>
 Homepage: <a href="https://cypress.io" target="_blank" rel="noopener noreffer ">https://cypress.io</a><br>
 <a href="https://github.com/cypress-io/cypress" target="_blank" rel="noopener noreffer ">https://github.com/cypress-io/cypress</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-12-13: <a href="https://github.com/cypress-io/cypress" target="_blank" rel="noopener noreffer ">cypress-io/cypress</a>.</em></p>]]></description></item><item><title>Apache NiFi</title><link>https://blog.emecas.net/posts/2019-08-02-apache-nifi/</link><pubDate>Fri, 02 Aug 2019 16:59:57 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-08-02-apache-nifi/</guid><description><![CDATA[<p>Apache NiFi<br>
+<p><em>Source: starred on GitHub on 2020-12-13: <a href="https://github.com/cypress-io/cypress" target="_blank" rel="noopener noreffer ">cypress-io/cypress</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Apache NiFi</title>
+    <link>http://localhost:1313/posts/2019-08-02-apache-nifi/</link>
+    <pubDate>Fri, 02 Aug 2019 16:59:57 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-08-02-apache-nifi/</guid>
+    <description><![CDATA[<p>Apache NiFi<br>
 <a href="https://nifi.apache.org/index.html" target="_blank" rel="noopener noreffer ">https://nifi.apache.org/index.html</a><br>
 <a href="https://gitbox.apache.org/repos/asf?p=nifi.git" target="_blank" rel="noopener noreffer ">https://gitbox.apache.org/repos/asf?p=nifi.git</a></p>
 <p>An easy to use, powerful, and reliable system to process and distribute data.</p>
@@ -38,4 +73,7 @@ Build your own processors and more<br>
 Enables rapid development and effective testing<br>
 Secure<br>
 SSL, SSH, HTTPS, encrypted content, etc&hellip;<br>
-Multi-tenant authorization and internal authorization/policy management</p>]]></description></item></channel></rss>
+Multi-tenant authorization and internal authorization/policy management</p>]]></description>
+</item>
+</channel>
+</rss>

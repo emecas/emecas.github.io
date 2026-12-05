@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Sheerans - Tag - My Notes</title><link>https://blog.emecas.net/tags/sheerans/</link><description>Sheerans - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sat, 20 Aug 2022 03:04:38 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/sheerans/" rel="self" type="application/rss+xml"/><item><title>[Research] Chewie II</title><link>https://blog.emecas.net/posts/2022-08-20-research-chewie-ii/</link><pubDate>Sat, 20 Aug 2022 03:04:38 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-08-20-research-chewie-ii/</guid><description><![CDATA[<p>[Research] Chewie II<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Sheerans - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/sheerans/</link>
+        <description>Sheerans - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sat, 20 Aug 2022 03:04:38 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/sheerans/" rel="self" type="application/rss+xml" /><item>
+    <title>[Research] Chewie II</title>
+    <link>http://localhost:1313/posts/2022-08-20-research-chewie-ii/</link>
+    <pubDate>Sat, 20 Aug 2022 03:04:38 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2022-08-20-research-chewie-ii/</guid>
+    <description><![CDATA[<p>[Research] Chewie II<br>
 References:</p>
 <p>Ed Sheeran’s Loop Pedal, Chewie II<br>
 How we helped to create Ed Sheeran’s infamous super loop pedal.<br>
@@ -10,4 +21,7 @@ How we helped to create Ed Sheeran’s infamous super loop pedal.<br>
 <p>The man who taught Ed Sheeran how to use a loop pedal<br>
 <a href="https://www.bbc.com/news/newsbeat-40418376" target="_blank" rel="noopener noreffer ">https://www.bbc.com/news/newsbeat-40418376</a></p>
 <p>Originally Ed Sheeran’s Looper Pedal – The Boss RC-20XL<br>
-<a href="https://www.theguitarjournal.com/ed-sheerans-looper-pedal/" target="_blank" rel="noopener noreffer ">https://www.theguitarjournal.com/ed-sheerans-looper-pedal/</a></p>]]></description></item></channel></rss>
+<a href="https://www.theguitarjournal.com/ed-sheerans-looper-pedal/" target="_blank" rel="noopener noreffer ">https://www.theguitarjournal.com/ed-sheerans-looper-pedal/</a></p>]]></description>
+</item>
+</channel>
+</rss>

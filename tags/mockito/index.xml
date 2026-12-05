@@ -1,10 +1,32 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Mockito - Tag - My Notes</title><link>https://blog.emecas.net/tags/mockito/</link><description>Mockito - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 11 Jan 2019 12:41:20 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/tags/mockito/" rel="self" type="application/rss+xml"/><item><title>Mockito When/Then Cookbook</title><link>https://blog.emecas.net/posts/2019-01-11-mockito-when-then-cookbook/</link><pubDate>Fri, 11 Jan 2019 12:41:20 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-01-11-mockito-when-then-cookbook/</guid><description><![CDATA[<p>Mockito When/Then Cookbook<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Mockito - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/mockito/</link>
+        <description>Mockito - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 11 Jan 2019 12:41:20 -0500</lastBuildDate><atom:link href="http://localhost:1313/tags/mockito/" rel="self" type="application/rss+xml" /><item>
+    <title>Mockito When/Then Cookbook</title>
+    <link>http://localhost:1313/posts/2019-01-11-mockito-when-then-cookbook/</link>
+    <pubDate>Fri, 11 Jan 2019 12:41:20 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-01-11-mockito-when-then-cookbook/</guid>
+    <description><![CDATA[<p>Mockito When/Then Cookbook<br>
 <a href="https://www.baeldung.com/mockito-behavior" target="_blank" rel="noopener noreffer ">https://www.baeldung.com/mockito-behavior</a><br>
 Last modified: June 23, 2018<br>
 by Eugen Paraschiv</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/f3fac809c81709775816e5b6480fccb26e8cf931" target="_blank" rel="noopener noreffer "><code>f3fac80</code></a> in My-Notes.</em></p>]]></description></item><item><title>kousen/mockito-hamcrest</title><link>https://blog.emecas.net/posts/2018-06-20-kousen-mockito-hamcrest/</link><pubDate>Wed, 20 Jun 2018 12:28:33 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-06-20-kousen-mockito-hamcrest/</guid><description><![CDATA[<p>kousen/mockito-hamcrest</p>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/f3fac809c81709775816e5b6480fccb26e8cf931" target="_blank" rel="noopener noreffer "><code>f3fac80</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>kousen/mockito-hamcrest</title>
+    <link>http://localhost:1313/posts/2018-06-20-kousen-mockito-hamcrest/</link>
+    <pubDate>Wed, 20 Jun 2018 12:28:33 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2018-06-20-kousen-mockito-hamcrest/</guid>
+    <description><![CDATA[<p>kousen/mockito-hamcrest</p>
 <p>Examples for Mockito and Hamcrest Matchers course</p>
 <p>Examples for a course on Mockito and Hamcrest matchers, built with Gradle: small services to mock, such as a person repository, a translation service and a publisher with subscribers, two clients for a web service, and the slides of a JUnit 5 and Mockito talk as a PDF (the repository).</p>
 <p>Java repository by kousen, created in 2018, with 59 stars and 62 forks. Starred on 2018-06-20.<br>
-<a href="https://github.com/kousen/mockito-hamcrest" target="_blank" rel="noopener noreffer ">https://github.com/kousen/mockito-hamcrest</a></p>]]></description></item></channel></rss>
+<a href="https://github.com/kousen/mockito-hamcrest" target="_blank" rel="noopener noreffer ">https://github.com/kousen/mockito-hamcrest</a></p>]]></description>
+</item>
+</channel>
+</rss>

@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Boards - Tag - My Notes</title><link>https://blog.emecas.net/tags/boards/</link><description>Boards - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 22 Apr 2020 22:17:21 -0400</lastBuildDate><atom:link href="https://blog.emecas.net/tags/boards/" rel="self" type="application/rss+xml"/><item><title>trello-cli</title><link>https://blog.emecas.net/posts/2020-04-22-trello-cli/</link><pubDate>Wed, 22 Apr 2020 22:17:21 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-04-22-trello-cli/</guid><description><![CDATA[<p>trello-cli<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Boards - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/boards/</link>
+        <description>Boards - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 22 Apr 2020 22:17:21 -0400</lastBuildDate><atom:link href="http://localhost:1313/tags/boards/" rel="self" type="application/rss+xml" /><item>
+    <title>trello-cli</title>
+    <link>http://localhost:1313/posts/2020-04-22-trello-cli/</link>
+    <pubDate>Wed, 22 Apr 2020 22:17:21 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-04-22-trello-cli/</guid>
+    <description><![CDATA[<p>trello-cli<br>
 Command line client for Trello<br>
 <a href="https://github.com/mheap/trello-cli" target="_blank" rel="noopener noreffer ">https://github.com/mheap/trello-cli</a></p>
 <p>Supported API commands</p>
@@ -15,14 +26,34 @@ show-boards        Show the list of cached boards<br>
 show-cards         Show the cards on a list<br>
 show-labels        Show labels defined on a board<br>
 show-list          DEPRECATED.  Show cards on a list (use &lsquo;show-cards&rsquo; instead; command retained for backwards compatibility)<br>
-show-lists         Show the list of cached lists</p>]]></description></item><item><title>taskbook</title><link>https://blog.emecas.net/posts/2019-05-14-taskbook/</link><pubDate>Tue, 14 May 2019 15:57:05 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-05-14-taskbook/</guid><description><![CDATA[<p>taskbook<br>
+show-lists         Show the list of cached lists</p>]]></description>
+</item>
+<item>
+    <title>taskbook</title>
+    <link>http://localhost:1313/posts/2019-05-14-taskbook/</link>
+    <pubDate>Tue, 14 May 2019 15:57:05 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-05-14-taskbook/</guid>
+    <description><![CDATA[<p>taskbook<br>
 <a href="https://github.com/klaussinani/taskbook" target="_blank" rel="noopener noreffer ">https://github.com/klaussinani/taskbook</a><br>
 Tasks, boards &amp; notes for the command-line habitat</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/d61d64822d66d6769d05c71cf489db82fd4289e2" target="_blank" rel="noopener noreffer "><code>d61d648</code></a> in My-Notes.</em></p>]]></description></item><item><title>klaudiosinani/taskbook</title><link>https://blog.emecas.net/posts/2019-05-14-klaudiosinani-taskbook/</link><pubDate>Tue, 14 May 2019 10:59:52 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-05-14-klaudiosinani-taskbook/</guid><description><![CDATA[<p>klaudiosinani/taskbook<br>
-Tasks, boards &amp; notes for the command-line habitat<br>
-JavaScript repository by klaudiosinani, created in 2018, with 9,347 stars and 394 forks. License: MIT. Starred on 2019-05-14.<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/d61d64822d66d6769d05c71cf489db82fd4289e2" target="_blank" rel="noopener noreffer "><code>d61d648</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>klaudiosinani/taskbook</title>
+    <link>http://localhost:1313/posts/2019-05-14-klaudiosinani-taskbook/</link>
+    <pubDate>Tue, 14 May 2019 10:59:52 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-05-14-klaudiosinani-taskbook/</guid>
+    <description><![CDATA[<p>klaudiosinani/taskbook</p>
+<p>Tasks, boards &amp; notes for the command-line habitat</p>
+<p>With a minimal syntax, taskbook keeps tasks and notes on several boards in your terminal; data is written atomically, never shared, and deleted items are archived so they can be restored (its README).</p>
+<p>JavaScript repository by klaudiosinani, created in 2018, with 9,347 stars and 394 forks. License: MIT. Starred on 2019-05-14.<br>
 Homepage: <a href="https://klaudiosinani.com/taskbook" target="_blank" rel="noopener noreffer ">https://klaudiosinani.com/taskbook</a><br>
 <a href="https://github.com/klaudiosinani/taskbook" target="_blank" rel="noopener noreffer ">https://github.com/klaudiosinani/taskbook</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2019-05-14: <a href="https://github.com/klaudiosinani/taskbook" target="_blank" rel="noopener noreffer ">klaudiosinani/taskbook</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2019-05-14: <a href="https://github.com/klaudiosinani/taskbook" target="_blank" rel="noopener noreffer ">klaudiosinani/taskbook</a>.</em></p>]]></description>
+</item>
+</channel>
+</rss>

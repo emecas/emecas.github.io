@@ -1,8 +1,27 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Stories - Tag - My Notes</title><link>https://blog.emecas.net/tags/stories/</link><description>Stories - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 12 Aug 2022 14:04:50 -0400</lastBuildDate><atom:link href="https://blog.emecas.net/tags/stories/" rel="self" type="application/rss+xml"/><item><title>The ReadME Project</title><link>https://blog.emecas.net/posts/2022-08-12-the-readme-project/</link><pubDate>Fri, 12 Aug 2022 14:04:50 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-08-12-the-readme-project/</guid><description><![CDATA[<p>The ReadME Project<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Stories - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/stories/</link>
+        <description>Stories - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 12 Aug 2022 14:04:50 -0400</lastBuildDate><atom:link href="http://localhost:1313/tags/stories/" rel="self" type="application/rss+xml" /><item>
+    <title>The ReadME Project</title>
+    <link>http://localhost:1313/posts/2022-08-12-the-readme-project/</link>
+    <pubDate>Fri, 12 Aug 2022 14:04:50 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2022-08-12-the-readme-project/</guid>
+    <description><![CDATA[<p>The ReadME Project<br>
 <a href="https://github.com/readme" target="_blank" rel="noopener noreffer ">https://github.com/readme</a></p>
 <p>About:</p>
 <p>Coding is usually seen as a solitary activity, but it’s actually the world’s largest community effort led by open source maintainers, contributors, and teams. These unsung heroes put in long hours to build software, fix issues, field questions, and manage communities.</p>
-<p>The ReadME Project is part of GitHub’s ongoing effort to amplify the voices of the developer community. It’s an evolving space to engage with the community and explore the stories, challenges, technology, and culture that surround the world of open source.</p>]]></description></item><item><title>User Stories for APIs / Services / Backend / Microservices</title><link>https://blog.emecas.net/posts/2020-03-24-user-stories-for-apis-services-backend-microservices/</link><pubDate>Tue, 24 Mar 2020 04:29:19 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-03-24-user-stories-for-apis-services-backend-microservices/</guid><description><![CDATA[<p>User Stories for APIs / Services / Backend / Microservices<br>
+<p>The ReadME Project is part of GitHub’s ongoing effort to amplify the voices of the developer community. It’s an evolving space to engage with the community and explore the stories, challenges, technology, and culture that surround the world of open source.</p>]]></description>
+</item>
+<item>
+    <title>User Stories for APIs / Services / Backend / Microservices</title>
+    <link>http://localhost:1313/posts/2020-03-24-user-stories-for-apis-services-backend-microservices/</link>
+    <pubDate>Tue, 24 Mar 2020 04:29:19 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-03-24-user-stories-for-apis-services-backend-microservices/</guid>
+    <description><![CDATA[<p>User Stories for APIs / Services / Backend / Microservices<br>
 Agile Microservices in Minutes<br>
 <a href="https://dzone.com/articles/agile-microservices-in-minutes" target="_blank" rel="noopener noreffer ">https://dzone.com/articles/agile-microservices-in-minutes</a></p>
 <p>Be Good To Your Devs: Write User Stories That Are Easy To Understand<br>
@@ -14,9 +33,20 @@ Agile Microservices in Minutes<br>
 <p>Writing Great User Stories For Developing APIs<br>
 <a href="https://www.jeremyjarrell.com/user-stories-apis/" target="_blank" rel="noopener noreffer ">https://www.jeremyjarrell.com/user-stories-apis/</a></p>
 <p>Best Practices for Defining API Integration User Stories<br>
-<a href="https://blog.cloud-elements.com/best-practices-api-integration-user-stories" target="_blank" rel="noopener noreffer ">https://blog.cloud-elements.com/best-practices-api-integration-user-stories</a></p>]]></description></item><item><title>Scratch</title><link>https://blog.emecas.net/posts/2013-03-19-scratch/</link><pubDate>Tue, 19 Mar 2013 00:32:33 +0100</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-03-19-scratch/</guid><description><![CDATA[<p>Scratch<br>
+<a href="https://blog.cloud-elements.com/best-practices-api-integration-user-stories" target="_blank" rel="noopener noreffer ">https://blog.cloud-elements.com/best-practices-api-integration-user-stories</a></p>]]></description>
+</item>
+<item>
+    <title>Scratch</title>
+    <link>http://localhost:1313/posts/2013-03-19-scratch/</link>
+    <pubDate>Tue, 19 Mar 2013 00:32:33 &#43;0100</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2013-03-19-scratch/</guid>
+    <description><![CDATA[<p>Scratch<br>
 <a href="http://scratch.mit.edu" target="_blank" rel="noopener noreffer ">http://scratch.mit.edu</a><br>
 Scratch is a programming language that makes it easy to create your own interactive stories, animations, games, music, and art -- and share your creations on the web.<br>
 As young people create and share Scratch projects, they learn important mathematical and computational ideas, while also learning to think creatively, reason systematically, and work collaboratively.</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/fa88d422ae1bb085bff8ab11a8b095cd6b645fd1" target="_blank" rel="noopener noreffer "><code>fa88d42</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/fa88d422ae1bb085bff8ab11a8b095cd6b645fd1" target="_blank" rel="noopener noreffer "><code>fa88d42</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

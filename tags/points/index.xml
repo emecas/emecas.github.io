@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Points - Tag - My Notes</title><link>https://blog.emecas.net/tags/points/</link><description>Points - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sat, 21 Mar 2020 23:43:07 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/points/" rel="self" type="application/rss+xml"/><item><title>[idea] Evaluate using gRCP to replace current management end points in REST APIs</title><link>https://blog.emecas.net/posts/2020-03-21-idea-evaluate-using-grcp-to-replace-current-management-end-p/</link><pubDate>Sat, 21 Mar 2020 23:43:07 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-03-21-idea-evaluate-using-grcp-to-replace-current-management-end-p/</guid><description><![CDATA[<p>[idea] Evaluate using gRCP to replace current management end points in REST APIs<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Points - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/points/</link>
+        <description>Points - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sat, 21 Mar 2020 23:43:07 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/points/" rel="self" type="application/rss+xml" /><item>
+    <title>[idea] Evaluate using gRCP to replace current management end points in REST APIs</title>
+    <link>http://localhost:1313/posts/2020-03-21-idea-evaluate-using-grcp-to-replace-current-management-end-p/</link>
+    <pubDate>Sat, 21 Mar 2020 23:43:07 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-03-21-idea-evaluate-using-grcp-to-replace-current-management-end-p/</guid>
+    <description><![CDATA[<p>[idea] Evaluate using gRCP to replace current management end points in REST APIs<br>
 For actions like:</p>
 <p>- controlling logging level<br>
 - expiring caches<br>
@@ -10,4 +21,7 @@ For actions like:</p>
 <p>Issue #35 in emecas/commitit, open, opened on 2020-03-21.<br>
 <a href="https://github.com/emecas/commitit/issues/35" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/35</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/35" target="_blank" rel="noopener noreffer ">#35</a> in emecas/commitit, opened on 2020-03-21.</em></p>]]></description></item></channel></rss>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/35" target="_blank" rel="noopener noreffer ">#35</a> in emecas/commitit, opened on 2020-03-21.</em></p>]]></description>
+</item>
+</channel>
+</rss>

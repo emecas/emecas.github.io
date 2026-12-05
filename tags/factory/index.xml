@@ -1,11 +1,33 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Factory - Tag - My Notes</title><link>https://blog.emecas.net/tags/factory/</link><description>Factory - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 20 Oct 2020 13:41:18 -0400</lastBuildDate><atom:link href="https://blog.emecas.net/tags/factory/" rel="self" type="application/rss+xml"/><item><title>FabOS</title><link>https://blog.emecas.net/posts/2020-10-20-fabos/</link><pubDate>Tue, 20 Oct 2020 13:41:18 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-20-fabos/</guid><description><![CDATA[<p>FabOS<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Factory - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/factory/</link>
+        <description>Factory - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 20 Oct 2020 13:41:18 -0400</lastBuildDate><atom:link href="http://localhost:1313/tags/factory/" rel="self" type="application/rss+xml" /><item>
+    <title>FabOS</title>
+    <link>http://localhost:1313/posts/2020-10-20-fabos/</link>
+    <pubDate>Tue, 20 Oct 2020 13:41:18 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-10-20-fabos/</guid>
+    <description><![CDATA[<p>FabOS<br>
 <a href="https://www.fab-os.org/en/" target="_blank" rel="noopener noreffer ">https://www.fab-os.org/en/</a><br>
 open, distributed, real-time capable and secure operating system for production.</p>
 <p>FabOS is the IT backbone for the versatile automation of the factory of the future and the foundation of an ecosystem for data-driven services and AI applications.<br>
 German companies can benefit from their deep domain knowledge and experience of industrial products, complex and high-quality manufacturing processes, and versatile and highly networked production systems (Internet of Things, Industry 4.0).<br>
-This strong industrial competence is essential to develop AI solutions for industrial applications and to drive AI technology beyond the state of the art.</p>]]></description></item><item><title>kids-first/kf-key-management</title><link>https://blog.emecas.net/posts/2019-03-14-kids-first-kf-key-management/</link><pubDate>Thu, 14 Mar 2019 12:14:50 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-03-14-kids-first-kf-key-management/</guid><description><![CDATA[<p>kids-first/kf-key-management<br>
-&#x1f3ed; Application for storing user api tokens from third party services.<br>
-Java repository by kids-first, created in 2018, with 3 stars and 4 forks. License: Apache-2.0. Starred on 2019-03-14.<br>
-<a href="https://github.com/kids-first/kf-key-management" target="_blank" rel="noopener noreffer ">https://github.com/kids-first/kf-key-management</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-03-14: <a href="https://github.com/kids-first/kf-key-management" target="_blank" rel="noopener noreffer ">kids-first/kf-key-management</a>.</em></p>]]></description></item></channel></rss>
+This strong industrial competence is essential to develop AI solutions for industrial applications and to drive AI technology beyond the state of the art.</p>]]></description>
+</item>
+<item>
+    <title>kids-first/kf-key-management</title>
+    <link>http://localhost:1313/posts/2019-03-14-kids-first-kf-key-management/</link>
+    <pubDate>Thu, 14 Mar 2019 12:14:50 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-03-14-kids-first-kf-key-management/</guid>
+    <description><![CDATA[<p>kids-first/kf-key-management</p>
+<p><a class="note-image note-image-logo" href="https://github.com/kids-first/kf-key-management" title="https://github.com/kids-first/kf-key-management"></a></p>
+<p>&#x1f3ed; Application for storing user api tokens from third party services.</p>
+<p>A Spring Boot app of the Gabriella Miller Kids First Pediatric Research Program; to run it locally, Docker Compose starts it with Keycloak, for signing in, and DynamoDB Local (its README). Keycloak is another star: <a href="https://github.com/keycloak/keycloak" target="_blank" rel="noopener noreffer ">https://github.com/keycloak/keycloak</a> <a class="star-note-link" href="/posts/2019-03-14-keycloak-keycloak/" title="keycloak/keycloak: my star note">★&nbsp;star&nbsp;note</a>.</p>
+<p>Java repository by kids-first, created in 2018, with 3 stars and 4 forks. License: Apache-2.0. Starred on 2019-03-14.<br>
+<a href="https://github.com/kids-first/kf-key-management" target="_blank" rel="noopener noreffer ">https://github.com/kids-first/kf-key-management</a></p>]]></description>
+</item>
+</channel>
+</rss>

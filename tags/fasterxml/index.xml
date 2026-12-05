@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Fasterxml - Tag - My Notes</title><link>https://blog.emecas.net/tags/fasterxml/</link><description>Fasterxml - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 12 Mar 2013 11:42:09 +0100</lastBuildDate><atom:link href="https://blog.emecas.net/tags/fasterxml/" rel="self" type="application/rss+xml"/><item><title>FasterXML y Jackson</title><link>https://blog.emecas.net/posts/2013-03-12-fasterxml-y-jackson/</link><pubDate>Tue, 12 Mar 2013 11:42:09 +0100</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-03-12-fasterxml-y-jackson/</guid><description><![CDATA[<p>Look for FasterXML y Jackson<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Fasterxml - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/fasterxml/</link>
+        <description>Fasterxml - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 12 Mar 2013 11:42:09 &#43;0100</lastBuildDate><atom:link href="http://localhost:1313/tags/fasterxml/" rel="self" type="application/rss+xml" /><item>
+    <title>FasterXML y Jackson</title>
+    <link>http://localhost:1313/posts/2013-03-12-fasterxml-y-jackson/</link>
+    <pubDate>Tue, 12 Mar 2013 11:42:09 &#43;0100</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2013-03-12-fasterxml-y-jackson/</guid>
+    <description><![CDATA[<p>Look for FasterXML y Jackson<br>
 Jackson<br>
 <a href="http://stackoverflow.com/tags/jackson/info" target="_blank" rel="noopener noreffer ">http://stackoverflow.com/tags/jackson/info</a><br>
 FasterXML<br>
@@ -8,4 +19,7 @@ FasterXML<br>
 <h2 id="jackson">Jackson</h2>
 <p>Archived copy (2013-02-02): <a href="http://web.archive.org/web/20130202083354/http://stackoverflow.com/tags/jackson/info" target="_blank" rel="noopener noreffer ">http://web.archive.org/web/20130202083354/http://stackoverflow.com/tags/jackson/info</a><br>
 In 2013 the tag page described &ldquo;Jackson JSON processor, a Java library for handling JSON tasks like reading and writing (parsing / generating) and data binding to/from Java objects&rdquo;, with its home page at wiki.fasterxml.com and the project hosted by Codehaus (jackson.codehaus.org); 1,324 questions were tagged.<br>
-Today it says:</p>]]></description></item></channel></rss>
+Today it says:</p>]]></description>
+</item>
+</channel>
+</rss>

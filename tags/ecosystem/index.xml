@@ -1,24 +1,70 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Ecosystem - Tag - My Notes</title><link>https://blog.emecas.net/tags/ecosystem/</link><description>Ecosystem - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 04 Sep 2020 09:40:38 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/ecosystem/" rel="self" type="application/rss+xml"/><item><title>hoppscotch/hoppscotch</title><link>https://blog.emecas.net/posts/2020-09-04-hoppscotch-hoppscotch/</link><pubDate>Fri, 04 Sep 2020 09:40:38 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-04-hoppscotch-hoppscotch/</guid><description><![CDATA[<p>hoppscotch/hoppscotch<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Ecosystem - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/ecosystem/</link>
+        <description>Ecosystem - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 04 Sep 2020 09:40:38 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/ecosystem/" rel="self" type="application/rss+xml" /><item>
+    <title>hoppscotch/hoppscotch</title>
+    <link>http://localhost:1313/posts/2020-09-04-hoppscotch-hoppscotch/</link>
+    <pubDate>Fri, 04 Sep 2020 09:40:38 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-09-04-hoppscotch-hoppscotch/</guid>
+    <description><![CDATA[<p>hoppscotch/hoppscotch<br>
 Open-Source API Development Ecosystem • <a href="https://hoppscotch.io" target="_blank" rel="noopener noreffer ">https://hoppscotch.io</a> • Offline, On-Prem &amp; Cloud • Web, Desktop &amp; CLI • Open-Source Alternative to Postman, Insomnia<br>
 TypeScript repository by hoppscotch, created in 2019, with 80,773 stars and 6,233 forks. License: MIT. Starred on 2020-09-04.<br>
 Homepage: <a href="https://hoppscotch.io" target="_blank" rel="noopener noreffer ">https://hoppscotch.io</a><br>
 <a href="https://github.com/hoppscotch/hoppscotch" target="_blank" rel="noopener noreffer ">https://github.com/hoppscotch/hoppscotch</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-09-04: <a href="https://github.com/hoppscotch/hoppscotch" target="_blank" rel="noopener noreffer ">hoppscotch/hoppscotch</a>.</em></p>]]></description></item><item><title>graphql/graphiql</title><link>https://blog.emecas.net/posts/2020-05-05-graphql-graphiql/</link><pubDate>Tue, 05 May 2020 02:37:06 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-05-05-graphql-graphiql/</guid><description><![CDATA[<p>graphql/graphiql<br>
+<p><em>Source: starred on GitHub on 2020-09-04: <a href="https://github.com/hoppscotch/hoppscotch" target="_blank" rel="noopener noreffer ">hoppscotch/hoppscotch</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>graphql/graphiql</title>
+    <link>http://localhost:1313/posts/2020-05-05-graphql-graphiql/</link>
+    <pubDate>Tue, 05 May 2020 02:37:06 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-05-05-graphql-graphiql/</guid>
+    <description><![CDATA[<p>graphql/graphiql<br>
 GraphiQL &amp; the GraphQL LSP Reference Ecosystem for building browser &amp; IDE tools.<br>
 TypeScript repository by graphql, created in 2015, with 16,933 stars and 1,860 forks. License: MIT. Starred on 2020-05-05.<br>
 <a href="https://github.com/graphql/graphiql" target="_blank" rel="noopener noreffer ">https://github.com/graphql/graphiql</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-05-05: <a href="https://github.com/graphql/graphiql" target="_blank" rel="noopener noreffer ">graphql/graphiql</a>.</em></p>]]></description></item><item><title>SeleniumHQ/selenium</title><link>https://blog.emecas.net/posts/2019-03-04-seleniumhq-selenium/</link><pubDate>Mon, 04 Mar 2019 00:32:28 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-03-04-seleniumhq-selenium/</guid><description><![CDATA[<p>SeleniumHQ/selenium<br>
-A browser automation framework and ecosystem.<br>
-Java repository by SeleniumHQ, created in 2013, with 34,580 stars and 8,724 forks. License: Apache-2.0. Starred on 2019-03-04.<br>
+<p><em>Source: starred on GitHub on 2020-05-05: <a href="https://github.com/graphql/graphiql" target="_blank" rel="noopener noreffer ">graphql/graphiql</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>SeleniumHQ/selenium</title>
+    <link>http://localhost:1313/posts/2019-03-04-seleniumhq-selenium/</link>
+    <pubDate>Mon, 04 Mar 2019 00:32:28 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-03-04-seleniumhq-selenium/</guid>
+    <description><![CDATA[<p>SeleniumHQ/selenium</p>
+<p><a class="note-image note-image-logo" href="https://selenium.dev" title="https://selenium.dev"></a></p>
+<p>A browser automation framework and ecosystem.</p>
+<p>Selenium is an umbrella of tools and libraries built on the W3C WebDriver specification, a platform- and language-neutral interface that works with all major browsers, and kept up by volunteers. The README is for contributors; users start from the User Manual at selenium.dev (its README). Its Docker images are another star: <a href="https://github.com/SeleniumHQ/docker-selenium" target="_blank" rel="noopener noreffer ">https://github.com/SeleniumHQ/docker-selenium</a> <a class="star-note-link" href="/posts/2017-06-15-seleniumhq-docker-selenium/" title="SeleniumHQ/docker-selenium: my star note">★&nbsp;star&nbsp;note</a>.</p>
+<p>Java repository by SeleniumHQ, created in 2013, with 34,580 stars and 8,724 forks. License: Apache-2.0. Starred on 2019-03-04.<br>
 Homepage: <a href="https://selenium.dev" target="_blank" rel="noopener noreffer ">https://selenium.dev</a><br>
-<a href="https://github.com/SeleniumHQ/selenium" target="_blank" rel="noopener noreffer ">https://github.com/SeleniumHQ/selenium</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-03-04: <a href="https://github.com/SeleniumHQ/selenium" target="_blank" rel="noopener noreffer ">SeleniumHQ/selenium</a>.</em></p>]]></description></item><item><title>Java Pub House</title><link>https://blog.emecas.net/posts/2018-11-30-java-pub-house/</link><pubDate>Fri, 30 Nov 2018 15:44:55 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-11-30-java-pub-house/</guid><description><![CDATA[<p>Java Pub House<br>
+<a href="https://github.com/SeleniumHQ/selenium" target="_blank" rel="noopener noreffer ">https://github.com/SeleniumHQ/selenium</a></p>]]></description>
+</item>
+<item>
+    <title>Java Pub House</title>
+    <link>http://localhost:1313/posts/2018-11-30-java-pub-house/</link>
+    <pubDate>Fri, 30 Nov 2018 15:44:55 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2018-11-30-java-pub-house/</guid>
+    <description><![CDATA[<p>Java Pub House<br>
 <a href="http://www.javapubhouse.com/" target="_blank" rel="noopener noreffer ">http://www.javapubhouse.com/</a><br>
 Nominated as the winner for the Ultimate List of Developer Podcast (for Java) we are the best source for Java Topics for the Professional Software Developer and the serious enthusiast! This podcast started with a simple idea. After interviewing all day long for a budding Startup, Freddy noticed that a lot of candidates came in with some strangely warped concepts on multi-threading, garbage collection and/or software design. As he went through the internet he realized that there are a lot of podcasts and beginning tutorials for a budding Java Developer, but there wasn’t a podcast that dealt with the real problems that a Java Developer encounters in their day-to-day job. Things like “how to troubleshoot a deadlock“, to “Optimizing for Performance” were never discussed with clarity, so Freddy set out to create a brand new podcast that will tackle “real issues” on “production software”. We don’t need another “hello world” podcast, but instead, we want to discuss the advantages or disadvantages of using the console for logging output!<br>
-<a href="https://twitter.com/javapubhouse" target="_blank" rel="noopener noreffer ">https://twitter.com/javapubhouse</a></p>]]></description></item><item><title>moby/moby</title><link>https://blog.emecas.net/posts/2017-04-18-moby-moby/</link><pubDate>Tue, 18 Apr 2017 15:52:03 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-04-18-moby-moby/</guid><description><![CDATA[<p>moby/moby</p>
+<a href="https://twitter.com/javapubhouse" target="_blank" rel="noopener noreffer ">https://twitter.com/javapubhouse</a></p>]]></description>
+</item>
+<item>
+    <title>moby/moby</title>
+    <link>http://localhost:1313/posts/2017-04-18-moby-moby/</link>
+    <pubDate>Tue, 18 Apr 2017 15:52:03 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-04-18-moby-moby/</guid>
+    <description><![CDATA[<p>moby/moby</p>
 <p><a class="note-image note-image-logo" href="https://mobyproject.org/" title="https://mobyproject.org/"></a></p>
 <p>The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems</p>
-<p>Moby is the open-source project Docker created in 2017 out of its own engine: a set of parts (build tools, registry, runtime, orchestration) to assemble container systems. Docker Engine is built from this repository (its README). Its website&rsquo;s repository: <a href="https://github.com/moby/mobywebsite" target="_blank" rel="noopener noreffer ">https://github.com/moby/mobywebsite</a> <a class="star-note-link" href="/posts/2017-06-19-moby-mobywebsite/" title="moby/mobywebsite: my star note">★&nbsp;star&nbsp;note</a>; the Docker CE repository that packaged it until 2020: <a href="https://github.com/docker-archive/docker-ce" target="_blank" rel="noopener noreffer ">https://github.com/docker-archive/docker-ce</a> <a class="star-note-link" href="/posts/2017-06-19-docker-archive-docker-ce/" title="docker-archive/docker-ce: my star note">★&nbsp;star&nbsp;note</a>.</p>]]></description></item></channel></rss>
+<p>Moby is the open-source project Docker created in 2017 out of its own engine: a set of parts (build tools, registry, runtime, orchestration) to assemble container systems. Docker Engine is built from this repository (its README). Its website&rsquo;s repository: <a href="https://github.com/moby/mobywebsite" target="_blank" rel="noopener noreffer ">https://github.com/moby/mobywebsite</a> <a class="star-note-link" href="/posts/2017-06-19-moby-mobywebsite/" title="moby/mobywebsite: my star note">★&nbsp;star&nbsp;note</a>; the Docker CE repository that packaged it until 2020: <a href="https://github.com/docker-archive/docker-ce" target="_blank" rel="noopener noreffer ">https://github.com/docker-archive/docker-ce</a> <a class="star-note-link" href="/posts/2017-06-19-docker-archive-docker-ce/" title="docker-archive/docker-ce: my star note">★&nbsp;star&nbsp;note</a>.</p>]]></description>
+</item>
+</channel>
+</rss>

@@ -1,7 +1,21 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Comic - Tag - My Notes</title><link>https://blog.emecas.net/tags/comic/</link><description>Comic - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 03 May 2020 12:39:24 -0400</lastBuildDate><atom:link href="https://blog.emecas.net/tags/comic/" rel="self" type="application/rss+xml"/><item><title>Comic Agile</title><link>https://blog.emecas.net/posts/2020-05-03-comic-agile/</link><pubDate>Sun, 03 May 2020 12:39:24 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-05-03-comic-agile/</guid><description><![CDATA[<p>Comic Agile<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Comic - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/comic/</link>
+        <description>Comic - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 03 May 2020 12:39:24 -0400</lastBuildDate><atom:link href="http://localhost:1313/tags/comic/" rel="self" type="application/rss+xml" /><item>
+    <title>Comic Agile</title>
+    <link>http://localhost:1313/posts/2020-05-03-comic-agile/</link>
+    <pubDate>Sun, 03 May 2020 12:39:24 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-05-03-comic-agile/</guid>
+    <description><![CDATA[<p>Comic Agile<br>
 <a href="http://www.comicagile.net" target="_blank" rel="noopener noreffer ">http://www.comicagile.net</a><br>
 when agility meets reality<br>
 by Luxshan Ratnaravi and Mikkel Noe-Nygaard<br>
 <a href="https://noe-nygaard.dk/comicagile/" target="_blank" rel="noopener noreffer ">https://noe-nygaard.dk/comicagile/</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/83dcd17964435b076f6beabe460686a4778b9e77" target="_blank" rel="noopener noreffer "><code>83dcd17</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/83dcd17964435b076f6beabe460686a4778b9e77" target="_blank" rel="noopener noreffer "><code>83dcd17</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

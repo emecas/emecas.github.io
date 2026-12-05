@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Methodology - Tag - My Notes</title><link>https://blog.emecas.net/tags/methodology/</link><description>Methodology - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 05 Sep 2018 16:09:21 -0400</lastBuildDate><atom:link href="https://blog.emecas.net/tags/methodology/" rel="self" type="application/rss+xml"/><item><title>List of Software Development Philosophies</title><link>https://blog.emecas.net/posts/2018-09-05-list-of-software-development-philosophies/</link><pubDate>Wed, 05 Sep 2018 16:09:21 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-09-05-list-of-software-development-philosophies/</guid><description><![CDATA[<p>List of Software Development Philosophies<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Methodology - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/methodology/</link>
+        <description>Methodology - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 05 Sep 2018 16:09:21 -0400</lastBuildDate><atom:link href="http://localhost:1313/tags/methodology/" rel="self" type="application/rss+xml" /><item>
+    <title>List of Software Development Philosophies</title>
+    <link>http://localhost:1313/posts/2018-09-05-list-of-software-development-philosophies/</link>
+    <pubDate>Wed, 05 Sep 2018 16:09:21 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2018-09-05-list-of-software-development-philosophies/</guid>
+    <description><![CDATA[<p>List of Software Development Philosophies<br>
 <a href="https://en.wikipedia.org/wiki/List_of_software_development_philosophies" target="_blank" rel="noopener noreffer ">https://en.wikipedia.org/wiki/List_of_software_development_philosophies</a><br>
 This is a list of approaches, styles, and philosophies in software development not included in the category tree of software development philosophies. It contains also software development processes, software development methodologies and single practices, principles and laws.</p>
 <p>Contents</p>
@@ -91,7 +102,15 @@ Transformation Priority Premise<br>
 Unix philosophy<br>
 Waterfall model<br>
 Worse is better<br>
-You aren&rsquo;t gonna need it</p>]]></description></item><item><title>The Twelve-Factor App (Methodology)</title><link>https://blog.emecas.net/posts/2016-12-07-the-twelve-factor-app-methodology/</link><pubDate>Wed, 07 Dec 2016 09:21:34 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2016-12-07-the-twelve-factor-app-methodology/</guid><description><![CDATA[<p>The twelve-factor app (Methodology)<br>
+You aren&rsquo;t gonna need it</p>]]></description>
+</item>
+<item>
+    <title>The Twelve-Factor App (Methodology)</title>
+    <link>http://localhost:1313/posts/2016-12-07-the-twelve-factor-app-methodology/</link>
+    <pubDate>Wed, 07 Dec 2016 09:21:34 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2016-12-07-the-twelve-factor-app-methodology/</guid>
+    <description><![CDATA[<p>The twelve-factor app (Methodology)<br>
 <a href="https://12factor.net/" target="_blank" rel="noopener noreffer ">https://12factor.net/</a></p>
 <blockquote>
 <p>In the modern era, software is commonly delivered as a service: called web apps, or software-as-a-service. The twelve-factor app is a methodology for building software-as-a-service apps.</p>
@@ -112,4 +131,7 @@ You aren&rsquo;t gonna need it</p>]]></description></item><item><title>The Twelv
 <li>XII. Admin processes: Run admin/management tasks as one-off processes</li>
 </ul>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/43e4f30ee4a9ca0c827b6ed98cb3239a8bcc6aef" target="_blank" rel="noopener noreffer "><code>43e4f30</code></a> in My-Notes, improved in <a href="https://github.com/emecas/My-Notes/commit/3f7d65daa387ce5ae0430b9abff16e3db7f9b330" target="_blank" rel="noopener noreffer "><code>3f7d65d</code></a> (2026-11-23).</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/43e4f30ee4a9ca0c827b6ed98cb3239a8bcc6aef" target="_blank" rel="noopener noreffer "><code>43e4f30</code></a> in My-Notes, improved in <a href="https://github.com/emecas/My-Notes/commit/3f7d65daa387ce5ae0430b9abff16e3db7f9b330" target="_blank" rel="noopener noreffer "><code>3f7d65d</code></a> (2026-11-23).</em></p>]]></description>
+</item>
+</channel>
+</rss>

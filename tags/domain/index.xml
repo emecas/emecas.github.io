@@ -1,8 +1,26 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Domain - Tag - My Notes</title><link>https://blog.emecas.net/tags/domain/</link><description>Domain - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 11 Feb 2019 19:16:41 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/domain/" rel="self" type="application/rss+xml"/><item><title>apache/causeway</title><link>https://blog.emecas.net/posts/2019-02-11-apache-causeway/</link><pubDate>Mon, 11 Feb 2019 19:16:41 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-02-11-apache-causeway/</guid><description><![CDATA[<p>apache/causeway<br>
-Use Apache Causeway™ to rapidly develop domain-driven apps or modular monoliths in Java, on top of the Spring Boot platform. Write your business logic in entities, domain services or view models, and the framework dynamically generates a representation of that domain model as a webapp, GraphQL or RESTful API. For prototyping or production.<br>
-Java repository by apache, created in 2012, with 908 stars and 315 forks. License: Apache-2.0. Starred on 2019-02-11.<br>
-Homepage: <a href="https://causeway.apache.org/" target="_blank" rel="noopener noreffer ">https://causeway.apache.org/</a><br>
-<a href="https://github.com/apache/causeway" target="_blank" rel="noopener noreffer ">https://github.com/apache/causeway</a></p>]]></description></item><item><title>Layered Architecture</title><link>https://blog.emecas.net/posts/2017-02-16-layered-architecture/</link><pubDate>Thu, 16 Feb 2017 13:46:12 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-02-16-layered-architecture/</guid><description><![CDATA[<p>Layered Architecture Is Good<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Domain - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/domain/</link>
+        <description>Domain - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 11 Feb 2019 19:16:41 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/domain/" rel="self" type="application/rss+xml" /><item>
+    <title>apache/causeway</title>
+    <link>http://localhost:1313/posts/2019-02-11-apache-causeway/</link>
+    <pubDate>Mon, 11 Feb 2019 19:16:41 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-02-11-apache-causeway/</guid>
+    <description><![CDATA[<p>apache/causeway</p>
+<p><a class="note-image note-image-logo" href="https://causeway.apache.org/" title="https://causeway.apache.org/"></a></p>
+<p>Use Apache Causeway™ to rapidly develop domain-driven apps or modular monoliths in Java, on top of the Spring Boot platform. Write your business logic in entities, domain services or view models, and the framework dynamically generates a representation of that domain model as a webapp, GraphQL or RESTful API. For prototyping or production.</p>
+<p>From the business logic you write in entities, domain services and repositories, Causeway generates the app itself, as a web app or a RESTful API; its Hello World and SimpleApp starter apps are the way in (its README). It was called Apache Isis: GitHub sends apache/isis here. Modules for it are another star: <a href="https://github.com/incodehq/incode-platform" target="_blank" rel="noopener noreffer ">https://github.com/incodehq/incode-platform</a> <a class="star-note-link" href="/posts/2019-02-11-incodehq-incode-platform/" title="incodehq/incode-platform: my star note">★&nbsp;star&nbsp;note</a>.</p>]]></description>
+</item>
+<item>
+    <title>Layered Architecture</title>
+    <link>http://localhost:1313/posts/2017-02-16-layered-architecture/</link>
+    <pubDate>Thu, 16 Feb 2017 13:46:12 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-02-16-layered-architecture/</guid>
+    <description><![CDATA[<p>Layered Architecture Is Good<br>
 <a href="https://dzone.com/articles/layered-architecture-is-good" target="_blank" rel="noopener noreffer ">https://dzone.com/articles/layered-architecture-is-good</a><br>
 By   Grzegorz Ziemoński<br>
 Layered Architecture is about organizing code for separation of concerns and nothing else. See what it implies for a project like Spring Pet Clinic.<br>
@@ -11,4 +29,7 @@ The application layer<br>
 The domain layer<br>
 The infrastructure layer (also known as the persistence layer)</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/cb78b8e9a5ef1f739d86a4c4e34e9c21004215ca" target="_blank" rel="noopener noreffer "><code>cb78b8e</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/cb78b8e9a5ef1f739d86a4c4e34e9c21004215ca" target="_blank" rel="noopener noreffer "><code>cb78b8e</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

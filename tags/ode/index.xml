@@ -1,5 +1,19 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Ode - Tag - My Notes</title><link>https://blog.emecas.net/tags/ode/</link><description>Ode - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 17 Dec 2018 15:39:08 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/ode/" rel="self" type="application/rss+xml"/><item><title>rtqichen/torchdiffeq</title><link>https://blog.emecas.net/posts/2018-12-17-rtqichen-torchdiffeq/</link><pubDate>Mon, 17 Dec 2018 15:39:08 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-12-17-rtqichen-torchdiffeq/</guid><description><![CDATA[<p>rtqichen/torchdiffeq</p>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Ode - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/ode/</link>
+        <description>Ode - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 17 Dec 2018 15:39:08 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/ode/" rel="self" type="application/rss+xml" /><item>
+    <title>rtqichen/torchdiffeq</title>
+    <link>http://localhost:1313/posts/2018-12-17-rtqichen-torchdiffeq/</link>
+    <pubDate>Mon, 17 Dec 2018 15:39:08 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2018-12-17-rtqichen-torchdiffeq/</guid>
+    <description><![CDATA[<p>rtqichen/torchdiffeq</p>
 <p>Differentiable ODE solvers with full GPU support and O(1)-memory backpropagation.</p>
 <p>Ordinary differential equation solvers written in PyTorch, so they run on the GPU and you can backpropagate through a solution with the adjoint method at constant memory cost, for use in deep learning (its README). FFJORD, by the same author, is built on it: <a href="https://github.com/rtqichen/ffjord" target="_blank" rel="noopener noreffer ">https://github.com/rtqichen/ffjord</a> <a class="star-note-link" href="/posts/2018-12-17-rtqichen-ffjord/" title="rtqichen/ffjord: my star note">★&nbsp;star&nbsp;note</a>.</p>
 <p>Python repository by rtqichen, created in 2018, with 6,493 stars and 1,003 forks. License: MIT. Starred on 2018-12-17.<br>
-<a href="https://github.com/rtqichen/torchdiffeq" target="_blank" rel="noopener noreffer ">https://github.com/rtqichen/torchdiffeq</a></p>]]></description></item></channel></rss>
+<a href="https://github.com/rtqichen/torchdiffeq" target="_blank" rel="noopener noreffer ">https://github.com/rtqichen/torchdiffeq</a></p>]]></description>
+</item>
+</channel>
+</rss>

@@ -1,22 +1,57 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Client - Tag - My Notes</title><link>https://blog.emecas.net/tags/client/</link><description>Client - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sat, 21 Jun 2025 01:49:51 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/client/" rel="self" type="application/rss+xml"/><item><title>NickTikhonov/snap-ql</title><link>https://blog.emecas.net/posts/2025-06-21-nicktikhonov-snap-ql/</link><pubDate>Sat, 21 Jun 2025 01:49:51 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2025-06-21-nicktikhonov-snap-ql/</guid><description><![CDATA[<p>NickTikhonov/snap-ql<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Client - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/client/</link>
+        <description>Client - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sat, 21 Jun 2025 01:49:51 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/client/" rel="self" type="application/rss+xml" /><item>
+    <title>NickTikhonov/snap-ql</title>
+    <link>http://localhost:1313/posts/2025-06-21-nicktikhonov-snap-ql/</link>
+    <pubDate>Sat, 21 Jun 2025 01:49:51 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2025-06-21-nicktikhonov-snap-ql/</guid>
+    <description><![CDATA[<p>NickTikhonov/snap-ql<br>
 AI-powered Postgres Client<br>
 TypeScript repository by NickTikhonov, created in 2025, with 492 stars and 25 forks. License: MIT. Starred on 2025-06-21.<br>
 <a href="https://github.com/NickTikhonov/snap-ql" target="_blank" rel="noopener noreffer ">https://github.com/NickTikhonov/snap-ql</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2025-06-21: <a href="https://github.com/NickTikhonov/snap-ql" target="_blank" rel="noopener noreffer ">NickTikhonov/snap-ql</a>.</em></p>]]></description></item><item><title>Ktor: Build Asynchronous Servers and Clients in Kotlin | Ktor Framework</title><link>https://blog.emecas.net/posts/2024-03-17-ktor-build-asynchronous-servers-and-clients-in-kotlin-ktor-f/</link><pubDate>Sun, 17 Mar 2024 19:25:50 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-03-17-ktor-build-asynchronous-servers-and-clients-in-kotlin-ktor-f/</guid><description><![CDATA[<p>Ktor: Build Asynchronous Servers and Clients in Kotlin | Ktor Framework<br>
+<p><em>Source: starred on GitHub on 2025-06-21: <a href="https://github.com/NickTikhonov/snap-ql" target="_blank" rel="noopener noreffer ">NickTikhonov/snap-ql</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Ktor: Build Asynchronous Servers and Clients in Kotlin | Ktor Framework</title>
+    <link>http://localhost:1313/posts/2024-03-17-ktor-build-asynchronous-servers-and-clients-in-kotlin-ktor-f/</link>
+    <pubDate>Sun, 17 Mar 2024 19:25:50 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-03-17-ktor-build-asynchronous-servers-and-clients-in-kotlin-ktor-f/</guid>
+    <description><![CDATA[<p>Ktor: Build Asynchronous Servers and Clients in Kotlin | Ktor Framework<br>
 <a href="https://ktor.io/" target="_blank" rel="noopener noreffer ">https://ktor.io/</a></p>
 <p>2024  Ktor roadmap</p>
 <p><a href="https://blog.jetbrains.com/kotlin/2024/03/the-ktor-roadmap-for-2024/" target="_blank" rel="noopener noreffer ">https://blog.jetbrains.com/kotlin/2024/03/the-ktor-roadmap-for-2024/</a></p>
 <p>Issue #151 in emecas/commitit, open, opened on 2024-03-17.<br>
 <a href="https://github.com/emecas/commitit/issues/151" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/151</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/151" target="_blank" rel="noopener noreffer ">#151</a> in emecas/commitit, opened on 2024-03-17.</em></p>]]></description></item><item><title>f5devcentral/vscode-f5</title><link>https://blog.emecas.net/posts/2024-01-23-f5devcentral-vscode-f5/</link><pubDate>Tue, 23 Jan 2024 20:57:34 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-01-23-f5devcentral-vscode-f5/</guid><description><![CDATA[<p>f5devcentral/vscode-f5<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/151" target="_blank" rel="noopener noreffer ">#151</a> in emecas/commitit, opened on 2024-03-17.</em></p>]]></description>
+</item>
+<item>
+    <title>f5devcentral/vscode-f5</title>
+    <link>http://localhost:1313/posts/2024-01-23-f5devcentral-vscode-f5/</link>
+    <pubDate>Tue, 23 Jan 2024 20:57:34 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-01-23-f5devcentral-vscode-f5/</guid>
+    <description><![CDATA[<p>f5devcentral/vscode-f5<br>
 Let the F5 VSCode extension supercharge your workflows with schema validation, rest client, fast templates, and so much more!!!<br>
 TypeScript repository by f5devcentral, created in 2020, with 62 stars and 19 forks. License: Apache-2.0. Starred on 2024-01-23.<br>
 Homepage: <a href="https://f5devcentral.github.io/vscode-f5/#/" target="_blank" rel="noopener noreffer ">https://f5devcentral.github.io/vscode-f5/#/</a><br>
 <a href="https://github.com/f5devcentral/vscode-f5" target="_blank" rel="noopener noreffer ">https://github.com/f5devcentral/vscode-f5</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2024-01-23: <a href="https://github.com/f5devcentral/vscode-f5" target="_blank" rel="noopener noreffer ">f5devcentral/vscode-f5</a>.</em></p>]]></description></item><item><title>[Follow] Gitlab Client</title><link>https://blog.emecas.net/posts/2022-08-09-follow-gitlab-client/</link><pubDate>Tue, 09 Aug 2022 18:17:11 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-08-09-follow-gitlab-client/</guid><description><![CDATA[<p>[Follow] Gitlab Client<br>
+<p><em>Source: starred on GitHub on 2024-01-23: <a href="https://github.com/f5devcentral/vscode-f5" target="_blank" rel="noopener noreffer ">f5devcentral/vscode-f5</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>[Follow] Gitlab Client</title>
+    <link>http://localhost:1313/posts/2022-08-09-follow-gitlab-client/</link>
+    <pubDate>Tue, 09 Aug 2022 18:17:11 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2022-08-09-follow-gitlab-client/</guid>
+    <description><![CDATA[<p>[Follow] Gitlab Client<br>
 Repo: <a href="https://gitlab.com/gitlab-org/cli" target="_blank" rel="noopener noreffer ">https://gitlab.com/gitlab-org/cli</a></p>
 <p>Comment on 2022-08-10:<br>
 Installation:</p>
@@ -34,13 +69,29 @@ Downloading <a href="https://github.com/profclems/glab/releases/download/v1.22.0
 ██████████████████████████████  9.80 MB / 9.80 MB<br>
 Successfully verified installer hash<br>
 Starting package install&hellip;<br>
-Successfully installed</p>]]></description></item><item><title>Docile-Alligator/Infinity-For-Reddit</title><link>https://blog.emecas.net/posts/2021-01-12-docile-alligator-infinity-for-reddit/</link><pubDate>Tue, 12 Jan 2021 13:43:05 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2021-01-12-docile-alligator-infinity-for-reddit/</guid><description><![CDATA[<p>Docile-Alligator/Infinity-For-Reddit<br>
+Successfully installed</p>]]></description>
+</item>
+<item>
+    <title>Docile-Alligator/Infinity-For-Reddit</title>
+    <link>http://localhost:1313/posts/2021-01-12-docile-alligator-infinity-for-reddit/</link>
+    <pubDate>Tue, 12 Jan 2021 13:43:05 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2021-01-12-docile-alligator-infinity-for-reddit/</guid>
+    <description><![CDATA[<p>Docile-Alligator/Infinity-For-Reddit<br>
 A Reddit client for Android<br>
 Java repository by Docile-Alligator, created in 2018, with 5,543 stars and 538 forks. License: AGPL-3.0. Starred on 2021-01-12.<br>
 Homepage: <a href="https://play.google.com/store/apps/details?id=ml.docilealligator.infinityforreddit.plus" target="_blank" rel="noopener noreffer ">https://play.google.com/store/apps/details?id=ml.docilealligator.infinityforreddit.plus</a><br>
 <a href="https://github.com/Docile-Alligator/Infinity-For-Reddit" target="_blank" rel="noopener noreffer ">https://github.com/Docile-Alligator/Infinity-For-Reddit</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2021-01-12: <a href="https://github.com/Docile-Alligator/Infinity-For-Reddit" target="_blank" rel="noopener noreffer ">Docile-Alligator/Infinity-For-Reddit</a>.</em></p>]]></description></item><item><title>trello-cli</title><link>https://blog.emecas.net/posts/2020-04-22-trello-cli/</link><pubDate>Wed, 22 Apr 2020 22:17:21 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-04-22-trello-cli/</guid><description><![CDATA[<p>trello-cli<br>
+<p><em>Source: starred on GitHub on 2021-01-12: <a href="https://github.com/Docile-Alligator/Infinity-For-Reddit" target="_blank" rel="noopener noreffer ">Docile-Alligator/Infinity-For-Reddit</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>trello-cli</title>
+    <link>http://localhost:1313/posts/2020-04-22-trello-cli/</link>
+    <pubDate>Wed, 22 Apr 2020 22:17:21 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-04-22-trello-cli/</guid>
+    <description><![CDATA[<p>trello-cli<br>
 Command line client for Trello<br>
 <a href="https://github.com/mheap/trello-cli" target="_blank" rel="noopener noreffer ">https://github.com/mheap/trello-cli</a></p>
 <p>Supported API commands</p>
@@ -57,28 +108,61 @@ show-boards        Show the list of cached boards<br>
 show-cards         Show the cards on a list<br>
 show-labels        Show labels defined on a board<br>
 show-list          DEPRECATED.  Show cards on a list (use &lsquo;show-cards&rsquo; instead; command retained for backwards compatibility)<br>
-show-lists         Show the list of cached lists</p>]]></description></item><item><title>maks/MGit</title><link>https://blog.emecas.net/posts/2019-12-04-maks-mgit/</link><pubDate>Wed, 04 Dec 2019 14:31:26 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-12-04-maks-mgit/</guid><description><![CDATA[<p>maks/MGit<br>
-A Git client for Android.<br>
-Java repository by maks, created in 2016, with 1,591 stars and 211 forks. License: GPL-3.0. Starred on 2019-12-04.<br>
+show-lists         Show the list of cached lists</p>]]></description>
+</item>
+<item>
+    <title>maks/MGit</title>
+    <link>http://localhost:1313/posts/2019-12-04-maks-mgit/</link>
+    <pubDate>Wed, 04 Dec 2019 14:31:26 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-12-04-maks-mgit/</guid>
+    <description><![CDATA[<p>maks/MGit</p>
+<p>A Git client for Android.</p>
+<p>MGit continues the SGit project, <a href="https://github.com/sheimi/SGit" target="_blank" rel="noopener noreffer ">https://github.com/sheimi/SGit</a> <a class="star-note-link" href="/posts/2019-12-04-sheimi-sgit/" title="sheimi/SGit: my star note">★&nbsp;star&nbsp;note</a>. It is on Google Play and F-Droid, needs Android 5.0 or later, and since version 1.5.7 edits files in an editor app of your choice instead of its own (its README).</p>
+<p>Java repository by maks, created in 2016, with 1,591 stars and 211 forks. License: GPL-3.0. Starred on 2019-12-04.<br>
 Homepage: <a href="https://manichord.com/projects/mgit.html" target="_blank" rel="noopener noreffer ">https://manichord.com/projects/mgit.html</a><br>
-<a href="https://github.com/maks/MGit" target="_blank" rel="noopener noreffer ">https://github.com/maks/MGit</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-12-04: <a href="https://github.com/maks/MGit" target="_blank" rel="noopener noreffer ">maks/MGit</a>.</em></p>]]></description></item><item><title>sheimi/SGit</title><link>https://blog.emecas.net/posts/2019-12-04-sheimi-sgit/</link><pubDate>Wed, 04 Dec 2019 14:31:22 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-12-04-sheimi-sgit/</guid><description><![CDATA[<p>sheimi/SGit<br>
-A Git client for Android.<br>
-Java repository by sheimi, created in 2013, with 379 stars and 113 forks. License: GPL-3.0. Starred on 2019-12-04.<br>
+<a href="https://github.com/maks/MGit" target="_blank" rel="noopener noreffer ">https://github.com/maks/MGit</a></p>]]></description>
+</item>
+<item>
+    <title>sheimi/SGit</title>
+    <link>http://localhost:1313/posts/2019-12-04-sheimi-sgit/</link>
+    <pubDate>Wed, 04 Dec 2019 14:31:22 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-12-04-sheimi-sgit/</guid>
+    <description><![CDATA[<p>sheimi/SGit</p>
+<p>A Git client for Android.</p>
+<p>No longer maintained: development continues in MGit (its README): <a href="https://github.com/maks/MGit" target="_blank" rel="noopener noreffer ">https://github.com/maks/MGit</a> <a class="star-note-link" href="/posts/2019-12-04-maks-mgit/" title="maks/MGit: my star note">★&nbsp;star&nbsp;note</a>. A fork is another star: <a href="https://github.com/phcoder/SGit" target="_blank" rel="noopener noreffer ">https://github.com/phcoder/SGit</a> <a class="star-note-link" href="/posts/2019-12-04-phcoder-sgit/" title="phcoder/SGit: my star note">★&nbsp;star&nbsp;note</a>. Its homepage link, tiny.cc/sgit, now leads to an unrelated site.</p>
+<p>Java repository by sheimi, created in 2013, with 379 stars and 113 forks. License: GPL-3.0. Starred on 2019-12-04.<br>
 Homepage: <a href="http://tiny.cc/sgit" target="_blank" rel="noopener noreffer ">http://tiny.cc/sgit</a><br>
 <a href="https://github.com/sheimi/SGit" target="_blank" rel="noopener noreffer ">https://github.com/sheimi/SGit</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2019-12-04: <a href="https://github.com/sheimi/SGit" target="_blank" rel="noopener noreffer ">sheimi/SGit</a>.</em></p>]]></description></item><item><title>phcoder/SGit</title><link>https://blog.emecas.net/posts/2019-12-04-phcoder-sgit/</link><pubDate>Wed, 04 Dec 2019 14:31:18 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-12-04-phcoder-sgit/</guid><description><![CDATA[<p>phcoder/SGit<br>
-A Git client for Android.<br>
-Java repository by phcoder, created in 2015, with 26 stars and 6 forks. License: GPL-3.0. Starred on 2019-12-04.<br>
+<p><em>Source: starred on GitHub on 2019-12-04: <a href="https://github.com/sheimi/SGit" target="_blank" rel="noopener noreffer ">sheimi/SGit</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>phcoder/SGit</title>
+    <link>http://localhost:1313/posts/2019-12-04-phcoder-sgit/</link>
+    <pubDate>Wed, 04 Dec 2019 14:31:18 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-12-04-phcoder-sgit/</guid>
+    <description><![CDATA[<p>phcoder/SGit</p>
+<p>A Git client for Android.</p>
+<p>A fork of SGit, made only because the original seemed abandoned, for Android 4 and later; it keeps repositories in the app&rsquo;s folder on the SD card (its README). The original and its successor, MGit, are other stars: <a href="https://github.com/sheimi/SGit" target="_blank" rel="noopener noreffer ">https://github.com/sheimi/SGit</a> <a class="star-note-link" href="/posts/2019-12-04-sheimi-sgit/" title="sheimi/SGit: my star note">★&nbsp;star&nbsp;note</a> and <a href="https://github.com/maks/MGit" target="_blank" rel="noopener noreffer ">https://github.com/maks/MGit</a> <a class="star-note-link" href="/posts/2019-12-04-maks-mgit/" title="maks/MGit: my star note">★&nbsp;star&nbsp;note</a>. Its homepage link, tiny.cc/sgit, now leads to an unrelated site.</p>
+<p>Java repository by phcoder, created in 2015, with 26 stars and 6 forks. License: GPL-3.0. Starred on 2019-12-04.<br>
 Homepage: <a href="http://tiny.cc/sgit" target="_blank" rel="noopener noreffer ">http://tiny.cc/sgit</a><br>
-<a href="https://github.com/phcoder/SGit" target="_blank" rel="noopener noreffer ">https://github.com/phcoder/SGit</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-12-04: <a href="https://github.com/phcoder/SGit" target="_blank" rel="noopener noreffer ">phcoder/SGit</a>.</em></p>]]></description></item><item><title>jonan/ForkHub</title><link>https://blog.emecas.net/posts/2019-10-05-jonan-forkhub/</link><pubDate>Sat, 05 Oct 2019 16:23:08 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-10-05-jonan-forkhub/</guid><description><![CDATA[<p>jonan/ForkHub<br>
-GitHub client for Android based on the abandoned official app<br>
-JavaScript repository by jonan, created in 2014, with 2,804 stars and 472 forks. License: Apache-2.0. Starred on 2019-10-05.<br>
+<a href="https://github.com/phcoder/SGit" target="_blank" rel="noopener noreffer ">https://github.com/phcoder/SGit</a></p>]]></description>
+</item>
+<item>
+    <title>jonan/ForkHub</title>
+    <link>http://localhost:1313/posts/2019-10-05-jonan-forkhub/</link>
+    <pubDate>Sat, 05 Oct 2019 16:23:08 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2019-10-05-jonan-forkhub/</guid>
+    <description><![CDATA[<p>jonan/ForkHub</p>
+<p>GitHub client for Android based on the abandoned official app</p>
+<p>ForkHub began as a fork of GitHub&rsquo;s own Android app and has been much improved since; it uses the GitHub Java API from EGit and libraries such as Picasso and CodeMirror (its README). Its Google Play page no longer exists.</p>
+<p>JavaScript repository by jonan, created in 2014, with 2,804 stars and 472 forks. License: Apache-2.0. Starred on 2019-10-05.<br>
 Homepage: <a href="https://play.google.com/store/apps/details?id=jp.forkhub" target="_blank" rel="noopener noreffer ">https://play.google.com/store/apps/details?id=jp.forkhub</a><br>
-<a href="https://github.com/jonan/ForkHub" target="_blank" rel="noopener noreffer ">https://github.com/jonan/ForkHub</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2019-10-05: <a href="https://github.com/jonan/ForkHub" target="_blank" rel="noopener noreffer ">jonan/ForkHub</a>.</em></p>]]></description></item></channel></rss>
+<a href="https://github.com/jonan/ForkHub" target="_blank" rel="noopener noreffer ">https://github.com/jonan/ForkHub</a></p>]]></description>
+</item>
+</channel>
+</rss>

@@ -1,8 +1,22 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Proceedings - Tag - My Notes</title><link>https://blog.emecas.net/tags/proceedings/</link><description>Proceedings - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 24 Feb 2020 18:14:05 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/tags/proceedings/" rel="self" type="application/rss+xml"/><item><title>Electronic Proceedings of the NIPS</title><link>https://blog.emecas.net/posts/2020-02-24-electronic-proceedings-of-the-nips/</link><pubDate>Mon, 24 Feb 2020 18:14:05 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-24-electronic-proceedings-of-the-nips/</guid><description><![CDATA[<p>Electronic Proceedings of the Neural Information Processing Systems Conference<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Proceedings - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/proceedings/</link>
+        <description>Proceedings - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 24 Feb 2020 18:14:05 -0500</lastBuildDate><atom:link href="http://localhost:1313/tags/proceedings/" rel="self" type="application/rss+xml" /><item>
+    <title>Electronic Proceedings of the NIPS</title>
+    <link>http://localhost:1313/posts/2020-02-24-electronic-proceedings-of-the-nips/</link>
+    <pubDate>Mon, 24 Feb 2020 18:14:05 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-02-24-electronic-proceedings-of-the-nips/</guid>
+    <description><![CDATA[<p>Electronic Proceedings of the Neural Information Processing Systems Conference<br>
 <a href="https://papers.nips.cc/" target="_blank" rel="noopener noreffer ">https://papers.nips.cc/</a><br>
 Neural Ordinary Differential Equations<br>
 Ref: <a href="https://papers.nips.cc/paper/7892-neural-ordinary-differential-equations" target="_blank" rel="noopener noreffer ">https://papers.nips.cc/paper/7892-neural-ordinary-differential-equations</a><br>
 github: <a href="https://github.com/rtqichen/torchdiffeq" target="_blank" rel="noopener noreffer ">https://github.com/rtqichen/torchdiffeq</a> <a class="star-note-link" href="/posts/2018-12-17-rtqichen-torchdiffeq/" title="rtqichen/torchdiffeq: my star note">★&nbsp;star&nbsp;note</a><br>
 application: <a href="https://github.com/YuliaRubanova/latent_ode" target="_blank" rel="noopener noreffer ">https://github.com/YuliaRubanova/latent_ode</a> <a class="star-note-link" href="/posts/2020-02-24-yuliarubanova-latent-ode/" title="YuliaRubanova/latent_ode: my star note">★&nbsp;star&nbsp;note</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/a6f67e241a42b2d825491af2aa17c57fe02d853c" target="_blank" rel="noopener noreffer "><code>a6f67e2</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/a6f67e241a42b2d825491af2aa17c57fe02d853c" target="_blank" rel="noopener noreffer "><code>a6f67e2</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>

@@ -1,19 +1,54 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>SaaS - Tag - My Notes</title><link>https://blog.emecas.net/tags/saas/</link><description>SaaS - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 14 Sep 2026 23:05:26 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/saas/" rel="self" type="application/rss+xml"/><item><title>ripienaar/free-for-dev</title><link>https://blog.emecas.net/posts/2026-09-14-ripienaar-free-for-dev/</link><pubDate>Mon, 14 Sep 2026 23:05:26 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-09-14-ripienaar-free-for-dev/</guid><description><![CDATA[<p>ripienaar/free-for-dev<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>SaaS - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/saas/</link>
+        <description>SaaS - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 14 Sep 2026 23:05:26 &#43;0000</lastBuildDate><atom:link href="http://localhost:1313/tags/saas/" rel="self" type="application/rss+xml" /><item>
+    <title>ripienaar/free-for-dev</title>
+    <link>http://localhost:1313/posts/2026-09-14-ripienaar-free-for-dev/</link>
+    <pubDate>Mon, 14 Sep 2026 23:05:26 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2026-09-14-ripienaar-free-for-dev/</guid>
+    <description><![CDATA[<p>ripienaar/free-for-dev<br>
 A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev<br>
 HTML repository by ripienaar, created in 2015, with 142,526 stars and 15,325 forks. Starred on 2026-09-14.<br>
 Homepage: <a href="https://free-for.dev/" target="_blank" rel="noopener noreffer ">https://free-for.dev/</a><br>
 <a href="https://github.com/ripienaar/free-for-dev" target="_blank" rel="noopener noreffer ">https://github.com/ripienaar/free-for-dev</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-09-14: <a href="https://github.com/ripienaar/free-for-dev" target="_blank" rel="noopener noreffer ">ripienaar/free-for-dev</a>.</em></p>]]></description></item><item><title>Discover 500+ open source alternatives to popular SaaS products</title><link>https://blog.emecas.net/posts/2024-05-21-discover-500-open-source-alternatives-to-popular-saas-produc/</link><pubDate>Tue, 21 May 2024 11:34:55 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-05-21-discover-500-open-source-alternatives-to-popular-saas-produc/</guid><description><![CDATA[<p>Discover 500+ open source alternatives to popular SaaS products<br>
+<p><em>Source: starred on GitHub on 2026-09-14: <a href="https://github.com/ripienaar/free-for-dev" target="_blank" rel="noopener noreffer ">ripienaar/free-for-dev</a>.</em></p>]]></description>
+</item>
+<item>
+    <title>Discover 500&#43; open source alternatives to popular SaaS products</title>
+    <link>http://localhost:1313/posts/2024-05-21-discover-500-open-source-alternatives-to-popular-saas-produc/</link>
+    <pubDate>Tue, 21 May 2024 11:34:55 &#43;0000</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2024-05-21-discover-500-open-source-alternatives-to-popular-saas-produc/</guid>
+    <description><![CDATA[<p>Discover 500+ open source alternatives to popular SaaS products<br>
 <a href="https://www.opensourcealternative.to" target="_blank" rel="noopener noreffer ">https://www.opensourcealternative.to</a></p>
 <p>Issue #174 in emecas/commitit, open, opened on 2024-05-21.<br>
 <a href="https://github.com/emecas/commitit/issues/174" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/174</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/174" target="_blank" rel="noopener noreffer ">#174</a> in emecas/commitit, opened on 2024-05-21.</em></p>]]></description></item><item><title>GitBook</title><link>https://blog.emecas.net/posts/2017-08-02-gitbook/</link><pubDate>Wed, 02 Aug 2017 16:34:56 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-08-02-gitbook/</guid><description><![CDATA[<p>GitBook<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/174" target="_blank" rel="noopener noreffer ">#174</a> in emecas/commitit, opened on 2024-05-21.</em></p>]]></description>
+</item>
+<item>
+    <title>GitBook</title>
+    <link>http://localhost:1313/posts/2017-08-02-gitbook/</link>
+    <pubDate>Wed, 02 Aug 2017 16:34:56 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2017-08-02-gitbook/</guid>
+    <description><![CDATA[<p>GitBook<br>
 <a href="https://www.gitbook.com/about" target="_blank" rel="noopener noreffer ">https://www.gitbook.com/about</a></p>
 <p>GitBook was created mid 2014 with the vision of creating a modern and simple solution to documentation, digital writing and publishing.</p>
 <p>We&rsquo;ve started by building an open source format. The philosophy is to be simple to the point of elegance, removing distractions and concerns from content creators, so that they can write freely.</p>
-<p>Since then, we&rsquo;ve grown to helping more than 250,000 people working together into writing 150,000 books served to 20M visitors every month.</p>]]></description></item><item><title>The Twelve-Factor App (Methodology)</title><link>https://blog.emecas.net/posts/2016-12-07-the-twelve-factor-app-methodology/</link><pubDate>Wed, 07 Dec 2016 09:21:34 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2016-12-07-the-twelve-factor-app-methodology/</guid><description><![CDATA[<p>The twelve-factor app (Methodology)<br>
+<p>Since then, we&rsquo;ve grown to helping more than 250,000 people working together into writing 150,000 books served to 20M visitors every month.</p>]]></description>
+</item>
+<item>
+    <title>The Twelve-Factor App (Methodology)</title>
+    <link>http://localhost:1313/posts/2016-12-07-the-twelve-factor-app-methodology/</link>
+    <pubDate>Wed, 07 Dec 2016 09:21:34 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2016-12-07-the-twelve-factor-app-methodology/</guid>
+    <description><![CDATA[<p>The twelve-factor app (Methodology)<br>
 <a href="https://12factor.net/" target="_blank" rel="noopener noreffer ">https://12factor.net/</a></p>
 <blockquote>
 <p>In the modern era, software is commonly delivered as a service: called web apps, or software-as-a-service. The twelve-factor app is a methodology for building software-as-a-service apps.</p>
@@ -34,4 +69,7 @@ Homepage: <a href="https://free-for.dev/" target="_blank" rel="noopener noreffer
 <li>XII. Admin processes: Run admin/management tasks as one-off processes</li>
 </ul>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/43e4f30ee4a9ca0c827b6ed98cb3239a8bcc6aef" target="_blank" rel="noopener noreffer "><code>43e4f30</code></a> in My-Notes, improved in <a href="https://github.com/emecas/My-Notes/commit/3f7d65daa387ce5ae0430b9abff16e3db7f9b330" target="_blank" rel="noopener noreffer "><code>3f7d65d</code></a> (2026-11-23).</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/43e4f30ee4a9ca0c827b6ed98cb3239a8bcc6aef" target="_blank" rel="noopener noreffer "><code>43e4f30</code></a> in My-Notes, improved in <a href="https://github.com/emecas/My-Notes/commit/3f7d65daa387ce5ae0430b9abff16e3db7f9b330" target="_blank" rel="noopener noreffer "><code>3f7d65d</code></a> (2026-11-23).</em></p>]]></description>
+</item>
+</channel>
+</rss>

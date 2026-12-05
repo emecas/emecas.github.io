@@ -1,4 +1,15 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Agile - Tag - My Notes</title><link>https://blog.emecas.net/tags/agile/</link><description>Agile - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 03 Jan 2021 19:16:23 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/tags/agile/" rel="self" type="application/rss+xml"/><item><title>miro</title><link>https://blog.emecas.net/posts/2021-01-03-miro/</link><pubDate>Sun, 03 Jan 2021 19:16:23 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2021-01-03-miro/</guid><description><![CDATA[<p>miro<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Agile - Tag - My Notes</title>
+        <link>http://localhost:1313/tags/agile/</link>
+        <description>Agile - Tag - My Notes</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 03 Jan 2021 19:16:23 -0500</lastBuildDate><atom:link href="http://localhost:1313/tags/agile/" rel="self" type="application/rss+xml" /><item>
+    <title>miro</title>
+    <link>http://localhost:1313/posts/2021-01-03-miro/</link>
+    <pubDate>Sun, 03 Jan 2021 19:16:23 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2021-01-03-miro/</guid>
+    <description><![CDATA[<p>miro<br>
 <a href="https://miro.com/" target="_blank" rel="noopener noreffer ">https://miro.com/</a><br>
 The online collaborative whiteboard platform to bring teams together, anytime, anywhere.</p>
 <p>Use Cases</p>
@@ -26,7 +37,15 @@ by Miro<br>
 Timebox your team activities.</p>
 <p>Clusterizer<br>
 by Refractive Strategy<br>
-Affinity-cluster your tagged stickies and cards in one click</p>]]></description></item><item><title>Architectural Katas</title><link>https://blog.emecas.net/posts/2020-07-22-architectural-katas/</link><pubDate>Wed, 22 Jul 2020 13:59:13 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-07-22-architectural-katas/</guid><description><![CDATA[<p>Architectural Katas<br>
+Affinity-cluster your tagged stickies and cards in one click</p>]]></description>
+</item>
+<item>
+    <title>Architectural Katas</title>
+    <link>http://localhost:1313/posts/2020-07-22-architectural-katas/</link>
+    <pubDate>Wed, 22 Jul 2020 13:59:13 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-07-22-architectural-katas/</guid>
+    <description><![CDATA[<p>Architectural Katas<br>
 <a href="http://nealford.com/katas/list.html" target="_blank" rel="noopener noreffer ">http://nealford.com/katas/list.html</a></p>
 <p>Agile Dead Trees<br>
 All Stuff, No Cruft<br>
@@ -49,19 +68,43 @@ Where&rsquo;s Fluffymon?<br>
 World of Webcraft<br>
 You Look Good In Print</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/dbad4e19e379436f156181393aba9ce852e7edb9" target="_blank" rel="noopener noreffer "><code>dbad4e1</code></a> in My-Notes.</em></p>]]></description></item><item><title>Comic Agile</title><link>https://blog.emecas.net/posts/2020-05-03-comic-agile/</link><pubDate>Sun, 03 May 2020 12:39:24 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-05-03-comic-agile/</guid><description><![CDATA[<p>Comic Agile<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/dbad4e19e379436f156181393aba9ce852e7edb9" target="_blank" rel="noopener noreffer "><code>dbad4e1</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>Comic Agile</title>
+    <link>http://localhost:1313/posts/2020-05-03-comic-agile/</link>
+    <pubDate>Sun, 03 May 2020 12:39:24 -0400</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2020-05-03-comic-agile/</guid>
+    <description><![CDATA[<p>Comic Agile<br>
 <a href="http://www.comicagile.net" target="_blank" rel="noopener noreffer ">http://www.comicagile.net</a><br>
 when agility meets reality<br>
 by Luxshan Ratnaravi and Mikkel Noe-Nygaard<br>
 <a href="https://noe-nygaard.dk/comicagile/" target="_blank" rel="noopener noreffer ">https://noe-nygaard.dk/comicagile/</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/83dcd17964435b076f6beabe460686a4778b9e77" target="_blank" rel="noopener noreffer "><code>83dcd17</code></a> in My-Notes.</em></p>]]></description></item><item><title>40 Agile Methods in 40 Minutes</title><link>https://blog.emecas.net/posts/2016-12-28-40-agile-methods-in-40-minutes/</link><pubDate>Wed, 28 Dec 2016 15:54:59 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2016-12-28-40-agile-methods-in-40-minutes/</guid><description><![CDATA[<p>Scrum Australia 2014: 40 Agile Methods in 40 Minutes by Craig Smith<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/83dcd17964435b076f6beabe460686a4778b9e77" target="_blank" rel="noopener noreffer "><code>83dcd17</code></a> in My-Notes.</em></p>]]></description>
+</item>
+<item>
+    <title>40 Agile Methods in 40 Minutes</title>
+    <link>http://localhost:1313/posts/2016-12-28-40-agile-methods-in-40-minutes/</link>
+    <pubDate>Wed, 28 Dec 2016 15:54:59 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2016-12-28-40-agile-methods-in-40-minutes/</guid>
+    <description><![CDATA[<p>Scrum Australia 2014: 40 Agile Methods in 40 Minutes by Craig Smith<br>
 Craig Smith&rsquo;s talk at Scrum Australia (21 October 2014): a fast tour of 40 agile methods and movements beyond Scrum, such as Mikado, Nonban and Vanguard, Holacracy, Drive and Stoos, so the team can pick the right tool for the problem. The post has the abstract; the slides are on SlideShare.<br>
 Blop post: <a href="https://craigsmith.id.au/2014/10/21/scrum-australia-2014-40-agile-methods-in-40-minutes/" target="_blank" rel="noopener noreffer ">https://craigsmith.id.au/2014/10/21/scrum-australia-2014-40-agile-methods-in-40-minutes/</a></p>
 <blockquote>
 <p>With 73% of the world using Scrum as their predominant Agile method, this session will open up your eyes to the many other Agile and edgy Agile methods and movements in the world today. For many, Agile is a toolbox of potential methods, practices and techniques, and like any good toolbox it is often more about using the right tool for the problem that will result in meaningful results.</p>
 <p>Huge recognition to Renee Troughton who created the basis for this talk as part of her Enterprise Transformation Meta Model work.</p>
-</blockquote>]]></description></item><item><title>The Agile Landscape by Chris Webb - V0.1 &amp; V3</title><link>https://blog.emecas.net/posts/2016-12-22-the-agile-landscape-by-chris-webb-v0-1-v3/</link><pubDate>Thu, 22 Dec 2016 08:21:57 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2016-12-22-the-agile-landscape-by-chris-webb-v0-1-v3/</guid><description><![CDATA[<h2 id="the-agile-landscape-v1">The Agile Landscape (V1)</h2>
+</blockquote>]]></description>
+</item>
+<item>
+    <title>The Agile Landscape by Chris Webb - V0.1 &amp; V3</title>
+    <link>http://localhost:1313/posts/2016-12-22-the-agile-landscape-by-chris-webb-v0-1-v3/</link>
+    <pubDate>Thu, 22 Dec 2016 08:21:57 -0500</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2016-12-22-the-agile-landscape-by-chris-webb-v0-1-v3/</guid>
+    <description><![CDATA[<h2 id="the-agile-landscape-v1">The Agile Landscape (V1)</h2>
 <p>A poster by Chris Webb at Deloitte (2016) that maps the many Agile frameworks and practices as a landscape of connected zones, from ideas to delivered value.<br>
 <del>http://blog.deloitte.com.au/agile/2016/03/07/navigating-the-agile-landscape/</del><sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup><br>
 <a href="http://web.archive.org/web/20170422145929/http://blog.deloitte.com.au/agile/2016/03/07/navigating-the-agile-landscape/" target="_blank" rel="noopener noreffer ">http://web.archive.org/web/20170422145929/http://blog.deloitte.com.au/agile/2016/03/07/navigating-the-agile-landscape/</a><br>
@@ -71,10 +114,21 @@ Blop post: <a href="https://craigsmith.id.au/2014/10/21/scrum-australia-2014-40-
 <h2 id="the-agile-landscape-v3">The Agile Landscape (V3)</h2>
 <p><del>https://c.kaskus.id/kaskus_forum_image/ohk03z_1480675296.769_.jpg</del><sup id="fnref:3"><a href="#fn:3" class="footnote-ref" role="doc-noteref">3</a></sup><br>
 <del>https://www.kaskus.co.id/thread/5841500596bde67d1d8b456a/the-agile-landscape-v3/</del><sup id="fnref:4"><a href="#fn:4" class="footnote-ref" role="doc-noteref">4</a></sup><br>
-<a href="https://dist.krok.edu.ua/pluginfile.php/198893/mod_resource/content/1/Agile_landscape.pdf.crdownload" target="_blank" rel="noopener noreffer ">https://dist.krok.edu.ua/pluginfile.php/198893/mod_resource/content/1/Agile_landscape.pdf.crdownload</a><a class="note-image" href="/note-images/6d4d30a1a6e5-p1.jpg"></a><a class="note-image" href="/note-images/6d4d30a1a6e5-p2.jpg"></a></p>]]></description></item><item><title>Pivotal Tracker</title><link>https://blog.emecas.net/posts/2013-05-30-pivotal-tracker/</link><pubDate>Thu, 30 May 2013 17:55:32 +0200</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-05-30-pivotal-tracker/</guid><description><![CDATA[<p>Pivotal Tracker</p>
+<a href="https://dist.krok.edu.ua/pluginfile.php/198893/mod_resource/content/1/Agile_landscape.pdf.crdownload" target="_blank" rel="noopener noreffer ">https://dist.krok.edu.ua/pluginfile.php/198893/mod_resource/content/1/Agile_landscape.pdf.crdownload</a><a class="note-image" href="/note-images/6d4d30a1a6e5-p1.jpg"></a><a class="note-image" href="/note-images/6d4d30a1a6e5-p2.jpg"></a></p>]]></description>
+</item>
+<item>
+    <title>Pivotal Tracker</title>
+    <link>http://localhost:1313/posts/2013-05-30-pivotal-tracker/</link>
+    <pubDate>Thu, 30 May 2013 17:55:32 &#43;0200</pubDate>
+    <author>emecas</author>
+    <guid>http://localhost:1313/posts/2013-05-30-pivotal-tracker/</guid>
+    <description><![CDATA[<p>Pivotal Tracker</p>
 <p>Pivotal Tracker is an easy to use, agile project management tool that brings focused collaboration to software development teams. Built by Pivotal Labs, it embodies proven agile methods, based on experience from hundreds of successful large scale projects.</p>
 <p>Build better software, faster.<br>
 Collaborative, lightweight agile project management tool, brought to you by the experts in agile software development.<br>
 <a href="https://www.pivotaltracker.com/" target="_blank" rel="noopener noreffer ">https://www.pivotaltracker.com/</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/a6ce5b01ffc24d2817f73f58896819d23040df2c" target="_blank" rel="noopener noreffer "><code>a6ce5b0</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/a6ce5b01ffc24d2817f73f58896819d23040df2c" target="_blank" rel="noopener noreffer "><code>a6ce5b0</code></a> in My-Notes.</em></p>]]></description>
+</item>
+</channel>
+</rss>
