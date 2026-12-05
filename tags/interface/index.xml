@@ -28,6 +28,7 @@ Homepage: <a href="https://jonas.github.io/tig/" target="_blank" rel="noopener n
 <a href="https://github.com/bcicen/ctop" target="_blank" rel="noopener noreffer ">https://github.com/bcicen/ctop</a> <a class="star-note-link" href="/posts/2017-03-15-bcicen-ctop/" title="bcicen/ctop: my star note">★&nbsp;star&nbsp;note</a></p>
 <hr>
 <p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/70ed27e60ef7925a4bee00737fd67ab06792b663" target="_blank" rel="noopener noreffer "><code>70ed27e</code></a> in My-Notes.</em></p>]]></description></item><item><title>bcicen/ctop</title><link>https://blog.emecas.net/posts/2017-03-15-bcicen-ctop/</link><pubDate>Wed, 15 Mar 2017 14:38:32 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-03-15-bcicen-ctop/</guid><description><![CDATA[<p>bcicen/ctop<br>
+<a class="note-image note-image-logo" href="https://ctop.sh" title="https://ctop.sh"></a><br>
 Top-like interface for container metrics<br>
 Go repository by bcicen, created in 2016, with 17,851 stars and 594 forks. License: MIT. Starred on 2017-03-15.<br>
 Homepage: <a href="https://ctop.sh" target="_blank" rel="noopener noreffer ">https://ctop.sh</a><br>

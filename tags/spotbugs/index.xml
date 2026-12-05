@@ -4,6 +4,7 @@
 <a href="https://github.com/emecas/commitit/issues/67" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/67</a></p>
 <hr>
 <p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/67" target="_blank" rel="noopener noreffer ">#67</a> in emecas/commitit, opened on 2020-11-21.</em></p>]]></description></item><item><title>spotbugs/spotbugs</title><link>https://blog.emecas.net/posts/2017-11-23-spotbugs-spotbugs/</link><pubDate>Thu, 23 Nov 2017 12:53:58 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-11-23-spotbugs-spotbugs/</guid><description><![CDATA[<p>spotbugs/spotbugs<br>
+<a class="note-image note-image-logo" href="https://spotbugs.github.io/" title="https://spotbugs.github.io/"></a><br>
 SpotBugs is FindBugs&rsquo; successor. A tool for static analysis to look for bugs in Java code.<br>
 Java repository by spotbugs, created in 2016, with 3,967 stars and 698 forks. License: LGPL-2.1. Starred on 2017-11-23.<br>
 Homepage: <a href="https://spotbugs.github.io/" target="_blank" rel="noopener noreffer ">https://spotbugs.github.io/</a><br>

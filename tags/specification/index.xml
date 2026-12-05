@@ -56,6 +56,7 @@ Homepage: <a href="https://openapis.org" target="_blank" rel="noopener noreffer 
 The simplest way to design APIs<br>
 RESTful API Modeling Language (RAML) makes it easy to manage the whole API lifecycle from design to sharing. It&rsquo;s concise - you only write what you need to define - and reusable. It is machine readable API design that is actually human friendly.</p>
 <p>REST is used in the context of an API implemented using some or all of the principles of REST (Representational State Transfer), which was introduced and first defined in 2000 in Chapter 5, REST, of the doctoral dissertation &ldquo;Architectural Styles and the Design of Network-based Software Architecture&rdquo; by Roy Fielding.</p>]]></description></item><item><title>raml-org/raml-spec</title><link>https://blog.emecas.net/posts/2017-07-18-raml-org-raml-spec/</link><pubDate>Tue, 18 Jul 2017 19:15:56 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-07-18-raml-org-raml-spec/</guid><description><![CDATA[<p>raml-org/raml-spec<br>
+<a class="note-image note-image-logo" href="http://raml.org" title="http://raml.org"></a><br>
 RAML Specification<br>
 Repository by raml-org, created in 2013, with 3,842 stars and 839 forks. Archived by its owner. Starred on 2017-07-18.<br>
 Homepage: <a href="http://raml.org" target="_blank" rel="noopener noreffer ">http://raml.org</a><br>

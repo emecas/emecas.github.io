@@ -68,6 +68,7 @@ Free and open source on Mac, Windows, and Linux</p>
 <p>HTTPie<br>
 <a href="https://httpie.org/" target="_blank" rel="noopener noreffer ">https://httpie.org/</a><br>
 HTTPie consists of a single http command designed for painless debugging and interaction with HTTP servers, RESTful APIs, and web services:</p>]]></description></item><item><title>restsharp/RestSharp</title><link>https://blog.emecas.net/posts/2017-06-29-restsharp-restsharp/</link><pubDate>Thu, 29 Jun 2017 18:57:28 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-06-29-restsharp-restsharp/</guid><description><![CDATA[<p>restsharp/RestSharp<br>
+<a class="note-image note-image-logo" href="https://restsharp.dev" title="https://restsharp.dev"></a><br>
 Simple REST and HTTP API Client for .NET<br>
 C# repository by restsharp, created in 2009, with 9,812 stars and 2,295 forks. License: Apache-2.0. Starred on 2017-06-29.<br>
 Homepage: <a href="https://restsharp.dev" target="_blank" rel="noopener noreffer ">https://restsharp.dev</a><br>

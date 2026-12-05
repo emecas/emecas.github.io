@@ -22,6 +22,7 @@ Homepage: <a href="https://shenyu.apache.org/" target="_blank" rel="noopener nor
 <a href="https://github.com/apache/shenyu" target="_blank" rel="noopener noreffer ">https://github.com/apache/shenyu</a></p>
 <hr>
 <p><em>Source: starred on GitHub on 2021-01-16: <a href="https://github.com/apache/shenyu" target="_blank" rel="noopener noreffer ">apache/shenyu</a>.</em></p>]]></description></item><item><title>Netflix/zuul</title><link>https://blog.emecas.net/posts/2017-05-15-netflix-zuul/</link><pubDate>Mon, 15 May 2017 14:59:49 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-05-15-netflix-zuul/</guid><description><![CDATA[<p>Netflix/zuul<br>
+<a class="note-image note-image-logo" href="https://github.com/Netflix/zuul" title="https://github.com/Netflix/zuul"></a><br>
 Zuul is a gateway service that provides dynamic routing, monitoring, resiliency, security, and more.<br>
 Java repository by Netflix, created in 2013, with 14,099 stars and 2,441 forks. License: Apache-2.0. Starred on 2017-05-15.<br>
 <a href="https://github.com/Netflix/zuul" target="_blank" rel="noopener noreffer ">https://github.com/Netflix/zuul</a></p>
