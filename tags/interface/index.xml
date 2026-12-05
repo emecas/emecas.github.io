@@ -17,9 +17,10 @@ What is Tig?</p>
 <p>Tig is an ncurses-based text-mode interface for git. It functions mainly as a Git repository browser, but can also assist in staging changes for commit at chunk level and act as a pager for output from various Git commands.<br>
 <a href="https://www.flickr.com/photos/jonasfonseca/sets/72157614470764617" target="_blank" rel="noopener noreffer ">https://www.flickr.com/photos/jonasfonseca/sets/72157614470764617</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/afb52a1c60c23f7015432f0f1c20c6c3f15a098a" target="_blank" rel="noopener noreffer "><code>afb52a1</code></a> in My-Notes.</em></p>]]></description></item><item><title>jonas/tig</title><link>https://blog.emecas.net/posts/2017-11-21-jonas-tig/</link><pubDate>Tue, 21 Nov 2017 02:21:08 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-11-21-jonas-tig/</guid><description><![CDATA[<p>jonas/tig<br>
-Text-mode interface for git<br>
-C repository by jonas, created in 2009, with 13,378 stars and 675 forks. License: GPL-2.0. Starred on 2017-11-21.<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/afb52a1c60c23f7015432f0f1c20c6c3f15a098a" target="_blank" rel="noopener noreffer "><code>afb52a1</code></a> in My-Notes.</em></p>]]></description></item><item><title>jonas/tig</title><link>https://blog.emecas.net/posts/2017-11-21-jonas-tig/</link><pubDate>Tue, 21 Nov 2017 02:21:08 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-11-21-jonas-tig/</guid><description><![CDATA[<p>jonas/tig</p>
+<p>Text-mode interface for git</p>
+<p>Tig is a text-mode interface for Git: a repository browser in the terminal that can also stage changes chunk by chunk and serve as a pager for Git&rsquo;s output (its README).</p>
+<p>C repository by jonas, created in 2009, with 13,378 stars and 675 forks. License: GPL-2.0. Starred on 2017-11-21.<br>
 Homepage: <a href="https://jonas.github.io/tig/" target="_blank" rel="noopener noreffer ">https://jonas.github.io/tig/</a><br>
 <a href="https://github.com/jonas/tig" target="_blank" rel="noopener noreffer ">https://github.com/jonas/tig</a></p>
 <hr>
@@ -27,10 +28,11 @@ Homepage: <a href="https://jonas.github.io/tig/" target="_blank" rel="noopener n
 <a href="http://ctop.sh" target="_blank" rel="noopener noreffer ">http://ctop.sh</a><br>
 <a href="https://github.com/bcicen/ctop" target="_blank" rel="noopener noreffer ">https://github.com/bcicen/ctop</a> <a class="star-note-link" href="/posts/2017-03-15-bcicen-ctop/" title="bcicen/ctop: my star note">★&nbsp;star&nbsp;note</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/70ed27e60ef7925a4bee00737fd67ab06792b663" target="_blank" rel="noopener noreffer "><code>70ed27e</code></a> in My-Notes.</em></p>]]></description></item><item><title>bcicen/ctop</title><link>https://blog.emecas.net/posts/2017-03-15-bcicen-ctop/</link><pubDate>Wed, 15 Mar 2017 14:38:32 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-03-15-bcicen-ctop/</guid><description><![CDATA[<p>bcicen/ctop<br>
-<a class="note-image note-image-logo" href="https://ctop.sh" title="https://ctop.sh"></a><br>
-Top-like interface for container metrics<br>
-Go repository by bcicen, created in 2016, with 17,851 stars and 594 forks. License: MIT. Starred on 2017-03-15.<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/70ed27e60ef7925a4bee00737fd67ab06792b663" target="_blank" rel="noopener noreffer "><code>70ed27e</code></a> in My-Notes.</em></p>]]></description></item><item><title>bcicen/ctop</title><link>https://blog.emecas.net/posts/2017-03-15-bcicen-ctop/</link><pubDate>Wed, 15 Mar 2017 14:38:32 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-03-15-bcicen-ctop/</guid><description><![CDATA[<p>bcicen/ctop</p>
+<p><a class="note-image note-image-logo" href="https://ctop.sh" title="https://ctop.sh"></a></p>
+<p>Top-like interface for container metrics</p>
+<p>ctop shows live metrics for many containers at once, in a terminal view like top, with a detail view for a single container. It works with Docker and runC (its README).</p>
+<p>Go repository by bcicen, created in 2016, with 17,851 stars and 594 forks. License: MIT. Starred on 2017-03-15.<br>
 Homepage: <a href="https://ctop.sh" target="_blank" rel="noopener noreffer ">https://ctop.sh</a><br>
 <a href="https://github.com/bcicen/ctop" target="_blank" rel="noopener noreffer ">https://github.com/bcicen/ctop</a></p>
 <hr>

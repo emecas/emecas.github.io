@@ -1,7 +1,8 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Ascii - Tag - My Notes</title><link>https://blog.emecas.net/tags/ascii/</link><description>Ascii - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 16 Nov 2017 05:42:01 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/ascii/" rel="self" type="application/rss+xml"/><item><title>symisc/ascii_art</title><link>https://blog.emecas.net/posts/2017-11-16-symisc-ascii-art/</link><pubDate>Thu, 16 Nov 2017 05:42:01 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-11-16-symisc-ascii-art/</guid><description><![CDATA[<p>symisc/ascii_art<br>
-<a class="note-image note-image-logo" href="https://pixlab.io/art" title="https://pixlab.io/art"></a><br>
-Real-Time ASCII Art Rendering Library<br>
-C repository by symisc, created in 2017, with 742 stars and 85 forks. License: GPL-2.0. Starred on 2017-11-16.<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Ascii - Tag - My Notes</title><link>https://blog.emecas.net/tags/ascii/</link><description>Ascii - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 16 Nov 2017 05:42:01 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/ascii/" rel="self" type="application/rss+xml"/><item><title>symisc/ascii_art</title><link>https://blog.emecas.net/posts/2017-11-16-symisc-ascii-art/</link><pubDate>Thu, 16 Nov 2017 05:42:01 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-11-16-symisc-ascii-art/</guid><description><![CDATA[<p>symisc/ascii_art</p>
+<p><a class="note-image note-image-logo" href="https://pixlab.io/art" title="https://pixlab.io/art"></a></p>
+<p>Real-Time ASCII Art Rendering Library</p>
+<p>A single-file C/C++ library that turns an image or a video frame into ASCII characters in real time, with a decision tree that compares pixel intensities. There is a live demo at art.pixlab.io (its README).</p>
+<p>C repository by symisc, created in 2017, with 742 stars and 85 forks. License: GPL-2.0. Starred on 2017-11-16.<br>
 Homepage: <a href="https://pixlab.io/art" target="_blank" rel="noopener noreffer ">https://pixlab.io/art</a><br>
 <a href="https://github.com/symisc/ascii_art" target="_blank" rel="noopener noreffer ">https://github.com/symisc/ascii_art</a></p>
 <hr>

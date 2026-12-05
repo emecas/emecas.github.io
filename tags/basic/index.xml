@@ -17,9 +17,10 @@ Basic Hello, World! Android app written in Kotlin<br>
 Kotlin repository by kousen, created in 2018, with 25 stars and 23 forks. License: Apache-2.0. Starred on 2018-10-22.<br>
 <a href="https://github.com/kousen/HelloKotlinAndroid" target="_blank" rel="noopener noreffer ">https://github.com/kousen/HelloKotlinAndroid</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2018-10-22: <a href="https://github.com/kousen/HelloKotlinAndroid" target="_blank" rel="noopener noreffer ">kousen/HelloKotlinAndroid</a>.</em></p>]]></description></item><item><title>simogeo/geostats</title><link>https://blog.emecas.net/posts/2017-12-07-simogeo-geostats/</link><pubDate>Thu, 07 Dec 2017 05:55:54 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-12-07-simogeo-geostats/</guid><description><![CDATA[<p>simogeo/geostats<br>
-A tiny and standalone javascript library for classification and basic statistics :<br>
-JavaScript repository by simogeo, created in 2011, with 209 stars and 63 forks. Starred on 2017-12-07.<br>
+<p><em>Source: starred on GitHub on 2018-10-22: <a href="https://github.com/kousen/HelloKotlinAndroid" target="_blank" rel="noopener noreffer ">kousen/HelloKotlinAndroid</a>.</em></p>]]></description></item><item><title>simogeo/geostats</title><link>https://blog.emecas.net/posts/2017-12-07-simogeo-geostats/</link><pubDate>Thu, 07 Dec 2017 05:55:54 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-12-07-simogeo-geostats/</guid><description><![CDATA[<p>simogeo/geostats</p>
+<p>A tiny and standalone javascript library for classification and basic statistics :</p>
+<p>geostats, by Simon Georget, is a small JavaScript library that classifies values for maps (equal intervals, quantiles, standard deviation, arithmetic and geometric progressions, Jenks natural breaks, unique values) and computes basic statistics (its README).</p>
+<p>JavaScript repository by simogeo, created in 2011, with 209 stars and 63 forks. Starred on 2017-12-07.<br>
 Homepage: <a href="https://www.intermezzo-coop.eu/mapping/geostats/" target="_blank" rel="noopener noreffer ">https://www.intermezzo-coop.eu/mapping/geostats/</a><br>
 <a href="https://github.com/simogeo/geostats" target="_blank" rel="noopener noreffer ">https://github.com/simogeo/geostats</a></p>
 <hr>

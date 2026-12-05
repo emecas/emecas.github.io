@@ -4,9 +4,10 @@ Java repository by primefaces, created in 2015, with 1,946 stars and 802 forks. 
 Homepage: <a href="http://www.primefaces.org" target="_blank" rel="noopener noreffer ">http://www.primefaces.org</a><br>
 <a href="https://github.com/primefaces/primefaces" target="_blank" rel="noopener noreffer ">https://github.com/primefaces/primefaces</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2022-09-15: <a href="https://github.com/primefaces/primefaces" target="_blank" rel="noopener noreffer ">primefaces/primefaces</a>.</em></p>]]></description></item><item><title>gofore/docker-examples</title><link>https://blog.emecas.net/posts/2017-09-02-gofore-docker-examples/</link><pubDate>Sat, 02 Sep 2017 18:07:07 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-09-02-gofore-docker-examples/</guid><description><![CDATA[<p>gofore/docker-examples<br>
-A collection of examples of common pitfalls that many will face when working with Docker.<br>
-Java repository by gofore, created in 2017, with 9 stars and 5 forks. License: MIT. Starred on 2017-09-02.<br>
+<p><em>Source: starred on GitHub on 2022-09-15: <a href="https://github.com/primefaces/primefaces" target="_blank" rel="noopener noreffer ">primefaces/primefaces</a>.</em></p>]]></description></item><item><title>gofore/docker-examples</title><link>https://blog.emecas.net/posts/2017-09-02-gofore-docker-examples/</link><pubDate>Sat, 02 Sep 2017 18:07:07 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-09-02-gofore-docker-examples/</guid><description><![CDATA[<p>gofore/docker-examples</p>
+<p>A collection of examples of common pitfalls that many will face when working with Docker.</p>
+<p>Small examples, by Gofore, of common mistakes with Docker: Dockerfile basics, extra packages, the latest tag, command ordering, volumes, SDK builds and services that depend on each other (its README).</p>
+<p>Java repository by gofore, created in 2017, with 9 stars and 5 forks. License: MIT. Starred on 2017-09-02.<br>
 <a href="https://github.com/gofore/docker-examples" target="_blank" rel="noopener noreffer ">https://github.com/gofore/docker-examples</a></p>
 <hr>
 <p><em>Source: starred on GitHub on 2017-09-02: <a href="https://github.com/gofore/docker-examples" target="_blank" rel="noopener noreffer ">gofore/docker-examples</a>.</em></p>]]></description></item></channel></rss>

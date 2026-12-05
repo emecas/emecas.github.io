@@ -37,15 +37,17 @@ Monitor your Spring Boot application with the Elastic Stack all around<br>
 Java repository by xeraa, created in 2017, with 132 stars and 39 forks. License: MIT. Archived by its owner. Starred on 2018-05-29.<br>
 <a href="https://github.com/xeraa/microservice-monitoring" target="_blank" rel="noopener noreffer ">https://github.com/xeraa/microservice-monitoring</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2018-05-29: <a href="https://github.com/xeraa/microservice-monitoring" target="_blank" rel="noopener noreffer ">xeraa/microservice-monitoring</a>.</em></p>]]></description></item><item><title>eugenp/tutorials</title><link>https://blog.emecas.net/posts/2017-09-26-eugenp-tutorials/</link><pubDate>Tue, 26 Sep 2017 21:19:13 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-09-26-eugenp-tutorials/</guid><description><![CDATA[<p>eugenp/tutorials<br>
-Getting Started with Spring Boot 3:<br>
-Java repository by eugenp, created in 2013, with 37,308 stars and 53,066 forks. License: MIT. Starred on 2017-09-26.<br>
+<p><em>Source: starred on GitHub on 2018-05-29: <a href="https://github.com/xeraa/microservice-monitoring" target="_blank" rel="noopener noreffer ">xeraa/microservice-monitoring</a>.</em></p>]]></description></item><item><title>eugenp/tutorials</title><link>https://blog.emecas.net/posts/2017-09-26-eugenp-tutorials/</link><pubDate>Tue, 26 Sep 2017 21:19:13 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-09-26-eugenp-tutorials/</guid><description><![CDATA[<p>eugenp/tutorials</p>
+<p>Getting Started with Spring Boot 3:</p>
+<p>The code of the articles on Baeldung, Eugen Paraschiv&rsquo;s site of Java and Spring tutorials, in many modules, mostly Spring, Spring Boot and Spring Security, and other parts of Java. Its homepage link leads to Baeldung&rsquo;s courses (its README).</p>
+<p>Java repository by eugenp, created in 2013, with 37,308 stars and 53,066 forks. License: MIT. Starred on 2017-09-26.<br>
 Homepage: <a href="https://bit.ly/github-ls" target="_blank" rel="noopener noreffer ">https://bit.ly/github-ls</a><br>
 <a href="https://github.com/eugenp/tutorials" target="_blank" rel="noopener noreffer ">https://github.com/eugenp/tutorials</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2017-09-26: <a href="https://github.com/eugenp/tutorials" target="_blank" rel="noopener noreffer ">eugenp/tutorials</a>.</em></p>]]></description></item><item><title>singram/spring-boot-multitenant</title><link>https://blog.emecas.net/posts/2017-08-17-singram-spring-boot-multitenant/</link><pubDate>Thu, 17 Aug 2017 17:56:03 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-08-17-singram-spring-boot-multitenant/</guid><description><![CDATA[<p>singram/spring-boot-multitenant<br>
-Multi tenancy example using spring boot<br>
-Java repository by singram, created in 2016, with 31 stars and 22 forks. License: Apache-2.0. Starred on 2017-08-17.<br>
+<p><em>Source: starred on GitHub on 2017-09-26: <a href="https://github.com/eugenp/tutorials" target="_blank" rel="noopener noreffer ">eugenp/tutorials</a>.</em></p>]]></description></item><item><title>singram/spring-boot-multitenant</title><link>https://blog.emecas.net/posts/2017-08-17-singram-spring-boot-multitenant/</link><pubDate>Thu, 17 Aug 2017 17:56:03 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-08-17-singram-spring-boot-multitenant/</guid><description><![CDATA[<p>singram/spring-boot-multitenant</p>
+<p>Multi tenancy example using spring boot</p>
+<p>Each tenant gets its own database schema (Hibernate&rsquo;s SCHEMA strategy), and the example runs with Docker Compose (its README).</p>
+<p>Java repository by singram, created in 2016, with 31 stars and 22 forks. License: Apache-2.0. Starred on 2017-08-17.<br>
 <a href="https://github.com/singram/spring-boot-multitenant" target="_blank" rel="noopener noreffer ">https://github.com/singram/spring-boot-multitenant</a></p>
 <hr>
 <p><em>Source: starred on GitHub on 2017-08-17: <a href="https://github.com/singram/spring-boot-multitenant" target="_blank" rel="noopener noreffer ">singram/spring-boot-multitenant</a>.</em></p>]]></description></item></channel></rss>

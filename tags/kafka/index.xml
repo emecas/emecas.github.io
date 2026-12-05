@@ -22,9 +22,10 @@ Java repository by apache, created in 2011, with 34,205 stars and 15,683 forks. 
 Homepage: <a href="https://kafka.apache.org/" target="_blank" rel="noopener noreffer ">https://kafka.apache.org/</a><br>
 <a href="https://github.com/apache/kafka" target="_blank" rel="noopener noreffer ">https://github.com/apache/kafka</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2019-04-30: <a href="https://github.com/apache/kafka" target="_blank" rel="noopener noreffer ">apache/kafka</a>.</em></p>]]></description></item><item><title>joshlong-attic/spring-and-kafka</title><link>https://blog.emecas.net/posts/2017-05-25-joshlong-attic-spring-and-kafka/</link><pubDate>Thu, 25 May 2017 22:29:22 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-05-25-joshlong-attic-spring-and-kafka/</guid><description><![CDATA[<p>joshlong-attic/spring-and-kafka<br>
-Example code for my blog introducing Spring and Apache Kafka<br>
-Java repository by joshlong-attic, created in 2015, with 67 stars and 67 forks. License: Apache-2.0. Starred on 2017-05-25.<br>
+<p><em>Source: starred on GitHub on 2019-04-30: <a href="https://github.com/apache/kafka" target="_blank" rel="noopener noreffer ">apache/kafka</a>.</em></p>]]></description></item><item><title>joshlong-attic/spring-and-kafka</title><link>https://blog.emecas.net/posts/2017-05-25-joshlong-attic-spring-and-kafka/</link><pubDate>Thu, 25 May 2017 22:29:22 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-05-25-joshlong-attic-spring-and-kafka/</guid><description><![CDATA[<p>joshlong-attic/spring-and-kafka</p>
+<p>Example code for my blog introducing Spring and Apache Kafka</p>
+<p>The code of Josh Long&rsquo;s post on the Spring blog about Apache Kafka with Spring Integration, Spring XD and the Lattice runtime. Its homepage link, spring.io/blog, no longer leads to it (its README).</p>
+<p>Java repository by joshlong-attic, created in 2015, with 67 stars and 67 forks. License: Apache-2.0. Starred on 2017-05-25.<br>
 Homepage: <a href="http://spring.io/blog" target="_blank" rel="noopener noreffer ">http://spring.io/blog</a><br>
 <a href="https://github.com/joshlong-attic/spring-and-kafka" target="_blank" rel="noopener noreffer ">https://github.com/joshlong-attic/spring-and-kafka</a></p>
 <hr>

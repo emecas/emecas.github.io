@@ -4,9 +4,8 @@ Repository by docker, created in 2020, with 1,927 stars and 288 forks. License: 
 Homepage: <a href="https://www.docker.com" target="_blank" rel="noopener noreffer ">https://www.docker.com</a><br>
 <a href="https://github.com/docker/roadmap" target="_blank" rel="noopener noreffer ">https://github.com/docker/roadmap</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2022-05-10: <a href="https://github.com/docker/roadmap" target="_blank" rel="noopener noreffer ">docker/roadmap</a>.</em></p>]]></description></item><item><title>docker-archive-public/docker.labs</title><link>https://blog.emecas.net/posts/2017-06-07-docker-archive-public-docker-labs/</link><pubDate>Wed, 07 Jun 2017 13:40:57 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-06-07-docker-archive-public-docker-labs/</guid><description><![CDATA[<p>docker-archive-public/docker.labs<br>
-This is a collection of tutorials for learning how to use Docker with various tools. Contributions welcome.<br>
-PHP repository by docker-archive-public, created in 2016, with 11,881 stars and 5,150 forks. License: Apache-2.0. Archived by its owner. Starred on 2017-06-07.<br>
-<a href="https://github.com/docker-archive-public/docker.labs" target="_blank" rel="noopener noreffer ">https://github.com/docker-archive-public/docker.labs</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2017-06-07: <a href="https://github.com/docker-archive-public/docker.labs" target="_blank" rel="noopener noreffer ">docker-archive-public/docker.labs</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2022-05-10: <a href="https://github.com/docker/roadmap" target="_blank" rel="noopener noreffer ">docker/roadmap</a>.</em></p>]]></description></item><item><title>docker-archive-public/docker.labs</title><link>https://blog.emecas.net/posts/2017-06-07-docker-archive-public-docker-labs/</link><pubDate>Wed, 07 Jun 2017 13:40:57 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-06-07-docker-archive-public-docker-labs/</guid><description><![CDATA[<p>docker-archive-public/docker.labs</p>
+<p>This is a collection of tutorials for learning how to use Docker with various tools. Contributions welcome.</p>
+<p>Tutorials and labs for learning Docker, by Docker and its community: Docker for beginners, Swarm mode, and Docker with Java, Node.js and other tools. It is archived; Docker&rsquo;s newer labs are at training.play-with-docker.com (its README).</p>
+<p>PHP repository by docker-archive-public, created in 2016, with 11,881 stars and 5,150 forks. License: Apache-2.0. Archived by its owner. Starred on 2017-06-07.<br>
+<a href="https://github.com/docker-archive-public/docker.labs" target="_blank" rel="noopener noreffer ">https://github.com/docker-archive-public/docker.labs</a></p>]]></description></item></channel></rss>

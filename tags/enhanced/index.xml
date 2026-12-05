@@ -23,11 +23,7 @@ Build OpenApi spec and fake it</p>
 - Get feedback from users<br>
 - Generate Server Code<br>
 - Generated code is disposable, you don&rsquo;t even need to commit it , since it is generated on building time<br>
-- publish client libraries , your clients will not have to worry about how to connect to your api, instead they will love you</p>]]></description></item><item><title>edgewall/trac</title><link>https://blog.emecas.net/posts/2017-06-10-edgewall-trac/</link><pubDate>Sat, 10 Jun 2017 04:55:09 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-06-10-edgewall-trac/</guid><description><![CDATA[<p>edgewall/trac<br>
-<a class="note-image note-image-logo" href="https://trac.edgewall.org/" title="https://trac.edgewall.org/"></a><br>
-Trac is an enhanced wiki and issue tracking system for software development projects (mirror)<br>
-Python repository by edgewall, created in 2010, with 547 stars and 176 forks. Starred on 2017-06-10.<br>
-Homepage: <a href="https://trac.edgewall.org/" target="_blank" rel="noopener noreffer ">https://trac.edgewall.org/</a><br>
-<a href="https://github.com/edgewall/trac" target="_blank" rel="noopener noreffer ">https://github.com/edgewall/trac</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2017-06-10: <a href="https://github.com/edgewall/trac" target="_blank" rel="noopener noreffer ">edgewall/trac</a>.</em></p>]]></description></item></channel></rss>
+- publish client libraries , your clients will not have to worry about how to connect to your api, instead they will love you</p>]]></description></item><item><title>edgewall/trac</title><link>https://blog.emecas.net/posts/2017-06-10-edgewall-trac/</link><pubDate>Sat, 10 Jun 2017 04:55:09 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-06-10-edgewall-trac/</guid><description><![CDATA[<p>edgewall/trac</p>
+<p><a class="note-image note-image-logo" href="https://trac.edgewall.org/" title="https://trac.edgewall.org/"></a></p>
+<p>Trac is an enhanced wiki and issue tracking system for software development projects (mirror)</p>
+<p>Trac is a web-based project manager and issue tracker with a wiki, reports, and a view of Git and Subversion repositories, under a modified BSD license. This repository is a mirror; Trac is still released (its README). Related stars: <a href="https://github.com/trac-hacks/trac-code-comments-plugin" target="_blank" rel="noopener noreffer ">https://github.com/trac-hacks/trac-code-comments-plugin</a> <a class="star-note-link" href="/posts/2017-04-19-trac-hacks-trac-code-comments-plugin/" title="trac-hacks/trac-code-comments-plugin: my star note">★&nbsp;star&nbsp;note</a> and <a href="https://github.com/apache/bloodhound" target="_blank" rel="noopener noreffer ">https://github.com/apache/bloodhound</a> <a class="star-note-link" href="/posts/2017-11-19-apache-bloodhound/" title="apache/bloodhound: my star note">★&nbsp;star&nbsp;note</a>, built on Trac.</p>]]></description></item></channel></rss>

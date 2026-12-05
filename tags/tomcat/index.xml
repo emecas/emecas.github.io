@@ -31,9 +31,10 @@ A light JAX-RS+CDI+JSON server!</p>
 <p>request.domain = 	<a href="http://www.freedom.edu" target="_blank" rel="noopener noreffer ">http://www.freedom.edu</a></p>
 <p>request.method = POST</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/2bdf6a33ca498ae0690481c905f411c0c34160bc" target="_blank" rel="noopener noreffer "><code>2bdf6a3</code></a> in My-Notes.</em></p>]]></description></item><item><title>araczkowski/docker-oracle-apex-ords</title><link>https://blog.emecas.net/posts/2017-07-27-araczkowski-docker-oracle-apex-ords/</link><pubDate>Thu, 27 Jul 2017 18:17:45 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-07-27-araczkowski-docker-oracle-apex-ords/</guid><description><![CDATA[<p>araczkowski/docker-oracle-apex-ords<br>
-Oracle Express Edition 11g Release 2 on Ubuntu 14.04.1 LTS with APEX 5.1.1 and ORDS 3.0.9 on Tomcat<br>
-Shell repository by araczkowski, created in 2016, with 49 stars and 33 forks. Starred on 2017-07-27.<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/2bdf6a33ca498ae0690481c905f411c0c34160bc" target="_blank" rel="noopener noreffer "><code>2bdf6a3</code></a> in My-Notes.</em></p>]]></description></item><item><title>araczkowski/docker-oracle-apex-ords</title><link>https://blog.emecas.net/posts/2017-07-27-araczkowski-docker-oracle-apex-ords/</link><pubDate>Thu, 27 Jul 2017 18:17:45 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-07-27-araczkowski-docker-oracle-apex-ords/</guid><description><![CDATA[<p>araczkowski/docker-oracle-apex-ords</p>
+<p>Oracle Express Edition 11g Release 2 on Ubuntu 14.04.1 LTS with APEX 5.1.1 and ORDS 3.0.9 on Tomcat</p>
+<p>You can build the image yourself, with your own password, or pull it ready-made from Docker Hub (its README). Related star: <a href="https://github.com/krisrice/docker-ords-sqlcl-apex" target="_blank" rel="noopener noreffer ">https://github.com/krisrice/docker-ords-sqlcl-apex</a> <a class="star-note-link" href="/posts/2017-07-27-krisrice-docker-ords-sqlcl-apex/" title="krisrice/docker-ords-sqlcl-apex: my star note">★&nbsp;star&nbsp;note</a></p>
+<p>Shell repository by araczkowski, created in 2016, with 49 stars and 33 forks. Starred on 2017-07-27.<br>
 Homepage: <a href="https://hub.docker.com/r/araczkowski/oracle-apex-ords/" target="_blank" rel="noopener noreffer ">https://hub.docker.com/r/araczkowski/oracle-apex-ords/</a><br>
 <a href="https://github.com/araczkowski/docker-oracle-apex-ords" target="_blank" rel="noopener noreffer ">https://github.com/araczkowski/docker-oracle-apex-ords</a></p>
 <hr>

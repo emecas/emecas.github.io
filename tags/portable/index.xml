@@ -4,12 +4,11 @@ Go repository by dapr, created in 2019, with 26,183 stars and 2,178 forks. Licen
 Homepage: <a href="https://dapr.io" target="_blank" rel="noopener noreffer ">https://dapr.io</a><br>
 <a href="https://github.com/dapr/dapr" target="_blank" rel="noopener noreffer ">https://github.com/dapr/dapr</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-10-14: <a href="https://github.com/dapr/dapr" target="_blank" rel="noopener noreffer ">dapr/dapr</a>.</em></p>]]></description></item><item><title>linuxkit/linuxkit</title><link>https://blog.emecas.net/posts/2017-04-18-linuxkit-linuxkit/</link><pubDate>Tue, 18 Apr 2017 15:20:56 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-04-18-linuxkit-linuxkit/</guid><description><![CDATA[<p>linuxkit/linuxkit<br>
-A toolkit for building secure, portable and lean operating systems for containers<br>
-Go repository by linuxkit, created in 2015, with 8,672 stars and 1,023 forks. License: Apache-2.0. Starred on 2017-04-18.<br>
-<a href="https://github.com/linuxkit/linuxkit" target="_blank" rel="noopener noreffer ">https://github.com/linuxkit/linuxkit</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2017-04-18: <a href="https://github.com/linuxkit/linuxkit" target="_blank" rel="noopener noreffer ">linuxkit/linuxkit</a>.</em></p>]]></description></item><item><title>Apache Beam</title><link>https://blog.emecas.net/posts/2017-02-07-apache-beam/</link><pubDate>Tue, 07 Feb 2017 08:25:37 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-02-07-apache-beam/</guid><description><![CDATA[<p>Apache Beam<br>
+<p><em>Source: starred on GitHub on 2020-10-14: <a href="https://github.com/dapr/dapr" target="_blank" rel="noopener noreffer ">dapr/dapr</a>.</em></p>]]></description></item><item><title>linuxkit/linuxkit</title><link>https://blog.emecas.net/posts/2017-04-18-linuxkit-linuxkit/</link><pubDate>Tue, 18 Apr 2017 15:20:56 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-04-18-linuxkit-linuxkit/</guid><description><![CDATA[<p>linuxkit/linuxkit</p>
+<p>A toolkit for building secure, portable and lean operating systems for containers</p>
+<p>LinuxKit builds small, immutable Linux systems made of containers, with secure defaults and every part replaceable. Docker built it from its experience with Docker Editions (Docker for Mac, Windows and the clouds), and it is still maintained (its README).</p>
+<p>Go repository by linuxkit, created in 2015, with 8,672 stars and 1,023 forks. License: Apache-2.0. Starred on 2017-04-18.<br>
+<a href="https://github.com/linuxkit/linuxkit" target="_blank" rel="noopener noreffer ">https://github.com/linuxkit/linuxkit</a></p>]]></description></item><item><title>Apache Beam</title><link>https://blog.emecas.net/posts/2017-02-07-apache-beam/</link><pubDate>Tue, 07 Feb 2017 08:25:37 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-02-07-apache-beam/</guid><description><![CDATA[<p>Apache Beam<br>
 <a href="https://beam.apache.org/" target="_blank" rel="noopener noreffer ">https://beam.apache.org/</a><br>
 Apache Beam provides an advanced unified programming model, allowing you to implement batch and streaming data processing jobs that can run on any execution engine</p>
 <p>Apache Beam is:<br>
