@@ -70,9 +70,6 @@ Schedule</p>
 2017/02/16 		Zero Bug Bounce<br>
 2017/03/16 		Rampdown Phase 2<br>
 2017/07/06 		Final Release Candidate<br>
-2017/07/27 		General Availability</p>]]></description></item><item><title>auduno/clmtrackr</title><link>https://blog.emecas.net/posts/2014-02-11-auduno-clmtrackr/</link><pubDate>Tue, 11 Feb 2014 21:57:26 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2014-02-11-auduno-clmtrackr/</guid><description><![CDATA[<p>auduno/clmtrackr<br>
-Javascript library for precise tracking of facial features via Constrained Local Models<br>
-JavaScript repository by auduno, created in 2012, with 6,496 stars and 1,128 forks. License: MIT. Starred on 2014-02-11.<br>
-<a href="https://github.com/auduno/clmtrackr" target="_blank" rel="noopener noreffer ">https://github.com/auduno/clmtrackr</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2014-02-11: <a href="https://github.com/auduno/clmtrackr" target="_blank" rel="noopener noreffer ">auduno/clmtrackr</a>.</em></p>]]></description></item></channel></rss>
+2017/07/27 		General Availability</p>]]></description></item><item><title>auduno/clmtrackr</title><link>https://blog.emecas.net/posts/2014-02-11-auduno-clmtrackr/</link><pubDate>Tue, 11 Feb 2014 21:57:26 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2014-02-11-auduno-clmtrackr/</guid><description><![CDATA[<p>auduno/clmtrackr</p>
+<p>Javascript library for precise tracking of facial features via Constrained Local Models</p>
+<p>clmtrackr fits a face model to a face in a video or an image and returns the positions of the model&rsquo;s points as an array. It implements Jason Saragih&rsquo;s constrained local models fitted by regularized landmark mean-shift, with models trained on the MUCT database; its examples include face substitution, face masking, emotion detection and caricatures (its README).</p>]]></description></item></channel></rss>

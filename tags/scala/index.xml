@@ -43,20 +43,17 @@ scala -version</p>
 <p>Scala repository by BIDData, created in 2012, with 916 stars and 169 forks. License: BSD-3-Clause. Starred on 2017-03-01.<br>
 <a href="https://github.com/BIDData/BIDMach" target="_blank" rel="noopener noreffer ">https://github.com/BIDData/BIDMach</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2017-03-01: <a href="https://github.com/BIDData/BIDMach" target="_blank" rel="noopener noreffer ">BIDData/BIDMach</a>.</em></p>]]></description></item><item><title>dhinojosa/scala_beyond_basics_2017-12-13</title><link>https://blog.emecas.net/posts/2016-12-30-dhinojosa-scala-beyond-basics-2017-12-13/</link><pubDate>Fri, 30 Dec 2016 16:47:36 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2016-12-30-dhinojosa-scala-beyond-basics-2017-12-13/</guid><description><![CDATA[<p>dhinojosa/scala_beyond_basics_2017-12-13<br>
-Scala Beyond The Basics Project for O&rsquo;Reilly Training<br>
-Scala repository by dhinojosa, created in 2016, with 6 stars and 5 forks. Starred on 2016-12-30.<br>
-<a href="https://github.com/dhinojosa/scala_beyond_basics_2017-12-13" target="_blank" rel="noopener noreffer ">https://github.com/dhinojosa/scala_beyond_basics_2017-12-13</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2016-12-30: <a href="https://github.com/dhinojosa/scala_beyond_basics_2017-12-13" target="_blank" rel="noopener noreffer ">dhinojosa/scala_beyond_basics_2017-12-13</a>.</em></p>]]></description></item><item><title>twitter/scala_school2</title><link>https://blog.emecas.net/posts/2016-12-12-twitter-scala-school2/</link><pubDate>Mon, 12 Dec 2016 15:47:26 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2016-12-12-twitter-scala-school2/</guid><description><![CDATA[<p>twitter/scala_school2<br>
-Scala School 2<br>
-Scala repository by twitter, created in 2013, with 340 stars and 74 forks. License: Apache-2.0. Starred on 2016-12-12.<br>
-<a href="https://github.com/twitter/scala_school2" target="_blank" rel="noopener noreffer ">https://github.com/twitter/scala_school2</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2016-12-12: <a href="https://github.com/twitter/scala_school2" target="_blank" rel="noopener noreffer ">twitter/scala_school2</a>.</em></p>]]></description></item><item><title>scala-exercises/scala-exercises</title><link>https://blog.emecas.net/posts/2015-04-25-scala-exercises-scala-exercises/</link><pubDate>Sat, 25 Apr 2015 03:38:18 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2015-04-25-scala-exercises-scala-exercises/</guid><description><![CDATA[<p>scala-exercises/scala-exercises<br>
-The easy way to learn Scala.<br>
-Scala repository by scala-exercises, created in 2014, with 2,649 stars and 534 forks. License: Apache-2.0. Starred on 2015-04-25.<br>
+<p><em>Source: starred on GitHub on 2017-03-01: <a href="https://github.com/BIDData/BIDMach" target="_blank" rel="noopener noreffer ">BIDData/BIDMach</a>.</em></p>]]></description></item><item><title>dhinojosa/scala_beyond_basics_2017-12-13</title><link>https://blog.emecas.net/posts/2016-12-30-dhinojosa-scala-beyond-basics-2017-12-13/</link><pubDate>Fri, 30 Dec 2016 16:47:36 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2016-12-30-dhinojosa-scala-beyond-basics-2017-12-13/</guid><description><![CDATA[<p>dhinojosa/scala_beyond_basics_2017-12-13</p>
+<p>Scala Beyond The Basics Project for O&rsquo;Reilly Training</p>
+<p>Daniel Hinojosa&rsquo;s project for an O&rsquo;Reilly training on Scala beyond the basics: ScalaTest specs on advanced implicits and advanced pattern matching, a filled-in version of the pattern-matching one, the slides as a PDF, and the setup asked of students: Java 8, sbt and an editor with Scala support (the repository).</p>
+<p>Scala repository by dhinojosa, created in 2016, with 6 stars and 5 forks. Starred on 2016-12-30.<br>
+<a href="https://github.com/dhinojosa/scala_beyond_basics_2017-12-13" target="_blank" rel="noopener noreffer ">https://github.com/dhinojosa/scala_beyond_basics_2017-12-13</a></p>]]></description></item><item><title>twitter/scala_school2</title><link>https://blog.emecas.net/posts/2016-12-12-twitter-scala-school2/</link><pubDate>Mon, 12 Dec 2016 15:47:26 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2016-12-12-twitter-scala-school2/</guid><description><![CDATA[<p>twitter/scala_school2</p>
+<p>Scala School 2</p>
+<p>Twitter&rsquo;s second Scala School: book-style lessons for learning Scala with live code you can edit and run, served by a web server on your own machine, for self-study or a classroom. Its README still says it has not been publicly announced, and to run it only locally, since its Scala interpreter is not sandboxed (its README).</p>
+<p>Scala repository by twitter, created in 2013, with 340 stars and 74 forks. License: Apache-2.0. Starred on 2016-12-12.<br>
+<a href="https://github.com/twitter/scala_school2" target="_blank" rel="noopener noreffer ">https://github.com/twitter/scala_school2</a></p>]]></description></item><item><title>scala-exercises/scala-exercises</title><link>https://blog.emecas.net/posts/2015-04-25-scala-exercises-scala-exercises/</link><pubDate>Sat, 25 Apr 2015 03:38:18 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2015-04-25-scala-exercises-scala-exercises/</guid><description><![CDATA[<p>scala-exercises/scala-exercises</p>
+<p>The easy way to learn Scala.</p>
+<p>Hundreds of exercises in the browser on the Scala standard library, Cats, Shapeless and other libraries: each one is a unit test you complete by filling in the blanks, checked as you type, in categories that open with an explanation of the basics (its README). Its website, scala-exercises.org, no longer has them: the address now leads to an unrelated site.</p>
+<p>Scala repository by scala-exercises, created in 2014, with 2,649 stars and 534 forks. License: Apache-2.0. Starred on 2015-04-25.<br>
 Homepage: <a href="https://www.scala-exercises.org" target="_blank" rel="noopener noreffer ">https://www.scala-exercises.org</a><br>
-<a href="https://github.com/scala-exercises/scala-exercises" target="_blank" rel="noopener noreffer ">https://github.com/scala-exercises/scala-exercises</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2015-04-25: <a href="https://github.com/scala-exercises/scala-exercises" target="_blank" rel="noopener noreffer ">scala-exercises/scala-exercises</a>.</em></p>]]></description></item></channel></rss>
+<a href="https://github.com/scala-exercises/scala-exercises" target="_blank" rel="noopener noreffer ">https://github.com/scala-exercises/scala-exercises</a></p>]]></description></item></channel></rss>

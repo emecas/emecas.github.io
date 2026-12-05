@@ -10,9 +10,10 @@ Automate almost anything with automation events using straight lines, ramps and 
 <p>Audio plugins<br>
 Complete support for LV2 and VST2, with experimental support for VST3, AU, SFZ and SF2.</p>
 <p>Multi-backend support<br>
-Fully JACK aware, including support for PipeWire, JACK transport, ALSA, PulseAudio, WASAPI, Windows MME, CoreMidi and CoreAudio.</p>]]></description></item><item><title>raphaklaus/matrix-fx</title><link>https://blog.emecas.net/posts/2016-06-05-raphaklaus-matrix-fx/</link><pubDate>Sun, 05 Jun 2016 09:46:01 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2016-06-05-raphaklaus-matrix-fx/</guid><description><![CDATA[<p>raphaklaus/matrix-fx<br>
-Matrix (movie) digital rain effect using CSS3<br>
-HTML repository by raphaklaus, created in 2016, with 29 stars and 5 forks. License: MIT. Starred on 2016-06-05.<br>
+Fully JACK aware, including support for PipeWire, JACK transport, ALSA, PulseAudio, WASAPI, Windows MME, CoreMidi and CoreAudio.</p>]]></description></item><item><title>raphaklaus/matrix-fx</title><link>https://blog.emecas.net/posts/2016-06-05-raphaklaus-matrix-fx/</link><pubDate>Sun, 05 Jun 2016 09:46:01 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2016-06-05-raphaklaus-matrix-fx/</guid><description><![CDATA[<p>raphaklaus/matrix-fx</p>
+<p>Matrix (movie) digital rain effect using CSS3</p>
+<p>A web page written with Stylus and built with gulp; the demo runs at <a href="https://raphaklaus.com/matrix-fx/" target="_blank" rel="noopener noreffer ">https://raphaklaus.com/matrix-fx/</a> (the repository).</p>
+<p>HTML repository by raphaklaus, created in 2016, with 29 stars and 5 forks. License: MIT. Starred on 2016-06-05.<br>
 Homepage: <a href="http://raphaklaus.github.io/matrix-fx/" target="_blank" rel="noopener noreffer ">http://raphaklaus.github.io/matrix-fx/</a><br>
 <a href="https://github.com/raphaklaus/matrix-fx" target="_blank" rel="noopener noreffer ">https://github.com/raphaklaus/matrix-fx</a></p>
 <hr>

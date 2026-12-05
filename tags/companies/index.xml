@@ -31,6 +31,7 @@ Homepage: <a href="https://stayinghome.club" target="_blank" rel="noopener noref
 <a href="https://github.com/phildini/stayinghomeclub" target="_blank" rel="noopener noreffer ">https://github.com/phildini/stayinghomeclub</a></p>
 <hr>
 <p><em>Source: starred on GitHub on 2020-03-16: <a href="https://github.com/phildini/stayinghomeclub" target="_blank" rel="noopener noreffer ">phildini/stayinghomeclub</a>.</em></p>]]></description></item><item><title>remoteintech/remote-jobs</title><link>https://blog.emecas.net/posts/2018-08-10-remoteintech-remote-jobs/</link><pubDate>Fri, 10 Aug 2018 15:17:15 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-08-10-remoteintech-remote-jobs/</guid><description><![CDATA[<p>remoteintech/remote-jobs</p>
+<p><a class="note-image note-image-logo" href="https://remoteintech.company/" title="https://remoteintech.company/"></a></p>
 <p>Source for remoteintech.company — a community-maintained directory of remote-friendly tech companies</p>
 <p>Each company in the directory is a Markdown file in this repository, added through a pull request that a bot checks; the site is built with Eleventy (its README).</p>
 <p>JavaScript repository by remoteintech, created in 2015, with 41,140 stars and 3,966 forks. Starred on 2018-08-10.<br>

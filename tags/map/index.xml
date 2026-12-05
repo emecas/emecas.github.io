@@ -33,9 +33,6 @@ Archived copy (2014-01-17): <a href="http://web.archive.org/web/20140117153333/h
 <blockquote>
 <p>I have been working for the HoTEL EU Support Action recently at Brunel University and I was asked to produced a report on learning theories – a struggle, since there seem to be so many ‘isms’ and often I come across what seems to be the same theory, but from a different disciplinary or professional context.</p>
 <p>So, this A3 poster of Learning Theory was central to the outcome and I would welcome feedback, especially since I will use it as part of my theoretical and conceptual framework for my PhD by Retrospective Practice.</p>
-</blockquote>]]></description></item><item><title>tegansnyder/Leaflet-Save-Map-to-PNG</title><link>https://blog.emecas.net/posts/2013-03-07-tegansnyder-leaflet-save-map-to-png/</link><pubDate>Thu, 07 Mar 2013 09:27:49 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-03-07-tegansnyder-leaflet-save-map-to-png/</guid><description><![CDATA[<p>tegansnyder/Leaflet-Save-Map-to-PNG<br>
-This shows how you can use html2canvas to produce a PNG image of your Leaflet map<br>
-JavaScript repository by tegansnyder, created in 2012, with 47 stars and 21 forks. Starred on 2013-03-07.<br>
-<a href="https://github.com/tegansnyder/Leaflet-Save-Map-to-PNG" target="_blank" rel="noopener noreffer ">https://github.com/tegansnyder/Leaflet-Save-Map-to-PNG</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2013-03-07: <a href="https://github.com/tegansnyder/Leaflet-Save-Map-to-PNG" target="_blank" rel="noopener noreffer ">tegansnyder/Leaflet-Save-Map-to-PNG</a>.</em></p>]]></description></item></channel></rss>
+</blockquote>]]></description></item><item><title>tegansnyder/Leaflet-Save-Map-to-PNG</title><link>https://blog.emecas.net/posts/2013-03-07-tegansnyder-leaflet-save-map-to-png/</link><pubDate>Thu, 07 Mar 2013 09:27:49 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-03-07-tegansnyder-leaflet-save-map-to-png/</guid><description><![CDATA[<p>tegansnyder/Leaflet-Save-Map-to-PNG</p>
+<p>This shows how you can use html2canvas to produce a PNG image of your Leaflet map</p>
+<p>An example by Tegan Snyder, in JavaScript and PHP, to unzip on a web server: click &ldquo;Save to PNG&rdquo; and, a few seconds later, the map is saved as an image in its savedMaps folder. It thanks html2canvas, by Niklas von Hertzen, and a 2011 post by Jamund Ferguson on saving a base64 canvas image as a PNG (its README).</p>]]></description></item></channel></rss>

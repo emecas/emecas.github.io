@@ -55,9 +55,8 @@ ref: SO <a href="http://stackoverflow.com/questions/3435581/how-to-count-lines-o
 <p>Command line -&gt;&gt;  find . -type f -name &lsquo;*.java&rsquo; | xargs cat | wc -l<br>
 Plugin -&gt;&gt; <a href="http://plugins.jetbrains.com/plugin/?idea&amp;id=4509" target="_blank" rel="noopener noreffer ">http://plugins.jetbrains.com/plugin/?idea&id=4509</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/a1352a5f36e98808d172fbb54d02563f39258d1a" target="_blank" rel="noopener noreffer "><code>a1352a5</code></a> in My-Notes.</em></p>]]></description></item><item><title>tomcatmanager/tomcatmanager</title><link>https://blog.emecas.net/posts/2013-11-21-tomcatmanager-tomcatmanager/</link><pubDate>Thu, 21 Nov 2013 15:23:49 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-11-21-tomcatmanager-tomcatmanager/</guid><description><![CDATA[<p>tomcatmanager/tomcatmanager<br>
-A command line tool and python library for managing a tomcat server<br>
-Python repository by tomcatmanager, created in 2013, with 116 stars and 33 forks. License: MIT. Starred on 2013-11-21.<br>
-<a href="https://github.com/tomcatmanager/tomcatmanager" target="_blank" rel="noopener noreffer ">https://github.com/tomcatmanager/tomcatmanager</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2013-11-21: <a href="https://github.com/tomcatmanager/tomcatmanager" target="_blank" rel="noopener noreffer ">tomcatmanager/tomcatmanager</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/a1352a5f36e98808d172fbb54d02563f39258d1a" target="_blank" rel="noopener noreffer "><code>a1352a5</code></a> in My-Notes.</em></p>]]></description></item><item><title>tomcatmanager/tomcatmanager</title><link>https://blog.emecas.net/posts/2013-11-21-tomcatmanager-tomcatmanager/</link><pubDate>Thu, 21 Nov 2013 15:23:49 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-11-21-tomcatmanager-tomcatmanager/</guid><description><![CDATA[<p>tomcatmanager/tomcatmanager</p>
+<p>A command line tool and python library for managing a tomcat server</p>
+<p>Another way to deploy war files to Apache Tomcat, besides the Manager web app, Tomcat&rsquo;s Ant tasks and Cargo: the tomcat-manager command is easy to script from a shell, and its interactive mode connects to a server&rsquo;s manager to list and deploy applications (its README).</p>
+<p>Python repository by tomcatmanager, created in 2013, with 116 stars and 33 forks. License: MIT. Starred on 2013-11-21.<br>
+<a href="https://github.com/tomcatmanager/tomcatmanager" target="_blank" rel="noopener noreffer ">https://github.com/tomcatmanager/tomcatmanager</a></p>]]></description></item></channel></rss>

@@ -28,9 +28,8 @@ Tilt is super fast to set up for greenfield projects, but it really shines when 
 <p>Shell repository by github, created in 2014, with 19 stars and 23 forks. License: Apache-2.0. Archived by its owner. Starred on 2017-08-11.<br>
 <a href="https://github.com/github/cas-overlay" target="_blank" rel="noopener noreffer ">https://github.com/github/cas-overlay</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2017-08-11: <a href="https://github.com/github/cas-overlay" target="_blank" rel="noopener noreffer ">github/cas-overlay</a>.</em></p>]]></description></item><item><title>brightsign/local-web-server</title><link>https://blog.emecas.net/posts/2016-12-01-brightsign-local-web-server/</link><pubDate>Thu, 01 Dec 2016 17:33:19 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2016-12-01-brightsign-local-web-server/</guid><description><![CDATA[<p>brightsign/local-web-server<br>
-Files useful for implementing a custom local web server<br>
-JavaScript repository by brightsign, created in 2013, with 16 stars and 0 forks. Starred on 2016-12-01.<br>
-<a href="https://github.com/brightsign/local-web-server" target="_blank" rel="noopener noreffer ">https://github.com/brightsign/local-web-server</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2016-12-01: <a href="https://github.com/brightsign/local-web-server" target="_blank" rel="noopener noreffer ">brightsign/local-web-server</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2017-08-11: <a href="https://github.com/github/cas-overlay" target="_blank" rel="noopener noreffer ">github/cas-overlay</a>.</em></p>]]></description></item><item><title>brightsign/local-web-server</title><link>https://blog.emecas.net/posts/2016-12-01-brightsign-local-web-server/</link><pubDate>Thu, 01 Dec 2016 17:33:19 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2016-12-01-brightsign-local-web-server/</guid><description><![CDATA[<p>brightsign/local-web-server</p>
+<p>Files useful for implementing a custom local web server</p>
+<p>Example pages, scripts and styles for the local web server of a BrightSign player: a page for its user variables, one with buttons that send UDP events to the running presentation, and jQuery code for Simple File Networking and for MRSS feeds such as BrightSign Network&rsquo;s dynamic playlists, some of it a work in progress (its README).</p>
+<p>JavaScript repository by brightsign, created in 2013, with 16 stars and 0 forks. Starred on 2016-12-01.<br>
+<a href="https://github.com/brightsign/local-web-server" target="_blank" rel="noopener noreffer ">https://github.com/brightsign/local-web-server</a></p>]]></description></item></channel></rss>
