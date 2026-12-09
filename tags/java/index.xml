@@ -1,4 +1,56 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Java - Tag - My Notes</title><link>https://blog.emecas.net/tags/java/</link><description>Java - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 04 Dec 2026 00:37:47 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/java/" rel="self" type="application/rss+xml"/><item><title>opensearch-project/OpenSearch</title><link>https://blog.emecas.net/posts/2026-12-04-opensearch-project-opensearch/</link><pubDate>Fri, 04 Dec 2026 00:37:47 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-04-opensearch-project-opensearch/</guid><description><![CDATA[<p>opensearch-project/OpenSearch<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Java - Tag - My Notes</title><link>https://blog.emecas.net/tags/java/</link><description>Java - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 09 Dec 2026 16:33:55 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/tags/java/" rel="self" type="application/rss+xml"/><item><title>Where did my time go?</title><link>https://blog.emecas.net/posts/2026-12-09-where-did-my-time-go/</link><pubDate>Wed, 09 Dec 2026 16:33:55 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-09-where-did-my-time-go/</guid><description><![CDATA[<style>
+.lean1{--muted:#4d5c56;--rule:#dfe6e2;--mark:#00463c;--field:#00463c;--lime:#e6f5c8;--coral:#ff6f59}
+[theme=dark] .lean1{--muted:#a3b2ab;--rule:#2c3d37;--mark:#9fd8b4}
+.content figure.lean1{text-align:left;margin:0 0 1.6em}
+.lean1.hB{--work:#00463c;--track:#eef3f0;--hot:#c2412d;margin:0 0 1.6em}
+[theme=dark] .lean1.hB{--work:#9fd8b4;--track:#1d2b26;--hot:#ff8a78}
+.hB .top{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;align-items:end;margin-bottom:22px}
+.hB .big{display:block;font-weight:700;font-size:64px;line-height:.95;letter-spacing:-.02em;color:var(--mark);margin-bottom:6px}
+.hB .bigsub{font-size:14px;line-height:1.4;color:var(--muted)}
+.hB .dek{font-size:1.1em;line-height:1.5;margin:0}
+.hB .chart{position:relative;height:100px}
+.hB .lbl{position:absolute;top:0;text-align:center;font-size:12px;line-height:1.4;color:var(--muted);white-space:nowrap}
+.hB .lbl.hot{color:var(--hot);font-weight:600}
+.hB .bar{position:absolute;left:0;right:0;top:22px;height:40px;background:var(--track);border-radius:6px}
+.hB .w{position:absolute;top:0;bottom:0;background:var(--work);border-radius:6px}
+.hB .w.peak{background:var(--coral)}
+.hB .axis{position:absolute;left:0;right:0;top:70px;border-top:1px solid var(--rule)}
+.hB .t{position:absolute;top:78px;font-size:12px;line-height:1;color:var(--muted);transform:translateX(-50%);white-space:nowrap}
+.hB .t.end{font-weight:600;transform:none}
+.hB .legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--muted);margin:8px 0 10px}
+.hB .legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px;box-sizing:border-box}
+.lean1.hB figcaption{font-size:13px;line-height:1.5;color:var(--muted);border-top:1px solid var(--rule);padding-top:10px;text-align:left}
+.hB .short{display:none}
+@media(max-width:600px){.hB .top{grid-template-columns:minmax(0,1fr);gap:12px}.hB .big{font-size:48px}.hB .long{display:none}.hB .short{display:inline}.hB .t.mid{display:none}}
+.lean1 .nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:12px;margin:4px 0 1.4em}
+.lean1 .num{border-top:2px solid currentColor;padding-top:8px}
+.lean1 .num b{display:block;font-weight:700;font-size:26px;line-height:1.1;white-space:nowrap}
+.lean1 .num span{font-size:13px;color:var(--muted)}
+.lean1 .stages{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:8px 0 6px}
+.lean1 .stage{border:1px solid var(--rule);border-radius:10px;padding:12px 12px 10px}
+.lean1 .stage b{display:block;font-weight:700;font-size:30px;line-height:1}
+.lean1 .stage span{display:block;font-size:13px;line-height:1.45;color:var(--muted);margin-top:4px}
+.lean1 .stage.over{border-color:var(--coral)}
+.lean1 .stage.over b{color:var(--coral)}
+.lean1 .held{border-top:3px solid var(--mark);margin:0 0 1.4em;padding-top:8px;font-size:14px;color:var(--muted)}
+@media(max-width:600px){.lean1 .stages{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.lean1.bml{border:1px solid rgba(127,140,135,.4);border-radius:12px;padding:16px 18px 14px;margin:8px 0 1.8em;background:rgba(0,70,60,.04)}
+.lean1.bml .bml-title{font-weight:700;font-size:17px;line-height:1.3;margin:0 0 12px}
+.lean1.bml ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;list-style:none;padding:0;margin:0 0 12px}
+.lean1.bml li{border-top:3px solid #00463c;padding-top:8px;font-size:14.5px;line-height:1.45;margin:0}
+.lean1.bml li:nth-child(2){border-top-color:#1f8a7a}.lean1.bml li:nth-child(3){border-top-color:#ff6f59}
+[theme=dark] .lean1.bml li:first-child{border-top-color:#9fd8b4}
+.lean1.bml li b{display:block;font-size:13px;line-height:1.3;letter-spacing:.02em;margin-bottom:4px}
+.lean1.bml .cost{font-size:13.5px;color:var(--muted);margin:0;border-top:1px dashed rgba(127,140,135,.45);padding-top:8px}
+@media(max-width:600px){.lean1.bml ol{grid-template-columns:minmax(0,1fr)}}
+</style>
+<figure class="lean1 hB">
+<p class="series-line"><b class="series-name"><a href="/series/lean-with-ai-coding-agents/">Lean with AI coding agents</a></b> · part 1: <b class="series-this">Where did my time go?</b> <span class="series-rest">· One clock for every coding agent · Design trails: how each design came about, step by step · Toward a software factory</span></p>
+<div class="top"><div><span class="big">4h 56m</span><span class="bigsub">of active work in one session, read back from the agent's transcripts</span></div><p class="dek">A question about a time-tracking template turned into a work log read from the agent's own records: my hours, the agent's hours, what it cost, and what came out of it.</p></div>
+<div class="chart" role="img" aria-label="Session from 14:45 to 20:39: working, with two breaks, 15:49 to 16:23 and 18:48 to 19:13; the busiest hour 17:00 to 18:00, with 20 prompts"><span class="lbl" style="left:18.08%;width:9.6%"><span class="long">break </span>34m</span><span class="lbl hot" style="left:38.14%;width:16.94%">20 prompts</span><span class="lbl" style="left:68.64%;width:7.07%"><span class="long">break </span>25m</span><div class="bar"><div class="w" style="left:0%;width:17.9%"></div><div class="w" style="left:27.68%;width:10.3%"></div><div class="w peak" style="left:38.14%;width:16.8%"></div><div class="w" style="left:55.08%;width:13.4%"></div><div class="w" style="left:75.71%;width:24.29%"></div></div><div class="axis"></div><span class="t end" style="left:0">14:45</span><span class="t mid" style="left:21.19%">16:00</span><span class="t" style="left:38.14%">17:00</span><span class="t mid" style="left:55.08%">18:00</span><span class="t" style="left:72.03%">19:00</span><span class="t end" style="right:0">20:39</span></div>
+<div class="legend"><span><i style="background:var(--work)"></i>working</span><span><i style="background:var(--coral)"></i>busiest hour, 17:00 to 18:00</span><span><i style="background:var(--track);border:1px solid rgba(127,140,135,.7)"></i>break: a gap over 15 minutes</span></div>
+<figcaption>One real session, as the first answer read it from the transcripts. Gaps of up to 15 minutes count as work; the two longer ones are breaks.</figcaption>
+</figure>]]></description></item><item><title>opensearch-project/OpenSearch</title><link>https://blog.emecas.net/posts/2026-12-04-opensearch-project-opensearch/</link><pubDate>Fri, 04 Dec 2026 00:37:47 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-04-opensearch-project-opensearch/</guid><description><![CDATA[<p>opensearch-project/OpenSearch<br>
 <a class="note-image note-image-logo" href="https://opensearch.org/" title="https://opensearch.org/"></a><br>
 🔎 Open source distributed and RESTful search engine.<br>
 Java repository by opensearch-project, created in 2021, with 14,113 stars and 3,035 forks. License: Apache-2.0. Starred on 2026-12-04.<br>
@@ -52,9 +104,4 @@ Java repository by anastaciocintra, created in 2019, with 349 stars and 83 forks
 Homepage: <a href="https://anastaciocintra.github.io/escpos-coffee" target="_blank" rel="noopener noreffer ">https://anastaciocintra.github.io/escpos-coffee</a><br>
 <a href="https://github.com/anastaciocintra/escpos-coffee" target="_blank" rel="noopener noreffer ">https://github.com/anastaciocintra/escpos-coffee</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-07-28: <a href="https://github.com/anastaciocintra/escpos-coffee" target="_blank" rel="noopener noreffer ">anastaciocintra/escpos-coffee</a>.</em></p>]]></description></item><item><title>anastaciocintra/escpos-coffee-samples</title><link>https://blog.emecas.net/posts/2026-07-28-anastaciocintra-escpos-coffee-samples/</link><pubDate>Tue, 28 Jul 2026 03:33:09 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-07-28-anastaciocintra-escpos-coffee-samples/</guid><description><![CDATA[<p>anastaciocintra/escpos-coffee-samples<br>
-Java repository by anastaciocintra, created in 2020, with 53 stars and 18 forks. License: MIT. Starred on 2026-07-28.<br>
-Homepage: <a href="https://anastaciocintra.github.io/escpos-coffee" target="_blank" rel="noopener noreffer ">https://anastaciocintra.github.io/escpos-coffee</a> <a class="star-note-link" href="/posts/2026-07-28-anastaciocintra-escpos-coffee/" title="anastaciocintra/escpos-coffee: my star note">★&nbsp;star&nbsp;note</a><br>
-<a href="https://github.com/anastaciocintra/escpos-coffee-samples" target="_blank" rel="noopener noreffer ">https://github.com/anastaciocintra/escpos-coffee-samples</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2026-07-28: <a href="https://github.com/anastaciocintra/escpos-coffee-samples" target="_blank" rel="noopener noreffer ">anastaciocintra/escpos-coffee-samples</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2026-07-28: <a href="https://github.com/anastaciocintra/escpos-coffee" target="_blank" rel="noopener noreffer ">anastaciocintra/escpos-coffee</a>.</em></p>]]></description></item></channel></rss>
