@@ -19,10 +19,9 @@ When You Are Passive-Aggressive</p>
 <p>Issue #95 in emecas/commitit, open, opened on 2022-08-16. Labels: TODO, P-Low.<br>
 <a href="https://github.com/emecas/commitit/issues/95" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/95</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/95" target="_blank" rel="noopener noreffer ">#95</a> in emecas/commitit, opened on 2022-08-16.</em></p>]]></description></item><item><title>google-research/dreamer</title><link>https://blog.emecas.net/posts/2020-02-14-google-research-dreamer/</link><pubDate>Fri, 14 Feb 2020 03:50:24 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-14-google-research-dreamer/</guid><description><![CDATA[<p>google-research/dreamer<br>
-Dream to Control: Learning Behaviors by Latent Imagination<br>
-Python repository by google-research, created in 2019, with 749 stars and 85 forks. License: Apache-2.0. Archived by its owner. Starred on 2020-02-14.<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/95" target="_blank" rel="noopener noreffer ">#95</a> in emecas/commitit, opened on 2022-08-16.</em></p>]]></description></item><item><title>google-research/dreamer</title><link>https://blog.emecas.net/posts/2020-02-14-google-research-dreamer/</link><pubDate>Fri, 14 Feb 2020 03:50:24 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-14-google-research-dreamer/</guid><description><![CDATA[<p>google-research/dreamer</p>
+<p>Dream to Control: Learning Behaviors by Latent Imagination</p>
+<p>Dreamer is a reinforcement learning agent that learns long-horizon behaviors from images by imagining trajectories in the compact latent space of a learned world model, and solves visual control tasks with far fewer episodes than strong model-free agents. This is the original implementation; its authors recommend a newer, simpler and faster one in TensorFlow 2 (its README).</p>
+<p>Python repository by google-research, created in 2019, with 749 stars and 85 forks. License: Apache-2.0. Archived by its owner. Starred on 2020-02-14.<br>
 Homepage: <a href="https://danijar.com/dreamer" target="_blank" rel="noopener noreffer ">https://danijar.com/dreamer</a><br>
-<a href="https://github.com/google-research/dreamer" target="_blank" rel="noopener noreffer ">https://github.com/google-research/dreamer</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2020-02-14: <a href="https://github.com/google-research/dreamer" target="_blank" rel="noopener noreffer ">google-research/dreamer</a>.</em></p>]]></description></item></channel></rss>
+<a href="https://github.com/google-research/dreamer" target="_blank" rel="noopener noreffer ">https://github.com/google-research/dreamer</a></p>]]></description></item></channel></rss>

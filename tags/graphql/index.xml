@@ -37,12 +37,12 @@ API Testing Tool in the World<br>
 Get the open source version of the most widely used API testing tool in the world. Read about the latest release</p>
 <p>github: <a href="https://github.com/SmartBear/soapui" target="_blank" rel="noopener noreffer ">https://github.com/SmartBear/soapui</a> <a class="star-note-link" href="/posts/2020-06-23-smartbear-soapui/" title="SmartBear/soapui: my star note">★&nbsp;star&nbsp;note</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/fe1ac6b775142c661820cd1a9fd4d4efaa92a514" target="_blank" rel="noopener noreffer "><code>fe1ac6b</code></a> in My-Notes.</em></p>]]></description></item><item><title>graphql/graphiql</title><link>https://blog.emecas.net/posts/2020-05-05-graphql-graphiql/</link><pubDate>Tue, 05 May 2020 02:37:06 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-05-05-graphql-graphiql/</guid><description><![CDATA[<p>graphql/graphiql<br>
-GraphiQL &amp; the GraphQL LSP Reference Ecosystem for building browser &amp; IDE tools.<br>
-TypeScript repository by graphql, created in 2015, with 16,933 stars and 1,860 forks. License: MIT. Starred on 2020-05-05.<br>
-<a href="https://github.com/graphql/graphiql" target="_blank" rel="noopener noreffer ">https://github.com/graphql/graphiql</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2020-05-05: <a href="https://github.com/graphql/graphiql" target="_blank" rel="noopener noreffer ">graphql/graphiql</a>.</em></p>]]></description></item><item><title>GraphQL Adoption</title><link>https://blog.emecas.net/posts/2020-03-04-graphql-adoption/</link><pubDate>Wed, 04 Mar 2020 23:09:50 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-03-04-graphql-adoption/</guid><description><![CDATA[<p>GraphQL Adoption<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/fe1ac6b775142c661820cd1a9fd4d4efaa92a514" target="_blank" rel="noopener noreffer "><code>fe1ac6b</code></a> in My-Notes.</em></p>]]></description></item><item><title>graphql/graphiql</title><link>https://blog.emecas.net/posts/2020-05-05-graphql-graphiql/</link><pubDate>Tue, 05 May 2020 02:37:06 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-05-05-graphql-graphiql/</guid><description><![CDATA[<p>graphql/graphiql</p>
+<p><a class="note-image note-image-logo" href="https://graphql.org/" title="https://graphql.org/"></a></p>
+<p>GraphiQL &amp; the GraphQL LSP Reference Ecosystem for building browser &amp; IDE tools.</p>
+<p>GraphiQL, pronounced &ldquo;graphical&rdquo;, is the GraphQL Foundation&rsquo;s reference IDE for GraphQL, under the MIT license; the README warns that all versions are open to cross-site scripting when the GraphQL server it connects to is not trusted (its README).</p>
+<p>TypeScript repository by graphql, created in 2015, with 16,933 stars and 1,860 forks. License: MIT. Starred on 2020-05-05.<br>
+<a href="https://github.com/graphql/graphiql" target="_blank" rel="noopener noreffer ">https://github.com/graphql/graphiql</a></p>]]></description></item><item><title>GraphQL Adoption</title><link>https://blog.emecas.net/posts/2020-03-04-graphql-adoption/</link><pubDate>Wed, 04 Mar 2020 23:09:50 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-03-04-graphql-adoption/</guid><description><![CDATA[<p>GraphQL Adoption<br>
 ☐ [Insert Updates Deletes and GraphQL Possibilities - Bidirectional Sync](#18)</p>
 <p>Issue #25 in emecas/commitit, open, opened on 2020-03-04. Labels: EPIC.<br>
 <a href="https://github.com/emecas/commitit/issues/25" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/25</a></p>

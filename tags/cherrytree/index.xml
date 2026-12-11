@@ -8,9 +8,11 @@ A Hierarchical Note Taking Application, featuring Rich Text and Syntax Highlight
 <a href="http://www.giuspen.com/cherrytree/" target="_blank" rel="noopener noreffer ">http://www.giuspen.com/cherrytree/</a><br>
 <a href="http://giuspen.com/cherrytreemanual/" target="_blank" rel="noopener noreffer ">http://giuspen.com/cherrytreemanual/</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/1dcda5f6496f48ecedc85f142003040c0b8a69c7" target="_blank" rel="noopener noreffer "><code>1dcda5f</code></a> in My-Notes.</em></p>]]></description></item><item><title>giuspen/cherrytree</title><link>https://blog.emecas.net/posts/2020-03-30-giuspen-cherrytree/</link><pubDate>Mon, 30 Mar 2020 10:36:36 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-03-30-giuspen-cherrytree/</guid><description><![CDATA[<p>giuspen/cherrytree<br>
-cherrytree<br>
-C++ repository by giuspen, created in 2015, with 3,991 stars and 528 forks. Starred on 2020-03-30.<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/1dcda5f6496f48ecedc85f142003040c0b8a69c7" target="_blank" rel="noopener noreffer "><code>1dcda5f</code></a> in My-Notes.</em></p>]]></description></item><item><title>giuspen/cherrytree</title><link>https://blog.emecas.net/posts/2020-03-30-giuspen-cherrytree/</link><pubDate>Mon, 30 Mar 2020 10:36:36 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-03-30-giuspen-cherrytree/</guid><description><![CDATA[<p>giuspen/cherrytree</p>
+<p><a class="note-image note-image-logo" href="https://www.giuspen.net/cherrytree/" title="https://www.giuspen.net/cherrytree/"></a></p>
+<p>cherrytree</p>
+<p>A hierarchical note-taking application with rich text, syntax highlighting, images, LaTeX equations, embedded files, lists and tables, keeping everything in one file (XML or SQLite) or in many files and folders; written by Giuseppe Penone and Evgenii Gurianov (its README).</p>
+<p>C++ repository by giuspen, created in 2015, with 3,991 stars and 528 forks. Starred on 2020-03-30.<br>
 Homepage: <a href="https://www.giuspen.net/cherrytree/" target="_blank" rel="noopener noreffer ">https://www.giuspen.net/cherrytree/</a><br>
 <a href="https://github.com/giuspen/cherrytree" target="_blank" rel="noopener noreffer ">https://github.com/giuspen/cherrytree</a></p>
 <hr>

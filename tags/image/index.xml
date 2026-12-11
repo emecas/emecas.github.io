@@ -71,9 +71,8 @@ RUN microdnf --enablerepo=rhel-7-server-rpms \\
 install java-1.8.0-openjdk-headless --nodocs ;\\
 microdnf clean all</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/02fa883c413b61cb71baa6480b32669b38d8aa46" target="_blank" rel="noopener noreffer "><code>02fa883</code></a> in My-Notes.</em></p>]]></description></item><item><title>jfloff/alpine-python</title><link>https://blog.emecas.net/posts/2020-03-26-jfloff-alpine-python/</link><pubDate>Thu, 26 Mar 2020 01:03:32 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-03-26-jfloff-alpine-python/</guid><description><![CDATA[<p>jfloff/alpine-python<br>
-A small, more complete, Python Docker image based on Alpine Linux.<br>
-Dockerfile repository by jfloff, created in 2015, with 483 stars and 96 forks. License: MIT. Starred on 2020-03-26.<br>
-<a href="https://github.com/jfloff/alpine-python" target="_blank" rel="noopener noreffer ">https://github.com/jfloff/alpine-python</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2020-03-26: <a href="https://github.com/jfloff/alpine-python" target="_blank" rel="noopener noreffer ">jfloff/alpine-python</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/02fa883c413b61cb71baa6480b32669b38d8aa46" target="_blank" rel="noopener noreffer "><code>02fa883</code></a> in My-Notes.</em></p>]]></description></item><item><title>jfloff/alpine-python</title><link>https://blog.emecas.net/posts/2020-03-26-jfloff-alpine-python/</link><pubDate>Thu, 26 Mar 2020 01:03:32 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-03-26-jfloff-alpine-python/</guid><description><![CDATA[<p>jfloff/alpine-python</p>
+<p>A small, more complete, Python Docker image based on Alpine Linux.</p>
+<p>The default Python images were much bigger than needed, so it builds on docker-alpine with what most Python projects need, python-dev included; its 2.7 slim image was 60 MB against 120 MB for the official slim one (its README).</p>
+<p>Dockerfile repository by jfloff, created in 2015, with 483 stars and 96 forks. License: MIT. Starred on 2020-03-26.<br>
+<a href="https://github.com/jfloff/alpine-python" target="_blank" rel="noopener noreffer ">https://github.com/jfloff/alpine-python</a></p>]]></description></item></channel></rss>

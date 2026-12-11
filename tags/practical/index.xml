@@ -3,20 +3,24 @@
 <p>Issue #206 in emecas/commitit, open, opened on 2026-06-04.<br>
 <a href="https://github.com/emecas/commitit/issues/206" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/206</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/206" target="_blank" rel="noopener noreffer ">#206</a> in emecas/commitit, opened on 2026-06-04.</em></p>]]></description></item><item><title>bmuschko/practical-go-modules</title><link>https://blog.emecas.net/posts/2020-03-06-bmuschko-practical-go-modules/</link><pubDate>Fri, 06 Mar 2020 21:13:14 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-03-06-bmuschko-practical-go-modules/</guid><description><![CDATA[<p>bmuschko/practical-go-modules<br>
-The exercises and samples for the training &ldquo;Practical Go Modules&rdquo;.<br>
-Go repository by bmuschko, created in 2020, with 36 stars and 31 forks. Starred on 2020-03-06.<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/206" target="_blank" rel="noopener noreffer ">#206</a> in emecas/commitit, opened on 2026-06-04.</em></p>]]></description></item><item><title>bmuschko/practical-go-modules</title><link>https://blog.emecas.net/posts/2020-03-06-bmuschko-practical-go-modules/</link><pubDate>Fri, 06 Mar 2020 21:13:14 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-03-06-bmuschko-practical-go-modules/</guid><description><![CDATA[<p>bmuschko/practical-go-modules</p>
+<p>The exercises and samples for the training &ldquo;Practical Go Modules&rdquo;.</p>
+<p>Go Modules, introduced in Go 1.11, declare dependencies and download them by semantic version for reproducible builds; the course shows how to use the tooling on hard dependency problems and how to migrate from other package managers (its README).</p>
+<p>Go repository by bmuschko, created in 2020, with 36 stars and 31 forks. Starred on 2020-03-06.<br>
 <a href="https://github.com/bmuschko/practical-go-modules" target="_blank" rel="noopener noreffer ">https://github.com/bmuschko/practical-go-modules</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-03-06: <a href="https://github.com/bmuschko/practical-go-modules" target="_blank" rel="noopener noreffer ">bmuschko/practical-go-modules</a>.</em></p>]]></description></item><item><title>uribench/software-engineering-handbook</title><link>https://blog.emecas.net/posts/2020-02-18-uribench-software-engineering-handbook/</link><pubDate>Tue, 18 Feb 2020 11:32:26 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-18-uribench-software-engineering-handbook/</guid><description><![CDATA[<p>uribench/software-engineering-handbook<br>
-References and practical information on Software Engineering<br>
-Shell repository by uribench, created in 2018, with 33 stars and 20 forks. License: Unlicense. Starred on 2020-02-18.<br>
+<p><em>Source: starred on GitHub on 2020-03-06: <a href="https://github.com/bmuschko/practical-go-modules" target="_blank" rel="noopener noreffer ">bmuschko/practical-go-modules</a>.</em></p>]]></description></item><item><title>uribench/software-engineering-handbook</title><link>https://blog.emecas.net/posts/2020-02-18-uribench-software-engineering-handbook/</link><pubDate>Tue, 18 Feb 2020 11:32:26 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-18-uribench-software-engineering-handbook/</guid><description><![CDATA[<p>uribench/software-engineering-handbook</p>
+<p>References and practical information on Software Engineering</p>
+<p>Its guides, topics and navigation files built the Software Engineering Handbook website (its README), which no longer answers at software-engineering-handbook.com.</p>
+<p>Shell repository by uribench, created in 2018, with 33 stars and 20 forks. License: Unlicense. Starred on 2020-02-18.<br>
 Homepage: <a href="http://software-engineering-handbook.com/" target="_blank" rel="noopener noreffer ">http://software-engineering-handbook.com/</a><br>
 <a href="https://github.com/uribench/software-engineering-handbook" target="_blank" rel="noopener noreffer ">https://github.com/uribench/software-engineering-handbook</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-02-18: <a href="https://github.com/uribench/software-engineering-handbook" target="_blank" rel="noopener noreffer ">uribench/software-engineering-handbook</a>.</em></p>]]></description></item><item><title>looselytyped/practical-docker</title><link>https://blog.emecas.net/posts/2020-01-30-looselytyped-practical-docker/</link><pubDate>Thu, 30 Jan 2020 18:12:56 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-01-30-looselytyped-practical-docker/</guid><description><![CDATA[<p>looselytyped/practical-docker<br>
-Demo code for my O&rsquo;Reilly &ldquo;Practical Docker&rdquo; presentation<br>
-Shell repository by looselytyped, created in 2018, with 120 stars and 146 forks. Starred on 2020-01-30.<br>
+<p><em>Source: starred on GitHub on 2020-02-18: <a href="https://github.com/uribench/software-engineering-handbook" target="_blank" rel="noopener noreffer ">uribench/software-engineering-handbook</a>.</em></p>]]></description></item><item><title>looselytyped/practical-docker</title><link>https://blog.emecas.net/posts/2020-01-30-looselytyped-practical-docker/</link><pubDate>Thu, 30 Jan 2020 18:12:56 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-01-30-looselytyped-practical-docker/</guid><description><![CDATA[<p>looselytyped/practical-docker</p>
+<p><a class="note-image note-image-logo" href="https://github.com/looselytyped/practical-docker" title="https://github.com/looselytyped/practical-docker"></a></p>
+<p>Demo code for my O&rsquo;Reilly &ldquo;Practical Docker&rdquo; presentation</p>
+<p>Dockerfiles that show how to use, and how not to use, a few Dockerfile instructions, with the project&rsquo;s built artifact included so Java isn&rsquo;t needed; it needs only Docker and Git, and optionally jq (its README).</p>
+<p>Shell repository by looselytyped, created in 2018, with 120 stars and 146 forks. Starred on 2020-01-30.<br>
 <a href="https://github.com/looselytyped/practical-docker" target="_blank" rel="noopener noreffer ">https://github.com/looselytyped/practical-docker</a></p>
 <hr>
 <p><em>Source: starred on GitHub on 2020-01-30: <a href="https://github.com/looselytyped/practical-docker" target="_blank" rel="noopener noreffer ">looselytyped/practical-docker</a>.</em></p>]]></description></item></channel></rss>

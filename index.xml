@@ -1,4 +1,24 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>My Notes</title><link>https://blog.emecas.net/</link><description>Personal notes and links, curated since 2013</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 09 Dec 2026 16:33:55 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/index.xml" rel="self" type="application/rss+xml"/><item><title>Where did my time go?</title><link>https://blog.emecas.net/posts/2026-12-09-where-did-my-time-go/</link><pubDate>Wed, 09 Dec 2026 16:33:55 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-09-where-did-my-time-go/</guid><description><![CDATA[<style>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>My Notes</title><link>https://blog.emecas.net/</link><description>Personal notes and links, curated since 2013</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 10 Dec 2026 23:51:43 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/index.xml" rel="self" type="application/rss+xml"/><item><title>nicobailon/visual-explainer</title><link>https://blog.emecas.net/posts/2026-12-10-nicobailon-visual-explainer/</link><pubDate>Thu, 10 Dec 2026 23:51:43 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-10-nicobailon-visual-explainer/</guid><description><![CDATA[<p>nicobailon/visual-explainer</p>
+<p><a class="note-image note-image-logo" href="https://github.com/nicobailon/visual-explainer" title="https://github.com/nicobailon/visual-explainer"></a></p>
+<p>Agent skill that generates rich HTML pages or slide decks for diagrams, diff reviews, plan audits, data tables, and project recaps</p>
+<p>Instead of ASCII art and box-drawing tables, it has a coding agent draw a system&rsquo;s architecture, review a diff or compare a plan with its requirements as a self-contained HTML page that opens in the browser, with dark and light themes and diagrams that animate step by step. It works as a skill or plugin for Claude Code, Codex CLI, Cursor, OpenCode, Pi and other agents, or as a local MCP server, and can also export slide decks to PowerPoint and videos (its README).</p>]]></description></item><item><title>Portable SSD P7 Portable SSD USB 4 Gen 3x2 1TB</title><link>https://blog.emecas.net/posts/2026-12-10-portable-ssd-p7-portable-ssd-usb-4-gen-3x2-1tb/</link><pubDate>Thu, 10 Dec 2026 20:08:13 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-10-portable-ssd-p7-portable-ssd-usb-4-gen-3x2-1tb/</guid><description><![CDATA[<p>Portable SSD P7 Portable SSD USB 4 Gen 3x2 1TB<br>
+<a href="https://www.samsung.com/us/memory-storage/portable-ssd/p7-1tb-external-ssd-usb-4-sku-mu-pf1t0g-am" target="_blank" rel="noopener noreffer ">https://www.samsung.com/us/memory-storage/portable-ssd/p7-1tb-external-ssd-usb-4-sku-mu-pf1t0g-am</a></p>
+<p><a href="https://blog.emecas.net/note-images/samsung-portable-ssd-p7.jpg" target="_blank" rel="noopener noreffer ">https://blog.emecas.net/note-images/samsung-portable-ssd-p7.jpg</a><a class="note-image" href="/note-images/samsung-portable-ssd-p7.jpg"></a></p>
+<p>Highlights</p>
+<p>Read/Write Speeds of up to 4000/3800 MB/s</p>
+<p>Storage Capacities from 1TB to 8TB</p>
+<p>Samsung Magician Software</p>
+<h2 id="what-usb-4-gen-3x2-means">What USB 4 Gen 3x2 means</h2>
+<ul>
+<li><strong>USB4:</strong> the USB version, which uses the USB-C connector only.</li>
+<li><strong>Gen 3:</strong> the signaling speed of each lane, 20 Gbps.</li>
+<li><strong>x2:</strong> two lanes used at once, so 2 × 20 = <strong>40 Gbps</strong> in total. On boxes and ports it is also sold as &ldquo;USB4 40Gbps&rdquo;.</li>
+<li><strong>In bytes:</strong> 40 Gbps is about 5,000 MB/s before protocol overhead, which leaves room for the drive&rsquo;s 4,000 MB/s reads.</li>
+<li><strong>Next to the others:</strong> USB 3.2 Gen 2 is 10 Gbps, USB 3.2 Gen 2x2 and USB4 Gen 2x2 are 20 Gbps, and USB4 Version 2.0 (Gen 4) goes up to 80 Gbps.</li>
+<li><strong>To get the full speed:</strong> both the computer&rsquo;s port (USB4, or Thunderbolt 4 or 5) and the cable must support 40 Gbps. On an older USB-C port the drive still works, at that port&rsquo;s slower speed.</li>
+</ul>
+<p>Issue #225 in emecas/commitit, open, opened on 2026-12-10.<br>
+<a href="https://github.com/emecas/commitit/issues/225" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/225</a></p>]]></description></item><item><title>Where did my time go?</title><link>https://blog.emecas.net/posts/2026-12-09-where-did-my-time-go/</link><pubDate>Wed, 09 Dec 2026 16:33:55 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-09-where-did-my-time-go/</guid><description><![CDATA[<style>
 .lean1{--muted:#4d5c56;--rule:#dfe6e2;--mark:#00463c;--field:#00463c;--lime:#e6f5c8;--coral:#ff6f59}
 [theme=dark] .lean1{--muted:#a3b2ab;--rule:#2c3d37;--mark:#9fd8b4}
 .content figure.lean1{text-align:left;margin:0 0 1.6em}
@@ -87,17 +107,4 @@ Java repository by ArcadeData, created in 2021, with 1,279 stars and 177 forks. 
 Homepage: <a href="https://arcadedb.com" target="_blank" rel="noopener noreffer ">https://arcadedb.com</a><br>
 <a href="https://github.com/ArcadeData/arcadedb" target="_blank" rel="noopener noreffer ">https://github.com/ArcadeData/arcadedb</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-12-04: <a href="https://github.com/ArcadeData/arcadedb" target="_blank" rel="noopener noreffer ">ArcadeData/arcadedb</a>.</em></p>]]></description></item><item><title>LadybugDB/ladybug</title><link>https://blog.emecas.net/posts/2026-12-04-ladybugdb-ladybug/</link><pubDate>Fri, 04 Dec 2026 00:26:05 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-04-ladybugdb-ladybug/</guid><description><![CDATA[<p>LadybugDB/ladybug<br>
-<a class="note-image note-image-logo" href="https://ladybugdb.com/" title="https://ladybugdb.com/"></a><br>
-LadybugDB: an embedded columnar graph database. Supports cypher over transactional local storage and object storage.<br>
-C++ repository by LadybugDB, created in 2025, with 1,990 stars and 183 forks. License: MIT. Starred on 2026-12-04.<br>
-Homepage: <a href="https://ladybugdb.com/" target="_blank" rel="noopener noreffer ">https://ladybugdb.com/</a><br>
-<a href="https://github.com/LadybugDB/ladybug" target="_blank" rel="noopener noreffer ">https://github.com/LadybugDB/ladybug</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2026-12-04: <a href="https://github.com/LadybugDB/ladybug" target="_blank" rel="noopener noreffer ">LadybugDB/ladybug</a>.</em></p>]]></description></item><item><title>Lakr233/vphone-cli</title><link>https://blog.emecas.net/posts/2026-12-03-lakr233-vphone-cli/</link><pubDate>Thu, 03 Dec 2026 05:02:04 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-03-lakr233-vphone-cli/</guid><description><![CDATA[<p>Lakr233/vphone-cli<br>
-<a class="note-image note-image-logo" href="https://lakr233.github.io/vphone-cli/" title="https://lakr233.github.io/vphone-cli/"></a><br>
-Run a virtual iPhone on an Apple Silicon Mac.<br>
-Swift repository by Lakr233, created in 2026, with 17,244 stars and 2,016 forks. License: MIT. Starred on 2026-12-03.<br>
-<a href="https://github.com/Lakr233/vphone-cli" target="_blank" rel="noopener noreffer ">https://github.com/Lakr233/vphone-cli</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2026-12-03: <a href="https://github.com/Lakr233/vphone-cli" target="_blank" rel="noopener noreffer ">Lakr233/vphone-cli</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2026-12-04: <a href="https://github.com/ArcadeData/arcadedb" target="_blank" rel="noopener noreffer ">ArcadeData/arcadedb</a>.</em></p>]]></description></item></channel></rss>

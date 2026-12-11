@@ -3,14 +3,15 @@ Reference links to every talk I&rsquo;ve given for the Docker Community All-Hand
 Repository by nickjj, created in 2021, with 15 stars and 3 forks. Starred on 2021-03-11.<br>
 <a href="https://github.com/nickjj/docker-community-all-hands" target="_blank" rel="noopener noreffer ">https://github.com/nickjj/docker-community-all-hands</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2021-03-11: <a href="https://github.com/nickjj/docker-community-all-hands" target="_blank" rel="noopener noreffer ">nickjj/docker-community-all-hands</a>.</em></p>]]></description></item><item><title>graphql/graphiql</title><link>https://blog.emecas.net/posts/2020-05-05-graphql-graphiql/</link><pubDate>Tue, 05 May 2020 02:37:06 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-05-05-graphql-graphiql/</guid><description><![CDATA[<p>graphql/graphiql<br>
-GraphiQL &amp; the GraphQL LSP Reference Ecosystem for building browser &amp; IDE tools.<br>
-TypeScript repository by graphql, created in 2015, with 16,933 stars and 1,860 forks. License: MIT. Starred on 2020-05-05.<br>
-<a href="https://github.com/graphql/graphiql" target="_blank" rel="noopener noreffer ">https://github.com/graphql/graphiql</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2020-05-05: <a href="https://github.com/graphql/graphiql" target="_blank" rel="noopener noreffer ">graphql/graphiql</a>.</em></p>]]></description></item><item><title>uribench/software-engineering-handbook</title><link>https://blog.emecas.net/posts/2020-02-18-uribench-software-engineering-handbook/</link><pubDate>Tue, 18 Feb 2020 11:32:26 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-18-uribench-software-engineering-handbook/</guid><description><![CDATA[<p>uribench/software-engineering-handbook<br>
-References and practical information on Software Engineering<br>
-Shell repository by uribench, created in 2018, with 33 stars and 20 forks. License: Unlicense. Starred on 2020-02-18.<br>
+<p><em>Source: starred on GitHub on 2021-03-11: <a href="https://github.com/nickjj/docker-community-all-hands" target="_blank" rel="noopener noreffer ">nickjj/docker-community-all-hands</a>.</em></p>]]></description></item><item><title>graphql/graphiql</title><link>https://blog.emecas.net/posts/2020-05-05-graphql-graphiql/</link><pubDate>Tue, 05 May 2020 02:37:06 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-05-05-graphql-graphiql/</guid><description><![CDATA[<p>graphql/graphiql</p>
+<p><a class="note-image note-image-logo" href="https://graphql.org/" title="https://graphql.org/"></a></p>
+<p>GraphiQL &amp; the GraphQL LSP Reference Ecosystem for building browser &amp; IDE tools.</p>
+<p>GraphiQL, pronounced &ldquo;graphical&rdquo;, is the GraphQL Foundation&rsquo;s reference IDE for GraphQL, under the MIT license; the README warns that all versions are open to cross-site scripting when the GraphQL server it connects to is not trusted (its README).</p>
+<p>TypeScript repository by graphql, created in 2015, with 16,933 stars and 1,860 forks. License: MIT. Starred on 2020-05-05.<br>
+<a href="https://github.com/graphql/graphiql" target="_blank" rel="noopener noreffer ">https://github.com/graphql/graphiql</a></p>]]></description></item><item><title>uribench/software-engineering-handbook</title><link>https://blog.emecas.net/posts/2020-02-18-uribench-software-engineering-handbook/</link><pubDate>Tue, 18 Feb 2020 11:32:26 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-18-uribench-software-engineering-handbook/</guid><description><![CDATA[<p>uribench/software-engineering-handbook</p>
+<p>References and practical information on Software Engineering</p>
+<p>Its guides, topics and navigation files built the Software Engineering Handbook website (its README), which no longer answers at software-engineering-handbook.com.</p>
+<p>Shell repository by uribench, created in 2018, with 33 stars and 20 forks. License: Unlicense. Starred on 2020-02-18.<br>
 Homepage: <a href="http://software-engineering-handbook.com/" target="_blank" rel="noopener noreffer ">http://software-engineering-handbook.com/</a><br>
 <a href="https://github.com/uribench/software-engineering-handbook" target="_blank" rel="noopener noreffer ">https://github.com/uribench/software-engineering-handbook</a></p>
 <hr>

@@ -60,9 +60,11 @@ Trello API wrapper for Go</p>
 Golang client pkg for accessing the Trello API</p>
 <p>Kotlin</p>
 <p><a href="https://github.com/MPSforca/trello-api" target="_blank" rel="noopener noreffer ">https://github.com/MPSforca/trello-api</a><br>
-An API to communicate with Trello API in Kotlin and Spring Boot</p>]]></description></item><item><title>karatelabs/karate</title><link>https://blog.emecas.net/posts/2020-02-21-karatelabs-karate/</link><pubDate>Fri, 21 Feb 2020 12:18:00 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-21-karatelabs-karate/</guid><description><![CDATA[<p>karatelabs/karate<br>
-Test Automation Made Simple<br>
-Java repository by karatelabs, created in 2017, with 9,007 stars and 2,047 forks. License: MIT. Starred on 2020-02-21.<br>
+An API to communicate with Trello API in Kotlin and Spring Boot</p>]]></description></item><item><title>karatelabs/karate</title><link>https://blog.emecas.net/posts/2020-02-21-karatelabs-karate/</link><pubDate>Fri, 21 Feb 2020 12:18:00 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-21-karatelabs-karate/</guid><description><![CDATA[<p>karatelabs/karate</p>
+<p><a class="note-image note-image-logo" href="https://docs.karatelabs.io" title="https://docs.karatelabs.io"></a></p>
+<p>Test Automation Made Simple</p>
+<p>Karate combines API testing, mocks, performance testing and UI automation in one framework; its documentation now lives at docs.karatelabs.io, and a version 2 is in development (its README).</p>
+<p>Java repository by karatelabs, created in 2017, with 9,007 stars and 2,047 forks. License: MIT. Starred on 2020-02-21.<br>
 Homepage: <a href="https://docs.karatelabs.io" target="_blank" rel="noopener noreffer ">https://docs.karatelabs.io</a><br>
 <a href="https://github.com/karatelabs/karate" target="_blank" rel="noopener noreffer ">https://github.com/karatelabs/karate</a></p>
 <hr>

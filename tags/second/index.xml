@@ -14,10 +14,10 @@ Build a GraphQL service in seconds<br>
 Java repository by leangen, created in 2016, with 1,105 stars and 182 forks. License: Apache-2.0. Starred on 2020-08-14.<br>
 <a href="https://github.com/leangen/graphql-spqr" target="_blank" rel="noopener noreffer ">https://github.com/leangen/graphql-spqr</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-08-14: <a href="https://github.com/leangen/graphql-spqr" target="_blank" rel="noopener noreffer ">leangen/graphql-spqr</a>.</em></p>]]></description></item><item><title>simdjson/simdjson</title><link>https://blog.emecas.net/posts/2020-04-27-simdjson-simdjson/</link><pubDate>Mon, 27 Apr 2020 13:46:34 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-04-27-simdjson-simdjson/</guid><description><![CDATA[<p>simdjson/simdjson<br>
-Parsing gigabytes of JSON per second : used by Facebook/Meta Velox, the Node.js runtime, ClickHouse, WatermelonDB, Apache Doris, Milvus, StarRocks<br>
-C++ repository by simdjson, created in 2018, with 24,540 stars and 1,358 forks. License: Apache-2.0. Starred on 2020-04-27.<br>
+<p><em>Source: starred on GitHub on 2020-08-14: <a href="https://github.com/leangen/graphql-spqr" target="_blank" rel="noopener noreffer ">leangen/graphql-spqr</a>.</em></p>]]></description></item><item><title>simdjson/simdjson</title><link>https://blog.emecas.net/posts/2020-04-27-simdjson-simdjson/</link><pubDate>Mon, 27 Apr 2020 13:46:34 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-04-27-simdjson-simdjson/</guid><description><![CDATA[<p>simdjson/simdjson</p>
+<p><a class="note-image note-image-logo" href="https://simdjson.org" title="https://simdjson.org"></a></p>
+<p>Parsing gigabytes of JSON per second : used by Facebook/Meta Velox, the Node.js runtime, ClickHouse, WatermelonDB, Apache Doris, Milvus, StarRocks</p>
+<p>Using SIMD instructions and microparallel algorithms, it parses JSON about four times faster than RapidJSON and 25 times faster than JSON for Modern C++, validates JSON and UTF-8 fully, and picks a parser for the CPU at runtime (its README).</p>
+<p>C++ repository by simdjson, created in 2018, with 24,540 stars and 1,358 forks. License: Apache-2.0. Starred on 2020-04-27.<br>
 Homepage: <a href="https://simdjson.org" target="_blank" rel="noopener noreffer ">https://simdjson.org</a><br>
-<a href="https://github.com/simdjson/simdjson" target="_blank" rel="noopener noreffer ">https://github.com/simdjson/simdjson</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2020-04-27: <a href="https://github.com/simdjson/simdjson" target="_blank" rel="noopener noreffer ">simdjson/simdjson</a>.</em></p>]]></description></item></channel></rss>
+<a href="https://github.com/simdjson/simdjson" target="_blank" rel="noopener noreffer ">https://github.com/simdjson/simdjson</a></p>]]></description></item></channel></rss>

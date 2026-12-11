@@ -24,15 +24,17 @@ Record and share your terminal sessions, the right way.</p>
 <a href="http://guake-project.org" target="_blank" rel="noopener noreffer ">http://guake-project.org</a><br>
 <a href="https://github.com/Guake/guake" target="_blank" rel="noopener noreffer ">https://github.com/Guake/guake</a> <a class="star-note-link" href="/posts/2020-02-13-guake-guake/" title="Guake/guake: my star note">★&nbsp;star&nbsp;note</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/1b0c9acc64d846385c72e61fc83c03bd7c3895fb" target="_blank" rel="noopener noreffer "><code>1b0c9ac</code></a> in My-Notes.</em></p>]]></description></item><item><title>termux/termux-app</title><link>https://blog.emecas.net/posts/2020-02-20-termux-termux-app/</link><pubDate>Thu, 20 Feb 2020 12:12:17 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-20-termux-termux-app/</guid><description><![CDATA[<p>termux/termux-app<br>
-Termux - a terminal emulator application for Android OS extendible by variety of packages.<br>
-Java repository by termux, created in 2015, with 64,580 stars and 8,273 forks. Starred on 2020-02-20.<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/1b0c9acc64d846385c72e61fc83c03bd7c3895fb" target="_blank" rel="noopener noreffer "><code>1b0c9ac</code></a> in My-Notes.</em></p>]]></description></item><item><title>termux/termux-app</title><link>https://blog.emecas.net/posts/2020-02-20-termux-termux-app/</link><pubDate>Thu, 20 Feb 2020 12:12:17 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-20-termux-termux-app/</guid><description><![CDATA[<p>termux/termux-app</p>
+<p><a class="note-image note-image-logo" href="https://f-droid.org/en/packages/com.termux" title="https://f-droid.org/en/packages/com.termux"></a></p>
+<p>Termux - a terminal emulator application for Android OS extendible by variety of packages.</p>
+<p>This repository is the app itself, its interface and terminal emulation; the packages it installs live in termux-packages. Its README warns that Termux may be unstable on Android 12 and later, which kills background processes beyond a limit, and says the project is looking for maintainers (its README).</p>
+<p>Java repository by termux, created in 2015, with 64,580 stars and 8,273 forks. Starred on 2020-02-20.<br>
 Homepage: <a href="https://f-droid.org/en/packages/com.termux" target="_blank" rel="noopener noreffer ">https://f-droid.org/en/packages/com.termux</a><br>
-<a href="https://github.com/termux/termux-app" target="_blank" rel="noopener noreffer ">https://github.com/termux/termux-app</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2020-02-20: <a href="https://github.com/termux/termux-app" target="_blank" rel="noopener noreffer ">termux/termux-app</a>.</em></p>]]></description></item><item><title>Guake/guake</title><link>https://blog.emecas.net/posts/2020-02-13-guake-guake/</link><pubDate>Thu, 13 Feb 2020 23:35:36 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-13-guake-guake/</guid><description><![CDATA[<p>Guake/guake<br>
-Drop-down terminal for GNOME<br>
-Python repository by Guake, created in 2012, with 4,668 stars and 607 forks. License: GPL-2.0. Starred on 2020-02-13.<br>
+<a href="https://github.com/termux/termux-app" target="_blank" rel="noopener noreffer ">https://github.com/termux/termux-app</a></p>]]></description></item><item><title>Guake/guake</title><link>https://blog.emecas.net/posts/2020-02-13-guake-guake/</link><pubDate>Thu, 13 Feb 2020 23:35:36 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-13-guake-guake/</guid><description><![CDATA[<p>Guake/guake</p>
+<p><a class="note-image note-image-logo" href="https://guake.github.io" title="https://guake.github.io"></a></p>
+<p>Drop-down terminal for GNOME</p>
+<p>Written in Python, Guake drops down from the top of the screen at a keypress, a window style taken from first-person shooter games, so the terminal is always one key away (its README).</p>
+<p>Python repository by Guake, created in 2012, with 4,668 stars and 607 forks. License: GPL-2.0. Starred on 2020-02-13.<br>
 Homepage: <a href="https://guake.github.io" target="_blank" rel="noopener noreffer ">https://guake.github.io</a><br>
 <a href="https://github.com/Guake/guake" target="_blank" rel="noopener noreffer ">https://github.com/Guake/guake</a></p>
 <hr>

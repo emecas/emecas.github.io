@@ -8,19 +8,18 @@ Janus-Series: Unified Multimodal Understanding and Generation Models<br>
 Python repository by deepseek-ai, created in 2024, with 17,761 stars and 2,227 forks. License: MIT. Starred on 2025-01-28.<br>
 <a href="https://github.com/deepseek-ai/Janus" target="_blank" rel="noopener noreffer ">https://github.com/deepseek-ai/Janus</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2025-01-28: <a href="https://github.com/deepseek-ai/Janus" target="_blank" rel="noopener noreffer ">deepseek-ai/Janus</a>.</em></p>]]></description></item><item><title>monitoror/monitoror</title><link>https://blog.emecas.net/posts/2020-03-07-monitoror-monitoror/</link><pubDate>Sat, 07 Mar 2020 04:49:12 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-03-07-monitoror-monitoror/</guid><description><![CDATA[<p>monitoror/monitoror<br>
-Unified monitoring wallboard — Light, ergonomic and reliable monitoring for anything.<br>
-Go repository by monitoror, created in 2019, with 4,396 stars and 194 forks. License: MIT. Starred on 2020-03-07.<br>
+<p><em>Source: starred on GitHub on 2025-01-28: <a href="https://github.com/deepseek-ai/Janus" target="_blank" rel="noopener noreffer ">deepseek-ai/Janus</a>.</em></p>]]></description></item><item><title>monitoror/monitoror</title><link>https://blog.emecas.net/posts/2020-03-07-monitoror-monitoror/</link><pubDate>Sat, 07 Mar 2020 04:49:12 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-03-07-monitoror-monitoror/</guid><description><![CDATA[<p>monitoror/monitoror</p>
+<p><a class="note-image note-image-logo" href="https://demo.monitoror.com/" title="https://demo.monitoror.com/"></a></p>
+<p>Unified monitoring wallboard — Light, ergonomic and reliable monitoring for anything.</p>
+<p>A single Go program in two parts: the core, an HTTP API configured by environment variables, and the UI, the wallboard shown in the browser, for server status, CI builds or critical values; it runs on Linux, macOS and Windows (its README).</p>
+<p>Go repository by monitoror, created in 2019, with 4,396 stars and 194 forks. License: MIT. Starred on 2020-03-07.<br>
 Homepage: <a href="https://monitoror.com" target="_blank" rel="noopener noreffer ">https://monitoror.com</a><br>
-<a href="https://github.com/monitoror/monitoror" target="_blank" rel="noopener noreffer ">https://github.com/monitoror/monitoror</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2020-03-07: <a href="https://github.com/monitoror/monitoror" target="_blank" rel="noopener noreffer ">monitoror/monitoror</a>.</em></p>]]></description></item><item><title>coala/coala</title><link>https://blog.emecas.net/posts/2020-02-23-coala-coala/</link><pubDate>Sun, 23 Feb 2020 19:04:06 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-23-coala-coala/</guid><description><![CDATA[<p>coala/coala<br>
-coala provides a unified command-line interface for linting and fixing all your code, regardless of the programming languages you use.<br>
-Python repository by coala, created in 2014, with 3,598 stars and 1,287 forks. License: AGPL-3.0. Starred on 2020-02-23.<br>
+<a href="https://github.com/monitoror/monitoror" target="_blank" rel="noopener noreffer ">https://github.com/monitoror/monitoror</a></p>]]></description></item><item><title>coala/coala</title><link>https://blog.emecas.net/posts/2020-02-23-coala-coala/</link><pubDate>Sun, 23 Feb 2020 19:04:06 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-23-coala-coala/</guid><description><![CDATA[<p>coala/coala</p>
+<p>coala provides a unified command-line interface for linting and fixing all your code, regardless of the programming languages you use.</p>
+<p>One configuration file drives it for Python, C/C++, Java, JavaScript, CSS and other languages; it works from editors and CI and can return its results as JSON (its README). Its website, coala.io, now shows an expired domain.</p>
+<p>Python repository by coala, created in 2014, with 3,598 stars and 1,287 forks. License: AGPL-3.0. Starred on 2020-02-23.<br>
 Homepage: <a href="https://coala.io/" target="_blank" rel="noopener noreffer ">https://coala.io/</a><br>
-<a href="https://github.com/coala/coala" target="_blank" rel="noopener noreffer ">https://github.com/coala/coala</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2020-02-23: <a href="https://github.com/coala/coala" target="_blank" rel="noopener noreffer ">coala/coala</a>.</em></p>]]></description></item><item><title>apache/spark</title><link>https://blog.emecas.net/posts/2017-06-07-apache-spark/</link><pubDate>Wed, 07 Jun 2017 17:52:33 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-06-07-apache-spark/</guid><description><![CDATA[<p>apache/spark</p>
+<a href="https://github.com/coala/coala" target="_blank" rel="noopener noreffer ">https://github.com/coala/coala</a></p>]]></description></item><item><title>apache/spark</title><link>https://blog.emecas.net/posts/2017-06-07-apache-spark/</link><pubDate>Wed, 07 Jun 2017 17:52:33 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-06-07-apache-spark/</guid><description><![CDATA[<p>apache/spark</p>
 <p><a class="note-image note-image-logo" href="https://spark.apache.org/" title="https://spark.apache.org/"></a></p>
 <p>Apache Spark - A unified analytics engine for large-scale data processing</p>
 <p>Spark is an engine for processing large amounts of data on a cluster, with APIs in Scala, Java, Python and R, plus Spark SQL for SQL and DataFrames, pandas on Spark, MLlib for machine learning, GraphX for graphs and Structured Streaming (its README). Related star: <a href="https://github.com/qubole/spark-on-lambda" target="_blank" rel="noopener noreffer ">https://github.com/qubole/spark-on-lambda</a> <a class="star-note-link" href="/posts/2017-12-29-qubole-spark-on-lambda/" title="qubole/spark-on-lambda: my star note">★&nbsp;star&nbsp;note</a>.</p>

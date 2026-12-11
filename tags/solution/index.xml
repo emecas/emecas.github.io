@@ -19,13 +19,13 @@ Lab solutions for Spring with Kotlin course<br>
 Kotlin repository by kousen, created in 2019, with 31 stars and 12 forks. License: MIT. Starred on 2020-07-27.<br>
 <a href="https://github.com/kousen/spring-kotlin" target="_blank" rel="noopener noreffer ">https://github.com/kousen/spring-kotlin</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-07-27: <a href="https://github.com/kousen/spring-kotlin" target="_blank" rel="noopener noreffer ">kousen/spring-kotlin</a>.</em></p>]]></description></item><item><title>SmartBear/soapui</title><link>https://blog.emecas.net/posts/2020-06-23-smartbear-soapui/</link><pubDate>Tue, 23 Jun 2020 13:44:26 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-06-23-smartbear-soapui/</guid><description><![CDATA[<p>SmartBear/soapui<br>
-SoapUI is a free and open source cross-platform functional testing solution for APIs and web services.<br>
-Java repository by SmartBear, created in 2012, with 1,720 stars and 631 forks. Starred on 2020-06-23.<br>
+<p><em>Source: starred on GitHub on 2020-07-27: <a href="https://github.com/kousen/spring-kotlin" target="_blank" rel="noopener noreffer ">kousen/spring-kotlin</a>.</em></p>]]></description></item><item><title>SmartBear/soapui</title><link>https://blog.emecas.net/posts/2020-06-23-smartbear-soapui/</link><pubDate>Tue, 23 Jun 2020 13:44:26 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-06-23-smartbear-soapui/</guid><description><![CDATA[<p>SmartBear/soapui</p>
+<p><a class="note-image note-image-logo" href="http://www.soapui.org" title="http://www.soapui.org"></a></p>
+<p>SoapUI is a free and open source cross-platform functional testing solution for APIs and web services.</p>
+<p>Built with Maven on OpenJDK 17, the repository holds the core module, system tests, installers, and a Maven plugin for running SoapUI tests in continuous integration such as Jenkins (its README).</p>
+<p>Java repository by SmartBear, created in 2012, with 1,720 stars and 631 forks. Starred on 2020-06-23.<br>
 Homepage: <a href="http://www.soapui.org" target="_blank" rel="noopener noreffer ">http://www.soapui.org</a><br>
-<a href="https://github.com/SmartBear/soapui" target="_blank" rel="noopener noreffer ">https://github.com/SmartBear/soapui</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2020-06-23: <a href="https://github.com/SmartBear/soapui" target="_blank" rel="noopener noreffer ">SmartBear/soapui</a>.</em></p>]]></description></item><item><title>torodb/stampede</title><link>https://blog.emecas.net/posts/2014-11-18-torodb-stampede/</link><pubDate>Tue, 18 Nov 2014 15:16:48 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2014-11-18-torodb-stampede/</guid><description><![CDATA[<p>torodb/stampede</p>
+<a href="https://github.com/SmartBear/soapui" target="_blank" rel="noopener noreffer ">https://github.com/SmartBear/soapui</a></p>]]></description></item><item><title>torodb/stampede</title><link>https://blog.emecas.net/posts/2014-11-18-torodb-stampede/</link><pubDate>Tue, 18 Nov 2014 15:16:48 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2014-11-18-torodb-stampede/</guid><description><![CDATA[<p>torodb/stampede</p>
 <p>The ToroDB solution to provide better analytics on top of MongoDB and make it easier to migrate from MongoDB to SQL</p>
 <p>Stampede replicates a MongoDB replica set into PostgreSQL, turning each document&rsquo;s structure into relational tables and its data into rows, so aggregate queries run in SQL with a noticeable gain in time. Version 1.0.0 came out in October 2018 (its README).</p>
 <p>Java repository by torodb, created in 2014, with 1,755 stars and 116 forks. License: AGPL-3.0. Starred on 2014-11-18.<br>

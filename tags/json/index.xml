@@ -34,15 +34,16 @@ A light JAX-RS+CDI+JSON server!</p>
 <p>Meecrowave Core</p>
 <p>Core component is the backbone of Meecrowave. It is based on Tomcat embedded for Servlet container, CXF for JAX-RS, OpenWebBeans for CDI and Log4j2 for the logging.</p>
 <p>Meecrowave JPA</p>
-<p>Meecrowave JPA provides a thin layer on top of JPA to make it easier to use JPA without requiring to use a full container like JavaEE or Spring. It is just a CDI extension.</p>]]></description></item><item><title>simdjson/simdjson</title><link>https://blog.emecas.net/posts/2020-04-27-simdjson-simdjson/</link><pubDate>Mon, 27 Apr 2020 13:46:34 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-04-27-simdjson-simdjson/</guid><description><![CDATA[<p>simdjson/simdjson<br>
-Parsing gigabytes of JSON per second : used by Facebook/Meta Velox, the Node.js runtime, ClickHouse, WatermelonDB, Apache Doris, Milvus, StarRocks<br>
-C++ repository by simdjson, created in 2018, with 24,540 stars and 1,358 forks. License: Apache-2.0. Starred on 2020-04-27.<br>
+<p>Meecrowave JPA provides a thin layer on top of JPA to make it easier to use JPA without requiring to use a full container like JavaEE or Spring. It is just a CDI extension.</p>]]></description></item><item><title>simdjson/simdjson</title><link>https://blog.emecas.net/posts/2020-04-27-simdjson-simdjson/</link><pubDate>Mon, 27 Apr 2020 13:46:34 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-04-27-simdjson-simdjson/</guid><description><![CDATA[<p>simdjson/simdjson</p>
+<p><a class="note-image note-image-logo" href="https://simdjson.org" title="https://simdjson.org"></a></p>
+<p>Parsing gigabytes of JSON per second : used by Facebook/Meta Velox, the Node.js runtime, ClickHouse, WatermelonDB, Apache Doris, Milvus, StarRocks</p>
+<p>Using SIMD instructions and microparallel algorithms, it parses JSON about four times faster than RapidJSON and 25 times faster than JSON for Modern C++, validates JSON and UTF-8 fully, and picks a parser for the CPU at runtime (its README).</p>
+<p>C++ repository by simdjson, created in 2018, with 24,540 stars and 1,358 forks. License: Apache-2.0. Starred on 2020-04-27.<br>
 Homepage: <a href="https://simdjson.org" target="_blank" rel="noopener noreffer ">https://simdjson.org</a><br>
-<a href="https://github.com/simdjson/simdjson" target="_blank" rel="noopener noreffer ">https://github.com/simdjson/simdjson</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2020-04-27: <a href="https://github.com/simdjson/simdjson" target="_blank" rel="noopener noreffer ">simdjson/simdjson</a>.</em></p>]]></description></item><item><title>crnk-project/crnk-framework</title><link>https://blog.emecas.net/posts/2020-01-13-crnk-project-crnk-framework/</link><pubDate>Mon, 13 Jan 2020 15:51:01 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-01-13-crnk-project-crnk-framework/</guid><description><![CDATA[<p>crnk-project/crnk-framework<br>
-JSON API library for Java<br>
-Java repository by crnk-project, created in 2017, with 294 stars and 151 forks. License: Apache-2.0. Starred on 2020-01-13.<br>
+<a href="https://github.com/simdjson/simdjson" target="_blank" rel="noopener noreffer ">https://github.com/simdjson/simdjson</a></p>]]></description></item><item><title>crnk-project/crnk-framework</title><link>https://blog.emecas.net/posts/2020-01-13-crnk-project-crnk-framework/</link><pubDate>Mon, 13 Jan 2020 15:51:01 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-01-13-crnk-project-crnk-framework/</guid><description><![CDATA[<p>crnk-project/crnk-framework</p>
+<p>JSON API library for Java</p>
+<p>Crnk implements the JSON API specification in Java, with sorting, filtering, pagination, complex object graphs, sparse field sets, links and atomic multi-operation requests, and works with Spring, CDI, JPA, Bean Validation, Dropwizard, the Servlet API and Zipkin (its README).</p>
+<p>Java repository by crnk-project, created in 2017, with 294 stars and 151 forks. License: Apache-2.0. Starred on 2020-01-13.<br>
 <a href="https://github.com/crnk-project/crnk-framework" target="_blank" rel="noopener noreffer ">https://github.com/crnk-project/crnk-framework</a></p>
 <hr>
 <p><em>Source: starred on GitHub on 2020-01-13: <a href="https://github.com/crnk-project/crnk-framework" target="_blank" rel="noopener noreffer ">crnk-project/crnk-framework</a>.</em></p>]]></description></item><item><title>jwtk/jjwt</title><link>https://blog.emecas.net/posts/2019-05-19-jwtk-jjwt/</link><pubDate>Sun, 19 May 2019 00:10:28 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-05-19-jwtk-jjwt/</guid><description><![CDATA[<p>jwtk/jjwt</p>

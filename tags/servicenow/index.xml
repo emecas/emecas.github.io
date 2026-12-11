@@ -8,9 +8,8 @@ See initial finding: <a href="https://servicenowthink.wordpress.com/2019/09/10/h
 <p>Issue #8 in emecas/commitit, open, opened on 2020-02-19.<br>
 <a href="https://github.com/emecas/commitit/issues/8" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/8</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/8" target="_blank" rel="noopener noreffer ">#8</a> in emecas/commitit, opened on 2020-02-19.</em></p>]]></description></item><item><title>jmbauguess/ServiceNowRESTfulConnector</title><link>https://blog.emecas.net/posts/2020-02-01-jmbauguess-servicenowrestfulconnector/</link><pubDate>Sat, 01 Feb 2020 22:49:47 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-01-jmbauguess-servicenowrestfulconnector/</guid><description><![CDATA[<p>jmbauguess/ServiceNowRESTfulConnector<br>
-Uses webservices to connect to ServiceNow<br>
-Java repository by jmbauguess, created in 2015, with 4 stars and 5 forks. Starred on 2020-02-01.<br>
-<a href="https://github.com/jmbauguess/ServiceNowRESTfulConnector" target="_blank" rel="noopener noreffer ">https://github.com/jmbauguess/ServiceNowRESTfulConnector</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2020-02-01: <a href="https://github.com/jmbauguess/ServiceNowRESTfulConnector" target="_blank" rel="noopener noreffer ">jmbauguess/ServiceNowRESTfulConnector</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/8" target="_blank" rel="noopener noreffer ">#8</a> in emecas/commitit, opened on 2020-02-19.</em></p>]]></description></item><item><title>jmbauguess/ServiceNowRESTfulConnector</title><link>https://blog.emecas.net/posts/2020-02-01-jmbauguess-servicenowrestfulconnector/</link><pubDate>Sat, 01 Feb 2020 22:49:47 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-01-jmbauguess-servicenowrestfulconnector/</guid><description><![CDATA[<p>jmbauguess/ServiceNowRESTfulConnector</p>
+<p>Uses webservices to connect to ServiceNow</p>
+<p>It returns ServiceNow data as JSON: you generate annotated Java classes with the included script or update set, then add service and resource classes as endpoints, with authentication left to you. The example finds a random user with the itil role among Incidents and Users (its README).</p>
+<p>Java repository by jmbauguess, created in 2015, with 4 stars and 5 forks. Starred on 2020-02-01.<br>
+<a href="https://github.com/jmbauguess/ServiceNowRESTfulConnector" target="_blank" rel="noopener noreffer ">https://github.com/jmbauguess/ServiceNowRESTfulConnector</a></p>]]></description></item></channel></rss>

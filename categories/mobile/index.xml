@@ -1,4 +1,21 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Mobile - Category - My Notes</title><link>https://blog.emecas.net/categories/mobile/</link><description>Mobile - Category - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 04 Dec 2026 00:26:05 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/categories/mobile/" rel="self" type="application/rss+xml"/><item><title>LadybugDB/ladybug</title><link>https://blog.emecas.net/posts/2026-12-04-ladybugdb-ladybug/</link><pubDate>Fri, 04 Dec 2026 00:26:05 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-04-ladybugdb-ladybug/</guid><description><![CDATA[<p>LadybugDB/ladybug<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Mobile - Category - My Notes</title><link>https://blog.emecas.net/categories/mobile/</link><description>Mobile - Category - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 10 Dec 2026 20:08:13 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/categories/mobile/" rel="self" type="application/rss+xml"/><item><title>Portable SSD P7 Portable SSD USB 4 Gen 3x2 1TB</title><link>https://blog.emecas.net/posts/2026-12-10-portable-ssd-p7-portable-ssd-usb-4-gen-3x2-1tb/</link><pubDate>Thu, 10 Dec 2026 20:08:13 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-10-portable-ssd-p7-portable-ssd-usb-4-gen-3x2-1tb/</guid><description><![CDATA[<p>Portable SSD P7 Portable SSD USB 4 Gen 3x2 1TB<br>
+<a href="https://www.samsung.com/us/memory-storage/portable-ssd/p7-1tb-external-ssd-usb-4-sku-mu-pf1t0g-am" target="_blank" rel="noopener noreffer ">https://www.samsung.com/us/memory-storage/portable-ssd/p7-1tb-external-ssd-usb-4-sku-mu-pf1t0g-am</a></p>
+<p><a href="https://blog.emecas.net/note-images/samsung-portable-ssd-p7.jpg" target="_blank" rel="noopener noreffer ">https://blog.emecas.net/note-images/samsung-portable-ssd-p7.jpg</a><a class="note-image" href="/note-images/samsung-portable-ssd-p7.jpg"></a></p>
+<p>Highlights</p>
+<p>Read/Write Speeds of up to 4000/3800 MB/s</p>
+<p>Storage Capacities from 1TB to 8TB</p>
+<p>Samsung Magician Software</p>
+<h2 id="what-usb-4-gen-3x2-means">What USB 4 Gen 3x2 means</h2>
+<ul>
+<li><strong>USB4:</strong> the USB version, which uses the USB-C connector only.</li>
+<li><strong>Gen 3:</strong> the signaling speed of each lane, 20 Gbps.</li>
+<li><strong>x2:</strong> two lanes used at once, so 2 × 20 = <strong>40 Gbps</strong> in total. On boxes and ports it is also sold as &ldquo;USB4 40Gbps&rdquo;.</li>
+<li><strong>In bytes:</strong> 40 Gbps is about 5,000 MB/s before protocol overhead, which leaves room for the drive&rsquo;s 4,000 MB/s reads.</li>
+<li><strong>Next to the others:</strong> USB 3.2 Gen 2 is 10 Gbps, USB 3.2 Gen 2x2 and USB4 Gen 2x2 are 20 Gbps, and USB4 Version 2.0 (Gen 4) goes up to 80 Gbps.</li>
+<li><strong>To get the full speed:</strong> both the computer&rsquo;s port (USB4, or Thunderbolt 4 or 5) and the cable must support 40 Gbps. On an older USB-C port the drive still works, at that port&rsquo;s slower speed.</li>
+</ul>
+<p>Issue #225 in emecas/commitit, open, opened on 2026-12-10.<br>
+<a href="https://github.com/emecas/commitit/issues/225" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/225</a></p>]]></description></item><item><title>LadybugDB/ladybug</title><link>https://blog.emecas.net/posts/2026-12-04-ladybugdb-ladybug/</link><pubDate>Fri, 04 Dec 2026 00:26:05 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-04-ladybugdb-ladybug/</guid><description><![CDATA[<p>LadybugDB/ladybug<br>
 <a class="note-image note-image-logo" href="https://ladybugdb.com/" title="https://ladybugdb.com/"></a><br>
 LadybugDB: an embedded columnar graph database. Supports cypher over transactional local storage and object storage.<br>
 C++ repository by LadybugDB, created in 2025, with 1,990 stars and 183 forks. License: MIT. Starred on 2026-12-04.<br>
@@ -43,10 +60,4 @@ Telegram for Android source<br>
 Java repository by TelegramMessenger, created in 2013, with 30,485 stars and 10,815 forks. License: GPL-2.0. Starred on 2021-08-02.<br>
 <a href="https://github.com/TelegramMessenger/Telegram-Android" target="_blank" rel="noopener noreffer ">https://github.com/TelegramMessenger/Telegram-Android</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2021-08-02: <a href="https://github.com/TelegramMessenger/Telegram-Android" target="_blank" rel="noopener noreffer ">TelegramMessenger/Telegram-Android</a>.</em></p>]]></description></item><item><title>Docile-Alligator/Infinity-For-Reddit</title><link>https://blog.emecas.net/posts/2021-01-12-docile-alligator-infinity-for-reddit/</link><pubDate>Tue, 12 Jan 2021 13:43:05 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2021-01-12-docile-alligator-infinity-for-reddit/</guid><description><![CDATA[<p>Docile-Alligator/Infinity-For-Reddit<br>
-A Reddit client for Android<br>
-Java repository by Docile-Alligator, created in 2018, with 5,543 stars and 538 forks. License: AGPL-3.0. Starred on 2021-01-12.<br>
-Homepage: <a href="https://play.google.com/store/apps/details?id=ml.docilealligator.infinityforreddit.plus" target="_blank" rel="noopener noreffer ">https://play.google.com/store/apps/details?id=ml.docilealligator.infinityforreddit.plus</a><br>
-<a href="https://github.com/Docile-Alligator/Infinity-For-Reddit" target="_blank" rel="noopener noreffer ">https://github.com/Docile-Alligator/Infinity-For-Reddit</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2021-01-12: <a href="https://github.com/Docile-Alligator/Infinity-For-Reddit" target="_blank" rel="noopener noreffer ">Docile-Alligator/Infinity-For-Reddit</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2021-08-02: <a href="https://github.com/TelegramMessenger/Telegram-Android" target="_blank" rel="noopener noreffer ">TelegramMessenger/Telegram-Android</a>.</em></p>]]></description></item></channel></rss>

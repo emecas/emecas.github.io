@@ -61,9 +61,8 @@ A simple web framework for Java and Kotlin<br>
 <p>Simple<br>
 Unlike other Java and Kotlin web frameworks, Javalin has very few concepts that you need to learn. You never extend classes and you rarely implement interfaces.</p>
 <p>Lightweight<br>
-Javalin is just a few thousand lines of code on top of Jetty, and its performance is equivalent to raw Jetty code. Due to its size, it&rsquo;s very easy to reason about the source code.</p>]]></description></item><item><title>unbroken-dome/gradle-testsets-plugin</title><link>https://blog.emecas.net/posts/2020-04-30-unbroken-dome-gradle-testsets-plugin/</link><pubDate>Thu, 30 Apr 2020 20:03:58 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-04-30-unbroken-dome-gradle-testsets-plugin/</guid><description><![CDATA[<p>unbroken-dome/gradle-testsets-plugin<br>
-A plugin for the Gradle build system that allows specifying test sets (like integration or acceptance tests).<br>
-Kotlin repository by unbroken-dome, created in 2015, with 233 stars and 49 forks. License: MIT. Starred on 2020-04-30.<br>
-<a href="https://github.com/unbroken-dome/gradle-testsets-plugin" target="_blank" rel="noopener noreffer ">https://github.com/unbroken-dome/gradle-testsets-plugin</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2020-04-30: <a href="https://github.com/unbroken-dome/gradle-testsets-plugin" target="_blank" rel="noopener noreffer ">unbroken-dome/gradle-testsets-plugin</a>.</em></p>]]></description></item></channel></rss>
+Javalin is just a few thousand lines of code on top of Jetty, and its performance is equivalent to raw Jetty code. Due to its size, it&rsquo;s very easy to reason about the source code.</p>]]></description></item><item><title>unbroken-dome/gradle-testsets-plugin</title><link>https://blog.emecas.net/posts/2020-04-30-unbroken-dome-gradle-testsets-plugin/</link><pubDate>Thu, 30 Apr 2020 20:03:58 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-04-30-unbroken-dome-gradle-testsets-plugin/</guid><description><![CDATA[<p>unbroken-dome/gradle-testsets-plugin</p>
+<p>A plugin for the Gradle build system that allows specifying test sets (like integration or acceptance tests).</p>
+<p>A test set groups a source set with its dependency configurations, tasks and artifacts. Since version 7.3, Gradle&rsquo;s own Test Suites cover much of this, and the README suggests moving to them (its README).</p>
+<p>Kotlin repository by unbroken-dome, created in 2015, with 233 stars and 49 forks. License: MIT. Starred on 2020-04-30.<br>
+<a href="https://github.com/unbroken-dome/gradle-testsets-plugin" target="_blank" rel="noopener noreffer ">https://github.com/unbroken-dome/gradle-testsets-plugin</a></p>]]></description></item></channel></rss>

@@ -51,9 +51,11 @@ This strong industrial competence is essential to develop AI solutions for indus
 Free UML Tool for Fast UML Diagrams<br>
 <a href="https://www.umlet.com/" target="_blank" rel="noopener noreffer ">https://www.umlet.com/</a><br>
 UMLet is a free, open-source UML tool with a simple user interface: draw UML diagrams fast, build sequence and activity diagrams from plain text, export diagrams to eps, pdf, jpg, svg, and clipboard, share diagrams using Eclipse, and create new, custom UML elements. UMLet runs stand-alone or as Eclipse plug-in on Windows, OS X and Linux.</p>
-<p>Also, check out our other tools, especially our new web-based UMLet, called UMLetino.</p>]]></description></item><item><title>eclipse-ee4j/glassfish</title><link>https://blog.emecas.net/posts/2020-02-27-eclipse-ee4j-glassfish/</link><pubDate>Thu, 27 Feb 2020 11:08:02 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-27-eclipse-ee4j-glassfish/</guid><description><![CDATA[<p>eclipse-ee4j/glassfish<br>
-Eclipse GlassFish<br>
-Java repository by eclipse-ee4j, created in 2018, with 445 stars and 190 forks. Starred on 2020-02-27.<br>
+<p>Also, check out our other tools, especially our new web-based UMLet, called UMLetino.</p>]]></description></item><item><title>eclipse-ee4j/glassfish</title><link>https://blog.emecas.net/posts/2020-02-27-eclipse-ee4j-glassfish/</link><pubDate>Thu, 27 Feb 2020 11:08:02 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-27-eclipse-ee4j-glassfish/</guid><description><![CDATA[<p>eclipse-ee4j/glassfish</p>
+<p><a class="note-image note-image-logo" href="https://glassfish.org" title="https://glassfish.org"></a></p>
+<p>Eclipse GlassFish</p>
+<p>GlassFish is a Jakarta EE compatible implementation owned by the Eclipse Foundation and developed by the community; it comes as a full and a web profile server, embedded, and as Docker images (its README).</p>
+<p>Java repository by eclipse-ee4j, created in 2018, with 445 stars and 190 forks. Starred on 2020-02-27.<br>
 Homepage: <a href="https://glassfish.org" target="_blank" rel="noopener noreffer ">https://glassfish.org</a><br>
 <a href="https://github.com/eclipse-ee4j/glassfish" target="_blank" rel="noopener noreffer ">https://github.com/eclipse-ee4j/glassfish</a></p>
 <hr>

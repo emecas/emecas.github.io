@@ -14,14 +14,17 @@ Example code and exercises used in the O&rsquo;Reilly course, Clean Code by Exam
 C# repository by mscottford, created in 2022, with 24 stars and 12 forks. Starred on 2023-06-21.<br>
 <a href="https://github.com/mscottford/clean-code-by-example" target="_blank" rel="noopener noreffer ">https://github.com/mscottford/clean-code-by-example</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2023-06-21: <a href="https://github.com/mscottford/clean-code-by-example" target="_blank" rel="noopener noreffer ">mscottford/clean-code-by-example</a>.</em></p>]]></description></item><item><title>looselytyped/practical-docker</title><link>https://blog.emecas.net/posts/2020-01-30-looselytyped-practical-docker/</link><pubDate>Thu, 30 Jan 2020 18:12:56 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-01-30-looselytyped-practical-docker/</guid><description><![CDATA[<p>looselytyped/practical-docker<br>
-Demo code for my O&rsquo;Reilly &ldquo;Practical Docker&rdquo; presentation<br>
-Shell repository by looselytyped, created in 2018, with 120 stars and 146 forks. Starred on 2020-01-30.<br>
+<p><em>Source: starred on GitHub on 2023-06-21: <a href="https://github.com/mscottford/clean-code-by-example" target="_blank" rel="noopener noreffer ">mscottford/clean-code-by-example</a>.</em></p>]]></description></item><item><title>looselytyped/practical-docker</title><link>https://blog.emecas.net/posts/2020-01-30-looselytyped-practical-docker/</link><pubDate>Thu, 30 Jan 2020 18:12:56 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-01-30-looselytyped-practical-docker/</guid><description><![CDATA[<p>looselytyped/practical-docker</p>
+<p><a class="note-image note-image-logo" href="https://github.com/looselytyped/practical-docker" title="https://github.com/looselytyped/practical-docker"></a></p>
+<p>Demo code for my O&rsquo;Reilly &ldquo;Practical Docker&rdquo; presentation</p>
+<p>Dockerfiles that show how to use, and how not to use, a few Dockerfile instructions, with the project&rsquo;s built artifact included so Java isn&rsquo;t needed; it needs only Docker and Git, and optionally jq (its README).</p>
+<p>Shell repository by looselytyped, created in 2018, with 120 stars and 146 forks. Starred on 2020-01-30.<br>
 <a href="https://github.com/looselytyped/practical-docker" target="_blank" rel="noopener noreffer ">https://github.com/looselytyped/practical-docker</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-01-30: <a href="https://github.com/looselytyped/practical-docker" target="_blank" rel="noopener noreffer ">looselytyped/practical-docker</a>.</em></p>]]></description></item><item><title>jclingan/working</title><link>https://blog.emecas.net/posts/2020-01-24-jclingan-working/</link><pubDate>Fri, 24 Jan 2020 17:27:22 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-01-24-jclingan-working/</guid><description><![CDATA[<p>jclingan/working<br>
-Working directory for O&rsquo;Reilly Eclipse MicroProfile Live Training<br>
-HTML repository by jclingan, created in 2020, with 1 stars and 1 forks. Starred on 2020-01-24.<br>
+<p><em>Source: starred on GitHub on 2020-01-30: <a href="https://github.com/looselytyped/practical-docker" target="_blank" rel="noopener noreffer ">looselytyped/practical-docker</a>.</em></p>]]></description></item><item><title>jclingan/working</title><link>https://blog.emecas.net/posts/2020-01-24-jclingan-working/</link><pubDate>Fri, 24 Jan 2020 17:27:22 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-01-24-jclingan-working/</guid><description><![CDATA[<p>jclingan/working</p>
+<p>Working directory for O&rsquo;Reilly Eclipse MicroProfile Live Training</p>
+<p>A place to work through the training&rsquo;s tutorial steps, which the tutorial itself doesn&rsquo;t require (its README); it holds a frontend and a student folder (the repository).</p>
+<p>HTML repository by jclingan, created in 2020, with 1 stars and 1 forks. Starred on 2020-01-24.<br>
 <a href="https://github.com/jclingan/working" target="_blank" rel="noopener noreffer ">https://github.com/jclingan/working</a></p>
 <hr>
 <p><em>Source: starred on GitHub on 2020-01-24: <a href="https://github.com/jclingan/working" target="_blank" rel="noopener noreffer ">jclingan/working</a>.</em></p>]]></description></item><item><title>kousen/kotlin-cookbook</title><link>https://blog.emecas.net/posts/2019-11-03-kousen-kotlin-cookbook/</link><pubDate>Sun, 03 Nov 2019 14:04:18 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-11-03-kousen-kotlin-cookbook/</guid><description><![CDATA[<p>kousen/kotlin-cookbook</p>

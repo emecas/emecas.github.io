@@ -15,19 +15,21 @@ Manage your Java environment<br>
 Github: <a href="https://github.com/jenv/jenv" target="_blank" rel="noopener noreffer ">https://github.com/jenv/jenv</a> <a class="star-note-link" href="/posts/2020-01-21-jenv-jenv/" title="jenv/jenv: my star note">★&nbsp;star&nbsp;note</a><br>
 Ref: <a href="https://stackoverflow.com/a/45336908/833336" target="_blank" rel="noopener noreffer ">https://stackoverflow.com/a/45336908/833336</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/3a9b644dcbe5d9dd35428aaa24cb746831175f10" target="_blank" rel="noopener noreffer "><code>3a9b644</code></a> in My-Notes.</em></p>]]></description></item><item><title>jenv/jenv</title><link>https://blog.emecas.net/posts/2020-01-21-jenv-jenv/</link><pubDate>Tue, 21 Jan 2020 19:58:58 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-01-21-jenv-jenv/</guid><description><![CDATA[<p>jenv/jenv<br>
-Manage your Java environment<br>
-Shell repository by jenv, created in 2013, with 6,684 stars and 395 forks. License: MIT. Starred on 2020-01-21.<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/3a9b644dcbe5d9dd35428aaa24cb746831175f10" target="_blank" rel="noopener noreffer "><code>3a9b644</code></a> in My-Notes.</em></p>]]></description></item><item><title>jenv/jenv</title><link>https://blog.emecas.net/posts/2020-01-21-jenv-jenv/</link><pubDate>Tue, 21 Jan 2020 19:58:58 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-01-21-jenv-jenv/</guid><description><![CDATA[<p>jenv/jenv</p>
+<p><a class="note-image note-image-logo" href="http://www.jenv.be" title="http://www.jenv.be"></a></p>
+<p>Manage your Java environment</p>
+<p>Adapted from rbenv, jEnv switches between installed Java versions, for example Java 8 for Android tools and a later one for servers, and sets JAVA_HOME globally, for the current folder or for one shell (its README).</p>
+<p>Shell repository by jenv, created in 2013, with 6,684 stars and 395 forks. License: MIT. Starred on 2020-01-21.<br>
 Homepage: <a href="http://www.jenv.be" target="_blank" rel="noopener noreffer ">http://www.jenv.be</a><br>
 <a href="https://github.com/jenv/jenv" target="_blank" rel="noopener noreffer ">https://github.com/jenv/jenv</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-01-21: <a href="https://github.com/jenv/jenv" target="_blank" rel="noopener noreffer ">jenv/jenv</a>.</em></p>]]></description></item><item><title>redeclipse/base</title><link>https://blog.emecas.net/posts/2020-01-07-redeclipse-base/</link><pubDate>Tue, 07 Jan 2020 05:50:08 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-01-07-redeclipse-base/</guid><description><![CDATA[<p>redeclipse/base<br>
-Base environment for Red Eclipse and associated source files.<br>
-C repository by redeclipse, created in 2015, with 545 stars and 122 forks. Starred on 2020-01-07.<br>
+<p><em>Source: starred on GitHub on 2020-01-21: <a href="https://github.com/jenv/jenv" target="_blank" rel="noopener noreffer ">jenv/jenv</a>.</em></p>]]></description></item><item><title>redeclipse/base</title><link>https://blog.emecas.net/posts/2020-01-07-redeclipse-base/</link><pubDate>Tue, 07 Jan 2020 05:50:08 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-01-07-redeclipse-base/</guid><description><![CDATA[<p>redeclipse/base</p>
+<p><a class="note-image note-image-logo" href="https://redeclipse.net/" title="https://redeclipse.net/"></a></p>
+<p>Base environment for Red Eclipse and associated source files.</p>
+<p>Red Eclipse is a free, open-source arena shooter with parkour moves such as wall running, boosts and dashing, many game modes and mutators, and a built-in editor for making maps together online. It is built with SDL and OpenGL and runs on Windows and GNU/Linux, and on macOS when built from source (its README).</p>
+<p>C repository by redeclipse, created in 2015, with 545 stars and 122 forks. Starred on 2020-01-07.<br>
 Homepage: <a href="https://redeclipse.net/" target="_blank" rel="noopener noreffer ">https://redeclipse.net/</a><br>
-<a href="https://github.com/redeclipse/base" target="_blank" rel="noopener noreffer ">https://github.com/redeclipse/base</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2020-01-07: <a href="https://github.com/redeclipse/base" target="_blank" rel="noopener noreffer ">redeclipse/base</a>.</em></p>]]></description></item><item><title>tonybaloney/retox</title><link>https://blog.emecas.net/posts/2017-12-23-tonybaloney-retox/</link><pubDate>Sat, 23 Dec 2017 11:39:50 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-12-23-tonybaloney-retox/</guid><description><![CDATA[<p>tonybaloney/retox</p>
+<a href="https://github.com/redeclipse/base" target="_blank" rel="noopener noreffer ">https://github.com/redeclipse/base</a></p>]]></description></item><item><title>tonybaloney/retox</title><link>https://blog.emecas.net/posts/2017-12-23-tonybaloney-retox/</link><pubDate>Sat, 23 Dec 2017 11:39:50 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-12-23-tonybaloney-retox/</guid><description><![CDATA[<p>tonybaloney/retox</p>
 <p>For running a local continuous testing environment with tox</p>
 <p>Retox, by Anthony Shaw, runs your tox test environments in parallel and runs them again when files change, for continuous testing on your own machine. It is archived (its README).</p>
 <p>Python repository by tonybaloney, created in 2017, with 75 stars and 2 forks. License: MIT. Archived by its owner. Starred on 2017-12-23.<br>

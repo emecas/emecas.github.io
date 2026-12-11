@@ -78,9 +78,11 @@ GitHub Discussions now available as a public beta<br>
 <p>Issue #20 in emecas/commitit, open, opened on 2020-02-28.<br>
 <a href="https://github.com/emecas/commitit/issues/20" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/20</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/20" target="_blank" rel="noopener noreffer ">#20</a> in emecas/commitit, opened on 2020-02-28.</em></p>]]></description></item><item><title>cli/cli</title><link>https://blog.emecas.net/posts/2020-02-14-cli-cli/</link><pubDate>Fri, 14 Feb 2020 04:01:16 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-14-cli-cli/</guid><description><![CDATA[<p>cli/cli<br>
-GitHub’s official command line tool<br>
-Go repository by cli, created in 2019, with 46,957 stars and 9,272 forks. License: MIT. Starred on 2020-02-14.<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/20" target="_blank" rel="noopener noreffer ">#20</a> in emecas/commitit, opened on 2020-02-28.</em></p>]]></description></item><item><title>cli/cli</title><link>https://blog.emecas.net/posts/2020-02-14-cli-cli/</link><pubDate>Fri, 14 Feb 2020 04:01:16 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-14-cli-cli/</guid><description><![CDATA[<p>cli/cli</p>
+<p><a class="note-image note-image-logo" href="https://cli.github.com" title="https://cli.github.com"></a></p>
+<p>GitHub’s official command line tool</p>
+<p>Known as gh, it brings pull requests, issues and other GitHub concepts to the terminal next to git, for GitHub.com and GitHub Enterprise on macOS, Windows and Linux (its README).</p>
+<p>Go repository by cli, created in 2019, with 46,957 stars and 9,272 forks. License: MIT. Starred on 2020-02-14.<br>
 Homepage: <a href="https://cli.github.com" target="_blank" rel="noopener noreffer ">https://cli.github.com</a><br>
 <a href="https://github.com/cli/cli" target="_blank" rel="noopener noreffer ">https://github.com/cli/cli</a></p>
 <hr>

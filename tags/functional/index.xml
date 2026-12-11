@@ -4,13 +4,13 @@ Java repository by eclipse-collections, created in 2015, with 2,664 stars and 70
 Homepage: <a href="https://eclipse.dev/collections/" target="_blank" rel="noopener noreffer ">https://eclipse.dev/collections/</a><br>
 <a href="https://github.com/eclipse-collections/eclipse-collections" target="_blank" rel="noopener noreffer ">https://github.com/eclipse-collections/eclipse-collections</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-11-20: <a href="https://github.com/eclipse-collections/eclipse-collections" target="_blank" rel="noopener noreffer ">eclipse-collections/eclipse-collections</a>.</em></p>]]></description></item><item><title>SmartBear/soapui</title><link>https://blog.emecas.net/posts/2020-06-23-smartbear-soapui/</link><pubDate>Tue, 23 Jun 2020 13:44:26 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-06-23-smartbear-soapui/</guid><description><![CDATA[<p>SmartBear/soapui<br>
-SoapUI is a free and open source cross-platform functional testing solution for APIs and web services.<br>
-Java repository by SmartBear, created in 2012, with 1,720 stars and 631 forks. Starred on 2020-06-23.<br>
+<p><em>Source: starred on GitHub on 2020-11-20: <a href="https://github.com/eclipse-collections/eclipse-collections" target="_blank" rel="noopener noreffer ">eclipse-collections/eclipse-collections</a>.</em></p>]]></description></item><item><title>SmartBear/soapui</title><link>https://blog.emecas.net/posts/2020-06-23-smartbear-soapui/</link><pubDate>Tue, 23 Jun 2020 13:44:26 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-06-23-smartbear-soapui/</guid><description><![CDATA[<p>SmartBear/soapui</p>
+<p><a class="note-image note-image-logo" href="http://www.soapui.org" title="http://www.soapui.org"></a></p>
+<p>SoapUI is a free and open source cross-platform functional testing solution for APIs and web services.</p>
+<p>Built with Maven on OpenJDK 17, the repository holds the core module, system tests, installers, and a Maven plugin for running SoapUI tests in continuous integration such as Jenkins (its README).</p>
+<p>Java repository by SmartBear, created in 2012, with 1,720 stars and 631 forks. Starred on 2020-06-23.<br>
 Homepage: <a href="http://www.soapui.org" target="_blank" rel="noopener noreffer ">http://www.soapui.org</a><br>
-<a href="https://github.com/SmartBear/soapui" target="_blank" rel="noopener noreffer ">https://github.com/SmartBear/soapui</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2020-06-23: <a href="https://github.com/SmartBear/soapui" target="_blank" rel="noopener noreffer ">SmartBear/soapui</a>.</em></p>]]></description></item><item><title>Kotlin Playground &amp; Kotlin Koans</title><link>https://blog.emecas.net/posts/2018-11-29-kotlin-playground-kotlin-koans/</link><pubDate>Thu, 29 Nov 2018 13:58:08 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-11-29-kotlin-playground-kotlin-koans/</guid><description><![CDATA[<p>Kotlin Playground is an online sandbox to explore Kotlin<br>
+<a href="https://github.com/SmartBear/soapui" target="_blank" rel="noopener noreffer ">https://github.com/SmartBear/soapui</a></p>]]></description></item><item><title>Kotlin Playground &amp; Kotlin Koans</title><link>https://blog.emecas.net/posts/2018-11-29-kotlin-playground-kotlin-koans/</link><pubDate>Thu, 29 Nov 2018 13:58:08 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-11-29-kotlin-playground-kotlin-koans/</guid><description><![CDATA[<p>Kotlin Playground is an online sandbox to explore Kotlin<br>
 programming language,browse code samples directly in the browser<br>
 <a href="https://play.kotlinlang.org" target="_blank" rel="noopener noreffer ">https://play.kotlinlang.org</a><br>
 Kotlin Koans<br>

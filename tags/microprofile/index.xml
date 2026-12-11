@@ -44,9 +44,11 @@ Evolution of Enterprise Java -  Optimised for microservice architectures<br>
 Thorntail offers an innovative approach to packaging and running Java EE applications by packaging them with just enough of the server runtime to &ldquo;java -jar&rdquo; your application. It&rsquo;s MicroProfile compatible, too. And, it&rsquo;s all much, much cooler than that<br>
 examples: <a href="https://github.com/thorntail/thorntail-examples" target="_blank" rel="noopener noreffer ">https://github.com/thorntail/thorntail-examples</a></p>
 <p>Mature<br>
-Develop services using the feature richness and maturity of the enterprise Java industry standard - Java EE</p>]]></description></item><item><title>smallrye/smallrye-graphql</title><link>https://blog.emecas.net/posts/2020-02-19-smallrye-smallrye-graphql/</link><pubDate>Wed, 19 Feb 2020 05:41:49 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-19-smallrye-smallrye-graphql/</guid><description><![CDATA[<p>smallrye/smallrye-graphql<br>
-Implementation for MicroProfile GraphQL<br>
-Java repository by smallrye, created in 2019, with 177 stars and 98 forks. License: Apache-2.0. Starred on 2020-02-19.<br>
+Develop services using the feature richness and maturity of the enterprise Java industry standard - Java EE</p>]]></description></item><item><title>smallrye/smallrye-graphql</title><link>https://blog.emecas.net/posts/2020-02-19-smallrye-smallrye-graphql/</link><pubDate>Wed, 19 Feb 2020 05:41:49 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-19-smallrye-smallrye-graphql/</guid><description><![CDATA[<p>smallrye/smallrye-graphql</p>
+<p><a class="note-image note-image-logo" href="https://smallrye.io/" title="https://smallrye.io/"></a></p>
+<p>Implementation for MicroProfile GraphQL</p>
+<p>Besides MicroProfile GraphQL, it implements GraphQL over HTTP, GraphQL over WebSocket, the older subscriptions-transport-ws protocol and GraphQL Federation (its README). The MicroProfile GraphQL specification is another star: <a href="https://github.com/microprofile/microprofile-graphql" target="_blank" rel="noopener noreffer ">https://github.com/microprofile/microprofile-graphql</a> <a class="star-note-link" href="/posts/2020-02-19-microprofile-microprofile-graphql/" title="microprofile/microprofile-graphql: my star note">★&nbsp;star&nbsp;note</a>.</p>
+<p>Java repository by smallrye, created in 2019, with 177 stars and 98 forks. License: Apache-2.0. Starred on 2020-02-19.<br>
 <a href="https://github.com/smallrye/smallrye-graphql" target="_blank" rel="noopener noreffer ">https://github.com/smallrye/smallrye-graphql</a></p>
 <hr>
 <p><em>Source: starred on GitHub on 2020-02-19: <a href="https://github.com/smallrye/smallrye-graphql" target="_blank" rel="noopener noreffer ">smallrye/smallrye-graphql</a>.</em></p>]]></description></item></channel></rss>

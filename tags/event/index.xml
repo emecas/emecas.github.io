@@ -33,9 +33,10 @@ TypeScript repository by freeCodeCamp, created in 2019, with 1,919 stars and 351
 <p>Apama by Software AG - monitors rapidly moving event streams, detects and analyzes important patterns, and takes action according to rules.</p>
 <p>Azure Stream Analytics</p>
 <p>BeepBeep 3 an open source event stream processing library with multiple extensions for various use cases, including temporal logic, finite-state machines, statistics, and more.</p>
-<p>Drools Fusion</p>]]></description></item><item><title>phildini/stayinghomeclub</title><link>https://blog.emecas.net/posts/2020-03-16-phildini-stayinghomeclub/</link><pubDate>Mon, 16 Mar 2020 10:52:14 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-03-16-phildini-stayinghomeclub/</guid><description><![CDATA[<p>phildini/stayinghomeclub<br>
-A list of all the companies WFH or events changed because of covid-19<br>
-Ruby repository by phildini, created in 2020, with 486 stars and 903 forks. License: CC0-1.0. Starred on 2020-03-16.<br>
+<p>Drools Fusion</p>]]></description></item><item><title>phildini/stayinghomeclub</title><link>https://blog.emecas.net/posts/2020-03-16-phildini-stayinghomeclub/</link><pubDate>Mon, 16 Mar 2020 10:52:14 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-03-16-phildini-stayinghomeclub/</guid><description><![CDATA[<p>phildini/stayinghomeclub</p>
+<p>A list of all the companies WFH or events changed because of covid-19</p>
+<p>The stayinghome.club website is generated from files in the repository&rsquo;s _data folder; companies were added by copying an existing entry and opening a pull request (its README).</p>
+<p>Ruby repository by phildini, created in 2020, with 486 stars and 903 forks. License: CC0-1.0. Starred on 2020-03-16.<br>
 Homepage: <a href="https://stayinghome.club" target="_blank" rel="noopener noreffer ">https://stayinghome.club</a><br>
 <a href="https://github.com/phildini/stayinghomeclub" target="_blank" rel="noopener noreffer ">https://github.com/phildini/stayinghomeclub</a></p>
 <hr>

@@ -46,10 +46,10 @@ The AWS CDK is a new software development framework from AWS with the sole purpo
 and easy to define cloud infrastructure in your favorite programming language and deploy it using AWS CloudFormation.</p>
 <p>Next, we’ll introduce the powerful concept of CDK constructs.<br>
 Constructs allow you to bundle up a bunch of infrastructure into reusable components which<br>
-anyone can compose into their apps. We’ll walk you through writing your own construct.</p>]]></description></item><item><title>saltstack/salt</title><link>https://blog.emecas.net/posts/2020-01-27-saltstack-salt/</link><pubDate>Mon, 27 Jan 2020 19:03:29 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-01-27-saltstack-salt/</guid><description><![CDATA[<p>saltstack/salt<br>
-Software to automate the management and configuration of infrastructure and applications at scale.<br>
-Python repository by saltstack, created in 2011, with 15,752 stars and 5,613 forks. License: Apache-2.0. Starred on 2020-01-27.<br>
+anyone can compose into their apps. We’ll walk you through writing your own construct.</p>]]></description></item><item><title>saltstack/salt</title><link>https://blog.emecas.net/posts/2020-01-27-saltstack-salt/</link><pubDate>Mon, 27 Jan 2020 19:03:29 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-01-27-saltstack-salt/</guid><description><![CDATA[<p>saltstack/salt</p>
+<p><a class="note-image note-image-logo" href="https://docs.saltproject.io/salt/install-guide/en/latest/" title="https://docs.saltproject.io/salt/install-guide/en/latest/"></a></p>
+<p>Software to automate the management and configuration of infrastructure and applications at scale.</p>
+<p>Salt is an event-driven automation engine built on Python: it deploys, configures and manages complex IT systems and keeps every part of the infrastructure in a consistent desired state, from operating system setup to installing and configuring software (its README).</p>
+<p>Python repository by saltstack, created in 2011, with 15,752 stars and 5,613 forks. License: Apache-2.0. Starred on 2020-01-27.<br>
 Homepage: <a href="https://docs.saltproject.io/salt/install-guide/en/latest/" target="_blank" rel="noopener noreffer ">https://docs.saltproject.io/salt/install-guide/en/latest/</a><br>
-<a href="https://github.com/saltstack/salt" target="_blank" rel="noopener noreffer ">https://github.com/saltstack/salt</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2020-01-27: <a href="https://github.com/saltstack/salt" target="_blank" rel="noopener noreffer ">saltstack/salt</a>.</em></p>]]></description></item></channel></rss>
+<a href="https://github.com/saltstack/salt" target="_blank" rel="noopener noreffer ">https://github.com/saltstack/salt</a></p>]]></description></item></channel></rss>

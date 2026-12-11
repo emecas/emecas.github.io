@@ -43,15 +43,18 @@ implementation &lsquo;com.github.javafaker:javafaker:1.0.2&rsquo;<br>
 Faker faker = new Faker();</p>
 <p>String name = faker.name().fullName(); // Miss Samanta Schmidt<br>
 String firstName = faker.name().firstName(); // Emory<br>
-String lastName = faker.name().lastName(); // Barton</p>]]></description></item><item><title>DiUS/java-faker</title><link>https://blog.emecas.net/posts/2020-04-28-dius-java-faker/</link><pubDate>Tue, 28 Apr 2020 00:47:22 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-04-28-dius-java-faker/</guid><description><![CDATA[<p>DiUS/java-faker<br>
-Brings the popular ruby faker gem to Java<br>
-Java repository by DiUS, created in 2011, with 4,899 stars and 860 forks. Starred on 2020-04-28.<br>
+String lastName = faker.name().lastName(); // Barton</p>]]></description></item><item><title>DiUS/java-faker</title><link>https://blog.emecas.net/posts/2020-04-28-dius-java-faker/</link><pubDate>Tue, 28 Apr 2020 00:47:22 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-04-28-dius-java-faker/</guid><description><![CDATA[<p>DiUS/java-faker</p>
+<p><a class="note-image note-image-logo" href="http://dius.github.io/java-faker" title="http://dius.github.io/java-faker"></a></p>
+<p>Brings the popular ruby faker gem to Java</p>
+<p>A port of Ruby&rsquo;s faker gem and Perl&rsquo;s Data::Faker that makes fake but realistic data for demos, such as names, addresses, books or beers, added with Maven or Gradle (its README).</p>
+<p>Java repository by DiUS, created in 2011, with 4,899 stars and 860 forks. Starred on 2020-04-28.<br>
 Homepage: <a href="http://dius.github.io/java-faker" target="_blank" rel="noopener noreffer ">http://dius.github.io/java-faker</a><br>
 <a href="https://github.com/DiUS/java-faker" target="_blank" rel="noopener noreffer ">https://github.com/DiUS/java-faker</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-04-28: <a href="https://github.com/DiUS/java-faker" target="_blank" rel="noopener noreffer ">DiUS/java-faker</a>.</em></p>]]></description></item><item><title>phildini/stayinghomeclub</title><link>https://blog.emecas.net/posts/2020-03-16-phildini-stayinghomeclub/</link><pubDate>Mon, 16 Mar 2020 10:52:14 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-03-16-phildini-stayinghomeclub/</guid><description><![CDATA[<p>phildini/stayinghomeclub<br>
-A list of all the companies WFH or events changed because of covid-19<br>
-Ruby repository by phildini, created in 2020, with 486 stars and 903 forks. License: CC0-1.0. Starred on 2020-03-16.<br>
+<p><em>Source: starred on GitHub on 2020-04-28: <a href="https://github.com/DiUS/java-faker" target="_blank" rel="noopener noreffer ">DiUS/java-faker</a>.</em></p>]]></description></item><item><title>phildini/stayinghomeclub</title><link>https://blog.emecas.net/posts/2020-03-16-phildini-stayinghomeclub/</link><pubDate>Mon, 16 Mar 2020 10:52:14 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-03-16-phildini-stayinghomeclub/</guid><description><![CDATA[<p>phildini/stayinghomeclub</p>
+<p>A list of all the companies WFH or events changed because of covid-19</p>
+<p>The stayinghome.club website is generated from files in the repository&rsquo;s _data folder; companies were added by copying an existing entry and opening a pull request (its README).</p>
+<p>Ruby repository by phildini, created in 2020, with 486 stars and 903 forks. License: CC0-1.0. Starred on 2020-03-16.<br>
 Homepage: <a href="https://stayinghome.club" target="_blank" rel="noopener noreffer ">https://stayinghome.club</a><br>
 <a href="https://github.com/phildini/stayinghomeclub" target="_blank" rel="noopener noreffer ">https://github.com/phildini/stayinghomeclub</a></p>
 <hr>

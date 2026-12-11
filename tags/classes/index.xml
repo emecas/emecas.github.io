@@ -30,12 +30,12 @@ learn more:<br>
 <p>Issue #56 in emecas/commitit, open, opened on 2020-05-21.<br>
 <a href="https://github.com/emecas/commitit/issues/56" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/56</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/56" target="_blank" rel="noopener noreffer ">#56</a> in emecas/commitit, opened on 2020-05-21.</em></p>]]></description></item><item><title>linkedin/concurrentli</title><link>https://blog.emecas.net/posts/2020-02-20-linkedin-concurrentli/</link><pubDate>Thu, 20 Feb 2020 11:03:30 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-20-linkedin-concurrentli/</guid><description><![CDATA[<p>linkedin/concurrentli<br>
-Classes for multithreading that expand on java.util.concurrent, adding convenience, efficiency and new tools to multithreaded Java programs<br>
-Java repository by linkedin, created in 2017, with 48 stars and 8 forks. License: BSD-2-Clause. Starred on 2020-02-20.<br>
-<a href="https://github.com/linkedin/concurrentli" target="_blank" rel="noopener noreffer ">https://github.com/linkedin/concurrentli</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2020-02-20: <a href="https://github.com/linkedin/concurrentli" target="_blank" rel="noopener noreffer ">linkedin/concurrentli</a>.</em></p>]]></description></item><item><title>ben/python-2-3-exercises</title><link>https://blog.emecas.net/posts/2017-05-31-ben-python-2-3-exercises/</link><pubDate>Wed, 31 May 2017 16:08:33 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-05-31-ben-python-2-3-exercises/</guid><description><![CDATA[<p>ben/python-2-3-exercises</p>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/56" target="_blank" rel="noopener noreffer ">#56</a> in emecas/commitit, opened on 2020-05-21.</em></p>]]></description></item><item><title>linkedin/concurrentli</title><link>https://blog.emecas.net/posts/2020-02-20-linkedin-concurrentli/</link><pubDate>Thu, 20 Feb 2020 11:03:30 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-20-linkedin-concurrentli/</guid><description><![CDATA[<p>linkedin/concurrentli</p>
+<p><a class="note-image note-image-logo" href="https://github.com/linkedin/concurrentli" title="https://github.com/linkedin/concurrentli"></a></p>
+<p>Classes for multithreading that expand on java.util.concurrent, adding convenience, efficiency and new tools to multithreaded Java programs</p>
+<p>Classes that proved useful at LinkedIn, such as events that wait for an epoch number to be reached, resettable events like C#&rsquo;s AutoResetEvent and ManualResetEvent, a map of semaphores by key, and sequential queues (its README).</p>
+<p>Java repository by linkedin, created in 2017, with 48 stars and 8 forks. License: BSD-2-Clause. Starred on 2020-02-20.<br>
+<a href="https://github.com/linkedin/concurrentli" target="_blank" rel="noopener noreffer ">https://github.com/linkedin/concurrentli</a></p>]]></description></item><item><title>ben/python-2-3-exercises</title><link>https://blog.emecas.net/posts/2017-05-31-ben-python-2-3-exercises/</link><pubDate>Wed, 31 May 2017 16:08:33 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-05-31-ben-python-2-3-exercises/</guid><description><![CDATA[<p>ben/python-2-3-exercises</p>
 <p>Exercises for Porting Python class</p>
 <p>Two exercises, by Ben Straub, for a class on porting code from Python 2 to Python 3 (the repository).</p>
 <p>Python repository by ben, created in 2017, with 9 stars and 7 forks. Starred on 2017-05-31.<br>

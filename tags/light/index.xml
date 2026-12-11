@@ -25,10 +25,10 @@ A light JAX-RS+CDI+JSON server!</p>
 <p>Meecrowave Core</p>
 <p>Core component is the backbone of Meecrowave. It is based on Tomcat embedded for Servlet container, CXF for JAX-RS, OpenWebBeans for CDI and Log4j2 for the logging.</p>
 <p>Meecrowave JPA</p>
-<p>Meecrowave JPA provides a thin layer on top of JPA to make it easier to use JPA without requiring to use a full container like JavaEE or Spring. It is just a CDI extension.</p>]]></description></item><item><title>monitoror/monitoror</title><link>https://blog.emecas.net/posts/2020-03-07-monitoror-monitoror/</link><pubDate>Sat, 07 Mar 2020 04:49:12 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-03-07-monitoror-monitoror/</guid><description><![CDATA[<p>monitoror/monitoror<br>
-Unified monitoring wallboard — Light, ergonomic and reliable monitoring for anything.<br>
-Go repository by monitoror, created in 2019, with 4,396 stars and 194 forks. License: MIT. Starred on 2020-03-07.<br>
+<p>Meecrowave JPA provides a thin layer on top of JPA to make it easier to use JPA without requiring to use a full container like JavaEE or Spring. It is just a CDI extension.</p>]]></description></item><item><title>monitoror/monitoror</title><link>https://blog.emecas.net/posts/2020-03-07-monitoror-monitoror/</link><pubDate>Sat, 07 Mar 2020 04:49:12 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-03-07-monitoror-monitoror/</guid><description><![CDATA[<p>monitoror/monitoror</p>
+<p><a class="note-image note-image-logo" href="https://demo.monitoror.com/" title="https://demo.monitoror.com/"></a></p>
+<p>Unified monitoring wallboard — Light, ergonomic and reliable monitoring for anything.</p>
+<p>A single Go program in two parts: the core, an HTTP API configured by environment variables, and the UI, the wallboard shown in the browser, for server status, CI builds or critical values; it runs on Linux, macOS and Windows (its README).</p>
+<p>Go repository by monitoror, created in 2019, with 4,396 stars and 194 forks. License: MIT. Starred on 2020-03-07.<br>
 Homepage: <a href="https://monitoror.com" target="_blank" rel="noopener noreffer ">https://monitoror.com</a><br>
-<a href="https://github.com/monitoror/monitoror" target="_blank" rel="noopener noreffer ">https://github.com/monitoror/monitoror</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2020-03-07: <a href="https://github.com/monitoror/monitoror" target="_blank" rel="noopener noreffer ">monitoror/monitoror</a>.</em></p>]]></description></item></channel></rss>
+<a href="https://github.com/monitoror/monitoror" target="_blank" rel="noopener noreffer ">https://github.com/monitoror/monitoror</a></p>]]></description></item></channel></rss>

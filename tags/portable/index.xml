@@ -1,4 +1,21 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Portable - Tag - My Notes</title><link>https://blog.emecas.net/tags/portable/</link><description>Portable - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 14 Oct 2020 13:24:16 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/portable/" rel="self" type="application/rss+xml"/><item><title>dapr/dapr</title><link>https://blog.emecas.net/posts/2020-10-14-dapr-dapr/</link><pubDate>Wed, 14 Oct 2020 13:24:16 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-14-dapr-dapr/</guid><description><![CDATA[<p>dapr/dapr<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Portable - Tag - My Notes</title><link>https://blog.emecas.net/tags/portable/</link><description>Portable - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Thu, 10 Dec 2026 20:08:13 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/portable/" rel="self" type="application/rss+xml"/><item><title>Portable SSD P7 Portable SSD USB 4 Gen 3x2 1TB</title><link>https://blog.emecas.net/posts/2026-12-10-portable-ssd-p7-portable-ssd-usb-4-gen-3x2-1tb/</link><pubDate>Thu, 10 Dec 2026 20:08:13 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-10-portable-ssd-p7-portable-ssd-usb-4-gen-3x2-1tb/</guid><description><![CDATA[<p>Portable SSD P7 Portable SSD USB 4 Gen 3x2 1TB<br>
+<a href="https://www.samsung.com/us/memory-storage/portable-ssd/p7-1tb-external-ssd-usb-4-sku-mu-pf1t0g-am" target="_blank" rel="noopener noreffer ">https://www.samsung.com/us/memory-storage/portable-ssd/p7-1tb-external-ssd-usb-4-sku-mu-pf1t0g-am</a></p>
+<p><a href="https://blog.emecas.net/note-images/samsung-portable-ssd-p7.jpg" target="_blank" rel="noopener noreffer ">https://blog.emecas.net/note-images/samsung-portable-ssd-p7.jpg</a><a class="note-image" href="/note-images/samsung-portable-ssd-p7.jpg"></a></p>
+<p>Highlights</p>
+<p>Read/Write Speeds of up to 4000/3800 MB/s</p>
+<p>Storage Capacities from 1TB to 8TB</p>
+<p>Samsung Magician Software</p>
+<h2 id="what-usb-4-gen-3x2-means">What USB 4 Gen 3x2 means</h2>
+<ul>
+<li><strong>USB4:</strong> the USB version, which uses the USB-C connector only.</li>
+<li><strong>Gen 3:</strong> the signaling speed of each lane, 20 Gbps.</li>
+<li><strong>x2:</strong> two lanes used at once, so 2 × 20 = <strong>40 Gbps</strong> in total. On boxes and ports it is also sold as &ldquo;USB4 40Gbps&rdquo;.</li>
+<li><strong>In bytes:</strong> 40 Gbps is about 5,000 MB/s before protocol overhead, which leaves room for the drive&rsquo;s 4,000 MB/s reads.</li>
+<li><strong>Next to the others:</strong> USB 3.2 Gen 2 is 10 Gbps, USB 3.2 Gen 2x2 and USB4 Gen 2x2 are 20 Gbps, and USB4 Version 2.0 (Gen 4) goes up to 80 Gbps.</li>
+<li><strong>To get the full speed:</strong> both the computer&rsquo;s port (USB4, or Thunderbolt 4 or 5) and the cable must support 40 Gbps. On an older USB-C port the drive still works, at that port&rsquo;s slower speed.</li>
+</ul>
+<p>Issue #225 in emecas/commitit, open, opened on 2026-12-10.<br>
+<a href="https://github.com/emecas/commitit/issues/225" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/225</a></p>]]></description></item><item><title>dapr/dapr</title><link>https://blog.emecas.net/posts/2020-10-14-dapr-dapr/</link><pubDate>Wed, 14 Oct 2020 13:24:16 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-14-dapr-dapr/</guid><description><![CDATA[<p>dapr/dapr<br>
 Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.<br>
 Go repository by dapr, created in 2019, with 26,183 stars and 2,178 forks. License: Apache-2.0. Starred on 2020-10-14.<br>
 Homepage: <a href="https://dapr.io" target="_blank" rel="noopener noreffer ">https://dapr.io</a><br>

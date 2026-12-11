@@ -13,9 +13,9 @@ Repository by derwiki, created in 2023, with 951 stars and 29 forks. Starred on 
 <p>Issue #86 in emecas/commitit, open, opened on 2022-08-05. Labels: TODO.<br>
 <a href="https://github.com/emecas/commitit/issues/86" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/86</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/86" target="_blank" rel="noopener noreffer ">#86</a> in emecas/commitit, opened on 2022-08-05.</em></p>]]></description></item><item><title>microprofile/microprofile</title><link>https://blog.emecas.net/posts/2020-01-11-microprofile-microprofile/</link><pubDate>Sat, 11 Jan 2020 01:53:58 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-01-11-microprofile-microprofile/</guid><description><![CDATA[<p>microprofile/microprofile<br>
-Repository for important documentation - the index to the project / community<br>
-Java repository by microprofile, created in 2016, with 696 stars and 115 forks. License: Apache-2.0. Starred on 2020-01-11.<br>
-<a href="https://github.com/microprofile/microprofile" target="_blank" rel="noopener noreffer ">https://github.com/microprofile/microprofile</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2020-01-11: <a href="https://github.com/microprofile/microprofile" target="_blank" rel="noopener noreffer ">microprofile/microprofile</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/86" target="_blank" rel="noopener noreffer ">#86</a> in emecas/commitit, opened on 2022-08-05.</em></p>]]></description></item><item><title>microprofile/microprofile</title><link>https://blog.emecas.net/posts/2020-01-11-microprofile-microprofile/</link><pubDate>Sat, 11 Jan 2020 01:53:58 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-01-11-microprofile-microprofile/</guid><description><![CDATA[<p>microprofile/microprofile</p>
+<p><a class="note-image note-image-logo" href="https://microprofile.io/" title="https://microprofile.io/"></a></p>
+<p>Repository for important documentation - the index to the project / community</p>
+<p>The MicroProfile project records its important decisions here. The repository also holds the top-level umbrella specification and a Maven bill-of-materials POM that declares dependencies on all the Java EE and MicroProfile artifacts the umbrella specification covers (its README).</p>
+<p>Java repository by microprofile, created in 2016, with 696 stars and 115 forks. License: Apache-2.0. Starred on 2020-01-11.<br>
+<a href="https://github.com/microprofile/microprofile" target="_blank" rel="noopener noreffer ">https://github.com/microprofile/microprofile</a></p>]]></description></item></channel></rss>
