@@ -62,15 +62,19 @@ Code quality done right</p>
 <p>* 2,500+ code checks<br>
 Use Qodana’s extensive inspection portfolio to spot performance issues, probable bugs, unused declarations, confusing code constructs, violations of naming and style conventions, and much more.</p>
 <p>* Third-party license audit<br>
-Detect when third-party libraries and framework licenses used by your application are incompatible with your application’s license and cannot be used for a commercial project.</p>]]></description></item><item><title>TypedDevs/bashunit</title><link>https://blog.emecas.net/posts/2023-12-08-typeddevs-bashunit/</link><pubDate>Fri, 08 Dec 2023 21:36:14 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-12-08-typeddevs-bashunit/</guid><description><![CDATA[<p>TypedDevs/bashunit<br>
-A simple yet powerfull testing library for bash scripts.<br>
-Shell repository by TypedDevs, created in 2023, with 441 stars and 59 forks. License: MIT. Starred on 2023-12-08.<br>
+Detect when third-party libraries and framework licenses used by your application are incompatible with your application’s license and cannot be used for a commercial project.</p>]]></description></item><item><title>TypedDevs/bashunit</title><link>https://blog.emecas.net/posts/2023-12-08-typeddevs-bashunit/</link><pubDate>Fri, 08 Dec 2023 21:36:14 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-12-08-typeddevs-bashunit/</guid><description><![CDATA[<p>TypedDevs/bashunit</p>
+<p><a class="note-image note-image-logo" href="https://bashunit.com/" title="https://bashunit.com/"></a></p>
+<p>A simple yet powerfull testing library for bash scripts.</p>
+<p>A testing framework for Bash 3.0 and later, with 93 assertions, spies, mocks, data providers and snapshots (its README).</p>
+<p>Shell repository by TypedDevs, created in 2023, with 441 stars and 59 forks. License: MIT. Starred on 2023-12-08.<br>
 Homepage: <a href="https://bashunit.com/" target="_blank" rel="noopener noreffer ">https://bashunit.com/</a><br>
 <a href="https://github.com/TypedDevs/bashunit" target="_blank" rel="noopener noreffer ">https://github.com/TypedDevs/bashunit</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2023-12-08: <a href="https://github.com/TypedDevs/bashunit" target="_blank" rel="noopener noreffer ">TypedDevs/bashunit</a>.</em></p>]]></description></item><item><title>pybuilder/pybuilder</title><link>https://blog.emecas.net/posts/2023-08-11-pybuilder-pybuilder/</link><pubDate>Fri, 11 Aug 2023 19:17:46 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-08-11-pybuilder-pybuilder/</guid><description><![CDATA[<p>pybuilder/pybuilder<br>
-Software build automation tool for Python.<br>
-Python repository by pybuilder, created in 2012, with 2,067 stars and 276 forks. License: Apache-2.0. Starred on 2023-08-11.<br>
+<p><em>Source: starred on GitHub on 2023-12-08: <a href="https://github.com/TypedDevs/bashunit" target="_blank" rel="noopener noreffer ">TypedDevs/bashunit</a>.</em></p>]]></description></item><item><title>pybuilder/pybuilder</title><link>https://blog.emecas.net/posts/2023-08-11-pybuilder-pybuilder/</link><pubDate>Fri, 11 Aug 2023 19:17:46 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-08-11-pybuilder-pybuilder/</guid><description><![CDATA[<p>pybuilder/pybuilder</p>
+<p><a class="note-image note-image-logo" href="https://pybuilder.io" title="https://pybuilder.io"></a></p>
+<p>Software build automation tool for Python.</p>
+<p>PyBuilder is a build tool written in pure Python, based on dependency-based programming, whose plugins build life cycles like those of Java&rsquo;s build tools (its README).</p>
+<p>Python repository by pybuilder, created in 2012, with 2,067 stars and 276 forks. License: Apache-2.0. Starred on 2023-08-11.<br>
 Homepage: <a href="https://pybuilder.io" target="_blank" rel="noopener noreffer ">https://pybuilder.io</a><br>
 <a href="https://github.com/pybuilder/pybuilder" target="_blank" rel="noopener noreffer ">https://github.com/pybuilder/pybuilder</a></p>
 <hr>

@@ -3,9 +3,10 @@
 <p>Issue #203 in emecas/commitit, open, opened on 2025-12-05.<br>
 <a href="https://github.com/emecas/commitit/issues/203" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/203</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/203" target="_blank" rel="noopener noreffer ">#203</a> in emecas/commitit, opened on 2025-12-05.</em></p>]]></description></item><item><title>ystyle/jvms</title><link>https://blog.emecas.net/posts/2023-07-26-ystyle-jvms/</link><pubDate>Wed, 26 Jul 2023 15:44:43 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-07-26-ystyle-jvms/</guid><description><![CDATA[<p>ystyle/jvms<br>
-JDK Version Manager (JVMS) for Windows<br>
-Go repository by ystyle, created in 2015, with 1,040 stars and 108 forks. License: MIT. Starred on 2023-07-26.<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/203" target="_blank" rel="noopener noreffer ">#203</a> in emecas/commitit, opened on 2025-12-05.</em></p>]]></description></item><item><title>ystyle/jvms</title><link>https://blog.emecas.net/posts/2023-07-26-ystyle-jvms/</link><pubDate>Wed, 26 Jul 2023 15:44:43 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-07-26-ystyle-jvms/</guid><description><![CDATA[<p>ystyle/jvms</p>
+<p>JDK Version Manager (JVMS) for Windows</p>
+<p>Switch between several JDK installations on Windows, for example testing a project on the newest JDK without removing the stable one (its README).</p>
+<p>Go repository by ystyle, created in 2015, with 1,040 stars and 108 forks. License: MIT. Starred on 2023-07-26.<br>
 <a href="https://github.com/ystyle/jvms" target="_blank" rel="noopener noreffer ">https://github.com/ystyle/jvms</a></p>
 <hr>
 <p><em>Source: starred on GitHub on 2023-07-26: <a href="https://github.com/ystyle/jvms" target="_blank" rel="noopener noreffer ">ystyle/jvms</a>.</em></p>]]></description></item><item><title>Flathub</title><link>https://blog.emecas.net/posts/2023-06-03-flathub/</link><pubDate>Sat, 03 Jun 2023 15:14:01 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-06-03-flathub/</guid><description><![CDATA[<p>Flathub<br>
@@ -14,13 +15,13 @@ Apps for Linux, right here</p>
 <p>Welcome to Flathub, the home of hundreds of apps which can be easily installed on any Linux distribution. Browse the apps online, from your app center or the command line.</p>
 <p>About Flathub</p>
 <p>Flathub is the place to get and distribute apps for all of desktop Linux. It is powered by Flatpak, allowing Flathub apps to run on almost any Linux distribution.<br>
-Use Flathub to gain access to a growing collection of Flatpaks by following the setup instructions.</p>]]></description></item><item><title>cmderdev/cmder</title><link>https://blog.emecas.net/posts/2022-02-15-cmderdev-cmder/</link><pubDate>Tue, 15 Feb 2022 03:35:59 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-02-15-cmderdev-cmder/</guid><description><![CDATA[<p>cmderdev/cmder<br>
-Lovely console emulator package for Windows<br>
-PowerShell repository by cmderdev, created in 2013, with 27,008 stars and 2,074 forks. License: MIT. Starred on 2022-02-15.<br>
+Use Flathub to gain access to a growing collection of Flatpaks by following the setup instructions.</p>]]></description></item><item><title>cmderdev/cmder</title><link>https://blog.emecas.net/posts/2022-02-15-cmderdev-cmder/</link><pubDate>Tue, 15 Feb 2022 03:35:59 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-02-15-cmderdev-cmder/</guid><description><![CDATA[<p>cmderdev/cmder</p>
+<p><a class="note-image note-image-logo" href="https://cmder.app" title="https://cmder.app"></a></p>
+<p>Lovely console emulator package for Windows</p>
+<p>Cmder bundles a terminal for Windows, Windows Terminal or ConEmu, with clink, a Monokai color scheme and a custom prompt, all self-contained so it runs from a USB stick (its README). ConEmu is another star: <a href="https://github.com/ConEmu/ConEmu" target="_blank" rel="noopener noreffer ">https://github.com/ConEmu/ConEmu</a> <a class="star-note-link" href="/posts/2021-08-27-conemu-conemu/" title="ConEmu/ConEmu: my star note">★&nbsp;star&nbsp;note</a>.</p>
+<p>PowerShell repository by cmderdev, created in 2013, with 27,008 stars and 2,074 forks. License: MIT. Starred on 2022-02-15.<br>
 Homepage: <a href="https://cmder.app" target="_blank" rel="noopener noreffer ">https://cmder.app</a><br>
-<a href="https://github.com/cmderdev/cmder" target="_blank" rel="noopener noreffer ">https://github.com/cmderdev/cmder</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2022-02-15: <a href="https://github.com/cmderdev/cmder" target="_blank" rel="noopener noreffer ">cmderdev/cmder</a>.</em></p>]]></description></item><item><title/><link>https://blog.emecas.net/posts/2021-06-23-note/</link><pubDate>Wed, 23 Jun 2021 16:56:32 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2021-06-23-note/</guid><description><![CDATA[<p>Howto Install lombok to Eclipse snap (Ubuntu)<br>
+<a href="https://github.com/cmderdev/cmder" target="_blank" rel="noopener noreffer ">https://github.com/cmderdev/cmder</a></p>]]></description></item><item><title/><link>https://blog.emecas.net/posts/2021-06-23-note/</link><pubDate>Wed, 23 Jun 2021 16:56:32 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2021-06-23-note/</guid><description><![CDATA[<p>Howto Install lombok to Eclipse snap (Ubuntu)<br>
 <a href="https://www.xceno.io/posts/2019-05-15-install-lombok-to-eclipse-snap" target="_blank" rel="noopener noreffer ">https://www.xceno.io/posts/2019-05-15-install-lombok-to-eclipse-snap</a><br>
 ref: <a href="https://stackoverflow.com/a/67207195" target="_blank" rel="noopener noreffer ">https://stackoverflow.com/a/67207195</a></p>
 <hr>

@@ -10,9 +10,11 @@ Generate beautiful API documentation from OpenAPI</p>
 The central panel contains the documentation.<br>
 The right panel contains request and response examples.</p>
 <p>Redoc Live demo<br>
-If you want to see how Redoc renders your OpenAPI definition, you can try it out online at <a href="https://redocly.github.io/redoc/" target="_blank" rel="noopener noreffer ">https://redocly.github.io/redoc/</a>.</p>]]></description></item><item><title>fern-api/fern</title><link>https://blog.emecas.net/posts/2023-06-06-fern-api-fern/</link><pubDate>Tue, 06 Jun 2023 11:21:46 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-06-06-fern-api-fern/</guid><description><![CDATA[<p>fern-api/fern<br>
-Input OpenAPI. Output SDKs and Docs.<br>
-TypeScript repository by fern-api, created in 2022, with 3,837 stars and 376 forks. License: Apache-2.0. Starred on 2023-06-06.<br>
+If you want to see how Redoc renders your OpenAPI definition, you can try it out online at <a href="https://redocly.github.io/redoc/" target="_blank" rel="noopener noreffer ">https://redocly.github.io/redoc/</a>.</p>]]></description></item><item><title>fern-api/fern</title><link>https://blog.emecas.net/posts/2023-06-06-fern-api-fern/</link><pubDate>Tue, 06 Jun 2023 11:21:46 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-06-06-fern-api-fern/</guid><description><![CDATA[<p>fern-api/fern</p>
+<p><a class="note-image note-image-logo" href="https://buildwithfern.com" title="https://buildwithfern.com"></a></p>
+<p>Input OpenAPI. Output SDKs and Docs.</p>
+<p>Fern turned API definitions into type-safe SDKs in TypeScript, Python, Java, Go, Ruby, PHP and C# and into interactive documentation. The open-source project is no longer maintained; Fern&rsquo;s tools are now offered at buildwithfern.com (its README).</p>
+<p>TypeScript repository by fern-api, created in 2022, with 3,837 stars and 376 forks. License: Apache-2.0. Starred on 2023-06-06.<br>
 Homepage: <a href="https://buildwithfern.com" target="_blank" rel="noopener noreffer ">https://buildwithfern.com</a><br>
 <a href="https://github.com/fern-api/fern" target="_blank" rel="noopener noreffer ">https://github.com/fern-api/fern</a></p>
 <hr>

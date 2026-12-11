@@ -10,9 +10,11 @@ examples/project-setup - prompt users for configuration and generate a .env file
 examples/init-db-with-rails - load database tables and fixtures from rails models and create a database image and development environment.<br>
 examples/init-named-volume - create or update the files in a named docker volume.<br>
 examples/inline-dockerfile - inline Dockerfiles in the dobi.yaml to reduce the number of build files.<br>
-examples/env-vars - populate environment variables from job task output</p>]]></description></item><item><title>pybuilder/pybuilder</title><link>https://blog.emecas.net/posts/2023-08-11-pybuilder-pybuilder/</link><pubDate>Fri, 11 Aug 2023 19:17:46 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-08-11-pybuilder-pybuilder/</guid><description><![CDATA[<p>pybuilder/pybuilder<br>
-Software build automation tool for Python.<br>
-Python repository by pybuilder, created in 2012, with 2,067 stars and 276 forks. License: Apache-2.0. Starred on 2023-08-11.<br>
+examples/env-vars - populate environment variables from job task output</p>]]></description></item><item><title>pybuilder/pybuilder</title><link>https://blog.emecas.net/posts/2023-08-11-pybuilder-pybuilder/</link><pubDate>Fri, 11 Aug 2023 19:17:46 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-08-11-pybuilder-pybuilder/</guid><description><![CDATA[<p>pybuilder/pybuilder</p>
+<p><a class="note-image note-image-logo" href="https://pybuilder.io" title="https://pybuilder.io"></a></p>
+<p>Software build automation tool for Python.</p>
+<p>PyBuilder is a build tool written in pure Python, based on dependency-based programming, whose plugins build life cycles like those of Java&rsquo;s build tools (its README).</p>
+<p>Python repository by pybuilder, created in 2012, with 2,067 stars and 276 forks. License: Apache-2.0. Starred on 2023-08-11.<br>
 Homepage: <a href="https://pybuilder.io" target="_blank" rel="noopener noreffer ">https://pybuilder.io</a><br>
 <a href="https://github.com/pybuilder/pybuilder" target="_blank" rel="noopener noreffer ">https://github.com/pybuilder/pybuilder</a></p>
 <hr>

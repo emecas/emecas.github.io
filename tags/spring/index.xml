@@ -8,9 +8,10 @@ Java repository by kousen, created in 2017, with 306 stars and 257 forks. Licens
 <p>Issue #120 in emecas/commitit, open, opened on 2023-05-20.<br>
 <a href="https://github.com/emecas/commitit/issues/120" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/120</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/120" target="_blank" rel="noopener noreffer ">#120</a> in emecas/commitit, opened on 2023-05-20.</em></p>]]></description></item><item><title>rodrigolgraciano/batch-demo</title><link>https://blog.emecas.net/posts/2022-08-17-rodrigolgraciano-batch-demo/</link><pubDate>Wed, 17 Aug 2022 15:31:25 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-08-17-rodrigolgraciano-batch-demo/</guid><description><![CDATA[<p>rodrigolgraciano/batch-demo<br>
-Code demo for Spring Batch Presentation<br>
-Java repository by rodrigolgraciano, created in 2022, with 5 stars and 1 forks. Starred on 2022-08-17.<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/120" target="_blank" rel="noopener noreffer ">#120</a> in emecas/commitit, opened on 2023-05-20.</em></p>]]></description></item><item><title>rodrigolgraciano/batch-demo</title><link>https://blog.emecas.net/posts/2022-08-17-rodrigolgraciano-batch-demo/</link><pubDate>Wed, 17 Aug 2022 15:31:25 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-08-17-rodrigolgraciano-batch-demo/</guid><description><![CDATA[<p>rodrigolgraciano/batch-demo</p>
+<p>Code demo for Spring Batch Presentation</p>
+<p>The demo of Batch Processing in Action, a talk by Rodrigo Graciano and Hillmer Chona: Spring Batch jobs that import race results from text files into a database, some with fault-tolerant features (its README).</p>
+<p>Java repository by rodrigolgraciano, created in 2022, with 5 stars and 1 forks. Starred on 2022-08-17.<br>
 <a href="https://github.com/rodrigolgraciano/batch-demo" target="_blank" rel="noopener noreffer ">https://github.com/rodrigolgraciano/batch-demo</a></p>
 <hr>
 <p><em>Source: starred on GitHub on 2022-08-17: <a href="https://github.com/rodrigolgraciano/batch-demo" target="_blank" rel="noopener noreffer ">rodrigolgraciano/batch-demo</a>.</em></p>]]></description></item><item><title>[Review] Spring Batch (4.3.6)</title><link>https://blog.emecas.net/posts/2022-08-17-review-spring-batch-4-3-6/</link><pubDate>Wed, 17 Aug 2022 12:08:38 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-08-17-review-spring-batch-4-3-6/</guid><description><![CDATA[<p>[Review] Spring Batch (4.3.6)<br>

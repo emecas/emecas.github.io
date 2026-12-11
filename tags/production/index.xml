@@ -8,12 +8,41 @@ Homepage: <a href="https://tesseractsemantics.com" target="_blank" rel="noopener
 Jupyter Notebook repository by sinanuozdemir, created in 2023, with 27 stars and 19 forks. Starred on 2024-05-21.<br>
 <a href="https://github.com/sinanuozdemir/pearson-llm-production-integration" target="_blank" rel="noopener noreffer ">https://github.com/sinanuozdemir/pearson-llm-production-integration</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2024-05-21: <a href="https://github.com/sinanuozdemir/pearson-llm-production-integration" target="_blank" rel="noopener noreffer ">sinanuozdemir/pearson-llm-production-integration</a>.</em></p>]]></description></item><item><title>eugeneyan/applied-ml</title><link>https://blog.emecas.net/posts/2021-01-19-eugeneyan-applied-ml/</link><pubDate>Tue, 19 Jan 2021 03:43:40 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2021-01-19-eugeneyan-applied-ml/</guid><description><![CDATA[<p>eugeneyan/applied-ml<br>
-📚 Papers &amp; tech blogs by companies sharing their work on data science &amp; machine learning in production.<br>
-Repository by eugeneyan, created in 2020, with 30,893 stars and 4,059 forks. License: MIT. Starred on 2021-01-19.<br>
-<a href="https://github.com/eugeneyan/applied-ml" target="_blank" rel="noopener noreffer ">https://github.com/eugeneyan/applied-ml</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2021-01-19: <a href="https://github.com/eugeneyan/applied-ml" target="_blank" rel="noopener noreffer ">eugeneyan/applied-ml</a>.</em></p>]]></description></item><item><title>FabOS</title><link>https://blog.emecas.net/posts/2020-10-20-fabos/</link><pubDate>Tue, 20 Oct 2020 13:41:18 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-20-fabos/</guid><description><![CDATA[<p>FabOS<br>
+<p><em>Source: starred on GitHub on 2024-05-21: <a href="https://github.com/sinanuozdemir/pearson-llm-production-integration" target="_blank" rel="noopener noreffer ">sinanuozdemir/pearson-llm-production-integration</a>.</em></p>]]></description></item><item><title>eugeneyan/applied-ml</title><link>https://blog.emecas.net/posts/2021-01-19-eugeneyan-applied-ml/</link><pubDate>Tue, 19 Jan 2021 03:43:40 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2021-01-19-eugeneyan-applied-ml/</guid><description><![CDATA[<p>eugeneyan/applied-ml</p>
+<p>📚 Papers &amp; tech blogs by companies sharing their work on data science &amp; machine learning in production.</p>
+<p>Papers, articles and blogs from companies on how they frame machine learning problems, what techniques worked or did not, why, and the results they achieved (its README).<br>
+Its table of contents, 31 categories with 773 links in all, the number of links in each (its README):<br>
+▸ Data Quality: 12<br>
+▸ Data Engineering: 16<br>
+▸ Data Discovery: 23<br>
+▸ Feature Stores: 25<br>
+▸ Classification: 26<br>
+▸ Regression: 5<br>
+▸ Forecasting: 21<br>
+▸ Recommendation: 125<br>
+▸ Search &amp; Ranking: 100<br>
+▸ Embeddings: 23<br>
+▸ Natural Language Processing: 54<br>
+▸ Sequence Modelling: 20<br>
+▸ Computer Vision: 42<br>
+▸ Reinforcement Learning: 18<br>
+▸ Anomaly Detection: 31<br>
+▸ Graph: 21<br>
+▸ Optimization: 13<br>
+▸ Information Extraction: 11<br>
+▸ Weak Supervision: 8<br>
+▸ Generation: 11<br>
+▸ Audio: 3<br>
+▸ Privacy-Preserving Machine Learning: 6<br>
+▸ Validation and A/B Testing: 61<br>
+▸ Model Management: 7<br>
+▸ Efficiency: 6<br>
+▸ Ethics: 7<br>
+▸ Infra: 2<br>
+▸ MLOps Platforms: 32<br>
+▸ Practices: 27<br>
+▸ Team Structure: 9<br>
+▸ Fails: 8</p>]]></description></item><item><title>FabOS</title><link>https://blog.emecas.net/posts/2020-10-20-fabos/</link><pubDate>Tue, 20 Oct 2020 13:41:18 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-20-fabos/</guid><description><![CDATA[<p>FabOS<br>
 <a href="https://www.fab-os.org/en/" target="_blank" rel="noopener noreffer ">https://www.fab-os.org/en/</a><br>
 open, distributed, real-time capable and secure operating system for production.</p>
 <p>FabOS is the IT backbone for the versatile automation of the factory of the future and the foundation of an ecosystem for data-driven services and AI applications.<br>

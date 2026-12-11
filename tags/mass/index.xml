@@ -3,9 +3,11 @@
 <p>Issue #133 in emecas/commitit, open, opened on 2023-11-19.<br>
 <a href="https://github.com/emecas/commitit/issues/133" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/133</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/133" target="_blank" rel="noopener noreffer ">#133</a> in emecas/commitit, opened on 2023-11-19.</em></p>]]></description></item><item><title>openrewrite/rewrite</title><link>https://blog.emecas.net/posts/2023-04-05-openrewrite-rewrite/</link><pubDate>Wed, 05 Apr 2023 19:14:09 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-04-05-openrewrite-rewrite/</guid><description><![CDATA[<p>openrewrite/rewrite<br>
-Automated mass refactoring of source code.<br>
-Java repository by openrewrite, created in 2020, with 3,980 stars and 607 forks. License: Apache-2.0. Starred on 2023-04-05.<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/133" target="_blank" rel="noopener noreffer ">#133</a> in emecas/commitit, opened on 2023-11-19.</em></p>]]></description></item><item><title>openrewrite/rewrite</title><link>https://blog.emecas.net/posts/2023-04-05-openrewrite-rewrite/</link><pubDate>Wed, 05 Apr 2023 19:14:09 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-04-05-openrewrite-rewrite/</guid><description><![CDATA[<p>openrewrite/rewrite</p>
+<p><a class="note-image note-image-logo" href="https://docs.openrewrite.org" title="https://docs.openrewrite.org"></a></p>
+<p>Automated mass refactoring of source code.</p>
+<p>OpenRewrite runs prepackaged refactoring recipes for framework migrations, security fixes and consistent style across repositories, managed by Moderne (its README).</p>
+<p>Java repository by openrewrite, created in 2020, with 3,980 stars and 607 forks. License: Apache-2.0. Starred on 2023-04-05.<br>
 Homepage: <a href="https://docs.openrewrite.org" target="_blank" rel="noopener noreffer ">https://docs.openrewrite.org</a><br>
 <a href="https://github.com/openrewrite/rewrite" target="_blank" rel="noopener noreffer ">https://github.com/openrewrite/rewrite</a></p>
 <hr>

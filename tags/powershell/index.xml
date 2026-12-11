@@ -14,13 +14,13 @@ switch, s   Switch to use the specified version.<br>
 remove, rm  Remove a specific version.<br>
 rls         Show a list of versions available for download.<br>
 proxy       Set a proxy to use for downloads.<br>
-help, h     Shows a list of commands or help for one command</p>]]></description></item><item><title>cmderdev/cmder</title><link>https://blog.emecas.net/posts/2022-02-15-cmderdev-cmder/</link><pubDate>Tue, 15 Feb 2022 03:35:59 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-02-15-cmderdev-cmder/</guid><description><![CDATA[<p>cmderdev/cmder<br>
-Lovely console emulator package for Windows<br>
-PowerShell repository by cmderdev, created in 2013, with 27,008 stars and 2,074 forks. License: MIT. Starred on 2022-02-15.<br>
+help, h     Shows a list of commands or help for one command</p>]]></description></item><item><title>cmderdev/cmder</title><link>https://blog.emecas.net/posts/2022-02-15-cmderdev-cmder/</link><pubDate>Tue, 15 Feb 2022 03:35:59 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-02-15-cmderdev-cmder/</guid><description><![CDATA[<p>cmderdev/cmder</p>
+<p><a class="note-image note-image-logo" href="https://cmder.app" title="https://cmder.app"></a></p>
+<p>Lovely console emulator package for Windows</p>
+<p>Cmder bundles a terminal for Windows, Windows Terminal or ConEmu, with clink, a Monokai color scheme and a custom prompt, all self-contained so it runs from a USB stick (its README). ConEmu is another star: <a href="https://github.com/ConEmu/ConEmu" target="_blank" rel="noopener noreffer ">https://github.com/ConEmu/ConEmu</a> <a class="star-note-link" href="/posts/2021-08-27-conemu-conemu/" title="ConEmu/ConEmu: my star note">★&nbsp;star&nbsp;note</a>.</p>
+<p>PowerShell repository by cmderdev, created in 2013, with 27,008 stars and 2,074 forks. License: MIT. Starred on 2022-02-15.<br>
 Homepage: <a href="https://cmder.app" target="_blank" rel="noopener noreffer ">https://cmder.app</a><br>
-<a href="https://github.com/cmderdev/cmder" target="_blank" rel="noopener noreffer ">https://github.com/cmderdev/cmder</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2022-02-15: <a href="https://github.com/cmderdev/cmder" target="_blank" rel="noopener noreffer ">cmderdev/cmder</a>.</em></p>]]></description></item><item><title>PowerShell/PowerShell</title><link>https://blog.emecas.net/posts/2020-09-12-powershell-powershell/</link><pubDate>Sat, 12 Sep 2020 23:44:40 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-12-powershell-powershell/</guid><description><![CDATA[<p>PowerShell/PowerShell<br>
+<a href="https://github.com/cmderdev/cmder" target="_blank" rel="noopener noreffer ">https://github.com/cmderdev/cmder</a></p>]]></description></item><item><title>PowerShell/PowerShell</title><link>https://blog.emecas.net/posts/2020-09-12-powershell-powershell/</link><pubDate>Sat, 12 Sep 2020 23:44:40 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-12-powershell-powershell/</guid><description><![CDATA[<p>PowerShell/PowerShell<br>
 PowerShell for every system!<br>
 C# repository by PowerShell, created in 2016, with 56,098 stars and 8,533 forks. License: MIT. Starred on 2020-09-12.<br>
 Homepage: <a href="https://microsoft.com/PowerShell" target="_blank" rel="noopener noreffer ">https://microsoft.com/PowerShell</a><br>

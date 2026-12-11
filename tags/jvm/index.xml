@@ -8,9 +8,10 @@ Homepage: <a href="https://docs.langchain4j.dev" target="_blank" rel="noopener n
 <p>Issue #192 in emecas/commitit, open, opened on 2025-07-20.<br>
 <a href="https://github.com/emecas/commitit/issues/192" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/192</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/192" target="_blank" rel="noopener noreffer ">#192</a> in emecas/commitit, opened on 2025-07-20.</em></p>]]></description></item><item><title>ystyle/jvms</title><link>https://blog.emecas.net/posts/2023-07-26-ystyle-jvms/</link><pubDate>Wed, 26 Jul 2023 15:44:43 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-07-26-ystyle-jvms/</guid><description><![CDATA[<p>ystyle/jvms<br>
-JDK Version Manager (JVMS) for Windows<br>
-Go repository by ystyle, created in 2015, with 1,040 stars and 108 forks. License: MIT. Starred on 2023-07-26.<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/192" target="_blank" rel="noopener noreffer ">#192</a> in emecas/commitit, opened on 2025-07-20.</em></p>]]></description></item><item><title>ystyle/jvms</title><link>https://blog.emecas.net/posts/2023-07-26-ystyle-jvms/</link><pubDate>Wed, 26 Jul 2023 15:44:43 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-07-26-ystyle-jvms/</guid><description><![CDATA[<p>ystyle/jvms</p>
+<p>JDK Version Manager (JVMS) for Windows</p>
+<p>Switch between several JDK installations on Windows, for example testing a project on the newest JDK without removing the stable one (its README).</p>
+<p>Go repository by ystyle, created in 2015, with 1,040 stars and 108 forks. License: MIT. Starred on 2023-07-26.<br>
 <a href="https://github.com/ystyle/jvms" target="_blank" rel="noopener noreffer ">https://github.com/ystyle/jvms</a></p>
 <hr>
 <p><em>Source: starred on GitHub on 2023-07-26: <a href="https://github.com/ystyle/jvms" target="_blank" rel="noopener noreffer ">ystyle/jvms</a>.</em></p>]]></description></item><item><title>jvms</title><link>https://blog.emecas.net/posts/2023-07-20-jvms/</link><pubDate>Thu, 20 Jul 2023 12:29:08 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-07-20-jvms/</guid><description><![CDATA[<p>JVMS : JDK Version Manager (JVMS) for Windows<br>
@@ -29,15 +30,18 @@ switch, s   Switch to use the specified version.<br>
 remove, rm  Remove a specific version.<br>
 rls         Show a list of versions available for download.<br>
 proxy       Set a proxy to use for downloads.<br>
-help, h     Shows a list of commands or help for one command</p>]]></description></item><item><title>slackapi/java-slack-sdk</title><link>https://blog.emecas.net/posts/2022-03-02-slackapi-java-slack-sdk/</link><pubDate>Wed, 02 Mar 2022 21:38:03 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-03-02-slackapi-java-slack-sdk/</guid><description><![CDATA[<p>slackapi/java-slack-sdk<br>
-Slack Developer Kit (including Bolt for Java) for any JVM language<br>
-Java repository by slackapi, created in 2016, with 603 stars and 241 forks. License: MIT. Starred on 2022-03-02.<br>
+help, h     Shows a list of commands or help for one command</p>]]></description></item><item><title>slackapi/java-slack-sdk</title><link>https://blog.emecas.net/posts/2022-03-02-slackapi-java-slack-sdk/</link><pubDate>Wed, 02 Mar 2022 21:38:03 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-03-02-slackapi-java-slack-sdk/</guid><description><![CDATA[<p>slackapi/java-slack-sdk</p>
+<p><a class="note-image note-image-logo" href="https://docs.slack.dev/tools/java-slack-sdk/" title="https://docs.slack.dev/tools/java-slack-sdk/"></a></p>
+<p>Slack Developer Kit (including Bolt for Java) for any JVM language</p>
+<p>Two modules for Slack apps in any JVM language: Bolt for Java, a framework with a simple API, and the Slack API client for more customized apps (its README).</p>
+<p>Java repository by slackapi, created in 2016, with 603 stars and 241 forks. License: MIT. Starred on 2022-03-02.<br>
 Homepage: <a href="https://docs.slack.dev/tools/java-slack-sdk/" target="_blank" rel="noopener noreffer ">https://docs.slack.dev/tools/java-slack-sdk/</a><br>
 <a href="https://github.com/slackapi/java-slack-sdk" target="_blank" rel="noopener noreffer ">https://github.com/slackapi/java-slack-sdk</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2022-03-02: <a href="https://github.com/slackapi/java-slack-sdk" target="_blank" rel="noopener noreffer ">slackapi/java-slack-sdk</a>.</em></p>]]></description></item><item><title>c-guntur/jvms-compare</title><link>https://blog.emecas.net/posts/2021-02-17-c-guntur-jvms-compare/</link><pubDate>Wed, 17 Feb 2021 14:54:55 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2021-02-17-c-guntur-jvms-compare/</guid><description><![CDATA[<p>c-guntur/jvms-compare<br>
-JVM comparisons - using benchmarks<br>
-Java repository by c-guntur, created in 2019, with 20 stars and 5 forks. Starred on 2021-02-17.<br>
+<p><em>Source: starred on GitHub on 2022-03-02: <a href="https://github.com/slackapi/java-slack-sdk" target="_blank" rel="noopener noreffer ">slackapi/java-slack-sdk</a>.</em></p>]]></description></item><item><title>c-guntur/jvms-compare</title><link>https://blog.emecas.net/posts/2021-02-17-c-guntur-jvms-compare/</link><pubDate>Wed, 17 Feb 2021 14:54:55 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2021-02-17-c-guntur-jvms-compare/</guid><description><![CDATA[<p>c-guntur/jvms-compare</p>
+<p>JVM comparisons - using benchmarks</p>
+<p>JMH benchmarks, built on Eclipse Collections, that run the same tests on different JVMs, such as GraalVM CE and EE, OpenJDK 11 and Oracle JDK 11, through Maven profiles (its README).</p>
+<p>Java repository by c-guntur, created in 2019, with 20 stars and 5 forks. Starred on 2021-02-17.<br>
 <a href="https://github.com/c-guntur/jvms-compare" target="_blank" rel="noopener noreffer ">https://github.com/c-guntur/jvms-compare</a></p>
 <hr>
 <p><em>Source: starred on GitHub on 2021-02-17: <a href="https://github.com/c-guntur/jvms-compare" target="_blank" rel="noopener noreffer ">c-guntur/jvms-compare</a>.</em></p>]]></description></item><item><title>Disable Auto-commit Mode</title><link>https://blog.emecas.net/posts/2020-02-07-disable-auto-commit-mode/</link><pubDate>Fri, 07 Feb 2020 06:49:05 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-07-disable-auto-commit-mode/</guid><description><![CDATA[<p>How to Disable Auto-commit Mode in Spring Boot<br>

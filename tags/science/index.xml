@@ -6,12 +6,41 @@ Book cover, 2.5 Edition: <a href="https://blog.emecas.net/note-images/dsatcl-2-5
 ▸ Author: Jeroen Janssens · <a href="https://jeroenjanssens.com/" target="_blank" rel="noopener noreffer ">https://jeroenjanssens.com/</a><br>
 ▸ Publisher: O’Reilly Media, second edition, October 2021<br>
 ▸ Print copy: <a href="https://www.amazon.com/Data-Science-Command-Line-Explore-dp-1492087912/dp/1492087912" target="_blank" rel="noopener noreffer ">https://www.amazon.com/Data-Science-Command-Line-Explore-dp-1492087912/dp/1492087912</a><br>
-▸ Online edition: 2.5, last updated on December 2, 2026</p>]]></description></item><item><title>eugeneyan/applied-ml</title><link>https://blog.emecas.net/posts/2021-01-19-eugeneyan-applied-ml/</link><pubDate>Tue, 19 Jan 2021 03:43:40 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2021-01-19-eugeneyan-applied-ml/</guid><description><![CDATA[<p>eugeneyan/applied-ml<br>
-📚 Papers &amp; tech blogs by companies sharing their work on data science &amp; machine learning in production.<br>
-Repository by eugeneyan, created in 2020, with 30,893 stars and 4,059 forks. License: MIT. Starred on 2021-01-19.<br>
-<a href="https://github.com/eugeneyan/applied-ml" target="_blank" rel="noopener noreffer ">https://github.com/eugeneyan/applied-ml</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2021-01-19: <a href="https://github.com/eugeneyan/applied-ml" target="_blank" rel="noopener noreffer ">eugeneyan/applied-ml</a>.</em></p>]]></description></item><item><title>GitSquared/edex-ui</title><link>https://blog.emecas.net/posts/2020-07-08-gitsquared-edex-ui/</link><pubDate>Wed, 08 Jul 2020 01:52:20 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-07-08-gitsquared-edex-ui/</guid><description><![CDATA[<p>GitSquared/edex-ui<br>
+▸ Online edition: 2.5, last updated on December 2, 2026</p>]]></description></item><item><title>eugeneyan/applied-ml</title><link>https://blog.emecas.net/posts/2021-01-19-eugeneyan-applied-ml/</link><pubDate>Tue, 19 Jan 2021 03:43:40 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2021-01-19-eugeneyan-applied-ml/</guid><description><![CDATA[<p>eugeneyan/applied-ml</p>
+<p>📚 Papers &amp; tech blogs by companies sharing their work on data science &amp; machine learning in production.</p>
+<p>Papers, articles and blogs from companies on how they frame machine learning problems, what techniques worked or did not, why, and the results they achieved (its README).<br>
+Its table of contents, 31 categories with 773 links in all, the number of links in each (its README):<br>
+▸ Data Quality: 12<br>
+▸ Data Engineering: 16<br>
+▸ Data Discovery: 23<br>
+▸ Feature Stores: 25<br>
+▸ Classification: 26<br>
+▸ Regression: 5<br>
+▸ Forecasting: 21<br>
+▸ Recommendation: 125<br>
+▸ Search &amp; Ranking: 100<br>
+▸ Embeddings: 23<br>
+▸ Natural Language Processing: 54<br>
+▸ Sequence Modelling: 20<br>
+▸ Computer Vision: 42<br>
+▸ Reinforcement Learning: 18<br>
+▸ Anomaly Detection: 31<br>
+▸ Graph: 21<br>
+▸ Optimization: 13<br>
+▸ Information Extraction: 11<br>
+▸ Weak Supervision: 8<br>
+▸ Generation: 11<br>
+▸ Audio: 3<br>
+▸ Privacy-Preserving Machine Learning: 6<br>
+▸ Validation and A/B Testing: 61<br>
+▸ Model Management: 7<br>
+▸ Efficiency: 6<br>
+▸ Ethics: 7<br>
+▸ Infra: 2<br>
+▸ MLOps Platforms: 32<br>
+▸ Practices: 27<br>
+▸ Team Structure: 9<br>
+▸ Fails: 8</p>]]></description></item><item><title>GitSquared/edex-ui</title><link>https://blog.emecas.net/posts/2020-07-08-gitsquared-edex-ui/</link><pubDate>Wed, 08 Jul 2020 01:52:20 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-07-08-gitsquared-edex-ui/</guid><description><![CDATA[<p>GitSquared/edex-ui<br>
 A cross-platform, customizable science fiction terminal emulator with advanced monitoring &amp; touchscreen support.<br>
 JavaScript repository by GitSquared, created in 2017, with 45,039 stars and 3,227 forks. License: GPL-3.0. Archived by its owner. Starred on 2020-07-08.<br>
 <a href="https://github.com/GitSquared/edex-ui" target="_blank" rel="noopener noreffer ">https://github.com/GitSquared/edex-ui</a></p>

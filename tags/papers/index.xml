@@ -9,12 +9,41 @@
 <p>[Colab example] : <a href="https://colab.research.google.com/github/openai/whisper/blob/master/notebooks/LibriSpeech.ipynb" target="_blank" rel="noopener noreffer ">https://colab.research.google.com/github/openai/whisper/blob/master/notebooks/LibriSpeech.ipynb</a></p>
 <p>Whisper is a general-purpose speech recognition model. It is trained on a large dataset of diverse audio and is also a multitasking model that can perform multilingual speech recognition, speech translation, and language identification.</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/2adf5fabcdf8ce3614c5a196e38ffbdb9422617d" target="_blank" rel="noopener noreffer "><code>2adf5fa</code></a> in My-Notes.</em></p>]]></description></item><item><title>eugeneyan/applied-ml</title><link>https://blog.emecas.net/posts/2021-01-19-eugeneyan-applied-ml/</link><pubDate>Tue, 19 Jan 2021 03:43:40 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2021-01-19-eugeneyan-applied-ml/</guid><description><![CDATA[<p>eugeneyan/applied-ml<br>
-📚 Papers &amp; tech blogs by companies sharing their work on data science &amp; machine learning in production.<br>
-Repository by eugeneyan, created in 2020, with 30,893 stars and 4,059 forks. License: MIT. Starred on 2021-01-19.<br>
-<a href="https://github.com/eugeneyan/applied-ml" target="_blank" rel="noopener noreffer ">https://github.com/eugeneyan/applied-ml</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2021-01-19: <a href="https://github.com/eugeneyan/applied-ml" target="_blank" rel="noopener noreffer ">eugeneyan/applied-ml</a>.</em></p>]]></description></item><item><title>Computational model reveals how the brain manages short-term memories</title><link>https://blog.emecas.net/posts/2021-01-01-computational-model-reveals-how-the-brain-manages-short-term/</link><pubDate>Fri, 01 Jan 2021 10:32:52 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2021-01-01-computational-model-reveals-how-the-brain-manages-short-term/</guid><description><![CDATA[<p>Computational model reveals how the brain manages short-term memories<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/2adf5fabcdf8ce3614c5a196e38ffbdb9422617d" target="_blank" rel="noopener noreffer "><code>2adf5fa</code></a> in My-Notes.</em></p>]]></description></item><item><title>eugeneyan/applied-ml</title><link>https://blog.emecas.net/posts/2021-01-19-eugeneyan-applied-ml/</link><pubDate>Tue, 19 Jan 2021 03:43:40 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2021-01-19-eugeneyan-applied-ml/</guid><description><![CDATA[<p>eugeneyan/applied-ml</p>
+<p>📚 Papers &amp; tech blogs by companies sharing their work on data science &amp; machine learning in production.</p>
+<p>Papers, articles and blogs from companies on how they frame machine learning problems, what techniques worked or did not, why, and the results they achieved (its README).<br>
+Its table of contents, 31 categories with 773 links in all, the number of links in each (its README):<br>
+▸ Data Quality: 12<br>
+▸ Data Engineering: 16<br>
+▸ Data Discovery: 23<br>
+▸ Feature Stores: 25<br>
+▸ Classification: 26<br>
+▸ Regression: 5<br>
+▸ Forecasting: 21<br>
+▸ Recommendation: 125<br>
+▸ Search &amp; Ranking: 100<br>
+▸ Embeddings: 23<br>
+▸ Natural Language Processing: 54<br>
+▸ Sequence Modelling: 20<br>
+▸ Computer Vision: 42<br>
+▸ Reinforcement Learning: 18<br>
+▸ Anomaly Detection: 31<br>
+▸ Graph: 21<br>
+▸ Optimization: 13<br>
+▸ Information Extraction: 11<br>
+▸ Weak Supervision: 8<br>
+▸ Generation: 11<br>
+▸ Audio: 3<br>
+▸ Privacy-Preserving Machine Learning: 6<br>
+▸ Validation and A/B Testing: 61<br>
+▸ Model Management: 7<br>
+▸ Efficiency: 6<br>
+▸ Ethics: 7<br>
+▸ Infra: 2<br>
+▸ MLOps Platforms: 32<br>
+▸ Practices: 27<br>
+▸ Team Structure: 9<br>
+▸ Fails: 8</p>]]></description></item><item><title>Computational model reveals how the brain manages short-term memories</title><link>https://blog.emecas.net/posts/2021-01-01-computational-model-reveals-how-the-brain-manages-short-term/</link><pubDate>Fri, 01 Jan 2021 10:32:52 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2021-01-01-computational-model-reveals-how-the-brain-manages-short-term/</guid><description><![CDATA[<p>Computational model reveals how the brain manages short-term memories<br>
 <a href="https://www.salk.edu/news-release/computational-model-reveals-how-the-brain-manages-short-term-memories/" target="_blank" rel="noopener noreffer ">https://www.salk.edu/news-release/computational-model-reveals-how-the-brain-manages-short-term-memories/</a></p>
 <p>Salk scientists show how “working memories” might be stored by neurons that can maintain information longer than average<br>
 DOI: 10.1038/s41593-020-00753-w <a href="https://doi.org/10.1038/s41593-020-00753-w" target="_blank" rel="noopener noreffer ">https://doi.org/10.1038/s41593-020-00753-w</a></p>
