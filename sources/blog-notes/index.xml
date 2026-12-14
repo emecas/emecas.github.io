@@ -1,4 +1,74 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Blog Notes - Source - My Notes</title><link>https://blog.emecas.net/sources/blog-notes/</link><description>Blog Notes - Source - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 09 Dec 2026 16:33:55 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/sources/blog-notes/" rel="self" type="application/rss+xml"/><item><title>Where did my time go?</title><link>https://blog.emecas.net/posts/2026-12-09-where-did-my-time-go/</link><pubDate>Wed, 09 Dec 2026 16:33:55 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-09-where-did-my-time-go/</guid><description><![CDATA[<style>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Blog Notes - Source - My Notes</title><link>https://blog.emecas.net/sources/blog-notes/</link><description>Blog Notes - Source - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 14 Dec 2026 17:32:57 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/sources/blog-notes/" rel="self" type="application/rss+xml"/><item><title>The report that stopped updating</title><link>https://blog.emecas.net/posts/2026-12-14-the-report-that-stopped-updating/</link><pubDate>Mon, 14 Dec 2026 17:32:57 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-14-the-report-that-stopped-updating/</guid><description><![CDATA[<style>
+.single .content .rpt{--muted:#4d5c56;--rule:#dfe6e2;--mark:#00463c}
+[theme=dark] .single .content .rpt{--muted:#a3b2ab;--rule:#2c3d37;--mark:#9fd8b4}
+.single .content .rpt *{box-sizing:border-box;min-width:0}
+.single .content figure.rpt{margin:0 0 1.6em;text-align:left}
+.single .content .rpt .dia{color:inherit;width:100%;height:auto;display:block}
+.single .content .rpt .dia.narrow{display:none;max-width:420px;margin:0 auto}
+@media(max-width:640px){.single .content .rpt .dia.wide{display:none}.single .content .rpt .dia.narrow{display:block}}
+.single .content .rpt .dia circle[fill="#e6f5c8"]{fill:var(--mark)}
+.single .content .rpt figcaption{font-size:13px;line-height:1.5;color:var(--muted);margin-top:8px;text-align:left}
+.single .content .rpt.hdr figcaption{border-top:1px solid var(--rule);padding-top:10px;margin-top:14px}
+.single .content .rpt pre.term{background:#0d1613;color:#e6f5c8;border-radius:10px;padding:16px 18px;margin:0;overflow-x:auto;font:13px/1.55 ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;white-space:pre}
+.single .content .rpt .term .cmd{color:#ffffff}
+.single .content .rpt .term .dim{color:#8fa79c}
+.single .content .rpt .term .hi{color:#ff6f59}
+.single .content .rpt .fit{width:100%;border-collapse:collapse;font-size:14px;margin:4px 0 1.4em;display:table}
+.single .content .rpt .fit th,.single .content .rpt .fit td{text-align:left;vertical-align:top;padding:8px 10px 8px 0;border:0;border-bottom:1px solid var(--rule);background:none}
+.single .content .rpt .fit th{font-weight:600;font-size:13px;color:var(--muted)}
+.single .content .rpt .fit td:first-child{font-weight:600;white-space:nowrap}
+@media(max-width:600px){.single .content .rpt .fit thead{display:none}.single .content .rpt .fit tr{display:block;padding:10px 0;border-bottom:1px solid var(--rule)}
+ .single .content .rpt .fit td{display:block;border:0;padding:3px 0;white-space:normal}.single .content .rpt .fit td:not(:first-child)::before{content:attr(data-l) ": ";font-weight:600;color:var(--muted)}}
+</style>
+<figure class="rpt hdr">
+      <svg class="dia wide" viewBox="0 0 760 210" role="img" aria-label="A timeline from December 12 to December 14. On the 12th, one run at 09:07 works, then four runs fail on a usage limit. The 13th, the laptop is off. On the 14th, four runs, three syncs and the nightly job, are killed after 20 minutes on a saturated disk, and a run by hand at 16:29 works in about a minute.">
+        <g font-family="Inter,sans-serif" font-size="13" fill="currentColor">
+          <rect x="235" y="78" width="357" height="44" rx="6" fill="currentColor" opacity=".08"/>
+          <text x="413" y="93" text-anchor="middle" opacity=".85">laptop off</text>
+          <g stroke="currentColor" stroke-width="1.5" fill="none" opacity=".7">
+            <path d="M20 100H740"/>
+            <path d="M20 92V108M260 92V108M500 92V108M740 92V108"/>
+          </g>
+          <text x="140" y="40" text-anchor="middle" font-weight="600">Dec 12</text>
+          <text x="380" y="40" text-anchor="middle" font-weight="600">Dec 13</text>
+          <text x="620" y="40" text-anchor="middle" font-weight="600">Dec 14</text>
+          <circle cx="111" cy="100" r="7" fill="#e6f5c8"/>
+          <g fill="#ff6f59"><circle cx="141" cy="100" r="6"/><circle cx="171" cy="100" r="6"/><circle cx="201" cy="100" r="6"/><circle cx="231" cy="100" r="6"/></g>
+          <g fill="none" stroke="#ff6f59" stroke-width="2.5"><rect x="596" y="94" width="12" height="12"/><rect x="596" y="110" width="12" height="12"/><rect x="615" y="94" width="12" height="12"/><rect x="645" y="94" width="12" height="12"/></g>
+          <circle cx="670" cy="100" r="7" fill="#e6f5c8"/>
+          <text x="111" y="72" text-anchor="middle" font-size="12">09:07 last refresh</text>
+          <text x="186" y="146" text-anchor="middle">usage limit:</text>
+          <text x="186" y="164" text-anchor="middle">4 syncs fail</text>
+          <text x="626" y="146" text-anchor="middle">disk saturated: 4 runs</text>
+          <text x="626" y="164" text-anchor="middle">killed at 20 min</text>
+          <text x="626" y="181" text-anchor="middle" font-size="12" opacity=".85">3 syncs and the nightly job</text>
+          <text x="690" y="72" text-anchor="middle" font-size="12">16:29 by hand, 1 min</text>
+          <g font-size="12" opacity=".85">
+            <circle cx="26" cy="196" r="5" fill="#e6f5c8"/><text x="38" y="200">report written</text>
+            <circle cx="146" cy="196" r="5" fill="#ff6f59"/><text x="158" y="200">sync failed</text>
+            <rect x="252" y="191" width="10" height="10" fill="none" stroke="#ff6f59" stroke-width="2"/><text x="270" y="200">killed by the 20-minute limit</text>
+          </g>
+        </g>
+      </svg>
+      <svg class="dia narrow" viewBox="0 0 340 300" role="img" aria-label="The same timeline, stacked by day. December 12: the 09:07 run works, then four runs fail on a usage limit. December 13: the laptop is off. December 14: four runs, three syncs and the nightly job, are killed after 20 minutes; a run by hand at 16:29 works in about a minute.">
+        <g font-family="Inter,sans-serif" font-size="13" fill="currentColor">
+          <text x="10" y="24" font-weight="600">Dec 12</text>
+          <circle cx="22" cy="48" r="7" fill="#e6f5c8"/><text x="38" y="52">09:07, last refresh</text>
+          <g fill="#ff6f59"><circle cx="22" cy="76" r="6"/><circle cx="40" cy="76" r="6"/><circle cx="58" cy="76" r="6"/><circle cx="76" cy="76" r="6"/></g>
+          <text x="92" y="80">4 syncs fail: usage limit</text>
+          <text x="10" y="122" font-weight="600">Dec 13</text>
+          <rect x="10" y="134" width="320" height="34" rx="6" fill="currentColor" opacity=".08"/>
+          <text x="170" y="156" text-anchor="middle" opacity=".85">laptop off</text>
+          <text x="10" y="200" font-weight="600">Dec 14</text>
+          <g fill="none" stroke="#ff6f59" stroke-width="2.5"><rect x="16" y="216" width="12" height="12"/><rect x="34" y="216" width="12" height="12"/><rect x="52" y="216" width="12" height="12"/><rect x="70" y="216" width="12" height="12"/></g>
+          <text x="94" y="227">4 runs killed at 20 min</text>
+          <text x="94" y="244" font-size="12" opacity=".85">3 syncs and the nightly job</text>
+          <circle cx="22" cy="272" r="7" fill="#e6f5c8"/><text x="38" y="276">16:29 by hand, about 1 min</text>
+        </g>
+      </svg>
+      <figcaption>The timer that refreshes the report runs every three hours, plus once at night. Between the last good run and the next one there were three different causes.</figcaption>
+</figure>
+<p>My work log refreshes itself. A timer on the laptop runs it every three hours: it reads what my coding agents recorded, stores it, and writes a report I open in the browser. Around noon on Monday I opened that report and its data stopped on Saturday morning. No error had reached me, no run had announced it was failing, and the report itself gave no sign that it was old. The only symptom was a date.</p>]]></description></item><item><title>Where did my time go?</title><link>https://blog.emecas.net/posts/2026-12-09-where-did-my-time-go/</link><pubDate>Wed, 09 Dec 2026 16:33:55 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-09-where-did-my-time-go/</guid><description><![CDATA[<style>
 .lean1{--muted:#4d5c56;--rule:#dfe6e2;--mark:#00463c;--field:#00463c;--lime:#e6f5c8;--coral:#ff6f59}
 [theme=dark] .lean1{--muted:#a3b2ab;--rule:#2c3d37;--mark:#9fd8b4}
 .content figure.lean1{text-align:left;margin:0 0 1.6em}
