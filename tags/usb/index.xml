@@ -15,9 +15,11 @@
 <li><strong>To get the full speed:</strong> both the computer&rsquo;s port (USB4, or Thunderbolt 4 or 5) and the cable must support 40 Gbps. On an older USB-C port the drive still works, at that port&rsquo;s slower speed.</li>
 </ul>
 <p>Issue #225 in emecas/commitit, open, opened on 2026-12-10.<br>
-<a href="https://github.com/emecas/commitit/issues/225" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/225</a></p>]]></description></item><item><title>makerdiary/python-keyboard</title><link>https://blog.emecas.net/posts/2020-09-27-makerdiary-python-keyboard/</link><pubDate>Sun, 27 Sep 2020 19:34:38 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-27-makerdiary-python-keyboard/</guid><description><![CDATA[<p>makerdiary/python-keyboard<br>
-A hand-wired USB &amp; Bluetooth keyboard powered by Python and more<br>
-Python repository by makerdiary, created in 2020, with 500 stars and 59 forks. License: MIT. Starred on 2020-09-27.<br>
+<a href="https://github.com/emecas/commitit/issues/225" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/225</a></p>]]></description></item><item><title>makerdiary/python-keyboard</title><link>https://blog.emecas.net/posts/2020-09-27-makerdiary-python-keyboard/</link><pubDate>Sun, 27 Sep 2020 19:34:38 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-27-makerdiary-python-keyboard/</guid><description><![CDATA[<p>makerdiary/python-keyboard</p>
+<p><a class="note-image note-image-logo" href="https://makerdiary.com/m60" title="https://makerdiary.com/m60"></a></p>
+<p>A hand-wired USB &amp; Bluetooth keyboard powered by Python and more</p>
+<p>A guide to hand-wiring a keyboard that runs Python, in about 100 lines of code, which grew into makerdiary&rsquo;s M60 mechanical keyboard (its README).</p>
+<p>Python repository by makerdiary, created in 2020, with 500 stars and 59 forks. License: MIT. Starred on 2020-09-27.<br>
 Homepage: <a href="https://makerdiary.com/m60" target="_blank" rel="noopener noreffer ">https://makerdiary.com/m60</a><br>
 <a href="https://github.com/makerdiary/python-keyboard" target="_blank" rel="noopener noreffer ">https://github.com/makerdiary/python-keyboard</a></p>
 <hr>

@@ -55,13 +55,22 @@ DOI: 10.1038/s41593-020-00753-w <a href="https://doi.org/10.1038/s41593-020-0075
 <p>94 Altmetric</p>
 <p>Metrics</p>
 <p>Abstract</p>
-<p>Cortical neurons process information on multiple timescales, and areas important for working memory (WM) contain neurons capable of integrating information over a long timescale. However, the underlying mechanisms for the emergence of neuronal timescales stable enough to support WM are unclear. By analyzing a spiking recurrent neural network model trained on a WM task and activity of single neurons in the primate prefrontal cortex, we show that the temporal properties of our model and the neural data are remarkably similar. Dissecting our recurrent neural network model revealed strong inhibitory-to-inhibitory connections underlying a disinhibitory microcircuit as a critical component for long neuronal timescales and WM maintenance. We also found that enhancing inhibitory-to-inhibitory connections led to more stable temporal dynamics and improved task performance. Finally, we show that a network with such microcircuitry can perform other tasks without disrupting its pre-existing timescale architecture, suggesting that strong inhibitory signaling underlies a flexible WM network.</p>]]></description></item><item><title>mhagiwara/100-nlp-papers</title><link>https://blog.emecas.net/posts/2020-09-06-mhagiwara-100-nlp-papers/</link><pubDate>Sun, 06 Sep 2020 19:41:57 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-06-mhagiwara-100-nlp-papers/</guid><description><![CDATA[<p>mhagiwara/100-nlp-papers<br>
-100 Must-Read NLP Papers<br>
-Repository by mhagiwara, created in 2017, with 3,849 stars and 561 forks. Starred on 2020-09-06.<br>
-Homepage: <a href="http://masatohagiwara.net/100-nlp-papers/" target="_blank" rel="noopener noreffer ">http://masatohagiwara.net/100-nlp-papers/</a><br>
-<a href="https://github.com/mhagiwara/100-nlp-papers" target="_blank" rel="noopener noreffer ">https://github.com/mhagiwara/100-nlp-papers</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2020-09-06: <a href="https://github.com/mhagiwara/100-nlp-papers" target="_blank" rel="noopener noreffer ">mhagiwara/100-nlp-papers</a>.</em></p>]]></description></item><item><title>papers-we-love/papers-we-love</title><link>https://blog.emecas.net/posts/2020-03-29-papers-we-love-papers-we-love/</link><pubDate>Sun, 29 Mar 2020 20:30:33 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-03-29-papers-we-love-papers-we-love/</guid><description><![CDATA[<p>papers-we-love/papers-we-love</p>
+<p>Cortical neurons process information on multiple timescales, and areas important for working memory (WM) contain neurons capable of integrating information over a long timescale. However, the underlying mechanisms for the emergence of neuronal timescales stable enough to support WM are unclear. By analyzing a spiking recurrent neural network model trained on a WM task and activity of single neurons in the primate prefrontal cortex, we show that the temporal properties of our model and the neural data are remarkably similar. Dissecting our recurrent neural network model revealed strong inhibitory-to-inhibitory connections underlying a disinhibitory microcircuit as a critical component for long neuronal timescales and WM maintenance. We also found that enhancing inhibitory-to-inhibitory connections led to more stable temporal dynamics and improved task performance. Finally, we show that a network with such microcircuitry can perform other tasks without disrupting its pre-existing timescale architecture, suggesting that strong inhibitory signaling underlies a flexible WM network.</p>]]></description></item><item><title>mhagiwara/100-nlp-papers</title><link>https://blog.emecas.net/posts/2020-09-06-mhagiwara-100-nlp-papers/</link><pubDate>Sun, 06 Sep 2020 19:41:57 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-06-mhagiwara-100-nlp-papers/</guid><description><![CDATA[<p>mhagiwara/100-nlp-papers</p>
+<p>100 Must-Read NLP Papers</p>
+<p>Compiled by Masato Hagiwara from the answers to a question he asked on Quora, the list is meant for students and researchers in natural language processing, and he says it is neither complete nor objective (its README).<br>
+Its 12 categories, 82 papers in all, the number of papers in each (its README):<br>
+▸ Machine Learning: 7<br>
+▸ Neural Models: 9<br>
+▸ Clustering &amp; Word/Sentence Embeddings: 8<br>
+▸ Topic Models: 2<br>
+▸ Language Modeling: 8<br>
+▸ Segmentation, Tagging, Parsing: 10<br>
+▸ Sequential Labeling &amp; Information Extraction: 6<br>
+▸ Machine Translation &amp; Transliteration, Sequence-to-Sequence Models: 18<br>
+▸ Coreference Resolution: 2<br>
+▸ Automatic Text Summarization: 6<br>
+▸ Question Answering and Machine Comprehension: 2<br>
+▸ Generation, Reinforcement Learning: 4</p>]]></description></item><item><title>papers-we-love/papers-we-love</title><link>https://blog.emecas.net/posts/2020-03-29-papers-we-love-papers-we-love/</link><pubDate>Sun, 29 Mar 2020 20:30:33 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-03-29-papers-we-love-papers-we-love/</guid><description><![CDATA[<p>papers-we-love/papers-we-love</p>
 <p><a class="note-image note-image-logo" href="http://paperswelove.org/" title="http://paperswelove.org/"></a></p>
 <p>Papers from the computer science community to read and discuss.</p>
 <p>Papers We Love is a community that reads and discusses academic computer science papers; the repository is its directory of good papers, hosted when licenses allow and linked otherwise, and local chapters meet to discuss them (its README).</p>

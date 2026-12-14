@@ -80,9 +80,10 @@ Standard for Learning Metadata</p>
 This standard intentionally builds on the IEEE 1484.12.1 standard but is explorative to new learning paradigms and modern technology practices.<br>
 This standard will specify a conceptual data schema that defines the structure of a metadata instance.<br>
 This conceptual data schema specifies the data elements which compose a metadata instance for multiple learning types.<br>
-This standard does not define how a learning technology system implements the data schema.</p>]]></description></item><item><title>soulmachine/machine-learning-cheat-sheet</title><link>https://blog.emecas.net/posts/2020-11-10-soulmachine-machine-learning-cheat-sheet/</link><pubDate>Tue, 10 Nov 2020 17:54:15 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-11-10-soulmachine-machine-learning-cheat-sheet/</guid><description><![CDATA[<p>soulmachine/machine-learning-cheat-sheet<br>
-Classical equations and diagrams in machine learning<br>
-TeX repository by soulmachine, created in 2013, with 8,044 stars and 1,325 forks. Starred on 2020-11-10.<br>
+This standard does not define how a learning technology system implements the data schema.</p>]]></description></item><item><title>soulmachine/machine-learning-cheat-sheet</title><link>https://blog.emecas.net/posts/2020-11-10-soulmachine-machine-learning-cheat-sheet/</link><pubDate>Tue, 10 Nov 2020 17:54:15 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-11-10-soulmachine-machine-learning-cheat-sheet/</guid><description><![CDATA[<p>soulmachine/machine-learning-cheat-sheet</p>
+<p>Classical equations and diagrams in machine learning</p>
+<p>Classical equations and diagrams of machine learning in one PDF, for quick recall or preparing a job interview, compiled from LaTeX (its README).</p>
+<p>TeX repository by soulmachine, created in 2013, with 8,044 stars and 1,325 forks. Starred on 2020-11-10.<br>
 Homepage: <a href="http://soulmachine.me" target="_blank" rel="noopener noreffer ">http://soulmachine.me</a><br>
 <a href="https://github.com/soulmachine/machine-learning-cheat-sheet" target="_blank" rel="noopener noreffer ">https://github.com/soulmachine/machine-learning-cheat-sheet</a></p>
 <hr>

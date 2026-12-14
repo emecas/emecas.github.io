@@ -30,14 +30,16 @@ ref: <a href="https://stackoverflow.com/a/67207195" target="_blank" rel="noopene
 Huayra GNU/Linux es el primer sistema operativo libre desarrollado por el Estado Nacional que incluye una selección de software ideal para el trabajo en clase y mucho más. Con un escritorio liviano y ágil, realiza un uso óptimo de recursos y es seguro, sin necesidad de antivirus.</p>
 <p>FAQs: <a href="https://huayra.educar.gob.ar/preguntas-frecuentes/" target="_blank" rel="noopener noreffer ">https://huayra.educar.gob.ar/preguntas-frecuentes/</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/b33b8942347c37abde8642c3da2d27727e2225ea" target="_blank" rel="noopener noreffer "><code>b33b894</code></a> in My-Notes.</em></p>]]></description></item><item><title>happynear/caffe-windows</title><link>https://blog.emecas.net/posts/2020-11-01-happynear-caffe-windows/</link><pubDate>Sun, 01 Nov 2020 01:19:56 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-11-01-happynear-caffe-windows/</guid><description><![CDATA[<p>happynear/caffe-windows<br>
-Configure Caffe in one hour for Windows users.<br>
-C++ repository by happynear, created in 2015, with 1,310 stars and 637 forks. Starred on 2020-11-01.<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/b33b8942347c37abde8642c3da2d27727e2225ea" target="_blank" rel="noopener noreffer "><code>b33b894</code></a> in My-Notes.</em></p>]]></description></item><item><title>happynear/caffe-windows</title><link>https://blog.emecas.net/posts/2020-11-01-happynear-caffe-windows/</link><pubDate>Sun, 01 Nov 2020 01:19:56 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-11-01-happynear-caffe-windows/</guid><description><![CDATA[<p>happynear/caffe-windows</p>
+<p>Configure Caffe in one hour for Windows users.</p>
+<p>Caffe, the deep learning framework from Berkeley AI Research, set up for Windows with Visual Studio 2015, CUDA 9.0 and prepackaged third-party libraries (its README). Caffe itself is another star: <a href="https://github.com/BVLC/caffe" target="_blank" rel="noopener noreffer ">https://github.com/BVLC/caffe</a> <a class="star-note-link" href="/posts/2016-07-05-bvlc-caffe/" title="BVLC/caffe: my star note">★&nbsp;star&nbsp;note</a>.</p>
+<p>C++ repository by happynear, created in 2015, with 1,310 stars and 637 forks. Starred on 2020-11-01.<br>
 <a href="https://github.com/happynear/caffe-windows" target="_blank" rel="noopener noreffer ">https://github.com/happynear/caffe-windows</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-11-01: <a href="https://github.com/happynear/caffe-windows" target="_blank" rel="noopener noreffer ">happynear/caffe-windows</a>.</em></p>]]></description></item><item><title>msys2/msys2</title><link>https://blog.emecas.net/posts/2020-10-24-msys2-msys2/</link><pubDate>Sat, 24 Oct 2020 11:17:42 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-24-msys2-msys2/</guid><description><![CDATA[<p>msys2/msys2<br>
-A software distro and building platform for Windows<br>
-Repository by msys2, created in 2017, with 1,843 stars and 141 forks. Starred on 2020-10-24.<br>
+<p><em>Source: starred on GitHub on 2020-11-01: <a href="https://github.com/happynear/caffe-windows" target="_blank" rel="noopener noreffer ">happynear/caffe-windows</a>.</em></p>]]></description></item><item><title>msys2/msys2</title><link>https://blog.emecas.net/posts/2020-10-24-msys2-msys2/</link><pubDate>Sat, 24 Oct 2020 11:17:42 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-24-msys2-msys2/</guid><description><![CDATA[<p>msys2/msys2</p>
+<p>A software distro and building platform for Windows</p>
+<p>MSYS2&rsquo;s GitHub homepage: users start on its website, and developers find the MINGW and MSYS package repositories on the organization&rsquo;s page (its README).</p>
+<p>Repository by msys2, created in 2017, with 1,843 stars and 141 forks. Starred on 2020-10-24.<br>
 <a href="https://github.com/msys2/msys2" target="_blank" rel="noopener noreffer ">https://github.com/msys2/msys2</a></p>
 <hr>
 <p><em>Source: starred on GitHub on 2020-10-24: <a href="https://github.com/msys2/msys2" target="_blank" rel="noopener noreffer ">msys2/msys2</a>.</em></p>]]></description></item><item><title>FabOS</title><link>https://blog.emecas.net/posts/2020-10-20-fabos/</link><pubDate>Tue, 20 Oct 2020 13:41:18 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-20-fabos/</guid><description><![CDATA[<p>FabOS<br>
@@ -45,9 +47,10 @@ Repository by msys2, created in 2017, with 1,843 stars and 141 forks. Starred on
 open, distributed, real-time capable and secure operating system for production.</p>
 <p>FabOS is the IT backbone for the versatile automation of the factory of the future and the foundation of an ecosystem for data-driven services and AI applications.<br>
 German companies can benefit from their deep domain knowledge and experience of industrial products, complex and high-quality manufacturing processes, and versatile and highly networked production systems (Internet of Things, Industry 4.0).<br>
-This strong industrial competence is essential to develop AI solutions for industrial applications and to drive AI technology beyond the state of the art.</p>]]></description></item><item><title>sdaschner/dotfiles</title><link>https://blog.emecas.net/posts/2020-10-13-sdaschner-dotfiles/</link><pubDate>Tue, 13 Oct 2020 23:14:33 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-13-sdaschner-dotfiles/</guid><description><![CDATA[<p>sdaschner/dotfiles<br>
-Dotfiles<br>
-Shell repository by sdaschner, created in 2015, with 296 stars and 63 forks. License: Apache-2.0. Starred on 2020-10-13.<br>
+This strong industrial competence is essential to develop AI solutions for industrial applications and to drive AI technology beyond the state of the art.</p>]]></description></item><item><title>sdaschner/dotfiles</title><link>https://blog.emecas.net/posts/2020-10-13-sdaschner-dotfiles/</link><pubDate>Tue, 13 Oct 2020 23:14:33 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-13-sdaschner-dotfiles/</guid><description><![CDATA[<p>sdaschner/dotfiles</p>
+<p>Dotfiles</p>
+<p>Sebastian Daschner&rsquo;s dotfiles, with scripts, examples from his developer productivity courses, his Ultimate Hacking Keyboard configuration and IntelliJ live templates (its README).</p>
+<p>Shell repository by sdaschner, created in 2015, with 296 stars and 63 forks. License: Apache-2.0. Starred on 2020-10-13.<br>
 <a href="https://github.com/sdaschner/dotfiles" target="_blank" rel="noopener noreffer ">https://github.com/sdaschner/dotfiles</a></p>
 <hr>
 <p><em>Source: starred on GitHub on 2020-10-13: <a href="https://github.com/sdaschner/dotfiles" target="_blank" rel="noopener noreffer ">sdaschner/dotfiles</a>.</em></p>]]></description></item></channel></rss>

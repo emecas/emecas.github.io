@@ -4,14 +4,15 @@ Python repository by khoj-ai, created in 2021, with 38,104 stars and 2,543 forks
 Homepage: <a href="https://khoj.dev" target="_blank" rel="noopener noreffer ">https://khoj.dev</a><br>
 <a href="https://github.com/khoj-ai/khoj" target="_blank" rel="noopener noreffer ">https://github.com/khoj-ai/khoj</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2024-05-27: <a href="https://github.com/khoj-ai/khoj" target="_blank" rel="noopener noreffer ">khoj-ai/khoj</a>.</em></p>]]></description></item><item><title>CorentinJ/Real-Time-Voice-Cloning</title><link>https://blog.emecas.net/posts/2020-10-13-corentinj-real-time-voice-cloning/</link><pubDate>Tue, 13 Oct 2020 04:12:14 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-13-corentinj-real-time-voice-cloning/</guid><description><![CDATA[<p>CorentinJ/Real-Time-Voice-Cloning<br>
-Clone a voice in 5 seconds to generate arbitrary speech in real-time<br>
-Python repository by CorentinJ, created in 2019, with 60,238 stars and 9,381 forks. Starred on 2020-10-13.<br>
-<a href="https://github.com/CorentinJ/Real-Time-Voice-Cloning" target="_blank" rel="noopener noreffer ">https://github.com/CorentinJ/Real-Time-Voice-Cloning</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2020-10-13: <a href="https://github.com/CorentinJ/Real-Time-Voice-Cloning" target="_blank" rel="noopener noreffer ">CorentinJ/Real-Time-Voice-Cloning</a>.</em></p>]]></description></item><item><title>leangen/graphql-spqr</title><link>https://blog.emecas.net/posts/2020-08-14-leangen-graphql-spqr/</link><pubDate>Fri, 14 Aug 2020 03:45:59 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-08-14-leangen-graphql-spqr/</guid><description><![CDATA[<p>leangen/graphql-spqr<br>
-Build a GraphQL service in seconds<br>
-Java repository by leangen, created in 2016, with 1,105 stars and 182 forks. License: Apache-2.0. Starred on 2020-08-14.<br>
+<p><em>Source: starred on GitHub on 2024-05-27: <a href="https://github.com/khoj-ai/khoj" target="_blank" rel="noopener noreffer ">khoj-ai/khoj</a>.</em></p>]]></description></item><item><title>CorentinJ/Real-Time-Voice-Cloning</title><link>https://blog.emecas.net/posts/2020-10-13-corentinj-real-time-voice-cloning/</link><pubDate>Tue, 13 Oct 2020 04:12:14 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-13-corentinj-real-time-voice-cloning/</guid><description><![CDATA[<p>CorentinJ/Real-Time-Voice-Cloning</p>
+<p>Clone a voice in 5 seconds to generate arbitrary speech in real-time</p>
+<p>Its author&rsquo;s master&rsquo;s thesis: an implementation of SV2TTS, which builds a digital representation of a voice from a few seconds of audio and then generates any text with it, with a vocoder that works in real time (its README).</p>
+<p>Python repository by CorentinJ, created in 2019, with 60,238 stars and 9,381 forks. Starred on 2020-10-13.<br>
+<a href="https://github.com/CorentinJ/Real-Time-Voice-Cloning" target="_blank" rel="noopener noreffer ">https://github.com/CorentinJ/Real-Time-Voice-Cloning</a></p>]]></description></item><item><title>leangen/graphql-spqr</title><link>https://blog.emecas.net/posts/2020-08-14-leangen-graphql-spqr/</link><pubDate>Fri, 14 Aug 2020 03:45:59 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-08-14-leangen-graphql-spqr/</guid><description><![CDATA[<p>leangen/graphql-spqr</p>
+<p><a class="note-image note-image-logo" href="https://github.com/leangen/graphql-spqr" title="https://github.com/leangen/graphql-spqr"></a></p>
+<p>Build a GraphQL service in seconds</p>
+<p>GraphQL SPQR, pronounced &ldquo;speaker&rdquo;, generates a GraphQL schema from your Java code, with minimal setup and a Spring Boot starter (its README).</p>
+<p>Java repository by leangen, created in 2016, with 1,105 stars and 182 forks. License: Apache-2.0. Starred on 2020-08-14.<br>
 <a href="https://github.com/leangen/graphql-spqr" target="_blank" rel="noopener noreffer ">https://github.com/leangen/graphql-spqr</a></p>
 <hr>
 <p><em>Source: starred on GitHub on 2020-08-14: <a href="https://github.com/leangen/graphql-spqr" target="_blank" rel="noopener noreffer ">leangen/graphql-spqr</a>.</em></p>]]></description></item><item><title>simdjson/simdjson</title><link>https://blog.emecas.net/posts/2020-04-27-simdjson-simdjson/</link><pubDate>Mon, 27 Apr 2020 13:46:34 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-04-27-simdjson-simdjson/</guid><description><![CDATA[<p>simdjson/simdjson</p>

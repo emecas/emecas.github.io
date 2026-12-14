@@ -24,12 +24,12 @@ Automate almost anything with automation events using straight lines, ramps and 
 <p>Audio plugins<br>
 Complete support for LV2 and VST2, with experimental support for VST3, AU, SFZ and SF2.</p>
 <p>Multi-backend support<br>
-Fully JACK aware, including support for PipeWire, JACK transport, ALSA, PulseAudio, WASAPI, Windows MME, CoreMidi and CoreAudio.</p>]]></description></item><item><title>GitSquared/edex-ui</title><link>https://blog.emecas.net/posts/2020-07-08-gitsquared-edex-ui/</link><pubDate>Wed, 08 Jul 2020 01:52:20 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-07-08-gitsquared-edex-ui/</guid><description><![CDATA[<p>GitSquared/edex-ui<br>
-A cross-platform, customizable science fiction terminal emulator with advanced monitoring &amp; touchscreen support.<br>
-JavaScript repository by GitSquared, created in 2017, with 45,039 stars and 3,227 forks. License: GPL-3.0. Archived by its owner. Starred on 2020-07-08.<br>
-<a href="https://github.com/GitSquared/edex-ui" target="_blank" rel="noopener noreffer ">https://github.com/GitSquared/edex-ui</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2020-07-08: <a href="https://github.com/GitSquared/edex-ui" target="_blank" rel="noopener noreffer ">GitSquared/edex-ui</a>.</em></p>]]></description></item><item><title>SmartBear/soapui</title><link>https://blog.emecas.net/posts/2020-06-23-smartbear-soapui/</link><pubDate>Tue, 23 Jun 2020 13:44:26 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-06-23-smartbear-soapui/</guid><description><![CDATA[<p>SmartBear/soapui</p>
+Fully JACK aware, including support for PipeWire, JACK transport, ALSA, PulseAudio, WASAPI, Windows MME, CoreMidi and CoreAudio.</p>]]></description></item><item><title>GitSquared/edex-ui</title><link>https://blog.emecas.net/posts/2020-07-08-gitsquared-edex-ui/</link><pubDate>Wed, 08 Jul 2020 01:52:20 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-07-08-gitsquared-edex-ui/</guid><description><![CDATA[<p>GitSquared/edex-ui</p>
+<p><a class="note-image note-image-logo" href="https://github.com/GitSquared/edex-ui" title="https://github.com/GitSquared/edex-ui"></a></p>
+<p>A cross-platform, customizable science fiction terminal emulator with advanced monitoring &amp; touchscreen support.</p>
+<p>A fullscreen terminal emulator and system monitor that looks like a science-fiction interface, inspired by the effects of TRON Legacy. The project was archived on 18 October 2021 (its README).</p>
+<p>JavaScript repository by GitSquared, created in 2017, with 45,039 stars and 3,227 forks. License: GPL-3.0. Archived by its owner. Starred on 2020-07-08.<br>
+<a href="https://github.com/GitSquared/edex-ui" target="_blank" rel="noopener noreffer ">https://github.com/GitSquared/edex-ui</a></p>]]></description></item><item><title>SmartBear/soapui</title><link>https://blog.emecas.net/posts/2020-06-23-smartbear-soapui/</link><pubDate>Tue, 23 Jun 2020 13:44:26 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-06-23-smartbear-soapui/</guid><description><![CDATA[<p>SmartBear/soapui</p>
 <p><a class="note-image note-image-logo" href="http://www.soapui.org" title="http://www.soapui.org"></a></p>
 <p>SoapUI is a free and open source cross-platform functional testing solution for APIs and web services.</p>
 <p>Built with Maven on OpenJDK 17, the repository holds the core module, system tests, installers, and a Maven plugin for running SoapUI tests in continuous integration such as Jenkins (its README).</p>

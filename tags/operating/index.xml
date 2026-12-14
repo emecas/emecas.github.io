@@ -3,13 +3,13 @@
 <p>Issue #203 in emecas/commitit, open, opened on 2025-12-05.<br>
 <a href="https://github.com/emecas/commitit/issues/203" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/203</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/203" target="_blank" rel="noopener noreffer ">#203</a> in emecas/commitit, opened on 2025-12-05.</em></p>]]></description></item><item><title>commaai/openpilot</title><link>https://blog.emecas.net/posts/2020-10-26-commaai-openpilot/</link><pubDate>Mon, 26 Oct 2020 07:20:53 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-26-commaai-openpilot/</guid><description><![CDATA[<p>commaai/openpilot<br>
-openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.<br>
-Python repository by commaai, created in 2016, with 64,105 stars and 11,390 forks. License: MIT. Starred on 2020-10-26.<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/203" target="_blank" rel="noopener noreffer ">#203</a> in emecas/commitit, opened on 2025-12-05.</em></p>]]></description></item><item><title>commaai/openpilot</title><link>https://blog.emecas.net/posts/2020-10-26-commaai-openpilot/</link><pubDate>Mon, 26 Oct 2020 07:20:53 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-26-commaai-openpilot/</guid><description><![CDATA[<p>commaai/openpilot</p>
+<p><a class="note-image note-image-logo" href="https://comma.ai/openpilot" title="https://comma.ai/openpilot"></a></p>
+<p>openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.</p>
+<p>Running on a comma device, openpilot upgrades the driver assistance of more than 325 supported cars; the release is installed by entering openpilot.comma.ai as custom software (its README).</p>
+<p>Python repository by commaai, created in 2016, with 64,105 stars and 11,390 forks. License: MIT. Starred on 2020-10-26.<br>
 Homepage: <a href="https://comma.ai/openpilot" target="_blank" rel="noopener noreffer ">https://comma.ai/openpilot</a><br>
-<a href="https://github.com/commaai/openpilot" target="_blank" rel="noopener noreffer ">https://github.com/commaai/openpilot</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2020-10-26: <a href="https://github.com/commaai/openpilot" target="_blank" rel="noopener noreffer ">commaai/openpilot</a>.</em></p>]]></description></item><item><title>SerenityOS/serenity</title><link>https://blog.emecas.net/posts/2020-03-16-serenityos-serenity/</link><pubDate>Mon, 16 Mar 2020 10:20:48 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-03-16-serenityos-serenity/</guid><description><![CDATA[<p>SerenityOS/serenity</p>
+<a href="https://github.com/commaai/openpilot" target="_blank" rel="noopener noreffer ">https://github.com/commaai/openpilot</a></p>]]></description></item><item><title>SerenityOS/serenity</title><link>https://blog.emecas.net/posts/2020-03-16-serenityos-serenity/</link><pubDate>Mon, 16 Mar 2020 10:20:48 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-03-16-serenityos-serenity/</guid><description><![CDATA[<p>SerenityOS/serenity</p>
 <p><a class="note-image note-image-logo" href="https://serenityos.org" title="https://serenityos.org"></a></p>
 <p>The Serenity Operating System 🐞</p>
 <p>A graphical Unix-like operating system for 64-bit x86, Arm and RISC-V computers, &ldquo;a love letter to &rsquo;90s user interfaces&rdquo;: the look of late-1990s productivity software with the power-user reach of late-2000s Unix, with its own kernel, a browser with JavaScript and WebAssembly, and its own system services (its README).</p>

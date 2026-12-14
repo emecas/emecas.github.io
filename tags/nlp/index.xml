@@ -4,15 +4,26 @@
 Optimizing Marketing Campaigns with NLP: A 10-Step Guide</p>
 <p>Here&rsquo;s a 10-step guide on how to optimize your marketing campaigns using NLP, with some necessary assumptions:</p>
 <p>1. Define Campaign Goals &amp; Target Audience: Clearly define your marketing goals (brand awareness, lead generation, sales) and identify your target audience (demographics, interests).</p>
-<p>2. Collect Customer Data: Gather relevant text data from various sources like social media posts, website reviews, surveys, and customer service interactions.</p>]]></description></item><item><title>mhagiwara/100-nlp-papers</title><link>https://blog.emecas.net/posts/2020-09-06-mhagiwara-100-nlp-papers/</link><pubDate>Sun, 06 Sep 2020 19:41:57 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-06-mhagiwara-100-nlp-papers/</guid><description><![CDATA[<p>mhagiwara/100-nlp-papers<br>
-100 Must-Read NLP Papers<br>
-Repository by mhagiwara, created in 2017, with 3,849 stars and 561 forks. Starred on 2020-09-06.<br>
-Homepage: <a href="http://masatohagiwara.net/100-nlp-papers/" target="_blank" rel="noopener noreffer ">http://masatohagiwara.net/100-nlp-papers/</a><br>
-<a href="https://github.com/mhagiwara/100-nlp-papers" target="_blank" rel="noopener noreffer ">https://github.com/mhagiwara/100-nlp-papers</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2020-09-06: <a href="https://github.com/mhagiwara/100-nlp-papers" target="_blank" rel="noopener noreffer ">mhagiwara/100-nlp-papers</a>.</em></p>]]></description></item><item><title>NirantK/awesome-project-ideas</title><link>https://blog.emecas.net/posts/2020-09-06-nirantk-awesome-project-ideas/</link><pubDate>Sun, 06 Sep 2020 19:41:23 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-06-nirantk-awesome-project-ideas/</guid><description><![CDATA[<p>NirantK/awesome-project-ideas<br>
-Curated list of Machine Learning, NLP, Vision, Recommender Systems Project Ideas<br>
-Repository by NirantK, created in 2017, with 9,381 stars and 1,288 forks. License: MIT. Starred on 2020-09-06.<br>
+<p>2. Collect Customer Data: Gather relevant text data from various sources like social media posts, website reviews, surveys, and customer service interactions.</p>]]></description></item><item><title>mhagiwara/100-nlp-papers</title><link>https://blog.emecas.net/posts/2020-09-06-mhagiwara-100-nlp-papers/</link><pubDate>Sun, 06 Sep 2020 19:41:57 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-06-mhagiwara-100-nlp-papers/</guid><description><![CDATA[<p>mhagiwara/100-nlp-papers</p>
+<p>100 Must-Read NLP Papers</p>
+<p>Compiled by Masato Hagiwara from the answers to a question he asked on Quora, the list is meant for students and researchers in natural language processing, and he says it is neither complete nor objective (its README).<br>
+Its 12 categories, 82 papers in all, the number of papers in each (its README):<br>
+▸ Machine Learning: 7<br>
+▸ Neural Models: 9<br>
+▸ Clustering &amp; Word/Sentence Embeddings: 8<br>
+▸ Topic Models: 2<br>
+▸ Language Modeling: 8<br>
+▸ Segmentation, Tagging, Parsing: 10<br>
+▸ Sequential Labeling &amp; Information Extraction: 6<br>
+▸ Machine Translation &amp; Transliteration, Sequence-to-Sequence Models: 18<br>
+▸ Coreference Resolution: 2<br>
+▸ Automatic Text Summarization: 6<br>
+▸ Question Answering and Machine Comprehension: 2<br>
+▸ Generation, Reinforcement Learning: 4</p>]]></description></item><item><title>NirantK/awesome-project-ideas</title><link>https://blog.emecas.net/posts/2020-09-06-nirantk-awesome-project-ideas/</link><pubDate>Sun, 06 Sep 2020 19:41:23 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-06-nirantk-awesome-project-ideas/</guid><description><![CDATA[<p>NirantK/awesome-project-ideas</p>
+<p><a class="note-image note-image-logo" href="http://www.nirantk.com/awesome-project-ideas/" title="http://www.nirantk.com/awesome-project-ideas/"></a></p>
+<p>Curated list of Machine Learning, NLP, Vision, Recommender Systems Project Ideas</p>
+<p>More than 30 project ideas in text, forecasting, recommendation systems and vision, from beginner-friendly to research, with a section on what large language models now make possible (its README).</p>
+<p>Repository by NirantK, created in 2017, with 9,381 stars and 1,288 forks. License: MIT. Starred on 2020-09-06.<br>
 Homepage: <a href="http://www.nirantk.com/awesome-project-ideas/" target="_blank" rel="noopener noreffer ">http://www.nirantk.com/awesome-project-ideas/</a><br>
 <a href="https://github.com/NirantK/awesome-project-ideas" target="_blank" rel="noopener noreffer ">https://github.com/NirantK/awesome-project-ideas</a></p>
 <hr>

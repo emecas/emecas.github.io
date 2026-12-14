@@ -51,39 +51,48 @@ Its table of contents, 31 categories with 773 links in all, the number of links 
 ▸ MLOps Platforms: 32<br>
 ▸ Practices: 27<br>
 ▸ Team Structure: 9<br>
-▸ Fails: 8</p>]]></description></item><item><title>soulmachine/machine-learning-cheat-sheet</title><link>https://blog.emecas.net/posts/2020-11-10-soulmachine-machine-learning-cheat-sheet/</link><pubDate>Tue, 10 Nov 2020 17:54:15 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-11-10-soulmachine-machine-learning-cheat-sheet/</guid><description><![CDATA[<p>soulmachine/machine-learning-cheat-sheet<br>
-Classical equations and diagrams in machine learning<br>
-TeX repository by soulmachine, created in 2013, with 8,044 stars and 1,325 forks. Starred on 2020-11-10.<br>
+▸ Fails: 8</p>]]></description></item><item><title>soulmachine/machine-learning-cheat-sheet</title><link>https://blog.emecas.net/posts/2020-11-10-soulmachine-machine-learning-cheat-sheet/</link><pubDate>Tue, 10 Nov 2020 17:54:15 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-11-10-soulmachine-machine-learning-cheat-sheet/</guid><description><![CDATA[<p>soulmachine/machine-learning-cheat-sheet</p>
+<p>Classical equations and diagrams in machine learning</p>
+<p>Classical equations and diagrams of machine learning in one PDF, for quick recall or preparing a job interview, compiled from LaTeX (its README).</p>
+<p>TeX repository by soulmachine, created in 2013, with 8,044 stars and 1,325 forks. Starred on 2020-11-10.<br>
 Homepage: <a href="http://soulmachine.me" target="_blank" rel="noopener noreffer ">http://soulmachine.me</a><br>
 <a href="https://github.com/soulmachine/machine-learning-cheat-sheet" target="_blank" rel="noopener noreffer ">https://github.com/soulmachine/machine-learning-cheat-sheet</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-11-10: <a href="https://github.com/soulmachine/machine-learning-cheat-sheet" target="_blank" rel="noopener noreffer ">soulmachine/machine-learning-cheat-sheet</a>.</em></p>]]></description></item><item><title>nidhaloff/igel</title><link>https://blog.emecas.net/posts/2020-11-03-nidhaloff-igel/</link><pubDate>Tue, 03 Nov 2020 03:43:10 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-11-03-nidhaloff-igel/</guid><description><![CDATA[<p>nidhaloff/igel<br>
-a delightful machine learning tool that allows you to train, test, and use models without writing code<br>
-Python repository by nidhaloff, created in 2020, with 3,140 stars and 210 forks. License: MIT. Starred on 2020-11-03.<br>
+<p><em>Source: starred on GitHub on 2020-11-10: <a href="https://github.com/soulmachine/machine-learning-cheat-sheet" target="_blank" rel="noopener noreffer ">soulmachine/machine-learning-cheat-sheet</a>.</em></p>]]></description></item><item><title>nidhaloff/igel</title><link>https://blog.emecas.net/posts/2020-11-03-nidhaloff-igel/</link><pubDate>Tue, 03 Nov 2020 03:43:10 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-11-03-nidhaloff-igel/</guid><description><![CDATA[<p>nidhaloff/igel</p>
+<p><a class="note-image note-image-logo" href="https://igel.readthedocs.io/en/latest/" title="https://igel.readthedocs.io/en/latest/"></a></p>
+<p>a delightful machine learning tool that allows you to train, test, and use models without writing code</p>
+<p>igel trains, tests and uses machine learning models from a configuration file and the command line, without writing code, for quick prototypes, proofs of concept and AutoML; a desktop GUI is in the works (its README).</p>
+<p>Python repository by nidhaloff, created in 2020, with 3,140 stars and 210 forks. License: MIT. Starred on 2020-11-03.<br>
 Homepage: <a href="https://igel.readthedocs.io/en/latest/" target="_blank" rel="noopener noreffer ">https://igel.readthedocs.io/en/latest/</a><br>
-<a href="https://github.com/nidhaloff/igel" target="_blank" rel="noopener noreffer ">https://github.com/nidhaloff/igel</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2020-11-03: <a href="https://github.com/nidhaloff/igel" target="_blank" rel="noopener noreffer ">nidhaloff/igel</a>.</em></p>]]></description></item><item><title>oracle/tribuo</title><link>https://blog.emecas.net/posts/2020-09-18-oracle-tribuo/</link><pubDate>Fri, 18 Sep 2020 06:31:30 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-18-oracle-tribuo/</guid><description><![CDATA[<p>oracle/tribuo<br>
-Tribuo - A Java machine learning library<br>
-Java repository by oracle, created in 2020, with 1,416 stars and 196 forks. License: Apache-2.0. Starred on 2020-09-18.<br>
+<a href="https://github.com/nidhaloff/igel" target="_blank" rel="noopener noreffer ">https://github.com/nidhaloff/igel</a></p>]]></description></item><item><title>oracle/tribuo</title><link>https://blog.emecas.net/posts/2020-09-18-oracle-tribuo/</link><pubDate>Fri, 18 Sep 2020 06:31:30 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-18-oracle-tribuo/</guid><description><![CDATA[<p>oracle/tribuo</p>
+<p><a class="note-image note-image-logo" href="https://tribuo.org" title="https://tribuo.org"></a></p>
+<p>Tribuo - A Java machine learning library</p>
+<p>From Oracle Labs, Tribuo does classification, regression, clustering, anomaly detection and multi-label classification, with its own algorithms and wrappers around other libraries behind one interface (its README).</p>
+<p>Java repository by oracle, created in 2020, with 1,416 stars and 196 forks. License: Apache-2.0. Starred on 2020-09-18.<br>
 Homepage: <a href="https://tribuo.org" target="_blank" rel="noopener noreffer ">https://tribuo.org</a><br>
 <a href="https://github.com/oracle/tribuo" target="_blank" rel="noopener noreffer ">https://github.com/oracle/tribuo</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-09-18: <a href="https://github.com/oracle/tribuo" target="_blank" rel="noopener noreffer ">oracle/tribuo</a>.</em></p>]]></description></item><item><title>utmapp/UTM</title><link>https://blog.emecas.net/posts/2020-09-14-utmapp-utm/</link><pubDate>Mon, 14 Sep 2020 12:58:42 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-14-utmapp-utm/</guid><description><![CDATA[<p>utmapp/UTM<br>
-Virtual machines for iOS and macOS<br>
-Swift repository by utmapp, created in 2019, with 36,829 stars and 1,914 forks. License: Apache-2.0. Starred on 2020-09-14.<br>
+<p><em>Source: starred on GitHub on 2020-09-18: <a href="https://github.com/oracle/tribuo" target="_blank" rel="noopener noreffer ">oracle/tribuo</a>.</em></p>]]></description></item><item><title>utmapp/UTM</title><link>https://blog.emecas.net/posts/2020-09-14-utmapp-utm/</link><pubDate>Mon, 14 Sep 2020 12:58:42 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-14-utmapp-utm/</guid><description><![CDATA[<p>utmapp/UTM</p>
+<p><a class="note-image note-image-logo" href="https://getutm.app" title="https://getutm.app"></a></p>
+<p>Virtual machines for iOS and macOS</p>
+<p>Based on QEMU, UTM runs Windows, Linux and more on a Mac, iPhone or iPad, emulating more than 30 processors, among them x86_64, ARM64 and RISC-V (its README).</p>
+<p>Swift repository by utmapp, created in 2019, with 36,829 stars and 1,914 forks. License: Apache-2.0. Starred on 2020-09-14.<br>
 Homepage: <a href="https://getutm.app" target="_blank" rel="noopener noreffer ">https://getutm.app</a><br>
 <a href="https://github.com/utmapp/UTM" target="_blank" rel="noopener noreffer ">https://github.com/utmapp/UTM</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-09-14: <a href="https://github.com/utmapp/UTM" target="_blank" rel="noopener noreffer ">utmapp/UTM</a>.</em></p>]]></description></item><item><title>NirantK/awesome-project-ideas</title><link>https://blog.emecas.net/posts/2020-09-06-nirantk-awesome-project-ideas/</link><pubDate>Sun, 06 Sep 2020 19:41:23 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-06-nirantk-awesome-project-ideas/</guid><description><![CDATA[<p>NirantK/awesome-project-ideas<br>
-Curated list of Machine Learning, NLP, Vision, Recommender Systems Project Ideas<br>
-Repository by NirantK, created in 2017, with 9,381 stars and 1,288 forks. License: MIT. Starred on 2020-09-06.<br>
+<p><em>Source: starred on GitHub on 2020-09-14: <a href="https://github.com/utmapp/UTM" target="_blank" rel="noopener noreffer ">utmapp/UTM</a>.</em></p>]]></description></item><item><title>NirantK/awesome-project-ideas</title><link>https://blog.emecas.net/posts/2020-09-06-nirantk-awesome-project-ideas/</link><pubDate>Sun, 06 Sep 2020 19:41:23 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-06-nirantk-awesome-project-ideas/</guid><description><![CDATA[<p>NirantK/awesome-project-ideas</p>
+<p><a class="note-image note-image-logo" href="http://www.nirantk.com/awesome-project-ideas/" title="http://www.nirantk.com/awesome-project-ideas/"></a></p>
+<p>Curated list of Machine Learning, NLP, Vision, Recommender Systems Project Ideas</p>
+<p>More than 30 project ideas in text, forecasting, recommendation systems and vision, from beginner-friendly to research, with a section on what large language models now make possible (its README).</p>
+<p>Repository by NirantK, created in 2017, with 9,381 stars and 1,288 forks. License: MIT. Starred on 2020-09-06.<br>
 Homepage: <a href="http://www.nirantk.com/awesome-project-ideas/" target="_blank" rel="noopener noreffer ">http://www.nirantk.com/awesome-project-ideas/</a><br>
 <a href="https://github.com/NirantK/awesome-project-ideas" target="_blank" rel="noopener noreffer ">https://github.com/NirantK/awesome-project-ideas</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-09-06: <a href="https://github.com/NirantK/awesome-project-ideas" target="_blank" rel="noopener noreffer ">NirantK/awesome-project-ideas</a>.</em></p>]]></description></item><item><title>gorgonia/gorgonia</title><link>https://blog.emecas.net/posts/2020-09-05-gorgonia-gorgonia/</link><pubDate>Sat, 05 Sep 2020 23:22:45 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-05-gorgonia-gorgonia/</guid><description><![CDATA[<p>gorgonia/gorgonia<br>
-Gorgonia is a library that helps facilitate machine learning in Go.<br>
-Go repository by gorgonia, created in 2016, with 5,927 stars and 450 forks. License: Apache-2.0. Starred on 2020-09-05.<br>
+<p><em>Source: starred on GitHub on 2020-09-06: <a href="https://github.com/NirantK/awesome-project-ideas" target="_blank" rel="noopener noreffer ">NirantK/awesome-project-ideas</a>.</em></p>]]></description></item><item><title>gorgonia/gorgonia</title><link>https://blog.emecas.net/posts/2020-09-05-gorgonia-gorgonia/</link><pubDate>Sat, 05 Sep 2020 23:22:45 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-05-gorgonia-gorgonia/</guid><description><![CDATA[<p>gorgonia/gorgonia</p>
+<p><a class="note-image note-image-logo" href="https://gorgonia.org/" title="https://gorgonia.org/"></a></p>
+<p>Gorgonia is a library that helps facilitate machine learning in Go.</p>
+<p>Like Theano or TensorFlow, Gorgonia writes and evaluates equations on multidimensional arrays, with automatic and symbolic differentiation and gradient descent, low-level like Theano but aiming as high as TensorFlow (its README).</p>
+<p>Go repository by gorgonia, created in 2016, with 5,927 stars and 450 forks. License: Apache-2.0. Starred on 2020-09-05.<br>
 Homepage: <a href="https://gorgonia.org/" target="_blank" rel="noopener noreffer ">https://gorgonia.org/</a><br>
 <a href="https://github.com/gorgonia/gorgonia" target="_blank" rel="noopener noreffer ">https://github.com/gorgonia/gorgonia</a></p>
 <hr>

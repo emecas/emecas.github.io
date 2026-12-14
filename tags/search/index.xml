@@ -23,9 +23,11 @@ Java repository by datastax, created in 2023, with 1,759 stars and 166 forks. Li
 Homepage: <a href="https://datastax.github.io/jvector/" target="_blank" rel="noopener noreffer ">https://datastax.github.io/jvector/</a><br>
 <a href="https://github.com/datastax/jvector" target="_blank" rel="noopener noreffer ">https://github.com/datastax/jvector</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2024-06-09: <a href="https://github.com/datastax/jvector" target="_blank" rel="noopener noreffer ">datastax/jvector</a>.</em></p>]]></description></item><item><title>arXiv/arxiv-search</title><link>https://blog.emecas.net/posts/2020-08-17-arxiv-arxiv-search/</link><pubDate>Mon, 17 Aug 2020 16:52:23 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-08-17-arxiv-arxiv-search/</guid><description><![CDATA[<p>arXiv/arxiv-search<br>
-arXiv Search UI &amp; APIs<br>
-Python repository by arXiv, created in 2017, with 165 stars and 26 forks. Starred on 2020-08-17.<br>
+<p><em>Source: starred on GitHub on 2024-06-09: <a href="https://github.com/datastax/jvector" target="_blank" rel="noopener noreffer ">datastax/jvector</a>.</em></p>]]></description></item><item><title>arXiv/arxiv-search</title><link>https://blog.emecas.net/posts/2020-08-17-arxiv-arxiv-search/</link><pubDate>Mon, 17 Aug 2020 16:52:23 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-08-17-arxiv-arxiv-search/</guid><description><![CDATA[<p>arXiv/arxiv-search</p>
+<p><a class="note-image note-image-logo" href="https://github.com/arXiv/arxiv-search" title="https://github.com/arXiv/arxiv-search"></a></p>
+<p>arXiv Search UI &amp; APIs</p>
+<p>The search interface and APIs of arXiv, backed by Elasticsearch, with scripts to create and populate the search index (its README).</p>
+<p>Python repository by arXiv, created in 2017, with 165 stars and 26 forks. Starred on 2020-08-17.<br>
 Homepage: <a href="https://arxiv.github.io/arxiv-search/" target="_blank" rel="noopener noreffer ">https://arxiv.github.io/arxiv-search/</a><br>
 <a href="https://github.com/arXiv/arxiv-search" target="_blank" rel="noopener noreffer ">https://github.com/arXiv/arxiv-search</a></p>
 <hr>

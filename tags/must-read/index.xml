@@ -1,7 +1,16 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Must-Read - Tag - My Notes</title><link>https://blog.emecas.net/tags/must-read/</link><description>Must-Read - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 06 Sep 2020 19:41:57 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/must-read/" rel="self" type="application/rss+xml"/><item><title>mhagiwara/100-nlp-papers</title><link>https://blog.emecas.net/posts/2020-09-06-mhagiwara-100-nlp-papers/</link><pubDate>Sun, 06 Sep 2020 19:41:57 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-06-mhagiwara-100-nlp-papers/</guid><description><![CDATA[<p>mhagiwara/100-nlp-papers<br>
-100 Must-Read NLP Papers<br>
-Repository by mhagiwara, created in 2017, with 3,849 stars and 561 forks. Starred on 2020-09-06.<br>
-Homepage: <a href="http://masatohagiwara.net/100-nlp-papers/" target="_blank" rel="noopener noreffer ">http://masatohagiwara.net/100-nlp-papers/</a><br>
-<a href="https://github.com/mhagiwara/100-nlp-papers" target="_blank" rel="noopener noreffer ">https://github.com/mhagiwara/100-nlp-papers</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2020-09-06: <a href="https://github.com/mhagiwara/100-nlp-papers" target="_blank" rel="noopener noreffer ">mhagiwara/100-nlp-papers</a>.</em></p>]]></description></item></channel></rss>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Must-Read - Tag - My Notes</title><link>https://blog.emecas.net/tags/must-read/</link><description>Must-Read - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 06 Sep 2020 19:41:57 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/must-read/" rel="self" type="application/rss+xml"/><item><title>mhagiwara/100-nlp-papers</title><link>https://blog.emecas.net/posts/2020-09-06-mhagiwara-100-nlp-papers/</link><pubDate>Sun, 06 Sep 2020 19:41:57 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-06-mhagiwara-100-nlp-papers/</guid><description><![CDATA[<p>mhagiwara/100-nlp-papers</p>
+<p>100 Must-Read NLP Papers</p>
+<p>Compiled by Masato Hagiwara from the answers to a question he asked on Quora, the list is meant for students and researchers in natural language processing, and he says it is neither complete nor objective (its README).<br>
+Its 12 categories, 82 papers in all, the number of papers in each (its README):<br>
+▸ Machine Learning: 7<br>
+▸ Neural Models: 9<br>
+▸ Clustering &amp; Word/Sentence Embeddings: 8<br>
+▸ Topic Models: 2<br>
+▸ Language Modeling: 8<br>
+▸ Segmentation, Tagging, Parsing: 10<br>
+▸ Sequential Labeling &amp; Information Extraction: 6<br>
+▸ Machine Translation &amp; Transliteration, Sequence-to-Sequence Models: 18<br>
+▸ Coreference Resolution: 2<br>
+▸ Automatic Text Summarization: 6<br>
+▸ Question Answering and Machine Comprehension: 2<br>
+▸ Generation, Reinforcement Learning: 4</p>]]></description></item></channel></rss>

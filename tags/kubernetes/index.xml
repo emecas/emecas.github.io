@@ -37,20 +37,25 @@ Java native API Gateway for service proxy, protocol conversion and API governanc
 <p>Issue #66 in emecas/commitit, open, opened on 2020-11-07.<br>
 <a href="https://github.com/emecas/commitit/issues/66" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/66</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/66" target="_blank" rel="noopener noreffer ">#66</a> in emecas/commitit, opened on 2020-11-07.</em></p>]]></description></item><item><title>apache/camel-k</title><link>https://blog.emecas.net/posts/2020-10-13-apache-camel-k/</link><pubDate>Tue, 13 Oct 2020 16:12:50 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-13-apache-camel-k/</guid><description><![CDATA[<p>apache/camel-k<br>
-Apache Camel K is a lightweight integration platform, born on Kubernetes, with serverless superpowers<br>
-Go repository by apache, created in 2018, with 937 stars and 414 forks. License: Apache-2.0. Starred on 2020-10-13.<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/66" target="_blank" rel="noopener noreffer ">#66</a> in emecas/commitit, opened on 2020-11-07.</em></p>]]></description></item><item><title>apache/camel-k</title><link>https://blog.emecas.net/posts/2020-10-13-apache-camel-k/</link><pubDate>Tue, 13 Oct 2020 16:12:50 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-13-apache-camel-k/</guid><description><![CDATA[<p>apache/camel-k</p>
+<p><a class="note-image note-image-logo" href="https://camel.apache.org/camel-k" title="https://camel.apache.org/camel-k"></a></p>
+<p>Apache Camel K is a lightweight integration platform, born on Kubernetes, with serverless superpowers</p>
+<p>Built from Apache Camel, Camel K runs integration code written in Camel&rsquo;s DSL directly on any Kubernetes cluster, made for serverless and microservice architectures (its README).</p>
+<p>Go repository by apache, created in 2018, with 937 stars and 414 forks. License: Apache-2.0. Starred on 2020-10-13.<br>
 Homepage: <a href="https://camel.apache.org/camel-k" target="_blank" rel="noopener noreffer ">https://camel.apache.org/camel-k</a><br>
 <a href="https://github.com/apache/camel-k" target="_blank" rel="noopener noreffer ">https://github.com/apache/camel-k</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-10-13: <a href="https://github.com/apache/camel-k" target="_blank" rel="noopener noreffer ">apache/camel-k</a>.</em></p>]]></description></item><item><title>redhat-appdev-practice/j4k-vertx-demo</title><link>https://blog.emecas.net/posts/2020-10-13-redhat-appdev-practice-j4k-vertx-demo/</link><pubDate>Tue, 13 Oct 2020 15:42:45 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-13-redhat-appdev-practice-j4k-vertx-demo/</guid><description><![CDATA[<p>redhat-appdev-practice/j4k-vertx-demo<br>
-A Demonstration Of Vert.x ClusterIng And Kubernetes Superpowers<br>
-JavaScript repository by redhat-appdev-practice, created in 2020, with 10 stars and 2 forks. Starred on 2020-10-13.<br>
+<p><em>Source: starred on GitHub on 2020-10-13: <a href="https://github.com/apache/camel-k" target="_blank" rel="noopener noreffer ">apache/camel-k</a>.</em></p>]]></description></item><item><title>redhat-appdev-practice/j4k-vertx-demo</title><link>https://blog.emecas.net/posts/2020-10-13-redhat-appdev-practice-j4k-vertx-demo/</link><pubDate>Tue, 13 Oct 2020 15:42:45 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-13-redhat-appdev-practice-j4k-vertx-demo/</guid><description><![CDATA[<p>redhat-appdev-practice/j4k-vertx-demo</p>
+<p>A Demonstration Of Vert.x ClusterIng And Kubernetes Superpowers</p>
+<p>A demo, in stages, of Vert.x on Kubernetes: a reactive application, its cluster manager sharing state between instances, and a clustered HTTP session store (its README).</p>
+<p>JavaScript repository by redhat-appdev-practice, created in 2020, with 10 stars and 2 forks. Starred on 2020-10-13.<br>
 <a href="https://github.com/redhat-appdev-practice/j4k-vertx-demo" target="_blank" rel="noopener noreffer ">https://github.com/redhat-appdev-practice/j4k-vertx-demo</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-10-13: <a href="https://github.com/redhat-appdev-practice/j4k-vertx-demo" target="_blank" rel="noopener noreffer ">redhat-appdev-practice/j4k-vertx-demo</a>.</em></p>]]></description></item><item><title>operator-framework/java-operator-sdk</title><link>https://blog.emecas.net/posts/2020-10-03-operator-framework-java-operator-sdk/</link><pubDate>Sat, 03 Oct 2020 23:48:11 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-03-operator-framework-java-operator-sdk/</guid><description><![CDATA[<p>operator-framework/java-operator-sdk<br>
-Java SDK for building Kubernetes Operators<br>
-Java repository by operator-framework, created in 2019, with 946 stars and 247 forks. License: Apache-2.0. Starred on 2020-10-03.<br>
+<p><em>Source: starred on GitHub on 2020-10-13: <a href="https://github.com/redhat-appdev-practice/j4k-vertx-demo" target="_blank" rel="noopener noreffer ">redhat-appdev-practice/j4k-vertx-demo</a>.</em></p>]]></description></item><item><title>operator-framework/java-operator-sdk</title><link>https://blog.emecas.net/posts/2020-10-03-operator-framework-java-operator-sdk/</link><pubDate>Sat, 03 Oct 2020 23:48:11 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-03-operator-framework-java-operator-sdk/</guid><description><![CDATA[<p>operator-framework/java-operator-sdk</p>
+<p><a class="note-image note-image-logo" href="https://javaoperatorsdk.io/" title="https://javaoperatorsdk.io/"></a></p>
+<p>Java SDK for building Kubernetes Operators</p>
+<p>A framework for Kubernetes operators in Java, with a controller runtime and testing support, built on the Fabric8 Kubernetes client (its README).</p>
+<p>Java repository by operator-framework, created in 2019, with 946 stars and 247 forks. License: Apache-2.0. Starred on 2020-10-03.<br>
 Homepage: <a href="https://javaoperatorsdk.io/" target="_blank" rel="noopener noreffer ">https://javaoperatorsdk.io/</a><br>
 <a href="https://github.com/operator-framework/java-operator-sdk" target="_blank" rel="noopener noreffer ">https://github.com/operator-framework/java-operator-sdk</a></p>
 <hr>

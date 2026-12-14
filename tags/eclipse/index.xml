@@ -36,13 +36,13 @@ Eclipse Theia is an extensible platform to develop multi-language Cloud &amp; De
 <p>Issue #67 in emecas/commitit, open, opened on 2020-11-21. Labels: WIP.<br>
 <a href="https://github.com/emecas/commitit/issues/67" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/67</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/67" target="_blank" rel="noopener noreffer ">#67</a> in emecas/commitit, opened on 2020-11-21.</em></p>]]></description></item><item><title>eclipse-collections/eclipse-collections</title><link>https://blog.emecas.net/posts/2020-11-20-eclipse-collections-eclipse-collections/</link><pubDate>Fri, 20 Nov 2020 01:36:10 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-11-20-eclipse-collections-eclipse-collections/</guid><description><![CDATA[<p>eclipse-collections/eclipse-collections<br>
-Eclipse Collections is a collections framework for Java with optimized data structures and a rich, functional and fluent API.<br>
-Java repository by eclipse-collections, created in 2015, with 2,664 stars and 704 forks. Starred on 2020-11-20.<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/67" target="_blank" rel="noopener noreffer ">#67</a> in emecas/commitit, opened on 2020-11-21.</em></p>]]></description></item><item><title>eclipse-collections/eclipse-collections</title><link>https://blog.emecas.net/posts/2020-11-20-eclipse-collections-eclipse-collections/</link><pubDate>Fri, 20 Nov 2020 01:36:10 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-11-20-eclipse-collections-eclipse-collections/</guid><description><![CDATA[<p>eclipse-collections/eclipse-collections</p>
+<p><a class="note-image note-image-logo" href="https://eclipse.dev/collections/" title="https://eclipse.dev/collections/"></a></p>
+<p>Eclipse Collections is a collections framework for Java with optimized data structures and a rich, functional and fluent API.</p>
+<p>Its iteration protocol was inspired by Smalltalk&rsquo;s collections, and its types work with the Java Collection Framework; version 13 needs Java 17, and the 12.x line serves Java 11 (its README).</p>
+<p>Java repository by eclipse-collections, created in 2015, with 2,664 stars and 704 forks. Starred on 2020-11-20.<br>
 Homepage: <a href="https://eclipse.dev/collections/" target="_blank" rel="noopener noreffer ">https://eclipse.dev/collections/</a><br>
-<a href="https://github.com/eclipse-collections/eclipse-collections" target="_blank" rel="noopener noreffer ">https://github.com/eclipse-collections/eclipse-collections</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2020-11-20: <a href="https://github.com/eclipse-collections/eclipse-collections" target="_blank" rel="noopener noreffer ">eclipse-collections/eclipse-collections</a>.</em></p>]]></description></item><item><title>FabOS</title><link>https://blog.emecas.net/posts/2020-10-20-fabos/</link><pubDate>Tue, 20 Oct 2020 13:41:18 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-20-fabos/</guid><description><![CDATA[<p>FabOS<br>
+<a href="https://github.com/eclipse-collections/eclipse-collections" target="_blank" rel="noopener noreffer ">https://github.com/eclipse-collections/eclipse-collections</a></p>]]></description></item><item><title>FabOS</title><link>https://blog.emecas.net/posts/2020-10-20-fabos/</link><pubDate>Tue, 20 Oct 2020 13:41:18 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-20-fabos/</guid><description><![CDATA[<p>FabOS<br>
 <a href="https://www.fab-os.org/en/" target="_blank" rel="noopener noreffer ">https://www.fab-os.org/en/</a><br>
 open, distributed, real-time capable and secure operating system for production.</p>
 <p>FabOS is the IT backbone for the versatile automation of the factory of the future and the foundation of an ecosystem for data-driven services and AI applications.<br>

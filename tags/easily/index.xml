@@ -4,9 +4,11 @@
 <p>Issue #66 in emecas/commitit, open, opened on 2020-11-07.<br>
 <a href="https://github.com/emecas/commitit/issues/66" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/66</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/66" target="_blank" rel="noopener noreffer ">#66</a> in emecas/commitit, opened on 2020-11-07.</em></p>]]></description></item><item><title>schollz/croc</title><link>https://blog.emecas.net/posts/2020-09-06-schollz-croc/</link><pubDate>Sun, 06 Sep 2020 01:22:12 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-06-schollz-croc/</guid><description><![CDATA[<p>schollz/croc<br>
-Easily and securely send things from one computer to another &#x1f40a; &#x1f4e6;<br>
-Go repository by schollz, created in 2017, with 40,907 stars and 1,654 forks. License: MIT. Starred on 2020-09-06.<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/66" target="_blank" rel="noopener noreffer ">#66</a> in emecas/commitit, opened on 2020-11-07.</em></p>]]></description></item><item><title>schollz/croc</title><link>https://blog.emecas.net/posts/2020-09-06-schollz-croc/</link><pubDate>Sun, 06 Sep 2020 01:22:12 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-06-schollz-croc/</guid><description><![CDATA[<p>schollz/croc</p>
+<p><a class="note-image note-image-logo" href="https://getcroc.com" title="https://getcroc.com"></a></p>
+<p>Easily and securely send things from one computer to another &#x1f40a; &#x1f4e6;</p>
+<p>croc sends files and folders between any two computers, peer to peer with a relay as fallback, end-to-end encrypted with PAKE, across platforms and with resumable transfers (its README).</p>
+<p>Go repository by schollz, created in 2017, with 40,907 stars and 1,654 forks. License: MIT. Starred on 2020-09-06.<br>
 Homepage: <a href="https://getcroc.com" target="_blank" rel="noopener noreffer ">https://getcroc.com</a><br>
 <a href="https://github.com/schollz/croc" target="_blank" rel="noopener noreffer ">https://github.com/schollz/croc</a></p>
 <hr>

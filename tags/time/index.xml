@@ -3,14 +3,18 @@
 <p>Issue #163 in emecas/commitit, open, opened on 2024-04-16.<br>
 <a href="https://github.com/emecas/commitit/issues/163" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/163</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/163" target="_blank" rel="noopener noreffer ">#163</a> in emecas/commitit, opened on 2024-04-16.</em></p>]]></description></item><item><title>Razeeman/Android-SimpleTimeTracker</title><link>https://blog.emecas.net/posts/2020-09-19-razeeman-android-simpletimetracker/</link><pubDate>Sat, 19 Sep 2020 18:36:21 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-19-razeeman-android-simpletimetracker/</guid><description><![CDATA[<p>Razeeman/Android-SimpleTimeTracker<br>
-Simple app that tracks time.<br>
-Kotlin repository by Razeeman, created in 2020, with 1,241 stars and 145 forks. License: GPL-3.0. Starred on 2020-09-19.<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/163" target="_blank" rel="noopener noreffer ">#163</a> in emecas/commitit, opened on 2024-04-16.</em></p>]]></description></item><item><title>Razeeman/Android-SimpleTimeTracker</title><link>https://blog.emecas.net/posts/2020-09-19-razeeman-android-simpletimetracker/</link><pubDate>Sat, 19 Sep 2020 18:36:21 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-19-razeeman-android-simpletimetracker/</guid><description><![CDATA[<p>Razeeman/Android-SimpleTimeTracker</p>
+<p><a class="note-image note-image-logo" href="https://github.com/Razeeman/Android-SimpleTimeTracker" title="https://github.com/Razeeman/Android-SimpleTimeTracker"></a></p>
+<p>Simple app that tracks time.</p>
+<p>An app for Android and Wear OS that tracks time spent on activities, with charts, widgets, notifications, backups and CSV export, built with Kotlin and Jetpack Compose (its README).</p>
+<p>Kotlin repository by Razeeman, created in 2020, with 1,241 stars and 145 forks. License: GPL-3.0. Starred on 2020-09-19.<br>
 <a href="https://github.com/Razeeman/Android-SimpleTimeTracker" target="_blank" rel="noopener noreffer ">https://github.com/Razeeman/Android-SimpleTimeTracker</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-09-19: <a href="https://github.com/Razeeman/Android-SimpleTimeTracker" target="_blank" rel="noopener noreffer ">Razeeman/Android-SimpleTimeTracker</a>.</em></p>]]></description></item><item><title>prometheus/prometheus</title><link>https://blog.emecas.net/posts/2020-07-11-prometheus-prometheus/</link><pubDate>Sat, 11 Jul 2020 19:38:22 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-07-11-prometheus-prometheus/</guid><description><![CDATA[<p>prometheus/prometheus<br>
-The Prometheus monitoring system and time series database.<br>
-Go repository by prometheus, created in 2012, with 67,625 stars and 11,019 forks. License: Apache-2.0. Starred on 2020-07-11.<br>
+<p><em>Source: starred on GitHub on 2020-09-19: <a href="https://github.com/Razeeman/Android-SimpleTimeTracker" target="_blank" rel="noopener noreffer ">Razeeman/Android-SimpleTimeTracker</a>.</em></p>]]></description></item><item><title>prometheus/prometheus</title><link>https://blog.emecas.net/posts/2020-07-11-prometheus-prometheus/</link><pubDate>Sat, 11 Jul 2020 19:38:22 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-07-11-prometheus-prometheus/</guid><description><![CDATA[<p>prometheus/prometheus</p>
+<p><a class="note-image note-image-logo" href="https://prometheus.io/" title="https://prometheus.io/"></a></p>
+<p>The Prometheus monitoring system and time series database.</p>
+<p>A Cloud Native Computing Foundation project that scrapes metrics from targets, evaluates rules and triggers alerts, with a multi-dimensional data model and its query language, PromQL (its README).</p>
+<p>Go repository by prometheus, created in 2012, with 67,625 stars and 11,019 forks. License: Apache-2.0. Starred on 2020-07-11.<br>
 Homepage: <a href="https://prometheus.io/" target="_blank" rel="noopener noreffer ">https://prometheus.io/</a><br>
 <a href="https://github.com/prometheus/prometheus" target="_blank" rel="noopener noreffer ">https://github.com/prometheus/prometheus</a></p>
 <hr>

@@ -17,9 +17,11 @@ public void test2() throws InterruptedException<br>
 &hellip;<br>
 &hellip;</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/3741e5e23d4fdf2a70197b6b05e08b2e554fc80b" target="_blank" rel="noopener noreffer "><code>3741e5e</code></a> in My-Notes.</em></p>]]></description></item><item><title>meedan/check</title><link>https://blog.emecas.net/posts/2020-10-03-meedan-check/</link><pubDate>Sat, 03 Oct 2020 11:28:26 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-03-meedan-check/</guid><description><![CDATA[<p>meedan/check<br>
-Development environment for Meedan Check, a collaborative media annotation platform<br>
-Shell repository by meedan, created in 2016, with 131 stars and 53 forks. License: MIT. Starred on 2020-10-03.<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/3741e5e23d4fdf2a70197b6b05e08b2e554fc80b" target="_blank" rel="noopener noreffer "><code>3741e5e</code></a> in My-Notes.</em></p>]]></description></item><item><title>meedan/check</title><link>https://blog.emecas.net/posts/2020-10-03-meedan-check/</link><pubDate>Sat, 03 Oct 2020 11:28:26 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-03-meedan-check/</guid><description><![CDATA[<p>meedan/check</p>
+<p><a class="note-image note-image-logo" href="https://meedan.com/check" title="https://meedan.com/check"></a></p>
+<p>Development environment for Meedan Check, a collaborative media annotation platform</p>
+<p>A Docker Compose setup for running Check, Meedan&rsquo;s collaborative media annotation platform, locally for development only, not in production (its README).</p>
+<p>Shell repository by meedan, created in 2016, with 131 stars and 53 forks. License: MIT. Starred on 2020-10-03.<br>
 Homepage: <a href="https://meedan.com/check" target="_blank" rel="noopener noreffer ">https://meedan.com/check</a><br>
 <a href="https://github.com/meedan/check" target="_blank" rel="noopener noreffer ">https://github.com/meedan/check</a></p>
 <hr>

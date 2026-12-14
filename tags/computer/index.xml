@@ -1,12 +1,16 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Computer - Tag - My Notes</title><link>https://blog.emecas.net/tags/computer/</link><description>Computer - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 27 Sep 2020 19:38:53 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/computer/" rel="self" type="application/rss+xml"/><item><title>Zulko/pianoputer</title><link>https://blog.emecas.net/posts/2020-09-27-zulko-pianoputer/</link><pubDate>Sun, 27 Sep 2020 19:38:53 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-27-zulko-pianoputer/</guid><description><![CDATA[<p>Zulko/pianoputer<br>
-Use your computer keyboard as a &ldquo;piano&rdquo;.<br>
-Python repository by Zulko, created in 2014, with 346 stars and 90 forks. Starred on 2020-09-27.<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Computer - Tag - My Notes</title><link>https://blog.emecas.net/tags/computer/</link><description>Computer - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 27 Sep 2020 19:38:53 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/computer/" rel="self" type="application/rss+xml"/><item><title>Zulko/pianoputer</title><link>https://blog.emecas.net/posts/2020-09-27-zulko-pianoputer/</link><pubDate>Sun, 27 Sep 2020 19:38:53 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-27-zulko-pianoputer/</guid><description><![CDATA[<p>Zulko/pianoputer</p>
+<p><a class="note-image note-image-logo" href="http://zulko.github.io/blog/2014/03/29/soundstretching-and-pitch-shifting-in-python/" title="http://zulko.github.io/blog/2014/03/29/soundstretching-and-pitch-shifting-in-python/"></a></p>
+<p>Use your computer keyboard as a &ldquo;piano&rdquo;.</p>
+<p>Play your computer keyboard like a piano: one sample sound, middle C by default, is transposed up and down across the keys; install it with pip (its README).</p>
+<p>Python repository by Zulko, created in 2014, with 346 stars and 90 forks. Starred on 2020-09-27.<br>
 Homepage: <a href="http://zulko.github.io/blog/2014/03/29/soundstretching-and-pitch-shifting-in-python/" target="_blank" rel="noopener noreffer ">http://zulko.github.io/blog/2014/03/29/soundstretching-and-pitch-shifting-in-python/</a><br>
 <a href="https://github.com/Zulko/pianoputer" target="_blank" rel="noopener noreffer ">https://github.com/Zulko/pianoputer</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-09-27: <a href="https://github.com/Zulko/pianoputer" target="_blank" rel="noopener noreffer ">Zulko/pianoputer</a>.</em></p>]]></description></item><item><title>schollz/croc</title><link>https://blog.emecas.net/posts/2020-09-06-schollz-croc/</link><pubDate>Sun, 06 Sep 2020 01:22:12 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-06-schollz-croc/</guid><description><![CDATA[<p>schollz/croc<br>
-Easily and securely send things from one computer to another &#x1f40a; &#x1f4e6;<br>
-Go repository by schollz, created in 2017, with 40,907 stars and 1,654 forks. License: MIT. Starred on 2020-09-06.<br>
+<p><em>Source: starred on GitHub on 2020-09-27: <a href="https://github.com/Zulko/pianoputer" target="_blank" rel="noopener noreffer ">Zulko/pianoputer</a>.</em></p>]]></description></item><item><title>schollz/croc</title><link>https://blog.emecas.net/posts/2020-09-06-schollz-croc/</link><pubDate>Sun, 06 Sep 2020 01:22:12 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-06-schollz-croc/</guid><description><![CDATA[<p>schollz/croc</p>
+<p><a class="note-image note-image-logo" href="https://getcroc.com" title="https://getcroc.com"></a></p>
+<p>Easily and securely send things from one computer to another &#x1f40a; &#x1f4e6;</p>
+<p>croc sends files and folders between any two computers, peer to peer with a relay as fallback, end-to-end encrypted with PAKE, across platforms and with resumable transfers (its README).</p>
+<p>Go repository by schollz, created in 2017, with 40,907 stars and 1,654 forks. License: MIT. Starred on 2020-09-06.<br>
 Homepage: <a href="https://getcroc.com" target="_blank" rel="noopener noreffer ">https://getcroc.com</a><br>
 <a href="https://github.com/schollz/croc" target="_blank" rel="noopener noreffer ">https://github.com/schollz/croc</a></p>
 <hr>

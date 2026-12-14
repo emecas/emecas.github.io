@@ -50,9 +50,11 @@ Homepage: <a href="https://conemu.github.io/" target="_blank" rel="noopener nore
 <p>C++ repository by igl42, created in 2021, with 70 stars and 53 forks. Starred on 2021-08-23.<br>
 <a href="https://github.com/igl42/oreilly" target="_blank" rel="noopener noreffer ">https://github.com/igl42/oreilly</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2021-08-23: <a href="https://github.com/igl42/oreilly" target="_blank" rel="noopener noreffer ">igl42/oreilly</a>.</em></p>]]></description></item><item><title>ggerganov/kbd-audio</title><link>https://blog.emecas.net/posts/2020-12-18-ggerganov-kbd-audio/</link><pubDate>Fri, 18 Dec 2020 05:55:54 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-12-18-ggerganov-kbd-audio/</guid><description><![CDATA[<p>ggerganov/kbd-audio<br>
-🎤⌨️ Acoustic keyboard eavesdropping<br>
-C++ repository by ggerganov, created in 2018, with 9,039 stars and 605 forks. License: MIT. Starred on 2020-12-18.<br>
+<p><em>Source: starred on GitHub on 2021-08-23: <a href="https://github.com/igl42/oreilly" target="_blank" rel="noopener noreffer ">igl42/oreilly</a>.</em></p>]]></description></item><item><title>ggerganov/kbd-audio</title><link>https://blog.emecas.net/posts/2020-12-18-ggerganov-kbd-audio/</link><pubDate>Fri, 18 Dec 2020 05:55:54 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-12-18-ggerganov-kbd-audio/</guid><description><![CDATA[<p>ggerganov/kbd-audio</p>
+<p><a class="note-image note-image-logo" href="https://ggerganov.github.io/keytap" title="https://ggerganov.github.io/keytap"></a></p>
+<p>🎤⌨️ Acoustic keyboard eavesdropping</p>
+<p>Tools for capturing and analyzing audio; the best known, Keytap, guesses which keys were pressed only from the sound captured by the computer&rsquo;s microphone, and Keytap2 recovers text without training data (its README).</p>
+<p>C++ repository by ggerganov, created in 2018, with 9,039 stars and 605 forks. License: MIT. Starred on 2020-12-18.<br>
 Homepage: <a href="https://ggerganov.github.io/keytap" target="_blank" rel="noopener noreffer ">https://ggerganov.github.io/keytap</a><br>
 <a href="https://github.com/ggerganov/kbd-audio" target="_blank" rel="noopener noreffer ">https://github.com/ggerganov/kbd-audio</a></p>
 <hr>

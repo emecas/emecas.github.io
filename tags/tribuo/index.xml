@@ -1,6 +1,8 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Tribuo - Tag - My Notes</title><link>https://blog.emecas.net/tags/tribuo/</link><description>Tribuo - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 18 Sep 2020 06:31:30 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/tribuo/" rel="self" type="application/rss+xml"/><item><title>oracle/tribuo</title><link>https://blog.emecas.net/posts/2020-09-18-oracle-tribuo/</link><pubDate>Fri, 18 Sep 2020 06:31:30 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-18-oracle-tribuo/</guid><description><![CDATA[<p>oracle/tribuo<br>
-Tribuo - A Java machine learning library<br>
-Java repository by oracle, created in 2020, with 1,416 stars and 196 forks. License: Apache-2.0. Starred on 2020-09-18.<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Tribuo - Tag - My Notes</title><link>https://blog.emecas.net/tags/tribuo/</link><description>Tribuo - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 18 Sep 2020 06:31:30 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/tribuo/" rel="self" type="application/rss+xml"/><item><title>oracle/tribuo</title><link>https://blog.emecas.net/posts/2020-09-18-oracle-tribuo/</link><pubDate>Fri, 18 Sep 2020 06:31:30 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-18-oracle-tribuo/</guid><description><![CDATA[<p>oracle/tribuo</p>
+<p><a class="note-image note-image-logo" href="https://tribuo.org" title="https://tribuo.org"></a></p>
+<p>Tribuo - A Java machine learning library</p>
+<p>From Oracle Labs, Tribuo does classification, regression, clustering, anomaly detection and multi-label classification, with its own algorithms and wrappers around other libraries behind one interface (its README).</p>
+<p>Java repository by oracle, created in 2020, with 1,416 stars and 196 forks. License: Apache-2.0. Starred on 2020-09-18.<br>
 Homepage: <a href="https://tribuo.org" target="_blank" rel="noopener noreffer ">https://tribuo.org</a><br>
 <a href="https://github.com/oracle/tribuo" target="_blank" rel="noopener noreffer ">https://github.com/oracle/tribuo</a></p>
 <hr>

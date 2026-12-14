@@ -4,13 +4,13 @@
 <p>The standard CodeQL libraries and queries behind GitHub Advanced Security, with documentation for writing queries in VS Code or with the CodeQL CLI (its README).</p>
 <p>CodeQL repository by github, created in 2018, with 10,339 stars and 2,144 forks. License: MIT. Starred on 2022-02-16.<br>
 Homepage: <a href="https://codeql.github.com" target="_blank" rel="noopener noreffer ">https://codeql.github.com</a><br>
-<a href="https://github.com/github/codeql" target="_blank" rel="noopener noreffer ">https://github.com/github/codeql</a></p>]]></description></item><item><title>TanStack/query</title><link>https://blog.emecas.net/posts/2020-10-23-tanstack-query/</link><pubDate>Fri, 23 Oct 2020 03:43:17 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-23-tanstack-query/</guid><description><![CDATA[<p>TanStack/query<br>
-🤖 Powerful asynchronous state management, server-state utilities and data fetching for the web. TS/JS, React Query, Solid Query, Svelte Query and Vue Query.<br>
-TypeScript repository by TanStack, created in 2019, with 50,558 stars and 4,223 forks. License: MIT. Starred on 2020-10-23.<br>
+<a href="https://github.com/github/codeql" target="_blank" rel="noopener noreffer ">https://github.com/github/codeql</a></p>]]></description></item><item><title>TanStack/query</title><link>https://blog.emecas.net/posts/2020-10-23-tanstack-query/</link><pubDate>Fri, 23 Oct 2020 03:43:17 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-23-tanstack-query/</guid><description><![CDATA[<p>TanStack/query</p>
+<p><a class="note-image note-image-logo" href="https://tanstack.com/query" title="https://tanstack.com/query"></a></p>
+<p>🤖 Powerful asynchronous state management, server-state utilities and data fetching for the web. TS/JS, React Query, Solid Query, Svelte Query and Vue Query.</p>
+<p>It fetches, caches, synchronizes and updates server state over REST, GraphQL or any promise, with refetching, pagination, infinite scroll, mutations and prefetching (its README).</p>
+<p>TypeScript repository by TanStack, created in 2019, with 50,558 stars and 4,223 forks. License: MIT. Starred on 2020-10-23.<br>
 Homepage: <a href="https://tanstack.com/query" target="_blank" rel="noopener noreffer ">https://tanstack.com/query</a><br>
-<a href="https://github.com/TanStack/query" target="_blank" rel="noopener noreffer ">https://github.com/TanStack/query</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2020-10-23: <a href="https://github.com/TanStack/query" target="_blank" rel="noopener noreffer ">TanStack/query</a>.</em></p>]]></description></item><item><title>Apache Druid</title><link>https://blog.emecas.net/posts/2018-09-21-apache-druid/</link><pubDate>Fri, 21 Sep 2018 13:01:08 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-09-21-apache-druid/</guid><description><![CDATA[<p>Apache Druid (incubating)<br>
+<a href="https://github.com/TanStack/query" target="_blank" rel="noopener noreffer ">https://github.com/TanStack/query</a></p>]]></description></item><item><title>Apache Druid</title><link>https://blog.emecas.net/posts/2018-09-21-apache-druid/</link><pubDate>Fri, 21 Sep 2018 13:01:08 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2018-09-21-apache-druid/</guid><description><![CDATA[<p>Apache Druid (incubating)<br>
 <a href="http://druid.io/" target="_blank" rel="noopener noreffer ">http://druid.io/</a><br>
 Apache Druid (incubating) is a high performance analytics data store for event-driven data.<br>
 GIT: <a href="https://github.com/apache/incubator-druid" target="_blank" rel="noopener noreffer ">https://github.com/apache/incubator-druid</a></p>

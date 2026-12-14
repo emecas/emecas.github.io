@@ -12,9 +12,11 @@ The open standard for telemetry</p>
 <p>### Core Benefits</p>
 <p>* **Vendor Neutrality:** You can instrument your code once and send your data to any backend (like Prometheus, Jaeger, or commercial tools). This prevents &ldquo;vendor lock-in,&rdquo; allowing you to switch providers without rewriting your application code.<br>
 * **Unified Signals:** It brings together **Traces** (the journey of a request), **Metrics** (performance data over time), and **Logs** (timestamped events) into a single, correlated view.<br>
-* **Broad Support:** It offers native SDKs for over 12 programming languages and features more than 900 integrations.</p>]]></description></item><item><title>prometheus/prometheus</title><link>https://blog.emecas.net/posts/2020-07-11-prometheus-prometheus/</link><pubDate>Sat, 11 Jul 2020 19:38:22 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-07-11-prometheus-prometheus/</guid><description><![CDATA[<p>prometheus/prometheus<br>
-The Prometheus monitoring system and time series database.<br>
-Go repository by prometheus, created in 2012, with 67,625 stars and 11,019 forks. License: Apache-2.0. Starred on 2020-07-11.<br>
+* **Broad Support:** It offers native SDKs for over 12 programming languages and features more than 900 integrations.</p>]]></description></item><item><title>prometheus/prometheus</title><link>https://blog.emecas.net/posts/2020-07-11-prometheus-prometheus/</link><pubDate>Sat, 11 Jul 2020 19:38:22 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-07-11-prometheus-prometheus/</guid><description><![CDATA[<p>prometheus/prometheus</p>
+<p><a class="note-image note-image-logo" href="https://prometheus.io/" title="https://prometheus.io/"></a></p>
+<p>The Prometheus monitoring system and time series database.</p>
+<p>A Cloud Native Computing Foundation project that scrapes metrics from targets, evaluates rules and triggers alerts, with a multi-dimensional data model and its query language, PromQL (its README).</p>
+<p>Go repository by prometheus, created in 2012, with 67,625 stars and 11,019 forks. License: Apache-2.0. Starred on 2020-07-11.<br>
 Homepage: <a href="https://prometheus.io/" target="_blank" rel="noopener noreffer ">https://prometheus.io/</a><br>
 <a href="https://github.com/prometheus/prometheus" target="_blank" rel="noopener noreffer ">https://github.com/prometheus/prometheus</a></p>
 <hr>

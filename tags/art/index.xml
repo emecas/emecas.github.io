@@ -6,14 +6,18 @@ Processing is a flexible software sketchbook and a language for learning how to 
 <p>- Processing {tradicional] : <a href="https://processing.org/" target="_blank" rel="noopener noreffer ">https://processing.org/</a><br>
 - p5.js  : <a href="https://p5js.org/" target="_blank" rel="noopener noreffer ">https://p5js.org/</a><br>
 - Processing Android : <a href="https://android.processing.org/" target="_blank" rel="noopener noreffer ">https://android.processing.org/</a><br>
-- Processing Python : <a href="https://py.processing.org/" target="_blank" rel="noopener noreffer ">https://py.processing.org/</a></p>]]></description></item><item><title>lllyasviel/style2paints</title><link>https://blog.emecas.net/posts/2020-10-24-lllyasviel-style2paints/</link><pubDate>Sat, 24 Oct 2020 03:40:15 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-24-lllyasviel-style2paints/</guid><description><![CDATA[<p>lllyasviel/style2paints<br>
-sketch + style = paints &#x1f3a8; (TOG2018/SIGGRAPH2018ASIA)<br>
-JavaScript repository by lllyasviel, created in 2017, with 18,145 stars and 2,048 forks. License: Apache-2.0. Starred on 2020-10-24.<br>
+- Processing Python : <a href="https://py.processing.org/" target="_blank" rel="noopener noreffer ">https://py.processing.org/</a></p>]]></description></item><item><title>lllyasviel/style2paints</title><link>https://blog.emecas.net/posts/2020-10-24-lllyasviel-style2paints/</link><pubDate>Sat, 24 Oct 2020 03:40:15 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-24-lllyasviel-style2paints/</guid><description><![CDATA[<p>lllyasviel/style2paints</p>
+<p><a class="note-image note-image-logo" href="https://github.com/lllyasviel/style2paints" title="https://github.com/lllyasviel/style2paints"></a></p>
+<p>sketch + style = paints &#x1f3a8; (TOG2018/SIGGRAPH2018ASIA)</p>
+<p>Style2Paints colors line art in the style of a reference; version 4.5 can be downloaded for Windows, and version 5 is in preview (its README).</p>
+<p>JavaScript repository by lllyasviel, created in 2017, with 18,145 stars and 2,048 forks. License: Apache-2.0. Starred on 2020-10-24.<br>
 <a href="https://github.com/lllyasviel/style2paints" target="_blank" rel="noopener noreffer ">https://github.com/lllyasviel/style2paints</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-10-24: <a href="https://github.com/lllyasviel/style2paints" target="_blank" rel="noopener noreffer ">lllyasviel/style2paints</a>.</em></p>]]></description></item><item><title>mingrammer/diagrams</title><link>https://blog.emecas.net/posts/2020-09-12-mingrammer-diagrams/</link><pubDate>Sat, 12 Sep 2020 23:44:48 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-12-mingrammer-diagrams/</guid><description><![CDATA[<p>mingrammer/diagrams<br>
-&#x1f3a8; Diagram as Code for prototyping cloud system architectures<br>
-Python repository by mingrammer, created in 2020, with 42,804 stars and 2,728 forks. License: MIT. Starred on 2020-09-12.<br>
+<p><em>Source: starred on GitHub on 2020-10-24: <a href="https://github.com/lllyasviel/style2paints" target="_blank" rel="noopener noreffer ">lllyasviel/style2paints</a>.</em></p>]]></description></item><item><title>mingrammer/diagrams</title><link>https://blog.emecas.net/posts/2020-09-12-mingrammer-diagrams/</link><pubDate>Sat, 12 Sep 2020 23:44:48 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-12-mingrammer-diagrams/</guid><description><![CDATA[<p>mingrammer/diagrams</p>
+<p><a class="note-image note-image-logo" href="https://diagrams.mingrammer.com" title="https://diagrams.mingrammer.com"></a></p>
+<p>&#x1f3a8; Diagram as Code for prototyping cloud system architectures</p>
+<p>Diagrams draws cloud architectures in Python code, with nodes for AWS, Azure, GCP, Kubernetes, Alibaba Cloud, Oracle Cloud, on-premises and SaaS, so a diagram can be versioned like code (its README).</p>
+<p>Python repository by mingrammer, created in 2020, with 42,804 stars and 2,728 forks. License: MIT. Starred on 2020-09-12.<br>
 Homepage: <a href="https://diagrams.mingrammer.com" target="_blank" rel="noopener noreffer ">https://diagrams.mingrammer.com</a><br>
 <a href="https://github.com/mingrammer/diagrams" target="_blank" rel="noopener noreffer ">https://github.com/mingrammer/diagrams</a></p>
 <hr>

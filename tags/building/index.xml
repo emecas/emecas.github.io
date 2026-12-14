@@ -34,20 +34,23 @@ The InboxSDK lets you build apps for Gmail.</p>
 <p>Getting Started<br>
 <a href="https://inboxsdk.github.io/inboxsdk-docs/#quick-start" target="_blank" rel="noopener noreffer ">https://inboxsdk.github.io/inboxsdk-docs/#quick-start</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/93c90fa846f91fbed9683e049292ffc827102c82" target="_blank" rel="noopener noreffer "><code>93c90fa</code></a> in My-Notes.</em></p>]]></description></item><item><title>gohugoio/hugo</title><link>https://blog.emecas.net/posts/2020-11-04-gohugoio-hugo/</link><pubDate>Wed, 04 Nov 2020 02:41:01 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-11-04-gohugoio-hugo/</guid><description><![CDATA[<p>gohugoio/hugo<br>
-The world’s fastest framework for building websites.<br>
-Go repository by gohugoio, created in 2013, with 90,441 stars and 8,445 forks. License: Apache-2.0. Starred on 2020-11-04.<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/93c90fa846f91fbed9683e049292ffc827102c82" target="_blank" rel="noopener noreffer "><code>93c90fa</code></a> in My-Notes.</em></p>]]></description></item><item><title>gohugoio/hugo</title><link>https://blog.emecas.net/posts/2020-11-04-gohugoio-hugo/</link><pubDate>Wed, 04 Nov 2020 02:41:01 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-11-04-gohugoio-hugo/</guid><description><![CDATA[<p>gohugoio/hugo</p>
+<p><a class="note-image note-image-logo" href="https://gohugo.io" title="https://gohugo.io"></a></p>
+<p>The world’s fastest framework for building websites.</p>
+<p>Hugo is a static site generator written in Go that renders a whole site in seconds, with multilingual support and taxonomies, used for documentation, portfolios, landing pages and blogs (its README); this blog is built with it. LoveIt, a theme for it, is another star: <a href="https://github.com/dillonzq/LoveIt" target="_blank" rel="noopener noreffer ">https://github.com/dillonzq/LoveIt</a> <a class="star-note-link" href="/posts/2020-12-17-dillonzq-loveit/" title="dillonzq/LoveIt: my star note">★&nbsp;star&nbsp;note</a>.</p>
+<p>Go repository by gohugoio, created in 2013, with 90,441 stars and 8,445 forks. License: Apache-2.0. Starred on 2020-11-04.<br>
 Homepage: <a href="https://gohugo.io" target="_blank" rel="noopener noreffer ">https://gohugo.io</a><br>
-<a href="https://github.com/gohugoio/hugo" target="_blank" rel="noopener noreffer ">https://github.com/gohugoio/hugo</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2020-11-04: <a href="https://github.com/gohugoio/hugo" target="_blank" rel="noopener noreffer ">gohugoio/hugo</a>.</em></p>]]></description></item><item><title>msys2/msys2</title><link>https://blog.emecas.net/posts/2020-10-24-msys2-msys2/</link><pubDate>Sat, 24 Oct 2020 11:17:42 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-24-msys2-msys2/</guid><description><![CDATA[<p>msys2/msys2<br>
-A software distro and building platform for Windows<br>
-Repository by msys2, created in 2017, with 1,843 stars and 141 forks. Starred on 2020-10-24.<br>
+<a href="https://github.com/gohugoio/hugo" target="_blank" rel="noopener noreffer ">https://github.com/gohugoio/hugo</a></p>]]></description></item><item><title>msys2/msys2</title><link>https://blog.emecas.net/posts/2020-10-24-msys2-msys2/</link><pubDate>Sat, 24 Oct 2020 11:17:42 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-24-msys2-msys2/</guid><description><![CDATA[<p>msys2/msys2</p>
+<p>A software distro and building platform for Windows</p>
+<p>MSYS2&rsquo;s GitHub homepage: users start on its website, and developers find the MINGW and MSYS package repositories on the organization&rsquo;s page (its README).</p>
+<p>Repository by msys2, created in 2017, with 1,843 stars and 141 forks. Starred on 2020-10-24.<br>
 <a href="https://github.com/msys2/msys2" target="_blank" rel="noopener noreffer ">https://github.com/msys2/msys2</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-10-24: <a href="https://github.com/msys2/msys2" target="_blank" rel="noopener noreffer ">msys2/msys2</a>.</em></p>]]></description></item><item><title>operator-framework/java-operator-sdk</title><link>https://blog.emecas.net/posts/2020-10-03-operator-framework-java-operator-sdk/</link><pubDate>Sat, 03 Oct 2020 23:48:11 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-03-operator-framework-java-operator-sdk/</guid><description><![CDATA[<p>operator-framework/java-operator-sdk<br>
-Java SDK for building Kubernetes Operators<br>
-Java repository by operator-framework, created in 2019, with 946 stars and 247 forks. License: Apache-2.0. Starred on 2020-10-03.<br>
+<p><em>Source: starred on GitHub on 2020-10-24: <a href="https://github.com/msys2/msys2" target="_blank" rel="noopener noreffer ">msys2/msys2</a>.</em></p>]]></description></item><item><title>operator-framework/java-operator-sdk</title><link>https://blog.emecas.net/posts/2020-10-03-operator-framework-java-operator-sdk/</link><pubDate>Sat, 03 Oct 2020 23:48:11 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-03-operator-framework-java-operator-sdk/</guid><description><![CDATA[<p>operator-framework/java-operator-sdk</p>
+<p><a class="note-image note-image-logo" href="https://javaoperatorsdk.io/" title="https://javaoperatorsdk.io/"></a></p>
+<p>Java SDK for building Kubernetes Operators</p>
+<p>A framework for Kubernetes operators in Java, with a controller runtime and testing support, built on the Fabric8 Kubernetes client (its README).</p>
+<p>Java repository by operator-framework, created in 2019, with 946 stars and 247 forks. License: Apache-2.0. Starred on 2020-10-03.<br>
 Homepage: <a href="https://javaoperatorsdk.io/" target="_blank" rel="noopener noreffer ">https://javaoperatorsdk.io/</a><br>
 <a href="https://github.com/operator-framework/java-operator-sdk" target="_blank" rel="noopener noreffer ">https://github.com/operator-framework/java-operator-sdk</a></p>
 <hr>
