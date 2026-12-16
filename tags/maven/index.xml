@@ -8,17 +8,16 @@
 <p>Issue #156 in emecas/commitit, open, opened on 2024-04-09.<br>
 <a href="https://github.com/emecas/commitit/issues/156" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/156</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/156" target="_blank" rel="noopener noreffer ">#156</a> in emecas/commitit, opened on 2024-04-09.</em></p>]]></description></item><item><title>[Complete] Troubleshooting SDKMAN switching java versions and Maven Interaction</title><link>https://blog.emecas.net/posts/2022-08-11-complete-troubleshooting-sdkman-switching-java-versions-and/</link><pubDate>Thu, 11 Aug 2022 01:57:22 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-08-11-complete-troubleshooting-sdkman-switching-java-versions-and/</guid><description><![CDATA[<p>[Complete] Troubleshooting SDKMAN switching java versions and Maven Interaction<br>
-☑ Dependencies -&gt; zip: <a href="https://sourceforge.net/projects/gnuwin32/" target="_blank" rel="noopener noreffer ">https://sourceforge.net/projects/gnuwin32/</a><br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/156" target="_blank" rel="noopener noreffer ">#156</a> in emecas/commitit, opened on 2024-04-09.</em></p>]]></description></item><item><title>[Complete] Troubleshooting SDKMAN switching java versions and Maven Interaction</title><link>https://blog.emecas.net/posts/2022-08-11-complete-troubleshooting-sdkman-switching-java-versions-and/</link><pubDate>Thu, 11 Aug 2022 01:57:22 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-08-11-complete-troubleshooting-sdkman-switching-java-versions-and/</guid><description><![CDATA[<p>[Complete] Troubleshooting SDKMAN switching java versions and Maven Interaction</p>
+<p><a href="https://blog.emecas.net/note-images/sdkman-logo.png" target="_blank" rel="noopener noreffer ">https://blog.emecas.net/note-images/sdkman-logo.png</a><a class="note-image" href="/note-images/sdkman-logo.png"></a></p>
+<p>☑ Dependencies -&gt; zip: <a href="https://sourceforge.net/projects/gnuwin32/" target="_blank" rel="noopener noreffer ">https://sourceforge.net/projects/gnuwin32/</a><br>
 ☑ Installation<br>
 ☑ SDKs Installations:  sdk install java 8.0.302-open<br>
-☐ Additional Config<br>
-☐ Maven Config<br>
-☐ Figure out how to switch java version without changing environment variables manually</p>
-<p>Issue #92 in emecas/commitit, open, opened on 2022-08-11. Labels: WIP, P-Medium.<br>
-<a href="https://github.com/emecas/commitit/issues/92" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/92</a></p>
-<hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/92" target="_blank" rel="noopener noreffer ">#92</a> in emecas/commitit, opened on 2022-08-11.</em></p>]]></description></item><item><title>Gatling</title><link>https://blog.emecas.net/posts/2020-08-23-gatling/</link><pubDate>Sun, 23 Aug 2020 20:11:27 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-08-23-gatling/</guid><description><![CDATA[<p>Gatling<br>
+☑ Additional Config<br>
+☑ Maven Config<br>
+☑ Figure out how to switch java version without changing environment variables manually</p>
+<h2 id="what-sdkman-is">What SDKMAN is</h2>
+<p>SDKMAN! is &ldquo;The Software Development Kit Manager&rdquo;: a command-line tool, written in Rust and bash, for managing several versions of SDKs such as Java, Maven and Gradle on Unix systems. It was formerly known as GVM, the Groovy enVironment Manager, and runs on macOS, Linux and Windows through WSL.</p>]]></description></item><item><title>Gatling</title><link>https://blog.emecas.net/posts/2020-08-23-gatling/</link><pubDate>Sun, 23 Aug 2020 20:11:27 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-08-23-gatling/</guid><description><![CDATA[<p>Gatling<br>
 <a href="https://gatling.io/" target="_blank" rel="noopener noreffer ">https://gatling.io/</a><br>
 Async Scala-Akka-Netty based Load Test Tool<br>
 Gatling is a powerful open-source load testing solution.<br>

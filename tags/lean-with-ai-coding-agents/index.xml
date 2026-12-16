@@ -1,4 +1,186 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Lean-With-Ai-Coding-Agents - Tag - My Notes</title><link>https://blog.emecas.net/tags/lean-with-ai-coding-agents/</link><description>Lean-With-Ai-Coding-Agents - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 09 Dec 2026 16:33:55 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/tags/lean-with-ai-coding-agents/" rel="self" type="application/rss+xml"/><item><title>Where did my time go?</title><link>https://blog.emecas.net/posts/2026-12-09-where-did-my-time-go/</link><pubDate>Wed, 09 Dec 2026 16:33:55 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-09-where-did-my-time-go/</guid><description><![CDATA[<style>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Lean-With-Ai-Coding-Agents - Tag - My Notes</title><link>https://blog.emecas.net/tags/lean-with-ai-coding-agents/</link><description>Lean-With-Ai-Coding-Agents - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 16 Dec 2026 00:00:00 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/tags/lean-with-ai-coding-agents/" rel="self" type="application/rss+xml"/><item><title>One clock for every coding agent</title><link>https://blog.emecas.net/posts/2026-12-16-one-clock-for-every-coding-agent/</link><pubDate>Wed, 16 Dec 2026 00:00:00 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-16-one-clock-for-every-coding-agent/</guid><description><![CDATA[<style>
+.single .content .lean2{--ink:currentColor;--muted:#4d5c56;--rule:#dfe6e2}
+[theme=dark] .single .content .lean2{--muted:#a3b2ab;--rule:#2c3d37}
+[theme=dark] .single .content .lean2 {color-scheme:dark}
+.single .content .lean2 *{box-sizing:border-box;min-width:0}
+.single .content .lean2 figure{margin:0}
+@media(max-width:640px){.single .content .lean2 .dia.wide{display:none}.single .content .lean2 .dia.narrow{display:block}}
+.single .content .lean2 .bml{border:1px solid rgba(127,140,135,.4);border-radius:12px;padding:16px 18px 14px;margin:8px 0 1.8em;background:rgba(0,70,60,.04)}
+.single .content .lean2 .bml h3{font:700 17px/1.3 "Inter Tight",Inter,sans-serif;margin:0 0 12px}
+.single .content .lean2 .bml ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;list-style:none;padding:0;margin:0 0 12px}
+.single .content .lean2 .bml li{border-top:3px solid #00463c;padding-top:8px;font-size:14.5px;line-height:1.45}
+.single .content .lean2 .bml li:nth-child(2){border-top-color:#1f8a7a}
+.single .content .lean2 .bml li:nth-child(3){border-top-color:#ff6f59}
+.single .content .lean2 .bml li b{display:block;font:700 13px/1.3 Inter,sans-serif;letter-spacing:.02em;margin-bottom:4px}
+.single .content .lean2 .bml li time{font:500 12px/1 ui-monospace,Menlo,Consolas,monospace;color:var(--muted);margin-left:6px;font-weight:400}
+.single .content .lean2 .bml .cost{font-size:13.5px;color:var(--muted);margin:0;border-top:1px dashed rgba(127,140,135,.45);padding-top:8px}
+.single .content .lean2 .bml .cost b{color:var(--ink);font-variant-numeric:tabular-nums}
+@media(max-width:600px){.single .content .lean2 .bml ol{grid-template-columns:minmax(0,1fr)}}
+.single .content .lean2 .show{margin:6px 0 1.6em}
+.single .content .lean2 .show figcaption{color:var(--muted);font-size:13px;margin-top:8px;max-width:none}
+.single .content .lean2 .term{background:#0d1613;color:#e6f5c8;border-radius:10px;padding:16px 18px;margin:0;overflow-x:auto; font:13px/1.55 ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;white-space:pre}
+.single .content .lean2 .term .cmd{color:#ffffff}
+.single .content .lean2 .term .dim{color:#8fa79c}
+.single .content .lean2 .term .hi{color:#ff6f59}
+.single .content .lean2 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:12px;margin:0 0 12px}
+.single .content .lean2 .card{border:1px solid var(--rule);border-radius:10px;padding:12px 14px;background:#fbfdfb; font:12px/1.4 ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;position:relative}
+.single .content .lean2 .card .who{font:600 14px/1.2 "Inter Tight",Inter,sans-serif;display:flex;align-items:center;gap:7px;margin-bottom:6px}
+.single .content .lean2 .card .who span{width:9px;height:9px;border-radius:50%;flex:none}
+.single .content .lean2 .card .amt{font:700 24px/1.1 "Inter Tight",Inter,sans-serif;margin:6px 0 2px;white-space:nowrap}
+.single .content .lean2 .card .row{display:flex;justify-content:space-between;gap:8px;color:var(--muted)}
+.single .content .lean2 .card .row b{color:var(--ink);font-weight:500;white-space:nowrap}
+.single .content .lean2 .card .basis{margin-top:6px;color:var(--muted);font-size:11px}
+.single .content .lean2 .reqs .req{margin:0 0 14px}
+.single .content .lean2 .req-legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:var(--muted);margin:0 0 10px}
+.single .content .lean2 .req-legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.single .content .lean2 .scroll{overflow-x:auto}
+.single .content .lean2 .fn{font:600 11px/0 Inter,sans-serif;margin-left:3px;vertical-align:super}
+[theme=dark] .single .content .lean2 .fn a{color:#9fd8b4}
+.single .content .lean2 .nw{white-space:nowrap}
+.single .content .lean2 .next{margin:0 0 1.4em;padding-left:1.3em}
+.single .content .lean2 .next li{margin:0 0 .8em;padding-left:.2em}
+.single .content .lean2 .next li::marker{font-weight:700;color:#00463c}
+.single .content .lean2 .cmp{width:100%;border-collapse:collapse;font-size:14px;line-height:1.4;margin:6px 0 1.6em}
+.single .content .lean2 .cmp thead th{font:600 13px/1.3 "Inter Tight",Inter,sans-serif;color:var(--muted);text-align:left;padding:0 10px 8px 0;border-bottom:2px solid var(--ink)}
+.single .content .lean2 .cmp thead th:last-child{color:var(--ink)}
+.single .content .lean2 .cmp .grp th{font:700 12px/1 Inter,sans-serif;letter-spacing:.02em;color:#00463c;text-align:left;padding:16px 0 6px;border-bottom:1px solid var(--rule)}
+[theme=dark] .single .content .lean2 .cmp .grp th{color:#9fd8b4}
+.single .content .lean2 .cmp tbody th[scope=row]{font-weight:600;text-align:left;vertical-align:top;padding:8px 12px 8px 0;width:30%}
+.single .content .lean2 .cmp td{vertical-align:top;padding:8px 10px 8px 0;border-bottom:1px solid var(--rule);color:var(--muted)}
+.single .content .lean2 .cmp td:last-child{color:var(--ink)}
+.single .content .lean2 .cmp tbody th[scope=row]{border-bottom:1px solid var(--rule)}
+.single .content .lean2 .mk{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:7px;vertical-align:-1px;box-sizing:border-box;flex:none}
+.single .content .lean2 .mk-f{background:#00463c}
+.single .content .lean2 .mk-p{background:linear-gradient(90deg,#00463c 50%,transparent 50%);border:1.5px solid #00463c}
+.single .content .lean2 .mk-n{border:1.5px solid #8a9a93}
+.single .content .lean2 .mk-o{border:2px dashed #ff6f59}
+[theme=dark] .single .content .lean2 .mk-f{background:#9fd8b4}
+[theme=dark] .single .content .lean2 .mk-p{background:linear-gradient(90deg,#9fd8b4 50%,transparent 50%);border-color:#9fd8b4}
+.single .content .lean2 .cmp-legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12px;color:var(--muted);margin:0 0 4px}
+@media(max-width:600px){.single .content .lean2 .cmp thead{display:none}.single .content .lean2 .cmp,.single .content .lean2 .cmp tbody,.single .content .lean2 .cmp tr,.single .content .lean2 .cmp th,.single .content .lean2 .cmp td{display:block;width:auto}.single .content .lean2 .cmp tr{padding:8px 0;border-bottom:1px solid var(--rule)}.single .content .lean2 .cmp .grp{border:0;padding-top:14px}.single .content .lean2 .cmp tbody th[scope=row],.single .content .lean2 .cmp td{border:0;padding:2px 0}.single .content .lean2 .cmp tbody th[scope=row]{width:auto}.single .content .lean2 .cmp td::before{content:attr(data-l);display:block;font-size:11px;color:var(--muted);margin-top:4px}}
+.single .content .lean2 .qa td{font-size:14px;line-height:1.45}
+.single .content .lean2 .qa td:first-child{font-weight:600}
+.single .content .lean2 .qa code{font-size:13px}
+@media(max-width:600px){.single .content .lean2 .stack thead{display:none}.single .content .lean2 .stack tr{display:block;padding:10px 0;border-bottom:1px solid var(--rule)}.single .content .lean2 .stack td{display:block;border:0;padding:3px 0}.single .content .lean2 .stack td:not(:first-child)::before{content:attr(data-l) ": ";font-weight:600;color:var(--muted)}}
+.single .content .lean2 .share{margin:0 0 16px}
+.single .content .lean2 .share-h{display:flex;align-items:baseline;gap:8px;font-size:14px;margin-bottom:6px}
+.single .content .lean2 .share-h>span:first-child{width:9px;height:9px;border-radius:50%;align-self:center;flex:none}
+.single .content .lean2 .share-h{flex-wrap:wrap}
+.single .content .lean2 .share-h b{white-space:nowrap}
+.single .content .lean2 .share-row{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) minmax(0,12em);gap:4px 10px;align-items:center;font-size:13px;margin:3px 0}
+.single .content .lean2 .share-row .lbl{color:var(--muted)}
+.single .content .lean2 .share-row .val{font-variant-numeric:tabular-nums;white-space:nowrap}
+.single .content .lean2 .bar{display:flex;height:14px;border-radius:3px;overflow:hidden;background:var(--rule)}
+.single .content .lean2 .bar i{display:block;height:100%}
+@media(max-width:600px){.single .content .lean2 .share-row{grid-template-columns:minmax(0,7em) minmax(0,1fr)}.single .content .lean2 .share-row .val{grid-column:2}}
+.single .content .lean2 .req-sub{font-size:14px;color:var(--muted);margin:14px 0 8px}
+.single .content .lean2 .models td i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.single .content .lean2 .models .n{text-align:right;white-space:nowrap}
+.single .content .lean2 .models td:first-child{white-space:nowrap}
+@media(max-width:600px){.single .content .lean2 .models .tok,.single .content .lean2 .models .vendor{display:none}}
+.single .content .lean2 .req-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;font-size:14px;margin-bottom:6px}
+.single .content .lean2 .req-h>span:first-child{width:9px;height:9px;border-radius:50%;align-self:center;flex:none}
+.single .content .lean2 .req-h .dim,.single .content .lean2 .req-f,.single .content .lean2 .reqs .dim{color:var(--muted)}
+.single .content .lean2 .req-h .dim{font-size:13px}
+.single .content .lean2 .req-t{margin-left:auto;font:700 18px/1 "Inter Tight",Inter,sans-serif}
+.single .content .lean2 .reqs svg{display:block;width:100%;height:84px;color:var(--ink)}
+.single .content .lean2 .reqs svg.tall{height:100px}
+.single .content .lean2 .req-f{font-size:12px;margin-top:4px}
+.single .content .lean2 .fit{width:100%;border-collapse:collapse;font-size:14px;margin:4px 0 1.4em}
+.single .content .lean2 .fit th,.single .content .lean2 .fit td{text-align:left;vertical-align:top;padding:8px 10px 8px 0;border-bottom:1px solid var(--rule)}
+.single .content .lean2 .fit th{font-weight:600;font-size:13px;color:var(--muted)}
+.single .content .lean2 code{font:.9em/1.4 ui-monospace,Menlo,Consolas,monospace;background:rgba(0,70,60,.08);padding:.1em .35em;border-radius:4px;white-space:nowrap}
+.single .content figure.lean2,.single .content .lean2 figure{text-align:left;margin:6px 0 1.6em}
+.single .content .lean2 figcaption{color:var(--muted);font-size:13px;margin-top:8px;text-align:left}
+.single .content .lean2 table{display:table;width:100%;overflow:visible;background:none;border:0}
+.single .content .lean2 thead,.single .content .lean2 th,.single .content .lean2 td,.single .content .lean2 tr{background:none;border-left:0;border-right:0;border-top:0}
+.single .content .lean2 pre.term{margin:0}
+.single .content .lean2 .bml .bml-title{font-weight:700;font-size:17px;line-height:1.3;margin:0 0 12px}
+[theme=dark] .single .content .lean2 table,[theme=dark] .single .content .lean2 thead,[theme=dark] .single .content .lean2 th,[theme=dark] .single .content .lean2 td,[theme=dark] .single .content .lean2 tr{background:none}
+[theme=dark] .single .content .lean2 .card{background:#111d19}
+[theme=dark] .single .content .lean2 .bml li:first-child{border-top-color:#9fd8b4}
+[theme=dark] .single .content .lean2 .cmp .grp th,[theme=dark] .single .content .lean2 .next li::marker{color:#9fd8b4}
+[theme=dark] .single .content .lean2 .reqs svg rect[fill="#00463c"]{fill:#2f8f7a}
+.single .content figure.lean2.hdrB{text-align:left;margin:0 0 1.6em;--muted:#4d5c56;--rule:#dfe6e2;--mark:#00463c;--box:#00463c;--boxInk:#ffffff}
+[theme=dark] .single .content figure.lean2.hdrB{--muted:#a3b2ab;--rule:#2c3d37;--mark:#9fd8b4;--box:#9fd8b4;--boxInk:#0d1613}
+.single .content .lean2.hdrB .top{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;align-items:end;margin-bottom:24px}
+.single .content .lean2.hdrB .big{display:block;font-weight:700;font-size:64px;line-height:.95;letter-spacing:-.02em;color:var(--mark);margin-bottom:6px}
+.single .content .lean2.hdrB .bigsub{font-size:14px;line-height:1.4;color:var(--muted)}
+.single .content .lean2.hdrB .dek{font-size:1.1em;line-height:1.5;margin:0}
+.single .content .lean2.hdrB figcaption{font-size:13px;line-height:1.5;color:var(--muted);border-top:1px solid var(--rule);padding-top:10px;margin-top:14px;text-align:left}
+@media(max-width:600px){.single .content .lean2.hdrB .top{grid-template-columns:minmax(0,1fr);gap:12px}.single .content .lean2.hdrB .big{font-size:48px}}
+.single .content .lean2.hdrB .dia{color:inherit;width:100%;height:auto;display:block}
+.single .content .lean2.hdrB .dia.narrow{display:none;max-width:420px;margin:0 auto}
+@media(max-width:640px){.single .content .lean2.hdrB .dia.wide{display:none}.single .content .lean2.hdrB .dia.narrow{display:block}}
+.single .content .lean2.hdrB .dia [stroke]{stroke:var(--mark)}.single .content .lean2.hdrB .dia marker path{fill:var(--mark)}
+.single .content .lean2.hdrB .dia rect[fill="#e6f5c8"]{fill:var(--box)}.single .content .lean2.hdrB .dia text[fill="#00463c"]{fill:var(--boxInk)}
+</style>
+<p class="series-line"><b class="series-name"><a href="/series/lean-with-ai-coding-agents/">Lean with AI coding agents</a></b> · part 2: <b class="series-this">One clock for every coding agent</b> <span class="series-rest">· <a href="/posts/2026-12-09-where-did-my-time-go/">Where did my time go?</a> · Design trails: how each design came about, step by step · Toward a software factory</span></p>
+<figure class="lean2 hdrB">
+<div class="top"><div><span class="big">4 agents</span><span class="bigsub">read into one record: 12,823 calls, $881.62</span></div><p class="dek">I build with more than one AI coding agent. This is how I measure the work across all of them, how I check that the record is accurate, and what comes next.</p></div>
+<svg class="dia wide" viewBox="0 0 760 310" role="img" aria-label="Claude Code, omp, Antigravity, JetBrains Junie and any future agent each keep their own log; the work log reads them, read only, into one database that answers questions about time, agents, sessions and cost.">
+        <defs><marker id="ahB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
+        <g font-family="Inter,sans-serif" font-size="14" fill="currentColor">
+          <text x="245" y="16" text-anchor="middle" font-size="12" opacity=".8">read only</text>
+          <text x="525" y="16" text-anchor="middle" font-size="12" opacity=".8">answers</text>
+          <g fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="20" y="30" width="170" height="42" rx="8"/>
+            <rect x="20" y="84" width="170" height="42" rx="8"/>
+            <rect x="20" y="138" width="170" height="42" rx="8"/>
+            <rect x="20" y="192" width="170" height="42" rx="8"/>
+            <rect x="20" y="246" width="170" height="42" rx="8" stroke-dasharray="5 5" opacity=".7"/>
+            <path d="M190 51C245 51 250 159 300 159M190 105C245 105 250 159 300 159M190 159L300 159M190 213C245 213 250 159 300 159" marker-end="url(#ahB)"/>
+            <path d="M190 267C245 267 250 159 300 159" stroke-dasharray="5 5" opacity=".7" marker-end="url(#ahB)"/>
+            <path d="M480 159C525 159 530 82 568 82M480 159L568 159M480 159C525 159 530 236 568 236" marker-end="url(#ahB)"/>
+            <rect x="570" y="59" width="170" height="46" rx="8"/>
+            <rect x="570" y="136" width="170" height="46" rx="8"/>
+            <rect x="570" y="213" width="170" height="46" rx="8"/>
+          </g>
+          <rect x="300" y="109" width="180" height="100" rx="12" fill="#e6f5c8"/>
+          <text x="390" y="149" text-anchor="middle" fill="#00463c" font-weight="700" font-size="16">One database</text>
+          <text x="390" y="171" text-anchor="middle" fill="#00463c" font-size="12">one shared shape</text>
+          <text x="390" y="189" text-anchor="middle" fill="#00463c" font-size="12">for every agent</text>
+          <text x="105" y="56" text-anchor="middle">Claude Code log</text>
+          <text x="105" y="110" text-anchor="middle">omp log</text>
+          <text x="105" y="164" text-anchor="middle">Antigravity log</text>
+          <text x="105" y="218" text-anchor="middle">Junie log</text>
+          <text x="105" y="272" text-anchor="middle" opacity=".8">the next agent</text>
+          <text x="655" y="87" text-anchor="middle">Time and timeline</text>
+          <text x="655" y="164" text-anchor="middle">Cost by agent</text>
+          <text x="655" y="241" text-anchor="middle">Design trail steps</text>
+        </g>
+      </svg>
+      <svg class="dia narrow" viewBox="0 0 340 484" role="img" aria-label="Claude Code, omp, Antigravity, JetBrains Junie and any future agent each keep their own log; the work log reads them, read only, into one database that answers questions about time, agents, sessions and cost.">
+        <defs><marker id="ah2B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
+        <g font-family="Inter,sans-serif" font-size="14" fill="currentColor">
+          <g fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="10" y="10" width="155" height="44" rx="8"/>
+            <rect x="175" y="10" width="155" height="44" rx="8"/>
+            <rect x="10" y="64" width="155" height="44" rx="8"/>
+            <rect x="175" y="64" width="155" height="44" rx="8"/>
+            <rect x="92" y="118" width="155" height="44" rx="8" stroke-dasharray="5 5" opacity=".7"/>
+            <path d="M170 166L170 202" marker-end="url(#ah2B)"/>
+            <path d="M170 286L170 316" marker-end="url(#ah2B)"/>
+            <rect x="40" y="320" width="260" height="42" rx="8"/>
+            <rect x="40" y="372" width="260" height="42" rx="8"/>
+            <rect x="40" y="424" width="260" height="42" rx="8"/>
+          </g>
+          <text x="182" y="189" font-size="12" opacity=".8">read only</text>
+          <rect x="60" y="206" width="220" height="76" rx="12" fill="#e6f5c8"/>
+          <text x="170" y="240" text-anchor="middle" fill="#00463c" font-weight="700" font-size="16">One database</text>
+          <text x="170" y="262" text-anchor="middle" fill="#00463c" font-size="12">one shared shape, every agent</text>
+          <text x="87" y="37" text-anchor="middle">Claude Code</text>
+          <text x="252" y="37" text-anchor="middle">omp</text>
+          <text x="87" y="91" text-anchor="middle">Antigravity</text>
+          <text x="252" y="91" text-anchor="middle">Junie</text>
+          <text x="170" y="145" text-anchor="middle" opacity=".8">the next agent</text>
+          <text x="170" y="346" text-anchor="middle">Time and timeline</text>
+          <text x="170" y="398" text-anchor="middle">Cost by agent</text>
+          <text x="170" y="450" text-anchor="middle">Design trail steps</text>
+        </g>
+      </svg>
+<figcaption>Each agent keeps its own log in its own format. The work log only reads them, and brings everything into one place where one question can be asked across all of them.</figcaption>
+</figure>]]></description></item><item><title>Where did my time go?</title><link>https://blog.emecas.net/posts/2026-12-09-where-did-my-time-go/</link><pubDate>Wed, 09 Dec 2026 16:33:55 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-09-where-did-my-time-go/</guid><description><![CDATA[<style>
 .lean1{--muted:#4d5c56;--rule:#dfe6e2;--mark:#00463c;--field:#00463c;--lime:#e6f5c8;--coral:#ff6f59}
 [theme=dark] .lean1{--muted:#a3b2ab;--rule:#2c3d37;--mark:#9fd8b4}
 .content figure.lean1{text-align:left;margin:0 0 1.6em}
@@ -45,7 +227,7 @@
 @media(max-width:600px){.lean1.bml ol{grid-template-columns:minmax(0,1fr)}}
 </style>
 <figure class="lean1 hB">
-<p class="series-line"><b class="series-name"><a href="/series/lean-with-ai-coding-agents/">Lean with AI coding agents</a></b> · part 1: <b class="series-this">Where did my time go?</b> <span class="series-rest">· One clock for every coding agent · Design trails: how each design came about, step by step · Toward a software factory</span></p>
+<p class="series-line"><b class="series-name"><a href="/series/lean-with-ai-coding-agents/">Lean with AI coding agents</a></b> · part 1: <b class="series-this">Where did my time go?</b> <span class="series-rest">· <a href="/posts/2026-12-16-one-clock-for-every-coding-agent/">One clock for every coding agent</a> · Design trails: how each design came about, step by step · Toward a software factory</span></p>
 <div class="top"><div><span class="big">4h 56m</span><span class="bigsub">of active work in one session, read back from the agent's transcripts</span></div><p class="dek">A question about a time-tracking template turned into a work log read from the agent's own records: my hours, the agent's hours, what it cost, and what came out of it.</p></div>
 <div class="chart" role="img" aria-label="Session from 14:45 to 20:39: working, with two breaks, 15:49 to 16:23 and 18:48 to 19:13; the busiest hour 17:00 to 18:00, with 20 prompts"><span class="lbl" style="left:18.08%;width:9.6%"><span class="long">break </span>34m</span><span class="lbl hot" style="left:38.14%;width:16.94%">20 prompts</span><span class="lbl" style="left:68.64%;width:7.07%"><span class="long">break </span>25m</span><div class="bar"><div class="w" style="left:0%;width:17.9%"></div><div class="w" style="left:27.68%;width:10.3%"></div><div class="w peak" style="left:38.14%;width:16.8%"></div><div class="w" style="left:55.08%;width:13.4%"></div><div class="w" style="left:75.71%;width:24.29%"></div></div><div class="axis"></div><span class="t end" style="left:0">14:45</span><span class="t mid" style="left:21.19%">16:00</span><span class="t" style="left:38.14%">17:00</span><span class="t mid" style="left:55.08%">18:00</span><span class="t" style="left:72.03%">19:00</span><span class="t end" style="right:0">20:39</span></div>
 <div class="legend"><span><i style="background:var(--work)"></i>working</span><span><i style="background:var(--coral)"></i>busiest hour, 17:00 to 18:00</span><span><i style="background:var(--track);border:1px solid rgba(127,140,135,.7)"></i>break: a gap over 15 minutes</span></div>
