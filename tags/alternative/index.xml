@@ -1,4 +1,7 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Alternative - Tag - My Notes</title><link>https://blog.emecas.net/tags/alternative/</link><description>Alternative - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 27 Sep 2026 13:22:15 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/alternative/" rel="self" type="application/rss+xml"/><item><title>debpalash/VoiceStudio</title><link>https://blog.emecas.net/posts/2026-09-27-debpalash-voicestudio/</link><pubDate>Sun, 27 Sep 2026 13:22:15 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-09-27-debpalash-voicestudio/</guid><description><![CDATA[<p>debpalash/VoiceStudio<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Alternative - Tag - My Notes</title><link>https://blog.emecas.net/tags/alternative/</link><description>Alternative - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 15 Dec 2026 16:26:12 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/alternative/" rel="self" type="application/rss+xml"/><item><title>Paca-AI/paca</title><link>https://blog.emecas.net/posts/2026-12-15-paca-ai-paca/</link><pubDate>Tue, 15 Dec 2026 16:26:12 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-15-paca-ai-paca/</guid><description><![CDATA[<p>Paca-AI/paca</p>
+<p><a class="note-image note-image-logo" href="https://paca-ai.org" title="https://paca-ai.org"></a></p>
+<p>Non-profit, community-owned and free forever: an AI-native, open-source alternative to Jira, Trello, ClickUp &amp; Monday, where humans and AI agents work as equals on the same Scrum board. Self-hosted, fully customizable via plugins.</p>
+<p>In Paca, AI agents are members of a sprint: they pick up tasks from the backlog, update their status on the board and help write BDD scenarios in Gherkin. Coding tools such as Claude Code, Codex and Gemini CLI can join as agents, and on GitHub an agent can answer on a pull request, push commits and fix failing CI. Backend plugins are WebAssembly modules that run in a sandbox with only the permissions they declare (its README).</p>]]></description></item><item><title>debpalash/VoiceStudio</title><link>https://blog.emecas.net/posts/2026-09-27-debpalash-voicestudio/</link><pubDate>Sun, 27 Sep 2026 13:22:15 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-09-27-debpalash-voicestudio/</guid><description><![CDATA[<p>debpalash/VoiceStudio<br>
 VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.<br>
 Python repository by debpalash, created in 2026, with 107,396 stars and 11,902 forks. License: AGPL-3.0. Starred on 2026-09-27.<br>
 Homepage: <a href="https://voicestudio.sh" target="_blank" rel="noopener noreffer ">https://voicestudio.sh</a><br>
@@ -52,17 +55,4 @@ Homepage: <a href="https://www.ferretdb.com" target="_blank" rel="noopener noref
 Homepage: <a href="https://invidious.io" target="_blank" rel="noopener noreffer ">https://invidious.io</a><br>
 <a href="https://github.com/iv-org/invidious" target="_blank" rel="noopener noreffer ">https://github.com/iv-org/invidious</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-11-10: <a href="https://github.com/iv-org/invidious" target="_blank" rel="noopener noreffer ">iv-org/invidious</a>.</em></p>]]></description></item><item><title>Crux JDBC</title><link>https://blog.emecas.net/posts/2020-02-09-crux-jdbc/</link><pubDate>Sun, 09 Feb 2020 00:00:29 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-09-crux-jdbc/</guid><description><![CDATA[<p>Crux JDBC<br>
-Introducing Crux JDBC</p>
-<p>Alternative to Kafka</p>
-<p><a href="https://juxt.pro/blog/posts/crux-jdbc.html" target="_blank" rel="noopener noreffer ">https://juxt.pro/blog/posts/crux-jdbc.html</a></p>
-<p>Comment on 2020-02-09:<br>
-<a href="https://github.com/emecas/My-Notes.git" target="_blank" rel="noopener noreffer ">https://github.com/emecas/My-Notes.git</a></p>
-<p>commit 26c5fba502a08f3578b4ab73e6c2e4904dbc1a50<br>
-Author: Castaneda, Emerson &lt;emecas@users.noreply.github.com&gt;<br>
-Date:   Sat Feb 8 19:07:00 2020 -0500</p>
-<p>Crux Open Time Store [Time] [graph] [Open-Source] [MIT] [API]</p>
-<p>Issue #3 in emecas/commitit, closed, opened on 2020-02-09.<br>
-<a href="https://github.com/emecas/commitit/issues/3" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/3</a></p>
-<hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/3" target="_blank" rel="noopener noreffer ">#3</a> in emecas/commitit, opened on 2020-02-09.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2020-11-10: <a href="https://github.com/iv-org/invidious" target="_blank" rel="noopener noreffer ">iv-org/invidious</a>.</em></p>]]></description></item></channel></rss>

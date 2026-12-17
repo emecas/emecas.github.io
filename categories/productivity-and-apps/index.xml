@@ -180,7 +180,10 @@
         </g>
       </svg>
 <figcaption>Each agent keeps its own log in its own format. The work log only reads them, and brings everything into one place where one question can be asked across all of them.</figcaption>
-</figure>]]></description></item><item><title>The report that stopped updating</title><link>https://blog.emecas.net/posts/2026-12-14-the-report-that-stopped-updating/</link><pubDate>Mon, 14 Dec 2026 17:32:57 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-14-the-report-that-stopped-updating/</guid><description><![CDATA[<style>
+</figure>]]></description></item><item><title>whyisdifficult/jiratui</title><link>https://blog.emecas.net/posts/2026-12-15-whyisdifficult-jiratui/</link><pubDate>Tue, 15 Dec 2026 04:37:15 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-15-whyisdifficult-jiratui/</guid><description><![CDATA[<p>whyisdifficult/jiratui</p>
+<p><a class="note-image note-image-logo" href="https://jiratui.sh/" title="https://jiratui.sh/"></a></p>
+<p>A Textual User Interface for interacting with Atlassian Jira from your shell</p>
+<p>JiraTUI is built with the Textual and Rich libraries and works with Jira Cloud and with on-premises Jira Data Center, though its support for the latter is limited. Besides the full-screen interface, its jiratui command searches, creates, updates and deletes work items and manages comments, projects and users from the command line. It installs from PyPI, Homebrew or the AUR (its README).</p>]]></description></item><item><title>The report that stopped updating</title><link>https://blog.emecas.net/posts/2026-12-14-the-report-that-stopped-updating/</link><pubDate>Mon, 14 Dec 2026 17:32:57 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-14-the-report-that-stopped-updating/</guid><description><![CDATA[<style>
 .single .content .rpt{--muted:#4d5c56;--rule:#dfe6e2;--mark:#00463c}
 [theme=dark] .single .content .rpt{--muted:#a3b2ab;--rule:#2c3d37;--mark:#9fd8b4}
 .single .content .rpt *{box-sizing:border-box;min-width:0}
@@ -356,9 +359,4 @@ Homepage: <a href="https://kanboard.org" target="_blank" rel="noopener noreffer 
 <p>Issue #195 in emecas/commitit, open, opened on 2025-08-24.<br>
 <a href="https://github.com/emecas/commitit/issues/195" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/195</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/195" target="_blank" rel="noopener noreffer ">#195</a> in emecas/commitit, opened on 2025-08-24.</em></p>]]></description></item><item><title>Open Source ToDoList Alternatives: Todo List Managers</title><link>https://blog.emecas.net/posts/2025-08-24-open-source-todolist-alternatives-todo-list-managers/</link><pubDate>Sun, 24 Aug 2025 15:19:58 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2025-08-24-open-source-todolist-alternatives-todo-list-managers/</guid><description><![CDATA[<p>Open Source ToDoList Alternatives: Todo List Managers<br>
-<a href="https://alternativeto.net/software/todolist/?license=opensource" target="_blank" rel="noopener noreffer ">https://alternativeto.net/software/todolist/?license=opensource</a></p>
-<p>Issue #194 in emecas/commitit, open, opened on 2025-08-24.<br>
-<a href="https://github.com/emecas/commitit/issues/194" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/194</a></p>
-<hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/194" target="_blank" rel="noopener noreffer ">#194</a> in emecas/commitit, opened on 2025-08-24.</em></p>]]></description></item></channel></rss>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/195" target="_blank" rel="noopener noreffer ">#195</a> in emecas/commitit, opened on 2025-08-24.</em></p>]]></description></item></channel></rss>

@@ -57,9 +57,9 @@ help, h     Shows a list of commands or help for one command</p>]]></description
 <p>☑ Dependencies -&gt; zip: <a href="https://sourceforge.net/projects/gnuwin32/" target="_blank" rel="noopener noreffer ">https://sourceforge.net/projects/gnuwin32/</a><br>
 ☑ Installation<br>
 ☑ SDKs Installations:  sdk install java 8.0.302-open<br>
-☑ Additional Config<br>
-☑ Maven Config<br>
-☑ Figure out how to switch java version without changing environment variables manually</p>
+☐ Additional Config<br>
+☐ Maven Config<br>
+☐ Figure out how to switch java version without changing environment variables manually</p>
 <h2 id="what-sdkman-is">What SDKMAN is</h2>
 <p>SDKMAN! is &ldquo;The Software Development Kit Manager&rdquo;: a command-line tool, written in Rust and bash, for managing several versions of SDKs such as Java, Maven and Gradle on Unix systems. It was formerly known as GVM, the Groovy enVironment Manager, and runs on macOS, Linux and Windows through WSL.</p>]]></description></item><item><title>jeonghopark/SketchSynthVideo-Simple</title><link>https://blog.emecas.net/posts/2020-10-26-jeonghopark-sketchsynthvideo-simple/</link><pubDate>Mon, 26 Oct 2020 21:18:29 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-26-jeonghopark-sketchsynthvideo-simple/</guid><description><![CDATA[<p>jeonghopark/SketchSynthVideo-Simple</p>
 <p>A video version of SketchSynth.</p>

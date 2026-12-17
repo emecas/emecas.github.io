@@ -8,8 +8,8 @@
 <p>☑ Dependencies -&gt; zip: <a href="https://sourceforge.net/projects/gnuwin32/" target="_blank" rel="noopener noreffer ">https://sourceforge.net/projects/gnuwin32/</a><br>
 ☑ Installation<br>
 ☑ SDKs Installations:  sdk install java 8.0.302-open<br>
-☑ Additional Config<br>
-☑ Maven Config<br>
-☑ Figure out how to switch java version without changing environment variables manually</p>
+☐ Additional Config<br>
+☐ Maven Config<br>
+☐ Figure out how to switch java version without changing environment variables manually</p>
 <h2 id="what-sdkman-is">What SDKMAN is</h2>
 <p>SDKMAN! is &ldquo;The Software Development Kit Manager&rdquo;: a command-line tool, written in Rust and bash, for managing several versions of SDKs such as Java, Maven and Gradle on Unix systems. It was formerly known as GVM, the Groovy enVironment Manager, and runs on macOS, Linux and Windows through WSL.</p>]]></description></item></channel></rss>
