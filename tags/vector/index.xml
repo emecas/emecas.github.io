@@ -9,10 +9,10 @@ Go repository by milvus-io, created in 2019, with 46,633 stars and 4,327 forks. 
 Homepage: <a href="https://milvus.io" target="_blank" rel="noopener noreffer ">https://milvus.io</a><br>
 <a href="https://github.com/milvus-io/milvus" target="_blank" rel="noopener noreffer ">https://github.com/milvus-io/milvus</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2025-04-07: <a href="https://github.com/milvus-io/milvus" target="_blank" rel="noopener noreffer ">milvus-io/milvus</a>.</em></p>]]></description></item><item><title>datastax/jvector</title><link>https://blog.emecas.net/posts/2024-06-09-datastax-jvector/</link><pubDate>Sun, 09 Jun 2024 03:44:24 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-06-09-datastax-jvector/</guid><description><![CDATA[<p>datastax/jvector<br>
-JVector: the most advanced embedded vector search engine<br>
-Java repository by datastax, created in 2023, with 1,759 stars and 166 forks. License: Apache-2.0. Starred on 2024-06-09.<br>
+<p><em>Source: starred on GitHub on 2025-04-07: <a href="https://github.com/milvus-io/milvus" target="_blank" rel="noopener noreffer ">milvus-io/milvus</a>.</em></p>]]></description></item><item><title>datastax/jvector</title><link>https://blog.emecas.net/posts/2024-06-09-datastax-jvector/</link><pubDate>Sun, 09 Jun 2024 03:44:24 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-06-09-datastax-jvector/</guid><description><![CDATA[<p>datastax/jvector</p>
+<p><a class="note-image note-image-logo" href="https://datastax.github.io/jvector/" title="https://datastax.github.io/jvector/"></a></p>
+<p>JVector: the most advanced embedded vector search engine</p>
+<p>A Java library for approximate nearest-neighbor search over vectors: its graph indexes combine an HNSW-style hierarchy with Vamana, the algorithm of DiskANN, can be built concurrently and incrementally, and can be searched from disk with compressed vectors; it runs on Java 11 and uses native SIMD on Java 22 and later (its README).</p>
+<p>Java repository by datastax, created in 2023, with 1,759 stars and 166 forks. License: Apache-2.0. Starred on 2024-06-09.<br>
 Homepage: <a href="https://datastax.github.io/jvector/" target="_blank" rel="noopener noreffer ">https://datastax.github.io/jvector/</a><br>
-<a href="https://github.com/datastax/jvector" target="_blank" rel="noopener noreffer ">https://github.com/datastax/jvector</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2024-06-09: <a href="https://github.com/datastax/jvector" target="_blank" rel="noopener noreffer ">datastax/jvector</a>.</em></p>]]></description></item></channel></rss>
+<a href="https://github.com/datastax/jvector" target="_blank" rel="noopener noreffer ">https://github.com/datastax/jvector</a></p>]]></description></item></channel></rss>

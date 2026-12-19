@@ -48,12 +48,11 @@ Easily build and package your projects with a single command.</p>
 <p>- Share your work Publish<br>
 Make your work known by publishing it to PyPI.</p>
 <p>- Check the state of your dependencies Track<br>
-Having an insight of your project&rsquo;s dependencies is just one command away.</p>]]></description></item><item><title>adoble/adr-j</title><link>https://blog.emecas.net/posts/2024-06-13-adoble-adr-j/</link><pubDate>Thu, 13 Jun 2024 00:26:50 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-06-13-adoble-adr-j/</guid><description><![CDATA[<p>adoble/adr-j<br>
-Java based command-line tool for working with Architecture Decision Records<br>
-Java repository by adoble, created in 2017, with 70 stars and 20 forks. License: MIT. Starred on 2024-06-13.<br>
-<a href="https://github.com/adoble/adr-j" target="_blank" rel="noopener noreffer ">https://github.com/adoble/adr-j</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2024-06-13: <a href="https://github.com/adoble/adr-j" target="_blank" rel="noopener noreffer ">adoble/adr-j</a>.</em></p>]]></description></item><item><title>adr-tools</title><link>https://blog.emecas.net/posts/2024-05-11-adr-tools/</link><pubDate>Sat, 11 May 2024 21:06:37 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-05-11-adr-tools/</guid><description><![CDATA[<p>adr-tools<br>
+Having an insight of your project&rsquo;s dependencies is just one command away.</p>]]></description></item><item><title>adoble/adr-j</title><link>https://blog.emecas.net/posts/2024-06-13-adoble-adr-j/</link><pubDate>Thu, 13 Jun 2024 00:26:50 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-06-13-adoble-adr-j/</guid><description><![CDATA[<p>adoble/adr-j</p>
+<p>Java based command-line tool for working with Architecture Decision Records</p>
+<p>Based on Nat Pryce&rsquo;s adr-tools scripts, it adds custom templates (Nygard&rsquo;s, MADR or your own) and markup formats such as Markdown and AsciiDoc; adr init creates the records&rsquo; folder and adr new adds a record (its README). Examples and templates of these records are another star: <a href="https://github.com/architecture-decision-record/architecture-decision-record" target="_blank" rel="noopener noreffer ">https://github.com/architecture-decision-record/architecture-decision-record</a> <a class="star-note-link" href="/posts/2024-05-10-architecture-decision-record-architecture-decision-record/" title="architecture-decision-record/architecture-decision-record: my star note">★&nbsp;star&nbsp;note</a>.</p>
+<p>Java repository by adoble, created in 2017, with 70 stars and 20 forks. License: MIT. Starred on 2024-06-13.<br>
+<a href="https://github.com/adoble/adr-j" target="_blank" rel="noopener noreffer ">https://github.com/adoble/adr-j</a></p>]]></description></item><item><title>adr-tools</title><link>https://blog.emecas.net/posts/2024-05-11-adr-tools/</link><pubDate>Sat, 11 May 2024 21:06:37 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-05-11-adr-tools/</guid><description><![CDATA[<p>adr-tools<br>
 CLI tool for working with Architecture Decision Records<br>
 Keeps a project&rsquo;s architecture decisions as numbered Markdown files (in <code>doc/adr</code> by default), with commands to create them and to supersede earlier ones.<br>
 <a href="https://formulae.brew.sh/formula/adr-tools" target="_blank" rel="noopener noreffer ">https://formulae.brew.sh/formula/adr-tools</a><br>

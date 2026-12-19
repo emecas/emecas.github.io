@@ -33,20 +33,19 @@ Homepage: <a href="https://fastapi.tiangolo.com/" target="_blank" rel="noopener 
 <p>Issue #200 in emecas/commitit, open, opened on 2025-10-26.<br>
 <a href="https://github.com/emecas/commitit/issues/200" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/200</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/200" target="_blank" rel="noopener noreffer ">#200</a> in emecas/commitit, opened on 2025-10-26.</em></p>]]></description></item><item><title>ed-donner/choose_llm</title><link>https://blog.emecas.net/posts/2024-12-06-ed-donner-choose-llm/</link><pubDate>Fri, 06 Dec 2024 17:07:50 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-12-06-ed-donner-choose-llm/</guid><description><![CDATA[<p>ed-donner/choose_llm<br>
-Companion code to my class Choosing the Right LLM<br>
-Jupyter Notebook repository by ed-donner, created in 2024, with 83 stars and 88 forks. License: MIT. Starred on 2024-12-06.<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/200" target="_blank" rel="noopener noreffer ">#200</a> in emecas/commitit, opened on 2025-10-26.</em></p>]]></description></item><item><title>ed-donner/choose_llm</title><link>https://blog.emecas.net/posts/2024-12-06-ed-donner-choose-llm/</link><pubDate>Fri, 06 Dec 2024 17:07:50 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-12-06-ed-donner-choose-llm/</guid><description><![CDATA[<p>ed-donner/choose_llm</p>
+<p><a class="note-image note-image-logo" href="https://github.com/ed-donner/choose_llm" title="https://github.com/ed-donner/choose_llm"></a></p>
+<p>Companion code to my class Choosing the Right LLM</p>
+<p>Ed Donner&rsquo;s class on how to select, train and apply LLMs to business use cases; the first section runs a model locally with Ollama, and the paid APIs are optional (its README).</p>
+<p>Jupyter Notebook repository by ed-donner, created in 2024, with 83 stars and 88 forks. License: MIT. Starred on 2024-12-06.<br>
 <a href="https://github.com/ed-donner/choose_llm" target="_blank" rel="noopener noreffer ">https://github.com/ed-donner/choose_llm</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2024-12-06: <a href="https://github.com/ed-donner/choose_llm" target="_blank" rel="noopener noreffer ">ed-donner/choose_llm</a>.</em></p>]]></description></item><item><title>haruiz/geminiworkshop</title><link>https://blog.emecas.net/posts/2024-09-22-haruiz-geminiworkshop/</link><pubDate>Sun, 22 Sep 2024 01:25:46 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-09-22-haruiz-geminiworkshop/</guid><description><![CDATA[<p>haruiz/geminiworkshop<br>
-This repository contains the code for a workshop on Generative AI using Gemini.<br>
-Jupyter Notebook repository by haruiz, created in 2024, with 11 stars and 3 forks. Starred on 2024-09-22.<br>
-<a href="https://github.com/haruiz/geminiworkshop" target="_blank" rel="noopener noreffer ">https://github.com/haruiz/geminiworkshop</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2024-09-22: <a href="https://github.com/haruiz/geminiworkshop" target="_blank" rel="noopener noreffer ">haruiz/geminiworkshop</a>.</em></p>]]></description></item><item><title>ToolJet/ToolJet</title><link>https://blog.emecas.net/posts/2024-05-27-tooljet-tooljet/</link><pubDate>Mon, 27 May 2024 17:15:49 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-05-27-tooljet-tooljet/</guid><description><![CDATA[<p>ToolJet/ToolJet<br>
-Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Build visually, from a prompt, or from Claude Code, Codex and Cursor over MCP 🚀<br>
-HTML repository by ToolJet, created in 2021, with 41,219 stars and 5,507 forks. License: AGPL-3.0. Starred on 2024-05-27.<br>
-Homepage: <a href="https://tooljet.com" target="_blank" rel="noopener noreffer ">https://tooljet.com</a><br>
-<a href="https://github.com/ToolJet/ToolJet" target="_blank" rel="noopener noreffer ">https://github.com/ToolJet/ToolJet</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2024-05-27: <a href="https://github.com/ToolJet/ToolJet" target="_blank" rel="noopener noreffer ">ToolJet/ToolJet</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2024-12-06: <a href="https://github.com/ed-donner/choose_llm" target="_blank" rel="noopener noreffer ">ed-donner/choose_llm</a>.</em></p>]]></description></item><item><title>haruiz/geminiworkshop</title><link>https://blog.emecas.net/posts/2024-09-22-haruiz-geminiworkshop/</link><pubDate>Sun, 22 Sep 2024 01:25:46 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-09-22-haruiz-geminiworkshop/</guid><description><![CDATA[<p>haruiz/geminiworkshop</p>
+<p><a class="note-image note-image-logo" href="https://github.com/haruiz/geminiworkshop" title="https://github.com/haruiz/geminiworkshop"></a></p>
+<p>This repository contains the code for a workshop on Generative AI using Gemini.</p>
+<p>Python code for a workshop on Google&rsquo;s Gemini through Vertex AI and Google AI Studio: machine-learning foundations, embeddings and a variational autoencoder, then Gemini for reasoning, function calling, retrieval-augmented generation and audio, image and video input, and two sample apps, a chat and a RAG app (its README).</p>
+<p>Jupyter Notebook repository by haruiz, created in 2024, with 11 stars and 3 forks. Starred on 2024-09-22.<br>
+<a href="https://github.com/haruiz/geminiworkshop" target="_blank" rel="noopener noreffer ">https://github.com/haruiz/geminiworkshop</a></p>]]></description></item><item><title>ToolJet/ToolJet</title><link>https://blog.emecas.net/posts/2024-05-27-tooljet-tooljet/</link><pubDate>Mon, 27 May 2024 17:15:49 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-05-27-tooljet-tooljet/</guid><description><![CDATA[<p>ToolJet/ToolJet</p>
+<p><a class="note-image note-image-logo" href="https://tooljet.com" title="https://tooljet.com"></a></p>
+<p>Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Build visually, from a prompt, or from Claude Code, Codex and Cursor over MCP 🚀</p>
+<p>What gets built is a ToolJet app rather than free-form code: it runs on existing databases, APIs and SaaS services and stays editable in the visual builder, with the same permissions, environments and version history. ToolJet can be self-hosted or used on ToolJet Cloud (its README).</p>]]></description></item></channel></rss>

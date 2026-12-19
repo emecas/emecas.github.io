@@ -10,13 +10,12 @@ TypeScript repository by NickTikhonov, created in 2025, with 492 stars and 25 fo
 <p>Issue #151 in emecas/commitit, open, opened on 2024-03-17.<br>
 <a href="https://github.com/emecas/commitit/issues/151" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/151</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/151" target="_blank" rel="noopener noreffer ">#151</a> in emecas/commitit, opened on 2024-03-17.</em></p>]]></description></item><item><title>f5devcentral/vscode-f5</title><link>https://blog.emecas.net/posts/2024-01-23-f5devcentral-vscode-f5/</link><pubDate>Tue, 23 Jan 2024 20:57:34 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-01-23-f5devcentral-vscode-f5/</guid><description><![CDATA[<p>f5devcentral/vscode-f5<br>
-Let the F5 VSCode extension supercharge your workflows with schema validation, rest client, fast templates, and so much more!!!<br>
-TypeScript repository by f5devcentral, created in 2020, with 62 stars and 19 forks. License: Apache-2.0. Starred on 2024-01-23.<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/151" target="_blank" rel="noopener noreffer ">#151</a> in emecas/commitit, opened on 2024-03-17.</em></p>]]></description></item><item><title>f5devcentral/vscode-f5</title><link>https://blog.emecas.net/posts/2024-01-23-f5devcentral-vscode-f5/</link><pubDate>Tue, 23 Jan 2024 20:57:34 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-01-23-f5devcentral-vscode-f5/</guid><description><![CDATA[<p>f5devcentral/vscode-f5</p>
+<p>Let the F5 VSCode extension supercharge your workflows with schema validation, rest client, fast templates, and so much more!!!</p>
+<p>A Visual Studio Code extension for F5 devices: it checks Automation Toolchain declarations (AS3, Declarative Onboarding, Telemetry Streaming and others) against their schemas while they are written, posts them to a connected device, installs and removes the toolchain&rsquo;s packages, and helps write iRules and iApps (its README).</p>
+<p>TypeScript repository by f5devcentral, created in 2020, with 62 stars and 19 forks. License: Apache-2.0. Starred on 2024-01-23.<br>
 Homepage: <a href="https://f5devcentral.github.io/vscode-f5/#/" target="_blank" rel="noopener noreffer ">https://f5devcentral.github.io/vscode-f5/#/</a><br>
-<a href="https://github.com/f5devcentral/vscode-f5" target="_blank" rel="noopener noreffer ">https://github.com/f5devcentral/vscode-f5</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2024-01-23: <a href="https://github.com/f5devcentral/vscode-f5" target="_blank" rel="noopener noreffer ">f5devcentral/vscode-f5</a>.</em></p>]]></description></item><item><title>[Follow] Gitlab Client</title><link>https://blog.emecas.net/posts/2022-08-09-follow-gitlab-client/</link><pubDate>Tue, 09 Aug 2022 18:17:11 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-08-09-follow-gitlab-client/</guid><description><![CDATA[<p>[Follow] Gitlab Client<br>
+<a href="https://github.com/f5devcentral/vscode-f5" target="_blank" rel="noopener noreffer ">https://github.com/f5devcentral/vscode-f5</a></p>]]></description></item><item><title>[Follow] Gitlab Client</title><link>https://blog.emecas.net/posts/2022-08-09-follow-gitlab-client/</link><pubDate>Tue, 09 Aug 2022 18:17:11 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-08-09-follow-gitlab-client/</guid><description><![CDATA[<p>[Follow] Gitlab Client<br>
 Repo: <a href="https://gitlab.com/gitlab-org/cli" target="_blank" rel="noopener noreffer ">https://gitlab.com/gitlab-org/cli</a></p>
 <p>Comment on 2022-08-10:<br>
 Installation:</p>

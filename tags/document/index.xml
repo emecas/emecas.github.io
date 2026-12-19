@@ -4,13 +4,13 @@ Python repository by paperless-ngx, created in 2022, with 47,991 stars and 3,373
 Homepage: <a href="http://docs.paperless-ngx.com/" target="_blank" rel="noopener noreffer ">http://docs.paperless-ngx.com/</a><br>
 <a href="https://github.com/paperless-ngx/paperless-ngx" target="_blank" rel="noopener noreffer ">https://github.com/paperless-ngx/paperless-ngx</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-10-09: <a href="https://github.com/paperless-ngx/paperless-ngx" target="_blank" rel="noopener noreffer ">paperless-ngx/paperless-ngx</a>.</em></p>]]></description></item><item><title>docling-project/docling</title><link>https://blog.emecas.net/posts/2024-11-07-docling-project-docling/</link><pubDate>Thu, 07 Nov 2024 11:45:10 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-11-07-docling-project-docling/</guid><description><![CDATA[<p>docling-project/docling<br>
-Get your documents ready for gen AI<br>
-Python repository by docling-project, created in 2024, with 70,406 stars and 5,309 forks. License: MIT. Starred on 2024-11-07.<br>
+<p><em>Source: starred on GitHub on 2026-10-09: <a href="https://github.com/paperless-ngx/paperless-ngx" target="_blank" rel="noopener noreffer ">paperless-ngx/paperless-ngx</a>.</em></p>]]></description></item><item><title>docling-project/docling</title><link>https://blog.emecas.net/posts/2024-11-07-docling-project-docling/</link><pubDate>Thu, 07 Nov 2024 11:45:10 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-11-07-docling-project-docling/</guid><description><![CDATA[<p>docling-project/docling</p>
+<p><a class="note-image note-image-logo" href="https://docling-project.github.io/docling" title="https://docling-project.github.io/docling"></a></p>
+<p>Get your documents ready for gen AI</p>
+<p>Docling reads PDF, Office files, HTML, EPUB, images, audio and more, understands a PDF&rsquo;s layout, reading order, tables, code and formulas, and exports to Markdown, HTML or lossless JSON; it runs locally and plugs into LangChain, LlamaIndex, Crew AI and Haystack (its README).</p>
+<p>Python repository by docling-project, created in 2024, with 70,406 stars and 5,309 forks. License: MIT. Starred on 2024-11-07.<br>
 Homepage: <a href="https://docling-project.github.io/docling" target="_blank" rel="noopener noreffer ">https://docling-project.github.io/docling</a><br>
-<a href="https://github.com/docling-project/docling" target="_blank" rel="noopener noreffer ">https://github.com/docling-project/docling</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2024-11-07: <a href="https://github.com/docling-project/docling" target="_blank" rel="noopener noreffer ">docling-project/docling</a>.</em></p>]]></description></item><item><title>run-llama/llama_index</title><link>https://blog.emecas.net/posts/2023-06-14-run-llama-llama-index/</link><pubDate>Wed, 14 Jun 2023 18:54:12 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-06-14-run-llama-llama-index/</guid><description><![CDATA[<p>run-llama/llama_index</p>
+<a href="https://github.com/docling-project/docling" target="_blank" rel="noopener noreffer ">https://github.com/docling-project/docling</a></p>]]></description></item><item><title>run-llama/llama_index</title><link>https://blog.emecas.net/posts/2023-06-14-run-llama-llama-index/</link><pubDate>Wed, 14 Jun 2023 18:54:12 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-06-14-run-llama-llama-index/</guid><description><![CDATA[<p>run-llama/llama_index</p>
 <p><a class="note-image note-image-logo" href="https://developers.llamaindex.ai/llamaparse/" title="https://developers.llamaindex.ai/llamaparse/"></a></p>
 <p>LlamaIndex is the document processing platform for AI</p>
 <p>LlamaIndex began as a framework for building LLM applications over your own data; its focus is now document parsing and extraction, with LlamaParse as its enterprise platform (its README).</p>

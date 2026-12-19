@@ -15,10 +15,10 @@
 <li><strong>To get the full speed:</strong> both the computer&rsquo;s port (USB4, or Thunderbolt 4 or 5) and the cable must support 40 Gbps. On an older USB-C port the drive still works, at that port&rsquo;s slower speed.</li>
 </ul>
 <p>Issue #225 in emecas/commitit, open, opened on 2026-12-10.<br>
-<a href="https://github.com/emecas/commitit/issues/225" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/225</a></p>]]></description></item><item><title>docling-project/docling</title><link>https://blog.emecas.net/posts/2024-11-07-docling-project-docling/</link><pubDate>Thu, 07 Nov 2024 11:45:10 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-11-07-docling-project-docling/</guid><description><![CDATA[<p>docling-project/docling<br>
-Get your documents ready for gen AI<br>
-Python repository by docling-project, created in 2024, with 70,406 stars and 5,309 forks. License: MIT. Starred on 2024-11-07.<br>
+<a href="https://github.com/emecas/commitit/issues/225" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/225</a></p>]]></description></item><item><title>docling-project/docling</title><link>https://blog.emecas.net/posts/2024-11-07-docling-project-docling/</link><pubDate>Thu, 07 Nov 2024 11:45:10 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-11-07-docling-project-docling/</guid><description><![CDATA[<p>docling-project/docling</p>
+<p><a class="note-image note-image-logo" href="https://docling-project.github.io/docling" title="https://docling-project.github.io/docling"></a></p>
+<p>Get your documents ready for gen AI</p>
+<p>Docling reads PDF, Office files, HTML, EPUB, images, audio and more, understands a PDF&rsquo;s layout, reading order, tables, code and formulas, and exports to Markdown, HTML or lossless JSON; it runs locally and plugs into LangChain, LlamaIndex, Crew AI and Haystack (its README).</p>
+<p>Python repository by docling-project, created in 2024, with 70,406 stars and 5,309 forks. License: MIT. Starred on 2024-11-07.<br>
 Homepage: <a href="https://docling-project.github.io/docling" target="_blank" rel="noopener noreffer ">https://docling-project.github.io/docling</a><br>
-<a href="https://github.com/docling-project/docling" target="_blank" rel="noopener noreffer ">https://github.com/docling-project/docling</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2024-11-07: <a href="https://github.com/docling-project/docling" target="_blank" rel="noopener noreffer ">docling-project/docling</a>.</em></p>]]></description></item></channel></rss>
+<a href="https://github.com/docling-project/docling" target="_blank" rel="noopener noreffer ">https://github.com/docling-project/docling</a></p>]]></description></item></channel></rss>

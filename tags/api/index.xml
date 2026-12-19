@@ -24,9 +24,10 @@ Java native API Gateway for service proxy, protocol conversion and API governanc
 - Observability: Tracing, metrics, logging plugin<br>
 - Extensions: Plugin hot-swapping, dynamic loading<br>
 - Dashboard: Dynamic traffic control, visual backend for user menu permissions<br>
-- Cluster: NGINX, Docker, Kubernetes</p>]]></description></item><item><title>rohitbhardwaj/MicroservicesAPIsBootcamp</title><link>https://blog.emecas.net/posts/2024-05-20-rohitbhardwaj-microservicesapisbootcamp/</link><pubDate>Mon, 20 May 2024 10:55:53 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-05-20-rohitbhardwaj-microservicesapisbootcamp/</guid><description><![CDATA[<p>rohitbhardwaj/MicroservicesAPIsBootcamp<br>
-RESTFul Microservices APIs Bootcamp<br>
-HTML repository by rohitbhardwaj, created in 2023, with 21 stars and 33 forks. Starred on 2024-05-20.<br>
+- Cluster: NGINX, Docker, Kubernetes</p>]]></description></item><item><title>rohitbhardwaj/MicroservicesAPIsBootcamp</title><link>https://blog.emecas.net/posts/2024-05-20-rohitbhardwaj-microservicesapisbootcamp/</link><pubDate>Mon, 20 May 2024 10:55:53 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-05-20-rohitbhardwaj-microservicesapisbootcamp/</guid><description><![CDATA[<p>rohitbhardwaj/MicroservicesAPIsBootcamp</p>
+<p>RESTFul Microservices APIs Bootcamp</p>
+<p>Assignments as Word documents for the bootcamp&rsquo;s nine parts: a method for designing APIs, use cases, integration challenges, designing integrations, the twelve-factor app on Heroku, designing APIs, API security, performance and versioning, and case studies (the repository).</p>
+<p>HTML repository by rohitbhardwaj, created in 2023, with 21 stars and 33 forks. Starred on 2024-05-20.<br>
 <a href="https://github.com/rohitbhardwaj/MicroservicesAPIsBootcamp" target="_blank" rel="noopener noreffer ">https://github.com/rohitbhardwaj/MicroservicesAPIsBootcamp</a></p>
 <hr>
 <p><em>Source: starred on GitHub on 2024-05-20: <a href="https://github.com/rohitbhardwaj/MicroservicesAPIsBootcamp" target="_blank" rel="noopener noreffer ">rohitbhardwaj/MicroservicesAPIsBootcamp</a>.</em></p>]]></description></item><item><title>LFopen Website API Reference and Documentation</title><link>https://blog.emecas.net/posts/2024-05-04-lfopen-website-api-reference-and-documentation/</link><pubDate>Sat, 04 May 2024 23:33:39 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-05-04-lfopen-website-api-reference-and-documentation/</guid><description><![CDATA[<p>LFopen Website API Reference and Documentation<br>
@@ -52,10 +53,9 @@ HTML repository by rohitbhardwaj, created in 2023, with 21 stars and 33 forks. S
 <p>Issue #139 in emecas/commitit, open, opened on 2024-03-02.<br>
 <a href="https://github.com/emecas/commitit/issues/139" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/139</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/139" target="_blank" rel="noopener noreffer ">#139</a> in emecas/commitit, opened on 2024-03-02.</em></p>]]></description></item><item><title>freeCodeCamp/devdocs</title><link>https://blog.emecas.net/posts/2024-03-02-freecodecamp-devdocs/</link><pubDate>Sat, 02 Mar 2024 17:12:07 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-03-02-freecodecamp-devdocs/</guid><description><![CDATA[<p>freeCodeCamp/devdocs<br>
-API Documentation Browser<br>
-Ruby repository by freeCodeCamp, created in 2013, with 39,618 stars and 2,654 forks. License: MPL-2.0. Starred on 2024-03-02.<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/139" target="_blank" rel="noopener noreffer ">#139</a> in emecas/commitit, opened on 2024-03-02.</em></p>]]></description></item><item><title>freeCodeCamp/devdocs</title><link>https://blog.emecas.net/posts/2024-03-02-freecodecamp-devdocs/</link><pubDate>Sat, 02 Mar 2024 17:12:07 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-03-02-freecodecamp-devdocs/</guid><description><![CDATA[<p>freeCodeCamp/devdocs</p>
+<p>API Documentation Browser</p>
+<p>DevDocs puts the documentation of many languages and libraries in one web app, devdocs.io, with instant search, offline use, a mobile version, a dark theme and keyboard shortcuts. It was created by Thibaut Courouble, is run by freeCodeCamp, and is looking for maintainers (its README).</p>
+<p>Ruby repository by freeCodeCamp, created in 2013, with 39,618 stars and 2,654 forks. License: MPL-2.0. Starred on 2024-03-02.<br>
 Homepage: <a href="https://devdocs.io" target="_blank" rel="noopener noreffer ">https://devdocs.io</a><br>
-<a href="https://github.com/freeCodeCamp/devdocs" target="_blank" rel="noopener noreffer ">https://github.com/freeCodeCamp/devdocs</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2024-03-02: <a href="https://github.com/freeCodeCamp/devdocs" target="_blank" rel="noopener noreffer ">freeCodeCamp/devdocs</a>.</em></p>]]></description></item></channel></rss>
+<a href="https://github.com/freeCodeCamp/devdocs" target="_blank" rel="noopener noreffer ">https://github.com/freeCodeCamp/devdocs</a></p>]]></description></item></channel></rss>

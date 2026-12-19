@@ -5,13 +5,13 @@ mentioned together, and both sell consulting, but they are very different busine
 <p>The Big Four are &ldquo;the four largest professional services networks in the world: Deloitte, EY, KPMG,
 and PwC&rdquo;. They offer &ldquo;audit, assurance, taxation, management consulting, valuation, market
 research, actuarial, corporate finance, and legal services&rdquo;, and they audit most large public
-companies: in 2011 they audited 99% of the FTSE 100 and 96% of the FTSE 250.</p>]]></description></item><item><title>mementum/backtrader</title><link>https://blog.emecas.net/posts/2024-04-17-mementum-backtrader/</link><pubDate>Wed, 17 Apr 2024 00:52:45 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-04-17-mementum-backtrader/</guid><description><![CDATA[<p>mementum/backtrader<br>
-Python Backtesting library for trading strategies<br>
-Python repository by mementum, created in 2015, with 23,714 stars and 5,324 forks. License: GPL-3.0. Starred on 2024-04-17.<br>
+companies: in 2011 they audited 99% of the FTSE 100 and 96% of the FTSE 250.</p>]]></description></item><item><title>mementum/backtrader</title><link>https://blog.emecas.net/posts/2024-04-17-mementum-backtrader/</link><pubDate>Wed, 17 Apr 2024 00:52:45 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-04-17-mementum-backtrader/</guid><description><![CDATA[<p>mementum/backtrader</p>
+<p><a class="note-image note-image-logo" href="https://www.backtrader.com" title="https://www.backtrader.com"></a></p>
+<p>Python Backtesting library for trading strategies</p>
+<p>A Python platform for backtesting and live trading: a strategy is a class built from its indicators, such as a crossover of two moving averages, and an engine called Cerebro runs it over data feeds (its README).</p>
+<p>Python repository by mementum, created in 2015, with 23,714 stars and 5,324 forks. License: GPL-3.0. Starred on 2024-04-17.<br>
 Homepage: <a href="https://www.backtrader.com" target="_blank" rel="noopener noreffer ">https://www.backtrader.com</a><br>
-<a href="https://github.com/mementum/backtrader" target="_blank" rel="noopener noreffer ">https://github.com/mementum/backtrader</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2024-04-17: <a href="https://github.com/mementum/backtrader" target="_blank" rel="noopener noreffer ">mementum/backtrader</a>.</em></p>]]></description></item><item><title>Community Outreach References</title><link>https://blog.emecas.net/posts/2022-07-23-community-outreach-references/</link><pubDate>Sat, 23 Jul 2022 23:33:48 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-07-23-community-outreach-references/</guid><description><![CDATA[<p>Community Outreach References<br>
+<a href="https://github.com/mementum/backtrader" target="_blank" rel="noopener noreffer ">https://github.com/mementum/backtrader</a></p>]]></description></item><item><title>Community Outreach References</title><link>https://blog.emecas.net/posts/2022-07-23-community-outreach-references/</link><pubDate>Sat, 23 Jul 2022 23:33:48 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-07-23-community-outreach-references/</guid><description><![CDATA[<p>Community Outreach References<br>
 References:</p>
 <p>1.  Guide to Devising Great Community Outreach Strategies That Win Big<br>
 <a href="https://callhub.io/community-outreach-strategies/" target="_blank" rel="noopener noreffer ">https://callhub.io/community-outreach-strategies/</a></p>

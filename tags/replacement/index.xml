@@ -4,9 +4,9 @@ Project Description</p>
 <p>A Docker Desktop Replacement in Rust That Starts Containers in 2.5 Milliseconds</p>
 <p>If you&rsquo;ve ever waited for Docker Desktop to wake up, spin up its VM, and finally get around to running your container, you know the feeling. You open a terminal, type</p>
 <p>docker run</p>
-<p>, and then sit there while your machine thinks about it. Kiri is a bet that this doesn&rsquo;t have to be how it works—it&rsquo;s a lightweight container runtime written in Rust that aims to replace Docker Desktop and OrbStack without the weight.</p>]]></description></item><item><title>rakyll/hey</title><link>https://blog.emecas.net/posts/2024-10-17-rakyll-hey/</link><pubDate>Thu, 17 Oct 2024 18:07:49 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-10-17-rakyll-hey/</guid><description><![CDATA[<p>rakyll/hey<br>
-HTTP load generator, ApacheBench (ab) replacement<br>
-Go repository by rakyll, created in 2016, with 20,778 stars and 1,326 forks. License: Apache-2.0. Starred on 2024-10-17.<br>
-<a href="https://github.com/rakyll/hey" target="_blank" rel="noopener noreffer ">https://github.com/rakyll/hey</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2024-10-17: <a href="https://github.com/rakyll/hey" target="_blank" rel="noopener noreffer ">rakyll/hey</a>.</em></p>]]></description></item></channel></rss>
+<p>, and then sit there while your machine thinks about it. Kiri is a bet that this doesn&rsquo;t have to be how it works—it&rsquo;s a lightweight container runtime written in Rust that aims to replace Docker Desktop and OrbStack without the weight.</p>]]></description></item><item><title>rakyll/hey</title><link>https://blog.emecas.net/posts/2024-10-17-rakyll-hey/</link><pubDate>Thu, 17 Oct 2024 18:07:49 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-10-17-rakyll-hey/</guid><description><![CDATA[<p>rakyll/hey</p>
+<p><a class="note-image note-image-logo" href="https://github.com/rakyll/hey" title="https://github.com/rakyll/hey"></a></p>
+<p>HTTP load generator, ApacheBench (ab) replacement</p>
+<p>hey sends a given number of requests at a given concurrency and prints statistics; it can also run for a set time, limit the rate, send bodies and headers, and use HTTP/2. It was first called boom, and was renamed to leave that name to Tarek Ziadé&rsquo;s tool (its README).</p>
+<p>Go repository by rakyll, created in 2016, with 20,778 stars and 1,326 forks. License: Apache-2.0. Starred on 2024-10-17.<br>
+<a href="https://github.com/rakyll/hey" target="_blank" rel="noopener noreffer ">https://github.com/rakyll/hey</a></p>]]></description></item></channel></rss>
