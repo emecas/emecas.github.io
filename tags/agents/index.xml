@@ -1,4 +1,97 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Agents - Tag - My Notes</title><link>https://blog.emecas.net/tags/agents/</link><description>Agents - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 16 Dec 2026 00:00:00 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/tags/agents/" rel="self" type="application/rss+xml"/><item><title>One clock for every coding agent</title><link>https://blog.emecas.net/posts/2026-12-16-one-clock-for-every-coding-agent/</link><pubDate>Wed, 16 Dec 2026 00:00:00 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-16-one-clock-for-every-coding-agent/</guid><description><![CDATA[<style>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Agents - Tag - My Notes</title><link>https://blog.emecas.net/tags/agents/</link><description>Agents - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 20 Dec 2026 00:00:00 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/tags/agents/" rel="self" type="application/rss+xml"/><item><title>The agents my report wasn't counting</title><link>https://blog.emecas.net/posts/2026-12-20-the-agents-my-report-wasn-t-counting/</link><pubDate>Sun, 20 Dec 2026 00:00:00 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-20-the-agents-my-report-wasn-t-counting/</guid><description><![CDATA[<style>
+.single .content .rpt{--muted:#4d5c56;--rule:#dfe6e2;--mark:#00463c}
+[theme=dark] .single .content .rpt{--muted:#a3b2ab;--rule:#2c3d37;--mark:#9fd8b4}
+.single .content .rpt *{box-sizing:border-box;min-width:0}
+.single .content figure.rpt{margin:0 0 1.6em;text-align:left}
+.single .content .rpt .dia{color:inherit;width:100%;height:auto;display:block}
+.single .content .rpt .dia.narrow{display:none;max-width:420px;margin:0 auto}
+@media(max-width:640px){.single .content .rpt .dia.wide{display:none}.single .content .rpt .dia.narrow{display:block}}
+.single .content .rpt .dia circle[fill="#e6f5c8"]{fill:var(--mark)}
+.single .content .rpt figcaption{font-size:13px;line-height:1.5;color:var(--muted);margin-top:8px;text-align:left}
+.single .content .rpt.hdr figcaption{border-top:1px solid var(--rule);padding-top:10px;margin-top:14px}
+.single .content .rpt pre.term{background:#0d1613;color:#e6f5c8;border-radius:10px;padding:16px 18px;margin:0;overflow-x:auto;font:13px/1.55 ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;white-space:pre}
+.single .content .rpt .term .cmd{color:#ffffff}
+.single .content .rpt .term .dim{color:#8fa79c}
+.single .content .rpt .term .hi{color:#ff6f59}
+.single .content .rpt .fit{width:100%;border-collapse:collapse;font-size:14px;margin:4px 0 1.4em;display:table}
+.single .content .rpt .fit th,.single .content .rpt .fit td{text-align:left;vertical-align:top;padding:8px 10px 8px 0;border:0;border-bottom:1px solid var(--rule);background:none}
+.single .content .rpt .fit th{font-weight:600;font-size:13px;color:var(--muted)}
+.single .content .rpt .fit td:first-child{font-weight:600;white-space:nowrap}
+.single .content .rpt .fit.q2 td:first-child{font-weight:400;white-space:normal}
+.single .content details.rpt.words{margin:0 0 1.6em}
+.single .content details.rpt.words summary{cursor:pointer;font:600 14px system-ui,sans-serif;color:var(--muted);padding:6px 0}
+.single .content details.rpt.words[open] summary{margin-bottom:6px}
+@media(max-width:600px){.single .content .rpt .fit thead{display:none}.single .content .rpt .fit tr{display:block;padding:10px 0;border-bottom:1px solid var(--rule)}
+ .single .content .rpt .fit td{display:block;border:0;padding:3px 0;white-space:normal}.single .content .rpt .fit td:not(:first-child)::before{content:attr(data-l) ": ";font-weight:600;color:var(--muted)}}
+.single .content .rpt .tag{display:inline-block;font:600 11px/1 system-ui,sans-serif;letter-spacing:.02em;padding:4px 7px;border-radius:20px;border:1px solid var(--rule);color:var(--muted);white-space:nowrap;margin:0 0 4px}
+.single .content .rpt .tag.cc{border-color:var(--mark);color:var(--mark)}
+.single .content .rpt .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0}
+@media(max-width:600px){.single .content .rpt .cards{grid-template-columns:1fr}}
+.single .content .rpt .card{border:1px solid var(--rule);border-radius:10px;padding:14px 16px}
+.single .content .rpt .card h3{font:600 15px/1.3 system-ui,sans-serif;margin:6px 0 8px}
+.single .content .rpt .card p{font-size:14px;line-height:1.5;margin:0 0 6px}
+.single .content .rpt .card .was{color:var(--muted)}
+.single .content .rpt .card .now{font-weight:600}
+.single .content .rpt .card.ag{border:0;color:#fff}
+.single .content .rpt .card.ag .was{color:inherit;opacity:.85}
+.single .content .rpt .card.ag .tag{border-color:currentColor;color:inherit;opacity:.9}
+.single .content .rpt .card.ag-cc{background:#6a4ce2}
+.single .content .rpt .card.ag-agy{background:#f2a600;color:#0b0b0b}
+.single .content .rpt .card.ag-junie{background:#008a17}
+.single .content .rpt .card.ag-local{background:#6f6e69}
+[theme=dark] .single .content .rpt .card.ag-cc{background:#9887ef;color:#0b0b0b}
+[theme=dark] .single .content .rpt .card.ag-agy{background:#d28e05;color:#0b0b0b}
+[theme=dark] .single .content .rpt .card.ag-local{background:#5c5b57}
+.single .content .rpt .toon{width:100%;max-width:640px;height:auto;display:block;margin:0 auto}
+.single .content .rpt .toon.narrow{display:none;max-width:340px;margin:0 auto}
+@media(max-width:640px){.single .content .rpt .toon.wide{display:none}.single .content .rpt .toon.narrow{display:block}}
+.single .content .rpt .toon text{font:12.5px system-ui,sans-serif;fill:currentColor}
+.single .content .rpt .toon .frame{fill:none;stroke:var(--rule);stroke-width:1.5}
+.single .content .rpt .toon .date{font-size:12px;font-weight:600;fill:var(--muted)}
+.single .content .rpt .toon .q rect,.single .content .rpt .toon .q path{fill:#ffffff;stroke:currentColor;stroke-opacity:.3}
+.single .content .rpt .toon .a rect,.single .content .rpt .toon .a path{fill:#e9f3ee;stroke:var(--mark);stroke-opacity:.5}
+.single .content .rpt .toon .who{fill:currentColor;fill-opacity:.7}
+.single .content .rpt .toon .bot rect,.single .content .rpt .toon .bot path,.single .content .rpt .toon .bot circle{fill:var(--mark)}
+.single .content .rpt .toon .bot .eye{fill:#ffffff}
+.single .content .rpt .toon .bot .ant{stroke:var(--mark);stroke-width:2}
+.single .content .rpt .toon .ag-cc{fill:#6a4ce2}
+.single .content .rpt .toon .ag-agy{fill:#f2a600}
+.single .content .rpt .toon .ag-junie{fill:#008a17}
+.single .content .rpt .toon .ag-local{fill:#6f6e69}
+.single .content .rpt .toon text.chipt{font-size:11px;font-weight:600;fill:#ffffff}
+.single .content .rpt .toon text.chipt.ag-agy{fill:#0b0b0b}
+[theme=dark] .single .content .rpt .toon .q rect,[theme=dark] .single .content .rpt .toon .q path{fill:#1e2a26}
+[theme=dark] .single .content .rpt .toon .a rect,[theme=dark] .single .content .rpt .toon .a path{fill:#173229}
+[theme=dark] .single .content .rpt .toon .bot .eye{fill:#0d1613}
+[theme=dark] .single .content .rpt .toon .ag-cc{fill:#9887ef}
+[theme=dark] .single .content .rpt .toon .ag-agy{fill:#d28e05}
+[theme=dark] .single .content .rpt .toon .ag-local{fill:#5c5b57}
+[theme=dark] .single .content .rpt .toon text.chipt.ag-cc{fill:#0b0b0b}
+[theme=dark] .single .content .rpt .toon text.chipt{fill:#ffffff}
+[theme=dark] .single .content .rpt .toon text.chipt.ag-cc,[theme=dark] .single .content .rpt .toon text.chipt.ag-agy{fill:#0b0b0b}
+.single .content .rpt .dia text{font-family:system-ui,sans-serif}
+.single .content .rpt .dia .box{fill:none;stroke:currentColor;stroke-opacity:.35;stroke-width:1.5}
+.single .content .rpt .dia .key{fill:none;stroke:var(--mark);stroke-width:2}
+.single .content .rpt .dia .arw{stroke:currentColor;stroke-opacity:.6;stroke-width:1.5;fill:none}
+.single .content .rpt .dia .lbl{fill:currentColor;font-size:13px;font-weight:600}
+.single .content .rpt .dia .sub{fill:currentColor;fill-opacity:.7;font-size:11.5px}
+.single .content .rpt .dia .note{fill:var(--mark);font-size:11.5px;font-weight:600}
+</style>
+<figure class="rpt hdr">
+<div class="cards">
+<div class="card ag ag-agy"><span class="tag">agy CLI</span><h3>Kept its files somewhere else</h3><p class="was">Installed as a snap, it wrote its transcripts in a home of its own.</p><p class="now">Now read from the desktop app’s folder and the snap’s.</p></div>
+<div class="card ag ag-local"><span class="tag">Local model</span><h3>Kept no transcript at all</h3><p class="was">Ollama records no prompts with times and no replies.</p><p class="now">Now reached through Claude Code, whose transcript the work log already reads.</p></div>
+<div class="card ag ag-cc"><span class="tag">claude -p</span><h3>In the record, counted as zero</h3><p class="was">Scripted runs write no turn records, so they had no agent time.</p><p class="now">Now their turns come from the timeline: over four hours recovered.</p></div>
+<div class="card ag ag-junie"><span class="tag">Junie</span><h3>Read before it was installed</h3><p class="was">The code looked in Junie’s own folder first, eleven days before Junie arrived.</p><p class="now">Its first local sessions were stored with no change, and then its unread answers found.</p></div>
+</div>
+<figcaption>Four kinds of agent work from one week, what each was missing, and what the work log does now.</figcaption>
+</figure>]]></description></item><item><title>KnockOutEZ/wigolo</title><link>https://blog.emecas.net/posts/2026-12-18-knockoutez-wigolo/</link><pubDate>Fri, 18 Dec 2026 05:38:34 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-18-knockoutez-wigolo/</guid><description><![CDATA[<p>KnockOutEZ/wigolo</p>
+<p><a class="note-image note-image-logo" href="https://wigolo.app" title="https://wigolo.app"></a></p>
+<p>The go-to web for your AI coding agent — local-first search, fetch, crawl &amp; research over MCP. No API keys, no cloud, $0/query. Public beta.</p>
+<p>Its tools search across 18 engines with rank fusion, fetch pages (switching to a headless browser on anti-bot pages or single-page apps), crawl, extract tables and structured data, query the local cache, find similar pages, and write cited research reports. Results carry verbatim excerpts with citation IDs; the research tools need an LLM, a free Gemini key or a local model with Ollama, and everything else works with no key. It runs as an MCP server, over REST or from the command line, under the AGPL-3.0 (its README).</p>]]></description></item><item><title>BoundaryML/baml</title><link>https://blog.emecas.net/posts/2026-12-17-boundaryml-baml/</link><pubDate>Thu, 17 Dec 2026 18:24:24 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-17-boundaryml-baml/</guid><description><![CDATA[<p>BoundaryML/baml</p>
+<p><a class="note-image note-image-logo" href="https://boundaryml.com/explore" title="https://boundaryml.com/explore"></a></p>
+<p>The programming language for agents</p>
+<p>BAML (&ldquo;Basically A Made-up Language&rdquo;) looks like TypeScript, with a Rust-like type system whose types persist at runtime, typed errors that are checked statically, Go-style green threads, and a built-in test and eval framework and standard library for agents. It runs on its own or one function at a time, called from TypeScript, Python, Go, C# or Java; it is made by Boundary in Seattle (its README).</p>]]></description></item><item><title>One clock for every coding agent</title><link>https://blog.emecas.net/posts/2026-12-16-one-clock-for-every-coding-agent/</link><pubDate>Wed, 16 Dec 2026 00:00:00 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-16-one-clock-for-every-coding-agent/</guid><description><![CDATA[<style>
 .single .content .lean2{--ink:currentColor;--muted:#4d5c56;--rule:#dfe6e2}
 [theme=dark] .single .content .lean2{--muted:#a3b2ab;--rule:#2c3d37}
 [theme=dark] .single .content .lean2 {color-scheme:dark}
@@ -115,7 +208,7 @@
 .single .content .lean2.hdrB .dia [stroke]{stroke:var(--mark)}.single .content .lean2.hdrB .dia marker path{fill:var(--mark)}
 .single .content .lean2.hdrB .dia rect[fill="#e6f5c8"]{fill:var(--box)}.single .content .lean2.hdrB .dia text[fill="#00463c"]{fill:var(--boxInk)}
 </style>
-<p class="series-line"><b class="series-name"><a href="/series/lean-with-ai-coding-agents/">Lean with AI coding agents</a></b> · part 2: <b class="series-this">One clock for every coding agent</b> <span class="series-rest">· <a href="/posts/2026-12-09-where-did-my-time-go/">Where did my time go?</a> · Design trails: how each design came about, step by step · Toward a software factory</span></p>
+<p class="series-line"><b class="series-name"><a href="/series/lean-with-ai-coding-agents/">Lean with AI coding agents</a></b> · part 2: <b class="series-this">One clock for every coding agent</b> <span class="series-rest">· <a href="/posts/2026-12-09-where-did-my-time-go/">Where did my time go?</a> · Design trails: how each design came about, step by step · Toward a software factory · Teaching three agents one standard</span></p>
 <figure class="lean2 hdrB">
 <div class="top"><div><span class="big">4 agents</span><span class="bigsub">read into one record: 12,823 calls, $881.62</span></div><p class="dek">I build with more than one AI coding agent. This is how I measure the work across all of them, how I check that the record is accurate, and what comes next.</p></div>
 <svg class="dia wide" viewBox="0 0 760 310" role="img" aria-label="Claude Code, omp, Antigravity, JetBrains Junie and any future agent each keep their own log; the work log reads them, read only, into one database that answers questions about time, agents, sessions and cost.">
@@ -208,21 +301,4 @@ Python repository by harbor-framework, created in 2026, with 1,133 stars and 667
 Homepage: <a href="https://tbench.ai" target="_blank" rel="noopener noreffer ">https://tbench.ai</a><br>
 <a href="https://github.com/harbor-framework/terminal-bench" target="_blank" rel="noopener noreffer ">https://github.com/harbor-framework/terminal-bench</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-11-23: <a href="https://github.com/harbor-framework/terminal-bench" target="_blank" rel="noopener noreffer ">harbor-framework/terminal-bench</a>.</em></p>]]></description></item><item><title>RichmondAlake/agent_harness_course</title><link>https://blog.emecas.net/posts/2026-11-23-richmondalake-agent-harness-course/</link><pubDate>Mon, 23 Nov 2026 16:18:48 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-23-richmondalake-agent-harness-course/</guid><description><![CDATA[<p>RichmondAlake/agent_harness_course<br>
-Technical companion to the O&rsquo;Reilly Harness Engineering for AI Agents workshop<br>
-Jupyter Notebook repository by RichmondAlake, created in 2026, with 47 stars and 23 forks. Starred on 2026-11-23.<br>
-Homepage: <a href="https://www.oreilly.com/live-events/harness-engineering-for-ai-agents/0642572381264" target="_blank" rel="noopener noreffer ">https://www.oreilly.com/live-events/harness-engineering-for-ai-agents/0642572381264</a><br>
-<a href="https://github.com/RichmondAlake/agent_harness_course" target="_blank" rel="noopener noreffer ">https://github.com/RichmondAlake/agent_harness_course</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2026-11-23: <a href="https://github.com/RichmondAlake/agent_harness_course" target="_blank" rel="noopener noreffer ">RichmondAlake/agent_harness_course</a>.</em></p>]]></description></item><item><title>opensandbox-group/OpenSandbox</title><link>https://blog.emecas.net/posts/2026-11-22-opensandbox-group-opensandbox/</link><pubDate>Sun, 22 Nov 2026 03:42:15 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-22-opensandbox-group-opensandbox/</guid><description><![CDATA[<p>opensandbox-group/OpenSandbox<br>
-Secure, Fast, and Extensible Sandbox runtime for AI agents.<br>
-Go repository by opensandbox-group, created in 2025, with 17,810 stars and 1,720 forks. License: Apache-2.0. Starred on 2026-11-22.<br>
-Homepage: <a href="https://open-sandbox.ai" target="_blank" rel="noopener noreffer ">https://open-sandbox.ai</a><br>
-<a href="https://github.com/opensandbox-group/OpenSandbox" target="_blank" rel="noopener noreffer ">https://github.com/opensandbox-group/OpenSandbox</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2026-11-22: <a href="https://github.com/opensandbox-group/OpenSandbox" target="_blank" rel="noopener noreffer ">opensandbox-group/OpenSandbox</a>.</em></p>]]></description></item><item><title>sajal2692/getting_started_with_claude_agent_sdk</title><link>https://blog.emecas.net/posts/2026-11-16-sajal2692-getting-started-with-claude-agent-sdk/</link><pubDate>Mon, 16 Nov 2026 17:54:26 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-16-sajal2692-getting-started-with-claude-agent-sdk/</guid><description><![CDATA[<p>sajal2692/getting_started_with_claude_agent_sdk<br>
-Exercises for the &ldquo;Getting Started with Claude Agent SDK&rdquo; live course for O&rsquo;Reilly.<br>
-Python repository by sajal2692, created in 2026, with 24 stars and 27 forks. Starred on 2026-11-16.<br>
-<a href="https://github.com/sajal2692/getting_started_with_claude_agent_sdk" target="_blank" rel="noopener noreffer ">https://github.com/sajal2692/getting_started_with_claude_agent_sdk</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2026-11-16: <a href="https://github.com/sajal2692/getting_started_with_claude_agent_sdk" target="_blank" rel="noopener noreffer ">sajal2692/getting_started_with_claude_agent_sdk</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2026-11-23: <a href="https://github.com/harbor-framework/terminal-bench" target="_blank" rel="noopener noreffer ">harbor-framework/terminal-bench</a>.</em></p>]]></description></item></channel></rss>
