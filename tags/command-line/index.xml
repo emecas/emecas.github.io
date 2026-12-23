@@ -1,4 +1,10 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Command-Line - Tag - My Notes</title><link>https://blog.emecas.net/tags/command-line/</link><description>Command-Line - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 29 Apr 2026 17:14:38 -0400</lastBuildDate><atom:link href="https://blog.emecas.net/tags/command-line/" rel="self" type="application/rss+xml"/><item><title>Mise</title><link>https://blog.emecas.net/posts/2026-04-29-mise/</link><pubDate>Wed, 29 Apr 2026 17:14:38 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-04-29-mise/</guid><description><![CDATA[<p>Mise<br>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Command-Line - Tag - My Notes</title><link>https://blog.emecas.net/tags/command-line/</link><description>Command-Line - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 21 Dec 2026 22:23:44 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/command-line/" rel="self" type="application/rss+xml"/><item><title>mistralai/mistral-vibe</title><link>https://blog.emecas.net/posts/2026-12-21-mistralai-mistral-vibe/</link><pubDate>Mon, 21 Dec 2026 22:23:44 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-21-mistralai-mistral-vibe/</guid><description><![CDATA[<p>mistralai/mistral-vibe</p>
+<p><a class="note-image note-image-logo" href="https://github.com/mistralai/mistral-vibe" title="https://github.com/mistralai/mistral-vibe"></a></p>
+<p>Minimal CLI coding agent by Mistral</p>
+<p>The vibe command reads your code, edits files and runs shell commands from a request in plain language; by default it asks before running commands but applies file edits without asking, which a setting changes. It runs on macOS, Linux and Windows, signs in with a Mistral account or an API key, and also works in VS Code and in editors that support the Agent Client Protocol (its README and documentation).</p>]]></description></item><item><title>rtk-ai/rtk</title><link>https://blog.emecas.net/posts/2026-12-21-rtk-ai-rtk/</link><pubDate>Mon, 21 Dec 2026 22:23:21 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-21-rtk-ai-rtk/</guid><description><![CDATA[<p>rtk-ai/rtk</p>
+<p><a class="note-image note-image-logo" href="https://www.rtk-ai.app" title="https://www.rtk-ai.app"></a></p>
+<p>CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies</p>
+<p>RTK (Rust Token Killer) hooks into Claude Code, Cursor, Codex, Gemini CLI and other coding agents and shortens what a command prints before the agent reads it: a test run becomes its failures and a count, git status a few lines. The full output stays available, and rtk gain shows the savings; they are on command output, not on the whole bill. Optional pipelines go further, for example handing big files to a cheaper model; the pipeline engine and the proxy are under the BUSL-1.1 license, not Apache-2.0 (its README).</p>]]></description></item><item><title>Mise</title><link>https://blog.emecas.net/posts/2026-04-29-mise/</link><pubDate>Wed, 29 Apr 2026 17:14:38 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-04-29-mise/</guid><description><![CDATA[<p>Mise<br>
 <a href="https://mise.jdx.dev/" target="_blank" rel="noopener noreffer ">https://mise.jdx.dev/</a><br>
 Your dev env,already prepped. One tool to manage languages, env vars, and tasks per project, reproducibly.</p>
 <p>Everything in its place, before you code.<br>
@@ -73,28 +79,4 @@ repo : <a href="https://github.com/npryce/adr-tools" target="_blank" rel="noopen
 <p>TypeScript repository by jherr, created in 2021, with 783 stars and 89 forks. License: MIT. Starred on 2023-11-23.<br>
 <a href="https://github.com/jherr/create-mf-app" target="_blank" rel="noopener noreffer ">https://github.com/jherr/create-mf-app</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2023-11-23: <a href="https://github.com/jherr/create-mf-app" target="_blank" rel="noopener noreffer ">jherr/create-mf-app</a>.</em></p>]]></description></item><item><title>renovatebot/renovate</title><link>https://blog.emecas.net/posts/2023-09-07-renovatebot-renovate/</link><pubDate>Thu, 07 Sep 2023 22:30:29 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-09-07-renovatebot-renovate/</guid><description><![CDATA[<p>renovatebot/renovate</p>
-<p><a class="note-image note-image-logo" href="https://mend.io/renovate" title="https://mend.io/renovate"></a></p>
-<p>Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io</p>
-<p>Renovate finds the dependencies referenced in a repository, public and private, and opens pull requests when newer versions are out (its README).</p>
-<p>TypeScript repository by renovatebot, created in 2016, with 23,363 stars and 3,496 forks. License: AGPL-3.0. Starred on 2023-09-07.<br>
-Homepage: <a href="https://mend.io/renovate" target="_blank" rel="noopener noreffer ">https://mend.io/renovate</a><br>
-<a href="https://github.com/renovatebot/renovate" target="_blank" rel="noopener noreffer ">https://github.com/renovatebot/renovate</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2023-09-07: <a href="https://github.com/renovatebot/renovate" target="_blank" rel="noopener noreffer ">renovatebot/renovate</a>.</em></p>]]></description></item><item><title>jvms</title><link>https://blog.emecas.net/posts/2023-07-20-jvms/</link><pubDate>Thu, 20 Jul 2023 12:29:08 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-07-20-jvms/</guid><description><![CDATA[<p>JVMS : JDK Version Manager (JVMS) for Windows<br>
-<a href="https://github.com/ystyle/jvms" target="_blank" rel="noopener noreffer ">https://github.com/ystyle/jvms</a> <a class="star-note-link" href="/posts/2023-07-26-ystyle-jvms/" title="ystyle/jvms: my star note">★&nbsp;star&nbsp;note</a></p>
-<p>NAME:<br>
-jvms - JDK Version Manager (JVMS) for Windows</p>
-<p>USAGE:<br>
-jvms.exe [global options] command [command options] [arguments&hellip;]</p>
-<p>VERSION:<br>
-v2.1.5</p>
-<p>COMMANDS:<br>
-init        Initialize config file<br>
-list, ls    List current JDK installations.<br>
-install, i  Install available remote jdk<br>
-switch, s   Switch to use the specified version.<br>
-remove, rm  Remove a specific version.<br>
-rls         Show a list of versions available for download.<br>
-proxy       Set a proxy to use for downloads.<br>
-help, h     Shows a list of commands or help for one command</p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2023-11-23: <a href="https://github.com/jherr/create-mf-app" target="_blank" rel="noopener noreffer ">jherr/create-mf-app</a>.</em></p>]]></description></item></channel></rss>

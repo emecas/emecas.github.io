@@ -1,4 +1,148 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Claude - Tag - My Notes</title><link>https://blog.emecas.net/tags/claude/</link><description>Claude - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 20 Dec 2026 00:00:00 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/tags/claude/" rel="self" type="application/rss+xml"/><item><title>The agents my report wasn't counting</title><link>https://blog.emecas.net/posts/2026-12-20-the-agents-my-report-wasn-t-counting/</link><pubDate>Sun, 20 Dec 2026 00:00:00 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-20-the-agents-my-report-wasn-t-counting/</guid><description><![CDATA[<style>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Claude - Tag - My Notes</title><link>https://blog.emecas.net/tags/claude/</link><description>Claude - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 23 Dec 2026 00:00:00 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/tags/claude/" rel="self" type="application/rss+xml"/><item><title>Design trails: how each design came about, step by step</title><link>https://blog.emecas.net/posts/2026-12-23-design-trails-how-each-design-came-about-step-by-step/</link><pubDate>Wed, 23 Dec 2026 00:00:00 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-23-design-trails-how-each-design-came-about-step-by-step/</guid><description><![CDATA[<style>
+.single .content .lean3{--ink:currentColor;--muted:#4d5c56;--rule:#dfe6e2;--mark:#00463c}
+[theme=dark] .single .content .lean3{--muted:#a3b2ab;--rule:#2c3d37;--mark:#9fd8b4}
+[theme=dark] .single .content .lean3 {color-scheme:dark}
+.single .content .lean3 *{box-sizing:border-box;min-width:0}
+.single .content .lean3 figure{margin:0}
+.single .content .lean3 .tl{list-style:none;margin:0;padding:0;position:relative;max-width:860px}
+.single .content .lean3 .tl::before{content:"";position:absolute;left:62px;top:8px;bottom:8px;border-left:2px solid rgba(255,255,255,.25)}
+.single .content .lean3 .tl li{display:grid;grid-template-columns:48px 28px minmax(0,1fr);align-items:start;padding:7px 0}
+.single .content .lean3 .tl time{font:500 14px/1.5 ui-monospace,Menlo,Consolas,monospace;color:var(--lime)}
+.single .content .lean3 .tl .dot{width:12px;height:12px;border-radius:50%;margin:5px 0 0 9px;box-shadow:0 0 0 3px var(--field)}
+.single .content .lean3 .tl .k{display:inline-block;font:600 11px/1 Inter,sans-serif;letter-spacing:.03em;border:1px solid currentColor;border-radius:4px;padding:3px 6px;margin-right:8px;vertical-align:2px}
+.single .content .lean3 .tl p{margin:0;font-size:16px;line-height:1.45}
+.single .content .lean3 .q{color:#c9c4ff}
+.single .content .lean3 .e{color:#7fe0d2}
+.single .content .lean3 .pr{color:#ffcf7a}
+.single .content .lean3 .d{color:#9cc8ff}
+.single .content .lean3 .b{color:#b6e8a0}
+.single .content .lean3 .q.dot{background:#c9c4ff}
+.single .content .lean3 .e.dot{background:#7fe0d2}
+.single .content .lean3 .pr.dot{background:#ffcf7a}
+.single .content .lean3 .d.dot{background:#9cc8ff}
+.single .content .lean3 .b.dot{background:#b6e8a0}
+@media(max-width:600px){.single .content .lean3 .krow{grid-template-columns:minmax(0,9em) minmax(0,1fr) 3em}.single .content .lean3 .tl li{grid-template-columns:44px 24px minmax(0,1fr)}.single .content .lean3 .tl::before{left:53px}.single .content .lean3 .tl .dot{margin-left:6px}.single .content .lean3 .tl p{font-size:15px}}
+.single .content .lean3 .next{margin:0 0 1.4em;padding-left:1.3em}
+.single .content .lean3 .next li{margin:0 0 .8em;padding-left:.2em}
+.single .content .lean3 .next li::marker{font-weight:700;color:var(--mark)}
+.single .content .lean3 .nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:12px;margin:4px 0 1.4em}
+.single .content .lean3 .num{border-top:2px solid var(--ink);padding-top:8px}
+.single .content .lean3 .num b{display:block;font:700 26px/1.1 "Inter Tight",Inter,sans-serif;white-space:nowrap}
+.single .content .lean3 .num span{font-size:13px;color:var(--muted)}
+.single .content .lean3 .bml{border:1px solid rgba(127,140,135,.4);border-radius:12px;padding:16px 18px 14px;margin:8px 0 1.8em;background:rgba(0,70,60,.04)}
+.single .content .lean3 .bml h3{font:700 17px/1.3 "Inter Tight",Inter,sans-serif;margin:0 0 12px}
+.single .content .lean3 .bml ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;list-style:none;padding:0;margin:0 0 12px}
+.single .content .lean3 .bml li{border-top:3px solid #00463c;padding-top:8px;font-size:14.5px;line-height:1.45}
+.single .content .lean3 .bml li:nth-child(2){border-top-color:#1f8a7a}
+.single .content .lean3 .bml li:nth-child(3){border-top-color:#ff6f59}
+.single .content .lean3 .bml li b{display:block;font:700 13px/1.3 Inter,sans-serif;letter-spacing:.02em;margin-bottom:4px}
+.single .content .lean3 .bml li time{font:500 12px/1 ui-monospace,Menlo,Consolas,monospace;color:var(--muted);margin-left:6px;font-weight:400}
+.single .content .lean3 .bml .cost{font-size:13.5px;color:var(--muted);margin:0;border-top:1px dashed rgba(127,140,135,.45);padding-top:8px}
+.single .content .lean3 .bml .cost b{color:var(--ink);font-variant-numeric:tabular-nums}
+@media(max-width:600px){.single .content .lean3 .bml ol{grid-template-columns:minmax(0,1fr)}}
+.single .content .lean3 .waffle{display:grid;grid-template-rows:repeat(5,auto);grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:3px;margin:10px 0 12px}
+.single .content .lean3 .waffle i{display:block;aspect-ratio:1;border-radius:3px}
+.single .content .lean3 .fam{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:8px 18px;margin:0 0 1.4em;padding:0;list-style:none}
+.single .content .lean3 .fam li{display:grid;grid-template-columns:14px minmax(0,1fr) auto;gap:8px;align-items:baseline;font-size:14px;border-bottom:1px solid rgba(127,140,135,.25);padding-bottom:6px}
+.single .content .lean3 .fam i{width:12px;height:12px;border-radius:3px;align-self:center}
+.single .content .lean3 .fam b{font-variant-numeric:tabular-nums;font-weight:600}
+.single .content .lean3 .fam small{display:block;color:var(--muted);font-size:12px}
+.single .content .lean3 .c-ship{background:#3c8f3c}
+.single .content .lean3 .c-evi{background:#1f8a7a}
+.single .content .lean3 .c-bug{background:#d0453a}
+.single .content .lean3 .c-dec{background:#2c5d8a}
+.single .content .lean3 .c-think{background:#6b63c4}
+.single .content .lean3 .c-fb{background:#c2457a}
+.single .content .lean3 .c-try{background:#c08a2b}
+.single .content .lean3 .burst{margin:14px 0 1.6em}
+.single .content .lean3 .burst .row{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:4px 14px;align-items:center;margin:0 0 10px}
+.single .content .lean3 .burst .who{font-size:14px;line-height:1.3}
+.single .content .lean3 .burst .who b{display:block;font:600 14px/1.25 "Inter Tight",Inter,sans-serif}
+.single .content .lean3 .burst .who span{color:var(--muted);font-size:12.5px}
+.single .content .lean3 .burst .track{position:relative;height:26px;border-left:1px dashed rgba(127,140,135,.45);border-right:1px dashed rgba(127,140,135,.45)}
+.single .content .lean3 .burst .piece{position:absolute;top:0;bottom:0;border-radius:5px;color:#fff;font:600 12.5px/26px Inter,sans-serif;padding:0 7px;white-space:nowrap}
+.single .content .lean3 .burst .grew{position:absolute;top:4px;bottom:4px;border-radius:0 5px 5px 0;opacity:.35}
+.single .content .lean3 .burst .grewlbl{position:absolute;top:0;font:500 12px/26px Inter,sans-serif;color:var(--muted);white-space:nowrap;padding-left:6px}
+.single .content .lean3 .burst .whole .piece{background:#14201c}
+.single .content .lean3 .burst .gap{height:1px;margin:2px 0 12px;background:rgba(127,140,135,.3)}
+.single .content .lean3 .burst .note{font-size:12.5px;color:var(--muted);margin:2px 0 0}
+@media(max-width:600px){.single .content .lean3 .waffle{grid-template-rows:repeat(10,auto)}.single .content .lean3 .burst .row{grid-template-columns:minmax(0,1fr);margin-bottom:12px}}
+.single .content .lean3 .fb{margin:22px 0 8px}
+.single .content .lean3 .fb .r{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 5.5em;gap:12px;align-items:center;margin:0 0 12px}
+.single .content .lean3 .fb .r b{font-size:15px;font-weight:600;line-height:1.3}
+.single .content .lean3 .fb .r small{display:block;font-size:13px;font-weight:400;color:#4d5c56}
+.single .content .lean3 .fb .t{position:relative;height:18px;background:#eef3f1;border-radius:3px}
+.single .content .lean3 .fb .t i{position:absolute;top:0;bottom:0;border-radius:3px}
+.single .content .lean3 .fb .v{font:600 15px/1 Inter,sans-serif;text-align:right}
+.single .content .lean3 .fb .ax{margin:-4px 0 0}
+.single .content .lean3 .fb .sc{display:flex;justify-content:space-between;font-size:12px;color:#4d5c56}
+.single .content .lean3 .fb{margin-bottom:24px}
+@media(max-width:600px){.single .content .lean3 .fb .r{grid-template-columns:minmax(0,1fr) 4.5em}.single .content .lean3 .fb .r b{grid-column:1/-1}.single .content .lean3 .fb .ax>span:first-child{display:none}}
+.single .content .lean3 .fbx{width:100%;border-collapse:collapse;font-size:15px;line-height:1.45;margin:4px 0 26px}
+.single .content .lean3 .fbx th,.single .content .lean3 .fbx td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid #dfe6e2}
+.single .content .lean3 .fbx thead th{font:600 13px/1.3 Inter,sans-serif;color:#4d5c56}
+.single .content .lean3 .fbx tbody th{font-weight:600;white-space:nowrap}
+.single .content .lean3 .fbx tbody th small{display:block;font-weight:400;color:#4d5c56}
+.single .content .lean3 .fbx ul{margin:0;padding-left:1.1em}
+.single .content .lean3 .fbx li{margin:0 0 6px}
+@media(max-width:600px){.single .content .lean3 .fbx,.single .content .lean3 .fbx tbody,.single .content .lean3 .fbx tr,.single .content .lean3 .fbx td,.single .content .lean3 .fbx th{display:block}.single .content .lean3 .fbx thead{display:none}.single .content .lean3 .fbx td{padding-top:4px}.single .content .lean3 .fbx td::before{display:block;font:600 12px/1.3 Inter,sans-serif;color:#4d5c56;margin-bottom:4px}.single .content .lean3 .fbx td:nth-of-type(1)::before{content:"From the records"}.single .content .lean3 .fbx td:nth-of-type(2)::before{content:"Added by the chat (three of them)"}}
+.single .content figure.lean3,.single .content .lean3 figure{text-align:left;margin:6px 0 1.6em}
+.single .content .lean3 figcaption{color:var(--muted);font-size:13px;margin-top:8px;text-align:left}
+.single .content .lean3 table{display:table;width:100%;overflow:visible;background:none;border:0}
+.single .content .lean3 thead,.single .content .lean3 th,.single .content .lean3 td,.single .content .lean3 tr{background:none;border-left:0;border-right:0;border-top:0}
+.single .content .lean3 pre.term{margin:0}
+.single .content .lean3 .bml .bml-title{font-weight:700;font-size:17px;line-height:1.3;margin:0 0 12px}
+[theme=dark] .single .content .lean3 table,[theme=dark] .single .content .lean3 thead,[theme=dark] .single .content .lean3 th,[theme=dark] .single .content .lean3 td,[theme=dark] .single .content .lean3 tr{background:none}
+[theme=dark] .single .content .lean3 .card{background:#111d19}
+[theme=dark] .single .content .lean3 .bml li:first-child{border-top-color:#9fd8b4}
+[theme=dark] .single .content .lean3 .cmp .grp th,[theme=dark] .single .content .lean3 .next li::marker{color:#9fd8b4}
+[theme=dark] .single .content .lean3 .reqs svg rect[fill="#00463c"]{fill:#2f8f7a}
+[theme=dark] .single .content .lean3 .fb .t{background:#1d2b26}
+[theme=dark] .single .content .lean3 .fb .r small,[theme=dark] .single .content .lean3 .fb .sc,[theme=dark] .single .content .lean3 .fbx thead th,[theme=dark] .single .content .lean3 .fbx tbody th small,[theme=dark] .single .content .lean3 .fbx td::before{color:#a3b2ab}
+[theme=dark] .single .content .lean3 .fbx th,[theme=dark] .single .content .lean3 .fbx td{border-bottom-color:#2c3d37}
+[theme=dark] .single .content .lean3 .burst .whole .piece{background:#3a4a44}
+.single .content .lean3 .num{border-top-color:currentColor}
+[theme=dark] .single .content .lean3 [style*="background:#00463c"]{background:#2f8f7a!important}
+.single .content figure.lean3.hdrB{text-align:left;margin:0 0 1.6em;--muted:#4d5c56;--rule:#dfe6e2;--mark:#00463c;--box:#00463c;--boxInk:#ffffff}
+[theme=dark] .single .content figure.lean3.hdrB{--muted:#a3b2ab;--rule:#2c3d37;--mark:#9fd8b4;--box:#9fd8b4;--boxInk:#0d1613}
+.single .content .lean3.hdrB .top{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;align-items:end;margin-bottom:24px}
+.single .content .lean3.hdrB .big{display:block;font-weight:700;font-size:64px;line-height:.95;letter-spacing:-.02em;color:var(--mark);margin-bottom:6px}
+.single .content .lean3.hdrB .bigsub{font-size:14px;line-height:1.4;color:var(--muted)}
+.single .content .lean3.hdrB .dek{font-size:1.1em;line-height:1.5;margin:0}
+.single .content .lean3.hdrB figcaption{font-size:13px;line-height:1.5;color:var(--muted);border-top:1px solid var(--rule);padding-top:10px;margin-top:14px;text-align:left}
+@media(max-width:600px){.single .content .lean3.hdrB .top{grid-template-columns:minmax(0,1fr);gap:12px}.single .content .lean3.hdrB .big{font-size:48px}}
+.single .content .lean3.hdrB .tl::before{border-left-color:var(--rule)}
+.single .content .lean3.hdrB .tl time{color:var(--muted)}
+.single .content .lean3.hdrB .tl p{color:inherit}
+.single .content .lean3.hdrB .tl .dot{box-shadow:0 0 0 3px #ffffff;position:relative}
+[theme=dark] .single .content .lean3.hdrB .tl .dot{box-shadow:0 0 0 3px #292a2d}
+.single .content .lean3.hdrB .q{color:#5b4fc4}.single .content .lean3.hdrB .e{color:#1f7a6c}.single .content .lean3.hdrB .pr{color:#9a6a08}.single .content .lean3.hdrB .d{color:#2c5d8a}.single .content .lean3.hdrB .b{color:#3c7f2c}
+.single .content .lean3.hdrB .q.dot{background:#5b4fc4}.single .content .lean3.hdrB .e.dot{background:#1f7a6c}.single .content .lean3.hdrB .pr.dot{background:#9a6a08}.single .content .lean3.hdrB .d.dot{background:#2c5d8a}.single .content .lean3.hdrB .b.dot{background:#3c7f2c}
+[theme=dark] .single .content .lean3.hdrB .q{color:#c9c4ff}[theme=dark] .single .content .lean3.hdrB .e{color:#7fe0d2}[theme=dark] .single .content .lean3.hdrB .pr{color:#ffcf7a}[theme=dark] .single .content .lean3.hdrB .d{color:#9cc8ff}[theme=dark] .single .content .lean3.hdrB .b{color:#b6e8a0}
+[theme=dark] .single .content .lean3.hdrB .q.dot{background:#c9c4ff}[theme=dark] .single .content .lean3.hdrB .e.dot{background:#7fe0d2}[theme=dark] .single .content .lean3.hdrB .pr.dot{background:#ffcf7a}[theme=dark] .single .content .lean3.hdrB .d.dot{background:#9cc8ff}[theme=dark] .single .content .lean3.hdrB .b.dot{background:#b6e8a0}
+</style>
+<p class="series-line"><b class="series-name"><a href="/series/lean-with-ai-coding-agents/">Lean with AI coding agents</a></b> · part 3: <b class="series-this">Design trails: how each design came about, step by step</b> <span class="series-rest">· <a href="/posts/2026-12-09-where-did-my-time-go/">Where did my time go?</a> · <a href="/posts/2026-12-16-one-clock-for-every-coding-agent/">One clock for every coding agent</a> · Toward a software factory · Teaching three agents one standard</span></p>
+<figure class="lean3 hdrB">
+<div class="top"><div><span class="big">2,234 steps</span><span class="bigsub">in 26 trails, one per design</span></div><p class="dek">The decisions behind my software were written down, but not the order they came in or what set them off. A design trail keeps both, one step at a time, as the work happens.</p></div>
+<ol class="tl">
+        <li><time>1</time><span class="dot q"></span><p><span class="k q">QUESTION</span>How traceable is today's work, from the idea until now?</p></li>
+        <li><time>2</time><span class="dot e"></span><p><span class="k e">MEASURE</span>The design docs hold the decisions, but not their order or what triggered them; the changelog has one squeezed row</p></li>
+        <li><time>3</time><span class="dot d"></span><p><span class="k d">DECISION</span>A timeline for each design, the prototypes kept, and a page that tells the story</p></li>
+        <li><time>4</time><span class="dot pr"></span><p><span class="k pr">PROTOTYPE</span>One page for both designs, filtered by kind, with the screenshots at their steps</p></li>
+        <li><time>5</time><span class="dot q"></span><p><span class="k q">IDEA</span>A page like that for every piece of work from now on</p></li>
+        <li><time>6</time><span class="dot d"></span><p><span class="k d">DECISION</span>One folder per project and design, a registry, and the page generator</p></li>
+        <li><time>7</time><span class="dot b"></span><p><span class="k b">BUILD</span>The repository created, and the first trails moved into it</p></li>
+      </ol>
+<figcaption>The first 37 minutes of the design trails' own trail: the question that started it, and the repository that answered it.</figcaption>
+</figure>]]></description></item><item><title>EnkrateiaLucca/claude-architect-pro-cert</title><link>https://blog.emecas.net/posts/2026-12-22-enkrateialucca-claude-architect-pro-cert/</link><pubDate>Tue, 22 Dec 2026 13:17:57 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-22-enkrateialucca-claude-architect-pro-cert/</guid><description><![CDATA[<p>EnkrateiaLucca/claude-architect-pro-cert</p>
+<p>Claude Certified Architect – Professional (CCAR-P) exam prep: slides, lessons, exercises, 60 practice questions, 60 Anki cards, cheatsheet</p>
+<p>Materials for a two-hour O&rsquo;Reilly live training, based on the official exam guide of December 2026. The lessons follow the seven exam domains, from solution design, models and integration to evaluation, governance, stakeholders and team enablement; the practice questions are original, not taken from the exam, and also come as a quiz with a score. Registering for the exam currently requires a company email from the Claude Partner Network (its README).</p>]]></description></item><item><title>sickn33/agentic-awesome-skills</title><link>https://blog.emecas.net/posts/2026-12-21-sickn33-agentic-awesome-skills/</link><pubDate>Mon, 21 Dec 2026 12:14:21 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-21-sickn33-agentic-awesome-skills/</guid><description><![CDATA[<p>sickn33/agentic-awesome-skills</p>
+<p><a class="note-image note-image-logo" href="https://aaskills.tech/" title="https://aaskills.tech/"></a></p>
+<p>3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</p>
+<p>Each skill is a SKILL.md file that gives an agent a repeatable way to do a task, such as reviewing a pull request or planning a database migration. Skills install one by one with the GitHub CLI, pinned to a release, or in packs for a job such as web apps, product design or security. AAS Core, still a preview, lets the agent search and compare the catalog, but does not rank the skills or certify that they are safe (its README).</p>]]></description></item><item><title>ComposioHQ/awesome-claude-skills</title><link>https://blog.emecas.net/posts/2026-12-21-composiohq-awesome-claude-skills/</link><pubDate>Mon, 21 Dec 2026 12:08:51 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-21-composiohq-awesome-claude-skills/</guid><description><![CDATA[<p>ComposioHQ/awesome-claude-skills</p>
+<p><a class="note-image note-image-logo" href="https://github.com/ComposioHQ/awesome-claude-skills" title="https://github.com/ComposioHQ/awesome-claude-skills"></a></p>
+<p>A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows</p>
+<p>The skills are grouped by use, among them documents, development, data analysis, marketing, writing, media and security, and many also work in Codex, Cursor or Gemini CLI. It also explains what a skill is and how to write one. Composio, which keeps the list, adds its own plugin that lets Claude send emails, create issues or post to Slack, with a Composio API key (its README). Two repositories it lists skills from are other stars: Anthropic&rsquo;s own skills, <a href="https://github.com/anthropics/skills" target="_blank" rel="noopener noreffer ">https://github.com/anthropics/skills</a> <a class="star-note-link" href="/posts/2026-12-11-anthropics-skills/" title="anthropics/skills: my star note">★&nbsp;star&nbsp;note</a>, and Superpowers, <a href="https://github.com/obra/superpowers" target="_blank" rel="noopener noreffer ">https://github.com/obra/superpowers</a> <a class="star-note-link" href="/posts/2026-12-21-obra-superpowers/" title="obra/superpowers: my star note">★&nbsp;star&nbsp;note</a>.</p>]]></description></item><item><title>The agents my report wasn't counting</title><link>https://blog.emecas.net/posts/2026-12-20-the-agents-my-report-wasn-t-counting/</link><pubDate>Sun, 20 Dec 2026 00:00:00 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-20-the-agents-my-report-wasn-t-counting/</guid><description><![CDATA[<style>
 .single .content .rpt{--muted:#4d5c56;--rule:#dfe6e2;--mark:#00463c}
 [theme=dark] .single .content .rpt{--muted:#a3b2ab;--rule:#2c3d37;--mark:#9fd8b4}
 .single .content .rpt *{box-sizing:border-box;min-width:0}
@@ -202,7 +346,7 @@
 .single .content .lean2.hdrB .dia [stroke]{stroke:var(--mark)}.single .content .lean2.hdrB .dia marker path{fill:var(--mark)}
 .single .content .lean2.hdrB .dia rect[fill="#e6f5c8"]{fill:var(--box)}.single .content .lean2.hdrB .dia text[fill="#00463c"]{fill:var(--boxInk)}
 </style>
-<p class="series-line"><b class="series-name"><a href="/series/lean-with-ai-coding-agents/">Lean with AI coding agents</a></b> · part 2: <b class="series-this">One clock for every coding agent</b> <span class="series-rest">· <a href="/posts/2026-12-09-where-did-my-time-go/">Where did my time go?</a> · Design trails: how each design came about, step by step · Toward a software factory · Teaching three agents one standard</span></p>
+<p class="series-line"><b class="series-name"><a href="/series/lean-with-ai-coding-agents/">Lean with AI coding agents</a></b> · part 2: <b class="series-this">One clock for every coding agent</b> <span class="series-rest">· <a href="/posts/2026-12-09-where-did-my-time-go/">Where did my time go?</a> · <a href="/posts/2026-12-23-design-trails-how-each-design-came-about-step-by-step/">Design trails: how each design came about, step by step</a> · Toward a software factory · Teaching three agents one standard</span></p>
 <figure class="lean2 hdrB">
 <div class="top"><div><span class="big">4 agents</span><span class="bigsub">read into one record: 12,823 calls, $881.62</span></div><p class="dek">I build with more than one AI coding agent. This is how I measure the work across all of them, how I check that the record is accurate, and what comes next.</p></div>
 <svg class="dia wide" viewBox="0 0 760 310" role="img" aria-label="Claude Code, omp, Antigravity, JetBrains Junie and any future agent each keep their own log; the work log reads them, read only, into one database that answers questions about time, agents, sessions and cost.">
@@ -281,73 +425,4 @@
 <p>A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.</p>
 <p>Jupyter notebooks, mostly in Python, each solving one task with the Claude API: classification, summarization, retrieval augmented generation, tool use, reading charts and forms in images, sub-agents, JSON output, prompt caching, and measuring an agent&rsquo;s cost and speed (its README). Anthropic&rsquo;s complete example apps are another star: <a href="https://github.com/anthropics/claude-quickstarts" target="_blank" rel="noopener noreffer ">https://github.com/anthropics/claude-quickstarts</a> <a class="star-note-link" href="/posts/2026-12-11-anthropics-claude-quickstarts/" title="anthropics/claude-quickstarts: my star note">★&nbsp;star&nbsp;note</a>.</p>
 <p>Jupyter Notebook repository by anthropics, created in 2023, with 56,301 stars and 6,915 forks. License: MIT. Starred on 2026-12-11.<br>
-<a href="https://github.com/anthropics/claude-cookbooks" target="_blank" rel="noopener noreffer ">https://github.com/anthropics/claude-cookbooks</a></p>]]></description></item><item><title>Where did my time go?</title><link>https://blog.emecas.net/posts/2026-12-09-where-did-my-time-go/</link><pubDate>Wed, 09 Dec 2026 16:33:55 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-09-where-did-my-time-go/</guid><description><![CDATA[<style>
-.lean1{--muted:#4d5c56;--rule:#dfe6e2;--mark:#00463c;--field:#00463c;--lime:#e6f5c8;--coral:#ff6f59}
-[theme=dark] .lean1{--muted:#a3b2ab;--rule:#2c3d37;--mark:#9fd8b4}
-.content figure.lean1{text-align:left;margin:0 0 1.6em}
-.lean1.hB{--work:#00463c;--track:#eef3f0;--hot:#c2412d;margin:0 0 1.6em}
-[theme=dark] .lean1.hB{--work:#9fd8b4;--track:#1d2b26;--hot:#ff8a78}
-.hB .top{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;align-items:end;margin-bottom:22px}
-.hB .big{display:block;font-weight:700;font-size:64px;line-height:.95;letter-spacing:-.02em;color:var(--mark);margin-bottom:6px}
-.hB .bigsub{font-size:14px;line-height:1.4;color:var(--muted)}
-.hB .dek{font-size:1.1em;line-height:1.5;margin:0}
-.hB .chart{position:relative;height:100px}
-.hB .lbl{position:absolute;top:0;text-align:center;font-size:12px;line-height:1.4;color:var(--muted);white-space:nowrap}
-.hB .lbl.hot{color:var(--hot);font-weight:600}
-.hB .bar{position:absolute;left:0;right:0;top:22px;height:40px;background:var(--track);border-radius:6px}
-.hB .w{position:absolute;top:0;bottom:0;background:var(--work);border-radius:6px}
-.hB .w.peak{background:var(--coral)}
-.hB .axis{position:absolute;left:0;right:0;top:70px;border-top:1px solid var(--rule)}
-.hB .t{position:absolute;top:78px;font-size:12px;line-height:1;color:var(--muted);transform:translateX(-50%);white-space:nowrap}
-.hB .t.end{font-weight:600;transform:none}
-.hB .legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--muted);margin:8px 0 10px}
-.hB .legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px;box-sizing:border-box}
-.lean1.hB figcaption{font-size:13px;line-height:1.5;color:var(--muted);border-top:1px solid var(--rule);padding-top:10px;text-align:left}
-.hB .short{display:none}
-@media(max-width:600px){.hB .top{grid-template-columns:minmax(0,1fr);gap:12px}.hB .big{font-size:48px}.hB .long{display:none}.hB .short{display:inline}.hB .t.mid{display:none}}
-.lean1 .nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:12px;margin:4px 0 1.4em}
-.lean1 .num{border-top:2px solid currentColor;padding-top:8px}
-.lean1 .num b{display:block;font-weight:700;font-size:26px;line-height:1.1;white-space:nowrap}
-.lean1 .num span{font-size:13px;color:var(--muted)}
-.lean1 .stages{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:8px 0 6px}
-.lean1 .stage{border:1px solid var(--rule);border-radius:10px;padding:12px 12px 10px}
-.lean1 .stage b{display:block;font-weight:700;font-size:30px;line-height:1}
-.lean1 .stage span{display:block;font-size:13px;line-height:1.45;color:var(--muted);margin-top:4px}
-.lean1 .stage.over{border-color:var(--coral)}
-.lean1 .stage.over b{color:var(--coral)}
-.lean1 .held{border-top:3px solid var(--mark);margin:0 0 1.4em;padding-top:8px;font-size:14px;color:var(--muted)}
-@media(max-width:600px){.lean1 .stages{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.lean1.bml{border:1px solid rgba(127,140,135,.4);border-radius:12px;padding:16px 18px 14px;margin:8px 0 1.8em;background:rgba(0,70,60,.04)}
-.lean1.bml .bml-title{font-weight:700;font-size:17px;line-height:1.3;margin:0 0 12px}
-.lean1.bml ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;list-style:none;padding:0;margin:0 0 12px}
-.lean1.bml li{border-top:3px solid #00463c;padding-top:8px;font-size:14.5px;line-height:1.45;margin:0}
-.lean1.bml li:nth-child(2){border-top-color:#1f8a7a}.lean1.bml li:nth-child(3){border-top-color:#ff6f59}
-[theme=dark] .lean1.bml li:first-child{border-top-color:#9fd8b4}
-.lean1.bml li b{display:block;font-size:13px;line-height:1.3;letter-spacing:.02em;margin-bottom:4px}
-.lean1.bml .cost{font-size:13.5px;color:var(--muted);margin:0;border-top:1px dashed rgba(127,140,135,.45);padding-top:8px}
-@media(max-width:600px){.lean1.bml ol{grid-template-columns:minmax(0,1fr)}}
-</style>
-<figure class="lean1 hB">
-<p class="series-line"><b class="series-name"><a href="/series/lean-with-ai-coding-agents/">Lean with AI coding agents</a></b> · part 1: <b class="series-this">Where did my time go?</b> <span class="series-rest">· <a href="/posts/2026-12-16-one-clock-for-every-coding-agent/">One clock for every coding agent</a> · Design trails: how each design came about, step by step · Toward a software factory · Teaching three agents one standard</span></p>
-<div class="top"><div><span class="big">4h 56m</span><span class="bigsub">of active work in one session, read back from the agent's transcripts</span></div><p class="dek">A question about a time-tracking template turned into a work log read from the agent's own records: my hours, the agent's hours, what it cost, and what came out of it.</p></div>
-<div class="chart" role="img" aria-label="Session from 14:45 to 20:39: working, with two breaks, 15:49 to 16:23 and 18:48 to 19:13; the busiest hour 17:00 to 18:00, with 20 prompts"><span class="lbl" style="left:18.08%;width:9.6%"><span class="long">break </span>34m</span><span class="lbl hot" style="left:38.14%;width:16.94%">20 prompts</span><span class="lbl" style="left:68.64%;width:7.07%"><span class="long">break </span>25m</span><div class="bar"><div class="w" style="left:0%;width:17.9%"></div><div class="w" style="left:27.68%;width:10.3%"></div><div class="w peak" style="left:38.14%;width:16.8%"></div><div class="w" style="left:55.08%;width:13.4%"></div><div class="w" style="left:75.71%;width:24.29%"></div></div><div class="axis"></div><span class="t end" style="left:0">14:45</span><span class="t mid" style="left:21.19%">16:00</span><span class="t" style="left:38.14%">17:00</span><span class="t mid" style="left:55.08%">18:00</span><span class="t" style="left:72.03%">19:00</span><span class="t end" style="right:0">20:39</span></div>
-<div class="legend"><span><i style="background:var(--work)"></i>working</span><span><i style="background:var(--coral)"></i>busiest hour, 17:00 to 18:00</span><span><i style="background:var(--track);border:1px solid rgba(127,140,135,.7)"></i>break: a gap over 15 minutes</span></div>
-<figcaption>One real session, as the first answer read it from the transcripts. Gaps of up to 15 minutes count as work; the two longer ones are breaks.</figcaption>
-</figure>]]></description></item><item><title>VoltAgent/awesome-agent-skills</title><link>https://blog.emecas.net/posts/2026-11-23-voltagent-awesome-agent-skills/</link><pubDate>Mon, 23 Nov 2026 19:40:58 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-23-voltagent-awesome-agent-skills/</guid><description><![CDATA[<p>VoltAgent/awesome-agent-skills<br>
-A curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.<br>
-Repository by VoltAgent, created in 2025, with 37,517 stars and 4,221 forks. License: MIT. Starred on 2026-11-23.<br>
-Homepage: <a href="https://mobile-starterkit.getdesign.md/" target="_blank" rel="noopener noreffer ">https://mobile-starterkit.getdesign.md/</a><br>
-<a href="https://github.com/VoltAgent/awesome-agent-skills" target="_blank" rel="noopener noreffer ">https://github.com/VoltAgent/awesome-agent-skills</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2026-11-23: <a href="https://github.com/VoltAgent/awesome-agent-skills" target="_blank" rel="noopener noreffer ">VoltAgent/awesome-agent-skills</a>.</em></p>]]></description></item><item><title>conorbronsdon/avoid-ai-writing</title><link>https://blog.emecas.net/posts/2026-11-22-conorbronsdon-avoid-ai-writing/</link><pubDate>Sun, 22 Nov 2026 03:42:56 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-22-conorbronsdon-avoid-ai-writing/</guid><description><![CDATA[<p>conorbronsdon/avoid-ai-writing<br>
-Skill that audits and rewrites content to remove AI writing patterns. Use it with your favorite agents including Claude Code, OpenClaw, Codex, and Hermes.<br>
-JavaScript repository by conorbronsdon, created in 2026, with 5,997 stars and 496 forks. License: MIT. Starred on 2026-11-22.<br>
-Homepage: <a href="https://chainofthought.show/go/avoid-ai-writing/" target="_blank" rel="noopener noreffer ">https://chainofthought.show/go/avoid-ai-writing/</a><br>
-<a href="https://github.com/conorbronsdon/avoid-ai-writing" target="_blank" rel="noopener noreffer ">https://github.com/conorbronsdon/avoid-ai-writing</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2026-11-22: <a href="https://github.com/conorbronsdon/avoid-ai-writing" target="_blank" rel="noopener noreffer ">conorbronsdon/avoid-ai-writing</a>.</em></p>]]></description></item><item><title>sajal2692/getting_started_with_claude_agent_sdk</title><link>https://blog.emecas.net/posts/2026-11-16-sajal2692-getting-started-with-claude-agent-sdk/</link><pubDate>Mon, 16 Nov 2026 17:54:26 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-16-sajal2692-getting-started-with-claude-agent-sdk/</guid><description><![CDATA[<p>sajal2692/getting_started_with_claude_agent_sdk<br>
-Exercises for the &ldquo;Getting Started with Claude Agent SDK&rdquo; live course for O&rsquo;Reilly.<br>
-Python repository by sajal2692, created in 2026, with 24 stars and 27 forks. Starred on 2026-11-16.<br>
-<a href="https://github.com/sajal2692/getting_started_with_claude_agent_sdk" target="_blank" rel="noopener noreffer ">https://github.com/sajal2692/getting_started_with_claude_agent_sdk</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2026-11-16: <a href="https://github.com/sajal2692/getting_started_with_claude_agent_sdk" target="_blank" rel="noopener noreffer ">sajal2692/getting_started_with_claude_agent_sdk</a>.</em></p>]]></description></item></channel></rss>
+<a href="https://github.com/anthropics/claude-cookbooks" target="_blank" rel="noopener noreffer ">https://github.com/anthropics/claude-cookbooks</a></p>]]></description></item></channel></rss>

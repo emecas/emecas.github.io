@@ -1,297 +1,160 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>My Notes</title><link>https://blog.emecas.net/</link><description>Personal notes and links, curated since 2013</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 20 Dec 2026 00:00:00 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/index.xml" rel="self" type="application/rss+xml"/><item><title>The agents my report wasn't counting</title><link>https://blog.emecas.net/posts/2026-12-20-the-agents-my-report-wasn-t-counting/</link><pubDate>Sun, 20 Dec 2026 00:00:00 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-20-the-agents-my-report-wasn-t-counting/</guid><description><![CDATA[<style>
-.single .content .rpt{--muted:#4d5c56;--rule:#dfe6e2;--mark:#00463c}
-[theme=dark] .single .content .rpt{--muted:#a3b2ab;--rule:#2c3d37;--mark:#9fd8b4}
-.single .content .rpt *{box-sizing:border-box;min-width:0}
-.single .content figure.rpt{margin:0 0 1.6em;text-align:left}
-.single .content .rpt .dia{color:inherit;width:100%;height:auto;display:block}
-.single .content .rpt .dia.narrow{display:none;max-width:420px;margin:0 auto}
-@media(max-width:640px){.single .content .rpt .dia.wide{display:none}.single .content .rpt .dia.narrow{display:block}}
-.single .content .rpt .dia circle[fill="#e6f5c8"]{fill:var(--mark)}
-.single .content .rpt figcaption{font-size:13px;line-height:1.5;color:var(--muted);margin-top:8px;text-align:left}
-.single .content .rpt.hdr figcaption{border-top:1px solid var(--rule);padding-top:10px;margin-top:14px}
-.single .content .rpt pre.term{background:#0d1613;color:#e6f5c8;border-radius:10px;padding:16px 18px;margin:0;overflow-x:auto;font:13px/1.55 ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;white-space:pre}
-.single .content .rpt .term .cmd{color:#ffffff}
-.single .content .rpt .term .dim{color:#8fa79c}
-.single .content .rpt .term .hi{color:#ff6f59}
-.single .content .rpt .fit{width:100%;border-collapse:collapse;font-size:14px;margin:4px 0 1.4em;display:table}
-.single .content .rpt .fit th,.single .content .rpt .fit td{text-align:left;vertical-align:top;padding:8px 10px 8px 0;border:0;border-bottom:1px solid var(--rule);background:none}
-.single .content .rpt .fit th{font-weight:600;font-size:13px;color:var(--muted)}
-.single .content .rpt .fit td:first-child{font-weight:600;white-space:nowrap}
-.single .content .rpt .fit.q2 td:first-child{font-weight:400;white-space:normal}
-.single .content details.rpt.words{margin:0 0 1.6em}
-.single .content details.rpt.words summary{cursor:pointer;font:600 14px system-ui,sans-serif;color:var(--muted);padding:6px 0}
-.single .content details.rpt.words[open] summary{margin-bottom:6px}
-@media(max-width:600px){.single .content .rpt .fit thead{display:none}.single .content .rpt .fit tr{display:block;padding:10px 0;border-bottom:1px solid var(--rule)}
- .single .content .rpt .fit td{display:block;border:0;padding:3px 0;white-space:normal}.single .content .rpt .fit td:not(:first-child)::before{content:attr(data-l) ": ";font-weight:600;color:var(--muted)}}
-.single .content .rpt .tag{display:inline-block;font:600 11px/1 system-ui,sans-serif;letter-spacing:.02em;padding:4px 7px;border-radius:20px;border:1px solid var(--rule);color:var(--muted);white-space:nowrap;margin:0 0 4px}
-.single .content .rpt .tag.cc{border-color:var(--mark);color:var(--mark)}
-.single .content .rpt .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0}
-@media(max-width:600px){.single .content .rpt .cards{grid-template-columns:1fr}}
-.single .content .rpt .card{border:1px solid var(--rule);border-radius:10px;padding:14px 16px}
-.single .content .rpt .card h3{font:600 15px/1.3 system-ui,sans-serif;margin:6px 0 8px}
-.single .content .rpt .card p{font-size:14px;line-height:1.5;margin:0 0 6px}
-.single .content .rpt .card .was{color:var(--muted)}
-.single .content .rpt .card .now{font-weight:600}
-.single .content .rpt .card.ag{border:0;color:#fff}
-.single .content .rpt .card.ag .was{color:inherit;opacity:.85}
-.single .content .rpt .card.ag .tag{border-color:currentColor;color:inherit;opacity:.9}
-.single .content .rpt .card.ag-cc{background:#6a4ce2}
-.single .content .rpt .card.ag-agy{background:#f2a600;color:#0b0b0b}
-.single .content .rpt .card.ag-junie{background:#008a17}
-.single .content .rpt .card.ag-local{background:#6f6e69}
-[theme=dark] .single .content .rpt .card.ag-cc{background:#9887ef;color:#0b0b0b}
-[theme=dark] .single .content .rpt .card.ag-agy{background:#d28e05;color:#0b0b0b}
-[theme=dark] .single .content .rpt .card.ag-local{background:#5c5b57}
-.single .content .rpt .toon{width:100%;max-width:640px;height:auto;display:block;margin:0 auto}
-.single .content .rpt .toon.narrow{display:none;max-width:340px;margin:0 auto}
-@media(max-width:640px){.single .content .rpt .toon.wide{display:none}.single .content .rpt .toon.narrow{display:block}}
-.single .content .rpt .toon text{font:12.5px system-ui,sans-serif;fill:currentColor}
-.single .content .rpt .toon .frame{fill:none;stroke:var(--rule);stroke-width:1.5}
-.single .content .rpt .toon .date{font-size:12px;font-weight:600;fill:var(--muted)}
-.single .content .rpt .toon .q rect,.single .content .rpt .toon .q path{fill:#ffffff;stroke:currentColor;stroke-opacity:.3}
-.single .content .rpt .toon .a rect,.single .content .rpt .toon .a path{fill:#e9f3ee;stroke:var(--mark);stroke-opacity:.5}
-.single .content .rpt .toon .who{fill:currentColor;fill-opacity:.7}
-.single .content .rpt .toon .bot rect,.single .content .rpt .toon .bot path,.single .content .rpt .toon .bot circle{fill:var(--mark)}
-.single .content .rpt .toon .bot .eye{fill:#ffffff}
-.single .content .rpt .toon .bot .ant{stroke:var(--mark);stroke-width:2}
-.single .content .rpt .toon .ag-cc{fill:#6a4ce2}
-.single .content .rpt .toon .ag-agy{fill:#f2a600}
-.single .content .rpt .toon .ag-junie{fill:#008a17}
-.single .content .rpt .toon .ag-local{fill:#6f6e69}
-.single .content .rpt .toon text.chipt{font-size:11px;font-weight:600;fill:#ffffff}
-.single .content .rpt .toon text.chipt.ag-agy{fill:#0b0b0b}
-[theme=dark] .single .content .rpt .toon .q rect,[theme=dark] .single .content .rpt .toon .q path{fill:#1e2a26}
-[theme=dark] .single .content .rpt .toon .a rect,[theme=dark] .single .content .rpt .toon .a path{fill:#173229}
-[theme=dark] .single .content .rpt .toon .bot .eye{fill:#0d1613}
-[theme=dark] .single .content .rpt .toon .ag-cc{fill:#9887ef}
-[theme=dark] .single .content .rpt .toon .ag-agy{fill:#d28e05}
-[theme=dark] .single .content .rpt .toon .ag-local{fill:#5c5b57}
-[theme=dark] .single .content .rpt .toon text.chipt.ag-cc{fill:#0b0b0b}
-[theme=dark] .single .content .rpt .toon text.chipt{fill:#ffffff}
-[theme=dark] .single .content .rpt .toon text.chipt.ag-cc,[theme=dark] .single .content .rpt .toon text.chipt.ag-agy{fill:#0b0b0b}
-.single .content .rpt .dia text{font-family:system-ui,sans-serif}
-.single .content .rpt .dia .box{fill:none;stroke:currentColor;stroke-opacity:.35;stroke-width:1.5}
-.single .content .rpt .dia .key{fill:none;stroke:var(--mark);stroke-width:2}
-.single .content .rpt .dia .arw{stroke:currentColor;stroke-opacity:.6;stroke-width:1.5;fill:none}
-.single .content .rpt .dia .lbl{fill:currentColor;font-size:13px;font-weight:600}
-.single .content .rpt .dia .sub{fill:currentColor;fill-opacity:.7;font-size:11.5px}
-.single .content .rpt .dia .note{fill:var(--mark);font-size:11.5px;font-weight:600}
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>My Notes</title><link>https://blog.emecas.net/</link><description>Personal notes and links, curated since 2013</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 23 Dec 2026 00:00:00 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/index.xml" rel="self" type="application/rss+xml"/><item><title>Design trails: how each design came about, step by step</title><link>https://blog.emecas.net/posts/2026-12-23-design-trails-how-each-design-came-about-step-by-step/</link><pubDate>Wed, 23 Dec 2026 00:00:00 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-23-design-trails-how-each-design-came-about-step-by-step/</guid><description><![CDATA[<style>
+.single .content .lean3{--ink:currentColor;--muted:#4d5c56;--rule:#dfe6e2;--mark:#00463c}
+[theme=dark] .single .content .lean3{--muted:#a3b2ab;--rule:#2c3d37;--mark:#9fd8b4}
+[theme=dark] .single .content .lean3 {color-scheme:dark}
+.single .content .lean3 *{box-sizing:border-box;min-width:0}
+.single .content .lean3 figure{margin:0}
+.single .content .lean3 .tl{list-style:none;margin:0;padding:0;position:relative;max-width:860px}
+.single .content .lean3 .tl::before{content:"";position:absolute;left:62px;top:8px;bottom:8px;border-left:2px solid rgba(255,255,255,.25)}
+.single .content .lean3 .tl li{display:grid;grid-template-columns:48px 28px minmax(0,1fr);align-items:start;padding:7px 0}
+.single .content .lean3 .tl time{font:500 14px/1.5 ui-monospace,Menlo,Consolas,monospace;color:var(--lime)}
+.single .content .lean3 .tl .dot{width:12px;height:12px;border-radius:50%;margin:5px 0 0 9px;box-shadow:0 0 0 3px var(--field)}
+.single .content .lean3 .tl .k{display:inline-block;font:600 11px/1 Inter,sans-serif;letter-spacing:.03em;border:1px solid currentColor;border-radius:4px;padding:3px 6px;margin-right:8px;vertical-align:2px}
+.single .content .lean3 .tl p{margin:0;font-size:16px;line-height:1.45}
+.single .content .lean3 .q{color:#c9c4ff}
+.single .content .lean3 .e{color:#7fe0d2}
+.single .content .lean3 .pr{color:#ffcf7a}
+.single .content .lean3 .d{color:#9cc8ff}
+.single .content .lean3 .b{color:#b6e8a0}
+.single .content .lean3 .q.dot{background:#c9c4ff}
+.single .content .lean3 .e.dot{background:#7fe0d2}
+.single .content .lean3 .pr.dot{background:#ffcf7a}
+.single .content .lean3 .d.dot{background:#9cc8ff}
+.single .content .lean3 .b.dot{background:#b6e8a0}
+@media(max-width:600px){.single .content .lean3 .krow{grid-template-columns:minmax(0,9em) minmax(0,1fr) 3em}.single .content .lean3 .tl li{grid-template-columns:44px 24px minmax(0,1fr)}.single .content .lean3 .tl::before{left:53px}.single .content .lean3 .tl .dot{margin-left:6px}.single .content .lean3 .tl p{font-size:15px}}
+.single .content .lean3 .next{margin:0 0 1.4em;padding-left:1.3em}
+.single .content .lean3 .next li{margin:0 0 .8em;padding-left:.2em}
+.single .content .lean3 .next li::marker{font-weight:700;color:var(--mark)}
+.single .content .lean3 .nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:12px;margin:4px 0 1.4em}
+.single .content .lean3 .num{border-top:2px solid var(--ink);padding-top:8px}
+.single .content .lean3 .num b{display:block;font:700 26px/1.1 "Inter Tight",Inter,sans-serif;white-space:nowrap}
+.single .content .lean3 .num span{font-size:13px;color:var(--muted)}
+.single .content .lean3 .bml{border:1px solid rgba(127,140,135,.4);border-radius:12px;padding:16px 18px 14px;margin:8px 0 1.8em;background:rgba(0,70,60,.04)}
+.single .content .lean3 .bml h3{font:700 17px/1.3 "Inter Tight",Inter,sans-serif;margin:0 0 12px}
+.single .content .lean3 .bml ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;list-style:none;padding:0;margin:0 0 12px}
+.single .content .lean3 .bml li{border-top:3px solid #00463c;padding-top:8px;font-size:14.5px;line-height:1.45}
+.single .content .lean3 .bml li:nth-child(2){border-top-color:#1f8a7a}
+.single .content .lean3 .bml li:nth-child(3){border-top-color:#ff6f59}
+.single .content .lean3 .bml li b{display:block;font:700 13px/1.3 Inter,sans-serif;letter-spacing:.02em;margin-bottom:4px}
+.single .content .lean3 .bml li time{font:500 12px/1 ui-monospace,Menlo,Consolas,monospace;color:var(--muted);margin-left:6px;font-weight:400}
+.single .content .lean3 .bml .cost{font-size:13.5px;color:var(--muted);margin:0;border-top:1px dashed rgba(127,140,135,.45);padding-top:8px}
+.single .content .lean3 .bml .cost b{color:var(--ink);font-variant-numeric:tabular-nums}
+@media(max-width:600px){.single .content .lean3 .bml ol{grid-template-columns:minmax(0,1fr)}}
+.single .content .lean3 .waffle{display:grid;grid-template-rows:repeat(5,auto);grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:3px;margin:10px 0 12px}
+.single .content .lean3 .waffle i{display:block;aspect-ratio:1;border-radius:3px}
+.single .content .lean3 .fam{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:8px 18px;margin:0 0 1.4em;padding:0;list-style:none}
+.single .content .lean3 .fam li{display:grid;grid-template-columns:14px minmax(0,1fr) auto;gap:8px;align-items:baseline;font-size:14px;border-bottom:1px solid rgba(127,140,135,.25);padding-bottom:6px}
+.single .content .lean3 .fam i{width:12px;height:12px;border-radius:3px;align-self:center}
+.single .content .lean3 .fam b{font-variant-numeric:tabular-nums;font-weight:600}
+.single .content .lean3 .fam small{display:block;color:var(--muted);font-size:12px}
+.single .content .lean3 .c-ship{background:#3c8f3c}
+.single .content .lean3 .c-evi{background:#1f8a7a}
+.single .content .lean3 .c-bug{background:#d0453a}
+.single .content .lean3 .c-dec{background:#2c5d8a}
+.single .content .lean3 .c-think{background:#6b63c4}
+.single .content .lean3 .c-fb{background:#c2457a}
+.single .content .lean3 .c-try{background:#c08a2b}
+.single .content .lean3 .burst{margin:14px 0 1.6em}
+.single .content .lean3 .burst .row{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:4px 14px;align-items:center;margin:0 0 10px}
+.single .content .lean3 .burst .who{font-size:14px;line-height:1.3}
+.single .content .lean3 .burst .who b{display:block;font:600 14px/1.25 "Inter Tight",Inter,sans-serif}
+.single .content .lean3 .burst .who span{color:var(--muted);font-size:12.5px}
+.single .content .lean3 .burst .track{position:relative;height:26px;border-left:1px dashed rgba(127,140,135,.45);border-right:1px dashed rgba(127,140,135,.45)}
+.single .content .lean3 .burst .piece{position:absolute;top:0;bottom:0;border-radius:5px;color:#fff;font:600 12.5px/26px Inter,sans-serif;padding:0 7px;white-space:nowrap}
+.single .content .lean3 .burst .grew{position:absolute;top:4px;bottom:4px;border-radius:0 5px 5px 0;opacity:.35}
+.single .content .lean3 .burst .grewlbl{position:absolute;top:0;font:500 12px/26px Inter,sans-serif;color:var(--muted);white-space:nowrap;padding-left:6px}
+.single .content .lean3 .burst .whole .piece{background:#14201c}
+.single .content .lean3 .burst .gap{height:1px;margin:2px 0 12px;background:rgba(127,140,135,.3)}
+.single .content .lean3 .burst .note{font-size:12.5px;color:var(--muted);margin:2px 0 0}
+@media(max-width:600px){.single .content .lean3 .waffle{grid-template-rows:repeat(10,auto)}.single .content .lean3 .burst .row{grid-template-columns:minmax(0,1fr);margin-bottom:12px}}
+.single .content .lean3 .fb{margin:22px 0 8px}
+.single .content .lean3 .fb .r{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 5.5em;gap:12px;align-items:center;margin:0 0 12px}
+.single .content .lean3 .fb .r b{font-size:15px;font-weight:600;line-height:1.3}
+.single .content .lean3 .fb .r small{display:block;font-size:13px;font-weight:400;color:#4d5c56}
+.single .content .lean3 .fb .t{position:relative;height:18px;background:#eef3f1;border-radius:3px}
+.single .content .lean3 .fb .t i{position:absolute;top:0;bottom:0;border-radius:3px}
+.single .content .lean3 .fb .v{font:600 15px/1 Inter,sans-serif;text-align:right}
+.single .content .lean3 .fb .ax{margin:-4px 0 0}
+.single .content .lean3 .fb .sc{display:flex;justify-content:space-between;font-size:12px;color:#4d5c56}
+.single .content .lean3 .fb{margin-bottom:24px}
+@media(max-width:600px){.single .content .lean3 .fb .r{grid-template-columns:minmax(0,1fr) 4.5em}.single .content .lean3 .fb .r b{grid-column:1/-1}.single .content .lean3 .fb .ax>span:first-child{display:none}}
+.single .content .lean3 .fbx{width:100%;border-collapse:collapse;font-size:15px;line-height:1.45;margin:4px 0 26px}
+.single .content .lean3 .fbx th,.single .content .lean3 .fbx td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid #dfe6e2}
+.single .content .lean3 .fbx thead th{font:600 13px/1.3 Inter,sans-serif;color:#4d5c56}
+.single .content .lean3 .fbx tbody th{font-weight:600;white-space:nowrap}
+.single .content .lean3 .fbx tbody th small{display:block;font-weight:400;color:#4d5c56}
+.single .content .lean3 .fbx ul{margin:0;padding-left:1.1em}
+.single .content .lean3 .fbx li{margin:0 0 6px}
+@media(max-width:600px){.single .content .lean3 .fbx,.single .content .lean3 .fbx tbody,.single .content .lean3 .fbx tr,.single .content .lean3 .fbx td,.single .content .lean3 .fbx th{display:block}.single .content .lean3 .fbx thead{display:none}.single .content .lean3 .fbx td{padding-top:4px}.single .content .lean3 .fbx td::before{display:block;font:600 12px/1.3 Inter,sans-serif;color:#4d5c56;margin-bottom:4px}.single .content .lean3 .fbx td:nth-of-type(1)::before{content:"From the records"}.single .content .lean3 .fbx td:nth-of-type(2)::before{content:"Added by the chat (three of them)"}}
+.single .content figure.lean3,.single .content .lean3 figure{text-align:left;margin:6px 0 1.6em}
+.single .content .lean3 figcaption{color:var(--muted);font-size:13px;margin-top:8px;text-align:left}
+.single .content .lean3 table{display:table;width:100%;overflow:visible;background:none;border:0}
+.single .content .lean3 thead,.single .content .lean3 th,.single .content .lean3 td,.single .content .lean3 tr{background:none;border-left:0;border-right:0;border-top:0}
+.single .content .lean3 pre.term{margin:0}
+.single .content .lean3 .bml .bml-title{font-weight:700;font-size:17px;line-height:1.3;margin:0 0 12px}
+[theme=dark] .single .content .lean3 table,[theme=dark] .single .content .lean3 thead,[theme=dark] .single .content .lean3 th,[theme=dark] .single .content .lean3 td,[theme=dark] .single .content .lean3 tr{background:none}
+[theme=dark] .single .content .lean3 .card{background:#111d19}
+[theme=dark] .single .content .lean3 .bml li:first-child{border-top-color:#9fd8b4}
+[theme=dark] .single .content .lean3 .cmp .grp th,[theme=dark] .single .content .lean3 .next li::marker{color:#9fd8b4}
+[theme=dark] .single .content .lean3 .reqs svg rect[fill="#00463c"]{fill:#2f8f7a}
+[theme=dark] .single .content .lean3 .fb .t{background:#1d2b26}
+[theme=dark] .single .content .lean3 .fb .r small,[theme=dark] .single .content .lean3 .fb .sc,[theme=dark] .single .content .lean3 .fbx thead th,[theme=dark] .single .content .lean3 .fbx tbody th small,[theme=dark] .single .content .lean3 .fbx td::before{color:#a3b2ab}
+[theme=dark] .single .content .lean3 .fbx th,[theme=dark] .single .content .lean3 .fbx td{border-bottom-color:#2c3d37}
+[theme=dark] .single .content .lean3 .burst .whole .piece{background:#3a4a44}
+.single .content .lean3 .num{border-top-color:currentColor}
+[theme=dark] .single .content .lean3 [style*="background:#00463c"]{background:#2f8f7a!important}
+.single .content figure.lean3.hdrB{text-align:left;margin:0 0 1.6em;--muted:#4d5c56;--rule:#dfe6e2;--mark:#00463c;--box:#00463c;--boxInk:#ffffff}
+[theme=dark] .single .content figure.lean3.hdrB{--muted:#a3b2ab;--rule:#2c3d37;--mark:#9fd8b4;--box:#9fd8b4;--boxInk:#0d1613}
+.single .content .lean3.hdrB .top{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;align-items:end;margin-bottom:24px}
+.single .content .lean3.hdrB .big{display:block;font-weight:700;font-size:64px;line-height:.95;letter-spacing:-.02em;color:var(--mark);margin-bottom:6px}
+.single .content .lean3.hdrB .bigsub{font-size:14px;line-height:1.4;color:var(--muted)}
+.single .content .lean3.hdrB .dek{font-size:1.1em;line-height:1.5;margin:0}
+.single .content .lean3.hdrB figcaption{font-size:13px;line-height:1.5;color:var(--muted);border-top:1px solid var(--rule);padding-top:10px;margin-top:14px;text-align:left}
+@media(max-width:600px){.single .content .lean3.hdrB .top{grid-template-columns:minmax(0,1fr);gap:12px}.single .content .lean3.hdrB .big{font-size:48px}}
+.single .content .lean3.hdrB .tl::before{border-left-color:var(--rule)}
+.single .content .lean3.hdrB .tl time{color:var(--muted)}
+.single .content .lean3.hdrB .tl p{color:inherit}
+.single .content .lean3.hdrB .tl .dot{box-shadow:0 0 0 3px #ffffff;position:relative}
+[theme=dark] .single .content .lean3.hdrB .tl .dot{box-shadow:0 0 0 3px #292a2d}
+.single .content .lean3.hdrB .q{color:#5b4fc4}.single .content .lean3.hdrB .e{color:#1f7a6c}.single .content .lean3.hdrB .pr{color:#9a6a08}.single .content .lean3.hdrB .d{color:#2c5d8a}.single .content .lean3.hdrB .b{color:#3c7f2c}
+.single .content .lean3.hdrB .q.dot{background:#5b4fc4}.single .content .lean3.hdrB .e.dot{background:#1f7a6c}.single .content .lean3.hdrB .pr.dot{background:#9a6a08}.single .content .lean3.hdrB .d.dot{background:#2c5d8a}.single .content .lean3.hdrB .b.dot{background:#3c7f2c}
+[theme=dark] .single .content .lean3.hdrB .q{color:#c9c4ff}[theme=dark] .single .content .lean3.hdrB .e{color:#7fe0d2}[theme=dark] .single .content .lean3.hdrB .pr{color:#ffcf7a}[theme=dark] .single .content .lean3.hdrB .d{color:#9cc8ff}[theme=dark] .single .content .lean3.hdrB .b{color:#b6e8a0}
+[theme=dark] .single .content .lean3.hdrB .q.dot{background:#c9c4ff}[theme=dark] .single .content .lean3.hdrB .e.dot{background:#7fe0d2}[theme=dark] .single .content .lean3.hdrB .pr.dot{background:#ffcf7a}[theme=dark] .single .content .lean3.hdrB .d.dot{background:#9cc8ff}[theme=dark] .single .content .lean3.hdrB .b.dot{background:#b6e8a0}
 </style>
-<figure class="rpt hdr">
-<div class="cards">
-<div class="card ag ag-agy"><span class="tag">agy CLI</span><h3>Kept its files somewhere else</h3><p class="was">Installed as a snap, it wrote its transcripts in a home of its own.</p><p class="now">Now read from the desktop app’s folder and the snap’s.</p></div>
-<div class="card ag ag-local"><span class="tag">Local model</span><h3>Kept no transcript at all</h3><p class="was">Ollama records no prompts with times and no replies.</p><p class="now">Now reached through Claude Code, whose transcript the work log already reads.</p></div>
-<div class="card ag ag-cc"><span class="tag">claude -p</span><h3>In the record, counted as zero</h3><p class="was">Scripted runs write no turn records, so they had no agent time.</p><p class="now">Now their turns come from the timeline: over four hours recovered.</p></div>
-<div class="card ag ag-junie"><span class="tag">Junie</span><h3>Read before it was installed</h3><p class="was">The code looked in Junie’s own folder first, eleven days before Junie arrived.</p><p class="now">Its first local sessions were stored with no change, and then its unread answers found.</p></div>
-</div>
-<figcaption>Four kinds of agent work from one week, what each was missing, and what the work log does now.</figcaption>
-</figure>]]></description></item><item><title>wtfutil/wtf</title><link>https://blog.emecas.net/posts/2026-12-18-wtfutil-wtf/</link><pubDate>Fri, 18 Dec 2026 22:05:57 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-18-wtfutil-wtf/</guid><description><![CDATA[<p>wtfutil/wtf</p>
-<p><a class="note-image note-image-logo" href="http://wtfutil.com" title="http://wtfutil.com"></a></p>
-<p>The personal information dashboard for your terminal</p>
-<p>WTF (or wtfutil) shows your stats and data in terminal panels, each one a module set up in a config.yml file: GitHub, Google Calendar, Hacker News, Have I Been Pwned, Trello, OpsGenie, DigitalOcean and many more (its README). Its README announces a rename to Tessera ahead of version 1.0, with the repository and its history moving to github.com/linodians/tessera.</p>
-<p>Go repository by wtfutil, created in 2018, with 17,170 stars and 864 forks. License: MPL-2.0. Starred on 2026-12-18.<br>
-Homepage: <a href="http://wtfutil.com" target="_blank" rel="noopener noreffer ">http://wtfutil.com</a><br>
-<a href="https://github.com/wtfutil/wtf" target="_blank" rel="noopener noreffer ">https://github.com/wtfutil/wtf</a></p>]]></description></item><item><title>KnockOutEZ/wigolo</title><link>https://blog.emecas.net/posts/2026-12-18-knockoutez-wigolo/</link><pubDate>Fri, 18 Dec 2026 05:38:34 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-18-knockoutez-wigolo/</guid><description><![CDATA[<p>KnockOutEZ/wigolo</p>
-<p><a class="note-image note-image-logo" href="https://wigolo.app" title="https://wigolo.app"></a></p>
-<p>The go-to web for your AI coding agent — local-first search, fetch, crawl &amp; research over MCP. No API keys, no cloud, $0/query. Public beta.</p>
-<p>Its tools search across 18 engines with rank fusion, fetch pages (switching to a headless browser on anti-bot pages or single-page apps), crawl, extract tables and structured data, query the local cache, find similar pages, and write cited research reports. Results carry verbatim excerpts with citation IDs; the research tools need an LLM, a free Gemini key or a local model with Ollama, and everything else works with no key. It runs as an MCP server, over REST or from the command line, under the AGPL-3.0 (its README).</p>]]></description></item><item><title>glincker/thesvg</title><link>https://blog.emecas.net/posts/2026-12-18-glincker-thesvg/</link><pubDate>Fri, 18 Dec 2026 05:35:25 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-18-glincker-thesvg/</guid><description><![CDATA[<p>glincker/thesvg</p>
-<p><a class="note-image note-image-logo" href="https://thesvg.org/" title="https://thesvg.org/"></a></p>
-<p>The open SVG brand library: 8,100+ brand logos and cloud icons (AWS, Azure, GCP) as official SVG. Search, copy, ship via npm, CDN, CLI, React, Vue, Svelte, Figma, VS Code, Raycast and MCP. Free, MIT, no gatekeeping.</p>
-<p>Each logo is taken unmodified from the brand&rsquo;s own kit or site, with its license and guidelines linked, in default, mono, light, dark and wordmark variants; a validator checks every file, and when a brand changes its logo the old one stays as a -legacy entry. The library also has 263 country and region flags and its own UI icons; it started when the logo of its makers&rsquo; product was declined by another open logo library (its README).</p>]]></description></item><item><title>leanprover/lean4</title><link>https://blog.emecas.net/posts/2026-12-17-leanprover-lean4/</link><pubDate>Thu, 17 Dec 2026 22:49:24 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-17-leanprover-lean4/</guid><description><![CDATA[<p>leanprover/lean4</p>
-<p><a class="note-image note-image-logo" href="https://lean-lang.org" title="https://lean-lang.org"></a></p>
-<p>Lean 4 programming language and theorem prover</p>
-<p>In Lean, a program and its proofs are written in the same language: it compiles to native code, its dependent types let you state a specification and prove the code meets it, and a small trusted kernel checks every proof. Lean 4 is written in Lean itself, and users can extend its parser, tactics and code generator. It is developed by the Lean FRO; its library Mathlib holds over a million lines of formalized mathematics, and AWS uses Lean to verify Cedar, its authorization policy language (its website).</p>]]></description></item><item><title>BoundaryML/baml</title><link>https://blog.emecas.net/posts/2026-12-17-boundaryml-baml/</link><pubDate>Thu, 17 Dec 2026 18:24:24 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-17-boundaryml-baml/</guid><description><![CDATA[<p>BoundaryML/baml</p>
-<p><a class="note-image note-image-logo" href="https://boundaryml.com/explore" title="https://boundaryml.com/explore"></a></p>
-<p>The programming language for agents</p>
-<p>BAML (&ldquo;Basically A Made-up Language&rdquo;) looks like TypeScript, with a Rust-like type system whose types persist at runtime, typed errors that are checked statically, Go-style green threads, and a built-in test and eval framework and standard library for agents. It runs on its own or one function at a time, called from TypeScript, Python, Go, C# or Java; it is made by Boundary in Seattle (its README).</p>]]></description></item><item><title>sftwrdotdev/Markpad</title><link>https://blog.emecas.net/posts/2026-12-17-sftwrdotdev-markpad/</link><pubDate>Thu, 17 Dec 2026 03:27:01 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-17-sftwrdotdev-markpad/</guid><description><![CDATA[<p>sftwrdotdev/Markpad</p>
-<p><a class="note-image note-image-logo" href="https://markpad.dev" title="https://markpad.dev"></a></p>
-<p>The Notepad equivalent for Markdown</p>
-<p>A desktop Markdown viewer and editor for Windows, macOS and Linux, built with SvelteKit and Tauri: it renders GitHub-style with KaTeX math and Mermaid diagrams, edits in Monaco (the VS Code editor, with Vim keys) in a split view, opens files in tabs that come back with the session, reloads them when they change on disk, and exports to HTML or PDF. It has no telemetry and comes in 26 interface languages (its README).</p>]]></description></item><item><title>internetarchive/openlibrary</title><link>https://blog.emecas.net/posts/2026-12-16-internetarchive-openlibrary/</link><pubDate>Wed, 16 Dec 2026 16:27:38 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-16-internetarchive-openlibrary/</guid><description><![CDATA[<p>internetarchive/openlibrary</p>
-<p><a class="note-image note-image-logo" href="https://openlibrary.org" title="https://openlibrary.org"></a></p>
-<p>One webpage for every book ever published!</p>
-<p>This is the code of openlibrary.org, the Internet Archive&rsquo;s book catalog that anyone can edit: every record has an edit button, and a missing book can be added. The catalog has over 20 million records, gathered from large library catalogs and from single contributions. With a free account you can borrow books from the Internet Archive&rsquo;s collections, and over 1.7 million public-domain books can be downloaded as PDF, ePub and other formats (its README and website).</p>]]></description></item><item><title>One clock for every coding agent</title><link>https://blog.emecas.net/posts/2026-12-16-one-clock-for-every-coding-agent/</link><pubDate>Wed, 16 Dec 2026 00:00:00 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-16-one-clock-for-every-coding-agent/</guid><description><![CDATA[<style>
-.single .content .lean2{--ink:currentColor;--muted:#4d5c56;--rule:#dfe6e2}
-[theme=dark] .single .content .lean2{--muted:#a3b2ab;--rule:#2c3d37}
-[theme=dark] .single .content .lean2 {color-scheme:dark}
-.single .content .lean2 *{box-sizing:border-box;min-width:0}
-.single .content .lean2 figure{margin:0}
-@media(max-width:640px){.single .content .lean2 .dia.wide{display:none}.single .content .lean2 .dia.narrow{display:block}}
-.single .content .lean2 .bml{border:1px solid rgba(127,140,135,.4);border-radius:12px;padding:16px 18px 14px;margin:8px 0 1.8em;background:rgba(0,70,60,.04)}
-.single .content .lean2 .bml h3{font:700 17px/1.3 "Inter Tight",Inter,sans-serif;margin:0 0 12px}
-.single .content .lean2 .bml ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;list-style:none;padding:0;margin:0 0 12px}
-.single .content .lean2 .bml li{border-top:3px solid #00463c;padding-top:8px;font-size:14.5px;line-height:1.45}
-.single .content .lean2 .bml li:nth-child(2){border-top-color:#1f8a7a}
-.single .content .lean2 .bml li:nth-child(3){border-top-color:#ff6f59}
-.single .content .lean2 .bml li b{display:block;font:700 13px/1.3 Inter,sans-serif;letter-spacing:.02em;margin-bottom:4px}
-.single .content .lean2 .bml li time{font:500 12px/1 ui-monospace,Menlo,Consolas,monospace;color:var(--muted);margin-left:6px;font-weight:400}
-.single .content .lean2 .bml .cost{font-size:13.5px;color:var(--muted);margin:0;border-top:1px dashed rgba(127,140,135,.45);padding-top:8px}
-.single .content .lean2 .bml .cost b{color:var(--ink);font-variant-numeric:tabular-nums}
-@media(max-width:600px){.single .content .lean2 .bml ol{grid-template-columns:minmax(0,1fr)}}
-.single .content .lean2 .show{margin:6px 0 1.6em}
-.single .content .lean2 .show figcaption{color:var(--muted);font-size:13px;margin-top:8px;max-width:none}
-.single .content .lean2 .term{background:#0d1613;color:#e6f5c8;border-radius:10px;padding:16px 18px;margin:0;overflow-x:auto; font:13px/1.55 ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;white-space:pre}
-.single .content .lean2 .term .cmd{color:#ffffff}
-.single .content .lean2 .term .dim{color:#8fa79c}
-.single .content .lean2 .term .hi{color:#ff6f59}
-.single .content .lean2 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:12px;margin:0 0 12px}
-.single .content .lean2 .card{border:1px solid var(--rule);border-radius:10px;padding:12px 14px;background:#fbfdfb; font:12px/1.4 ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;position:relative}
-.single .content .lean2 .card .who{font:600 14px/1.2 "Inter Tight",Inter,sans-serif;display:flex;align-items:center;gap:7px;margin-bottom:6px}
-.single .content .lean2 .card .who span{width:9px;height:9px;border-radius:50%;flex:none}
-.single .content .lean2 .card .amt{font:700 24px/1.1 "Inter Tight",Inter,sans-serif;margin:6px 0 2px;white-space:nowrap}
-.single .content .lean2 .card .row{display:flex;justify-content:space-between;gap:8px;color:var(--muted)}
-.single .content .lean2 .card .row b{color:var(--ink);font-weight:500;white-space:nowrap}
-.single .content .lean2 .card .basis{margin-top:6px;color:var(--muted);font-size:11px}
-.single .content .lean2 .reqs .req{margin:0 0 14px}
-.single .content .lean2 .req-legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:var(--muted);margin:0 0 10px}
-.single .content .lean2 .req-legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
-.single .content .lean2 .scroll{overflow-x:auto}
-.single .content .lean2 .fn{font:600 11px/0 Inter,sans-serif;margin-left:3px;vertical-align:super}
-[theme=dark] .single .content .lean2 .fn a{color:#9fd8b4}
-.single .content .lean2 .nw{white-space:nowrap}
-.single .content .lean2 .next{margin:0 0 1.4em;padding-left:1.3em}
-.single .content .lean2 .next li{margin:0 0 .8em;padding-left:.2em}
-.single .content .lean2 .next li::marker{font-weight:700;color:#00463c}
-.single .content .lean2 .cmp{width:100%;border-collapse:collapse;font-size:14px;line-height:1.4;margin:6px 0 1.6em}
-.single .content .lean2 .cmp thead th{font:600 13px/1.3 "Inter Tight",Inter,sans-serif;color:var(--muted);text-align:left;padding:0 10px 8px 0;border-bottom:2px solid var(--ink)}
-.single .content .lean2 .cmp thead th:last-child{color:var(--ink)}
-.single .content .lean2 .cmp .grp th{font:700 12px/1 Inter,sans-serif;letter-spacing:.02em;color:#00463c;text-align:left;padding:16px 0 6px;border-bottom:1px solid var(--rule)}
-[theme=dark] .single .content .lean2 .cmp .grp th{color:#9fd8b4}
-.single .content .lean2 .cmp tbody th[scope=row]{font-weight:600;text-align:left;vertical-align:top;padding:8px 12px 8px 0;width:30%}
-.single .content .lean2 .cmp td{vertical-align:top;padding:8px 10px 8px 0;border-bottom:1px solid var(--rule);color:var(--muted)}
-.single .content .lean2 .cmp td:last-child{color:var(--ink)}
-.single .content .lean2 .cmp tbody th[scope=row]{border-bottom:1px solid var(--rule)}
-.single .content .lean2 .mk{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:7px;vertical-align:-1px;box-sizing:border-box;flex:none}
-.single .content .lean2 .mk-f{background:#00463c}
-.single .content .lean2 .mk-p{background:linear-gradient(90deg,#00463c 50%,transparent 50%);border:1.5px solid #00463c}
-.single .content .lean2 .mk-n{border:1.5px solid #8a9a93}
-.single .content .lean2 .mk-o{border:2px dashed #ff6f59}
-[theme=dark] .single .content .lean2 .mk-f{background:#9fd8b4}
-[theme=dark] .single .content .lean2 .mk-p{background:linear-gradient(90deg,#9fd8b4 50%,transparent 50%);border-color:#9fd8b4}
-.single .content .lean2 .cmp-legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12px;color:var(--muted);margin:0 0 4px}
-@media(max-width:600px){.single .content .lean2 .cmp thead{display:none}.single .content .lean2 .cmp,.single .content .lean2 .cmp tbody,.single .content .lean2 .cmp tr,.single .content .lean2 .cmp th,.single .content .lean2 .cmp td{display:block;width:auto}.single .content .lean2 .cmp tr{padding:8px 0;border-bottom:1px solid var(--rule)}.single .content .lean2 .cmp .grp{border:0;padding-top:14px}.single .content .lean2 .cmp tbody th[scope=row],.single .content .lean2 .cmp td{border:0;padding:2px 0}.single .content .lean2 .cmp tbody th[scope=row]{width:auto}.single .content .lean2 .cmp td::before{content:attr(data-l);display:block;font-size:11px;color:var(--muted);margin-top:4px}}
-.single .content .lean2 .qa td{font-size:14px;line-height:1.45}
-.single .content .lean2 .qa td:first-child{font-weight:600}
-.single .content .lean2 .qa code{font-size:13px}
-@media(max-width:600px){.single .content .lean2 .stack thead{display:none}.single .content .lean2 .stack tr{display:block;padding:10px 0;border-bottom:1px solid var(--rule)}.single .content .lean2 .stack td{display:block;border:0;padding:3px 0}.single .content .lean2 .stack td:not(:first-child)::before{content:attr(data-l) ": ";font-weight:600;color:var(--muted)}}
-.single .content .lean2 .share{margin:0 0 16px}
-.single .content .lean2 .share-h{display:flex;align-items:baseline;gap:8px;font-size:14px;margin-bottom:6px}
-.single .content .lean2 .share-h>span:first-child{width:9px;height:9px;border-radius:50%;align-self:center;flex:none}
-.single .content .lean2 .share-h{flex-wrap:wrap}
-.single .content .lean2 .share-h b{white-space:nowrap}
-.single .content .lean2 .share-row{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) minmax(0,12em);gap:4px 10px;align-items:center;font-size:13px;margin:3px 0}
-.single .content .lean2 .share-row .lbl{color:var(--muted)}
-.single .content .lean2 .share-row .val{font-variant-numeric:tabular-nums;white-space:nowrap}
-.single .content .lean2 .bar{display:flex;height:14px;border-radius:3px;overflow:hidden;background:var(--rule)}
-.single .content .lean2 .bar i{display:block;height:100%}
-@media(max-width:600px){.single .content .lean2 .share-row{grid-template-columns:minmax(0,7em) minmax(0,1fr)}.single .content .lean2 .share-row .val{grid-column:2}}
-.single .content .lean2 .req-sub{font-size:14px;color:var(--muted);margin:14px 0 8px}
-.single .content .lean2 .models td i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
-.single .content .lean2 .models .n{text-align:right;white-space:nowrap}
-.single .content .lean2 .models td:first-child{white-space:nowrap}
-@media(max-width:600px){.single .content .lean2 .models .tok,.single .content .lean2 .models .vendor{display:none}}
-.single .content .lean2 .req-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;font-size:14px;margin-bottom:6px}
-.single .content .lean2 .req-h>span:first-child{width:9px;height:9px;border-radius:50%;align-self:center;flex:none}
-.single .content .lean2 .req-h .dim,.single .content .lean2 .req-f,.single .content .lean2 .reqs .dim{color:var(--muted)}
-.single .content .lean2 .req-h .dim{font-size:13px}
-.single .content .lean2 .req-t{margin-left:auto;font:700 18px/1 "Inter Tight",Inter,sans-serif}
-.single .content .lean2 .reqs svg{display:block;width:100%;height:84px;color:var(--ink)}
-.single .content .lean2 .reqs svg.tall{height:100px}
-.single .content .lean2 .req-f{font-size:12px;margin-top:4px}
-.single .content .lean2 .fit{width:100%;border-collapse:collapse;font-size:14px;margin:4px 0 1.4em}
-.single .content .lean2 .fit th,.single .content .lean2 .fit td{text-align:left;vertical-align:top;padding:8px 10px 8px 0;border-bottom:1px solid var(--rule)}
-.single .content .lean2 .fit th{font-weight:600;font-size:13px;color:var(--muted)}
-.single .content .lean2 code{font:.9em/1.4 ui-monospace,Menlo,Consolas,monospace;background:rgba(0,70,60,.08);padding:.1em .35em;border-radius:4px;white-space:nowrap}
-.single .content figure.lean2,.single .content .lean2 figure{text-align:left;margin:6px 0 1.6em}
-.single .content .lean2 figcaption{color:var(--muted);font-size:13px;margin-top:8px;text-align:left}
-.single .content .lean2 table{display:table;width:100%;overflow:visible;background:none;border:0}
-.single .content .lean2 thead,.single .content .lean2 th,.single .content .lean2 td,.single .content .lean2 tr{background:none;border-left:0;border-right:0;border-top:0}
-.single .content .lean2 pre.term{margin:0}
-.single .content .lean2 .bml .bml-title{font-weight:700;font-size:17px;line-height:1.3;margin:0 0 12px}
-[theme=dark] .single .content .lean2 table,[theme=dark] .single .content .lean2 thead,[theme=dark] .single .content .lean2 th,[theme=dark] .single .content .lean2 td,[theme=dark] .single .content .lean2 tr{background:none}
-[theme=dark] .single .content .lean2 .card{background:#111d19}
-[theme=dark] .single .content .lean2 .bml li:first-child{border-top-color:#9fd8b4}
-[theme=dark] .single .content .lean2 .cmp .grp th,[theme=dark] .single .content .lean2 .next li::marker{color:#9fd8b4}
-[theme=dark] .single .content .lean2 .reqs svg rect[fill="#00463c"]{fill:#2f8f7a}
-.single .content figure.lean2.hdrB{text-align:left;margin:0 0 1.6em;--muted:#4d5c56;--rule:#dfe6e2;--mark:#00463c;--box:#00463c;--boxInk:#ffffff}
-[theme=dark] .single .content figure.lean2.hdrB{--muted:#a3b2ab;--rule:#2c3d37;--mark:#9fd8b4;--box:#9fd8b4;--boxInk:#0d1613}
-.single .content .lean2.hdrB .top{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;align-items:end;margin-bottom:24px}
-.single .content .lean2.hdrB .big{display:block;font-weight:700;font-size:64px;line-height:.95;letter-spacing:-.02em;color:var(--mark);margin-bottom:6px}
-.single .content .lean2.hdrB .bigsub{font-size:14px;line-height:1.4;color:var(--muted)}
-.single .content .lean2.hdrB .dek{font-size:1.1em;line-height:1.5;margin:0}
-.single .content .lean2.hdrB figcaption{font-size:13px;line-height:1.5;color:var(--muted);border-top:1px solid var(--rule);padding-top:10px;margin-top:14px;text-align:left}
-@media(max-width:600px){.single .content .lean2.hdrB .top{grid-template-columns:minmax(0,1fr);gap:12px}.single .content .lean2.hdrB .big{font-size:48px}}
-.single .content .lean2.hdrB .dia{color:inherit;width:100%;height:auto;display:block}
-.single .content .lean2.hdrB .dia.narrow{display:none;max-width:420px;margin:0 auto}
-@media(max-width:640px){.single .content .lean2.hdrB .dia.wide{display:none}.single .content .lean2.hdrB .dia.narrow{display:block}}
-.single .content .lean2.hdrB .dia [stroke]{stroke:var(--mark)}.single .content .lean2.hdrB .dia marker path{fill:var(--mark)}
-.single .content .lean2.hdrB .dia rect[fill="#e6f5c8"]{fill:var(--box)}.single .content .lean2.hdrB .dia text[fill="#00463c"]{fill:var(--boxInk)}
-</style>
-<p class="series-line"><b class="series-name"><a href="/series/lean-with-ai-coding-agents/">Lean with AI coding agents</a></b> · part 2: <b class="series-this">One clock for every coding agent</b> <span class="series-rest">· <a href="/posts/2026-12-09-where-did-my-time-go/">Where did my time go?</a> · Design trails: how each design came about, step by step · Toward a software factory · Teaching three agents one standard</span></p>
-<figure class="lean2 hdrB">
-<div class="top"><div><span class="big">4 agents</span><span class="bigsub">read into one record: 12,823 calls, $881.62</span></div><p class="dek">I build with more than one AI coding agent. This is how I measure the work across all of them, how I check that the record is accurate, and what comes next.</p></div>
-<svg class="dia wide" viewBox="0 0 760 310" role="img" aria-label="Claude Code, omp, Antigravity, JetBrains Junie and any future agent each keep their own log; the work log reads them, read only, into one database that answers questions about time, agents, sessions and cost.">
-        <defs><marker id="ahB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
-        <g font-family="Inter,sans-serif" font-size="14" fill="currentColor">
-          <text x="245" y="16" text-anchor="middle" font-size="12" opacity=".8">read only</text>
-          <text x="525" y="16" text-anchor="middle" font-size="12" opacity=".8">answers</text>
-          <g fill="none" stroke="currentColor" stroke-width="1.5">
-            <rect x="20" y="30" width="170" height="42" rx="8"/>
-            <rect x="20" y="84" width="170" height="42" rx="8"/>
-            <rect x="20" y="138" width="170" height="42" rx="8"/>
-            <rect x="20" y="192" width="170" height="42" rx="8"/>
-            <rect x="20" y="246" width="170" height="42" rx="8" stroke-dasharray="5 5" opacity=".7"/>
-            <path d="M190 51C245 51 250 159 300 159M190 105C245 105 250 159 300 159M190 159L300 159M190 213C245 213 250 159 300 159" marker-end="url(#ahB)"/>
-            <path d="M190 267C245 267 250 159 300 159" stroke-dasharray="5 5" opacity=".7" marker-end="url(#ahB)"/>
-            <path d="M480 159C525 159 530 82 568 82M480 159L568 159M480 159C525 159 530 236 568 236" marker-end="url(#ahB)"/>
-            <rect x="570" y="59" width="170" height="46" rx="8"/>
-            <rect x="570" y="136" width="170" height="46" rx="8"/>
-            <rect x="570" y="213" width="170" height="46" rx="8"/>
-          </g>
-          <rect x="300" y="109" width="180" height="100" rx="12" fill="#e6f5c8"/>
-          <text x="390" y="149" text-anchor="middle" fill="#00463c" font-weight="700" font-size="16">One database</text>
-          <text x="390" y="171" text-anchor="middle" fill="#00463c" font-size="12">one shared shape</text>
-          <text x="390" y="189" text-anchor="middle" fill="#00463c" font-size="12">for every agent</text>
-          <text x="105" y="56" text-anchor="middle">Claude Code log</text>
-          <text x="105" y="110" text-anchor="middle">omp log</text>
-          <text x="105" y="164" text-anchor="middle">Antigravity log</text>
-          <text x="105" y="218" text-anchor="middle">Junie log</text>
-          <text x="105" y="272" text-anchor="middle" opacity=".8">the next agent</text>
-          <text x="655" y="87" text-anchor="middle">Time and timeline</text>
-          <text x="655" y="164" text-anchor="middle">Cost by agent</text>
-          <text x="655" y="241" text-anchor="middle">Design trail steps</text>
-        </g>
-      </svg>
-      <svg class="dia narrow" viewBox="0 0 340 484" role="img" aria-label="Claude Code, omp, Antigravity, JetBrains Junie and any future agent each keep their own log; the work log reads them, read only, into one database that answers questions about time, agents, sessions and cost.">
-        <defs><marker id="ah2B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
-        <g font-family="Inter,sans-serif" font-size="14" fill="currentColor">
-          <g fill="none" stroke="currentColor" stroke-width="1.5">
-            <rect x="10" y="10" width="155" height="44" rx="8"/>
-            <rect x="175" y="10" width="155" height="44" rx="8"/>
-            <rect x="10" y="64" width="155" height="44" rx="8"/>
-            <rect x="175" y="64" width="155" height="44" rx="8"/>
-            <rect x="92" y="118" width="155" height="44" rx="8" stroke-dasharray="5 5" opacity=".7"/>
-            <path d="M170 166L170 202" marker-end="url(#ah2B)"/>
-            <path d="M170 286L170 316" marker-end="url(#ah2B)"/>
-            <rect x="40" y="320" width="260" height="42" rx="8"/>
-            <rect x="40" y="372" width="260" height="42" rx="8"/>
-            <rect x="40" y="424" width="260" height="42" rx="8"/>
-          </g>
-          <text x="182" y="189" font-size="12" opacity=".8">read only</text>
-          <rect x="60" y="206" width="220" height="76" rx="12" fill="#e6f5c8"/>
-          <text x="170" y="240" text-anchor="middle" fill="#00463c" font-weight="700" font-size="16">One database</text>
-          <text x="170" y="262" text-anchor="middle" fill="#00463c" font-size="12">one shared shape, every agent</text>
-          <text x="87" y="37" text-anchor="middle">Claude Code</text>
-          <text x="252" y="37" text-anchor="middle">omp</text>
-          <text x="87" y="91" text-anchor="middle">Antigravity</text>
-          <text x="252" y="91" text-anchor="middle">Junie</text>
-          <text x="170" y="145" text-anchor="middle" opacity=".8">the next agent</text>
-          <text x="170" y="346" text-anchor="middle">Time and timeline</text>
-          <text x="170" y="398" text-anchor="middle">Cost by agent</text>
-          <text x="170" y="450" text-anchor="middle">Design trail steps</text>
-        </g>
-      </svg>
-<figcaption>Each agent keeps its own log in its own format. The work log only reads them, and brings everything into one place where one question can be asked across all of them.</figcaption>
-</figure>]]></description></item><item><title>Paca-AI/paca</title><link>https://blog.emecas.net/posts/2026-12-15-paca-ai-paca/</link><pubDate>Tue, 15 Dec 2026 16:26:12 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-15-paca-ai-paca/</guid><description><![CDATA[<p>Paca-AI/paca</p>
-<p><a class="note-image note-image-logo" href="https://paca-ai.org" title="https://paca-ai.org"></a></p>
-<p>Non-profit, community-owned and free forever: an AI-native, open-source alternative to Jira, Trello, ClickUp &amp; Monday, where humans and AI agents work as equals on the same Scrum board. Self-hosted, fully customizable via plugins.</p>
-<p>In Paca, AI agents are members of a sprint: they pick up tasks from the backlog, update their status on the board and help write BDD scenarios in Gherkin. Coding tools such as Claude Code, Codex and Gemini CLI can join as agents, and on GitHub an agent can answer on a pull request, push commits and fix failing CI. Backend plugins are WebAssembly modules that run in a sandbox with only the permissions they declare (its README).</p>]]></description></item></channel></rss>
+<p class="series-line"><b class="series-name"><a href="/series/lean-with-ai-coding-agents/">Lean with AI coding agents</a></b> · part 3: <b class="series-this">Design trails: how each design came about, step by step</b> <span class="series-rest">· <a href="/posts/2026-12-09-where-did-my-time-go/">Where did my time go?</a> · <a href="/posts/2026-12-16-one-clock-for-every-coding-agent/">One clock for every coding agent</a> · Toward a software factory · Teaching three agents one standard</span></p>
+<figure class="lean3 hdrB">
+<div class="top"><div><span class="big">2,234 steps</span><span class="bigsub">in 26 trails, one per design</span></div><p class="dek">The decisions behind my software were written down, but not the order they came in or what set them off. A design trail keeps both, one step at a time, as the work happens.</p></div>
+<ol class="tl">
+        <li><time>1</time><span class="dot q"></span><p><span class="k q">QUESTION</span>How traceable is today's work, from the idea until now?</p></li>
+        <li><time>2</time><span class="dot e"></span><p><span class="k e">MEASURE</span>The design docs hold the decisions, but not their order or what triggered them; the changelog has one squeezed row</p></li>
+        <li><time>3</time><span class="dot d"></span><p><span class="k d">DECISION</span>A timeline for each design, the prototypes kept, and a page that tells the story</p></li>
+        <li><time>4</time><span class="dot pr"></span><p><span class="k pr">PROTOTYPE</span>One page for both designs, filtered by kind, with the screenshots at their steps</p></li>
+        <li><time>5</time><span class="dot q"></span><p><span class="k q">IDEA</span>A page like that for every piece of work from now on</p></li>
+        <li><time>6</time><span class="dot d"></span><p><span class="k d">DECISION</span>One folder per project and design, a registry, and the page generator</p></li>
+        <li><time>7</time><span class="dot b"></span><p><span class="k b">BUILD</span>The repository created, and the first trails moved into it</p></li>
+      </ol>
+<figcaption>The first 37 minutes of the design trails' own trail: the question that started it, and the repository that answered it.</figcaption>
+</figure>]]></description></item><item><title>EnkrateiaLucca/claude-architect-pro-cert</title><link>https://blog.emecas.net/posts/2026-12-22-enkrateialucca-claude-architect-pro-cert/</link><pubDate>Tue, 22 Dec 2026 13:17:57 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-22-enkrateialucca-claude-architect-pro-cert/</guid><description><![CDATA[<p>EnkrateiaLucca/claude-architect-pro-cert</p>
+<p>Claude Certified Architect – Professional (CCAR-P) exam prep: slides, lessons, exercises, 60 practice questions, 60 Anki cards, cheatsheet</p>
+<p>Materials for a two-hour O&rsquo;Reilly live training, based on the official exam guide of December 2026. The lessons follow the seven exam domains, from solution design, models and integration to evaluation, governance, stakeholders and team enablement; the practice questions are original, not taken from the exam, and also come as a quiz with a score. Registering for the exam currently requires a company email from the Claude Partner Network (its README).</p>]]></description></item><item><title>lfnovo/open-notebook</title><link>https://blog.emecas.net/posts/2026-12-22-lfnovo-open-notebook/</link><pubDate>Tue, 22 Dec 2026 13:00:21 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-22-lfnovo-open-notebook/</guid><description><![CDATA[<p>lfnovo/open-notebook</p>
+<p><a class="note-image note-image-logo" href="https://www.open-notebook.ai" title="https://www.open-notebook.ai"></a></p>
+<p>An Open Source implementation of Notebook LM with more flexibility and features</p>
+<p>You collect PDFs, videos, audio, web pages and Office documents in notebooks, then search them, chat with them, get answers that cite their sources, and turn them into podcasts with one to four speakers. It is self-hosted with Docker and works with more than 20 AI providers or with local models through Ollama or LM Studio, in which case nothing leaves your machine; it also has a REST API (its README).</p>]]></description></item><item><title>AminBlg/SimpleEnglish</title><link>https://blog.emecas.net/posts/2026-12-21-aminblg-simpleenglish/</link><pubDate>Mon, 21 Dec 2026 22:24:04 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-21-aminblg-simpleenglish/</guid><description><![CDATA[<p>AminBlg/SimpleEnglish</p>
+<p>Agent skill: make LLMs write docs in ASD-STE100 Simplified Technical</p>
+<p>ASD-STE100 is the controlled English of aerospace manuals, in use since 1983. By default the skill writes plain English, without filler, stacked formatting or claims the source never made, and it applies the strict standard only when asked; it can also check a text and quote the rule behind each violation. It works in Claude Code, Cursor, Codex, Gemini CLI and other agents that read the Agent Skills format; it is unofficial, and no tool can make a text STE-certified (its README). It installs with the skills command-line tool, another star: <a href="https://github.com/vercel-labs/skills" target="_blank" rel="noopener noreffer ">https://github.com/vercel-labs/skills</a> <a class="star-note-link" href="/posts/2026-12-21-vercel-labs-skills/" title="vercel-labs/skills: my star note">★&nbsp;star&nbsp;note</a>.</p>]]></description></item><item><title>mistralai/mistral-vibe</title><link>https://blog.emecas.net/posts/2026-12-21-mistralai-mistral-vibe/</link><pubDate>Mon, 21 Dec 2026 22:23:44 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-21-mistralai-mistral-vibe/</guid><description><![CDATA[<p>mistralai/mistral-vibe</p>
+<p><a class="note-image note-image-logo" href="https://github.com/mistralai/mistral-vibe" title="https://github.com/mistralai/mistral-vibe"></a></p>
+<p>Minimal CLI coding agent by Mistral</p>
+<p>The vibe command reads your code, edits files and runs shell commands from a request in plain language; by default it asks before running commands but applies file edits without asking, which a setting changes. It runs on macOS, Linux and Windows, signs in with a Mistral account or an API key, and also works in VS Code and in editors that support the Agent Client Protocol (its README and documentation).</p>]]></description></item><item><title>rtk-ai/rtk</title><link>https://blog.emecas.net/posts/2026-12-21-rtk-ai-rtk/</link><pubDate>Mon, 21 Dec 2026 22:23:21 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-21-rtk-ai-rtk/</guid><description><![CDATA[<p>rtk-ai/rtk</p>
+<p><a class="note-image note-image-logo" href="https://www.rtk-ai.app" title="https://www.rtk-ai.app"></a></p>
+<p>CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies</p>
+<p>RTK (Rust Token Killer) hooks into Claude Code, Cursor, Codex, Gemini CLI and other coding agents and shortens what a command prints before the agent reads it: a test run becomes its failures and a count, git status a few lines. The full output stays available, and rtk gain shows the savings; they are on command output, not on the whole bill. Optional pipelines go further, for example handing big files to a cheaper model; the pipeline engine and the proxy are under the BUSL-1.1 license, not Apache-2.0 (its README).</p>]]></description></item><item><title>igorsyrbu/openboard</title><link>https://blog.emecas.net/posts/2026-12-21-igorsyrbu-openboard/</link><pubDate>Mon, 21 Dec 2026 17:08:05 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-21-igorsyrbu-openboard/</guid><description><![CDATA[<p>igorsyrbu/openboard</p>
+<p><a class="note-image note-image-logo" href="https://igorsyrbu.github.io/openboard/" title="https://igorsyrbu.github.io/openboard/"></a></p>
+<p>A modern local-first project manager for Mac, Windows, and Linux, with a CLI and MCP server for AI agents.</p>
+<p>Made for one person, with no account or cloud: Kanban or list views, work items with priorities, labels, due dates and a history of every change, search across all projects, and tasks linked to Git commits. Everything is in one SQLite file that exports to JSON. An agent can claim a work item so that two never take the same one, and its card shows who holds it (its README).</p>]]></description></item><item><title>sickn33/agentic-awesome-skills</title><link>https://blog.emecas.net/posts/2026-12-21-sickn33-agentic-awesome-skills/</link><pubDate>Mon, 21 Dec 2026 12:14:21 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-21-sickn33-agentic-awesome-skills/</guid><description><![CDATA[<p>sickn33/agentic-awesome-skills</p>
+<p><a class="note-image note-image-logo" href="https://aaskills.tech/" title="https://aaskills.tech/"></a></p>
+<p>3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</p>
+<p>Each skill is a SKILL.md file that gives an agent a repeatable way to do a task, such as reviewing a pull request or planning a database migration. Skills install one by one with the GitHub CLI, pinned to a release, or in packs for a job such as web apps, product design or security. AAS Core, still a preview, lets the agent search and compare the catalog, but does not rank the skills or certify that they are safe (its README).</p>]]></description></item><item><title>obra/superpowers</title><link>https://blog.emecas.net/posts/2026-12-21-obra-superpowers/</link><pubDate>Mon, 21 Dec 2026 12:13:30 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-21-obra-superpowers/</guid><description><![CDATA[<p>obra/superpowers</p>
+<p>An agentic skills framework &amp; software development methodology that works.</p>
+<p>Its skills start on their own and take a coding agent through fixed steps: questions until the design is agreed, a plan of small tasks, a separate Git worktree, tests written before the code, and a code review before merging. Subagents can do each task and have it reviewed, so the agent can work for a couple of hours without leaving the plan. It is made by Jesse Vincent and Prime Radiant, and installs as a plugin in Claude Code, Codex, Cursor, Gemini CLI and others (its README). A list of Claude skills that includes several of these is another star: <a href="https://github.com/ComposioHQ/awesome-claude-skills" target="_blank" rel="noopener noreffer ">https://github.com/ComposioHQ/awesome-claude-skills</a> <a class="star-note-link" href="/posts/2026-12-21-composiohq-awesome-claude-skills/" title="ComposioHQ/awesome-claude-skills: my star note">★&nbsp;star&nbsp;note</a>.</p>]]></description></item><item><title>multica-ai/andrej-karpathy-skills</title><link>https://blog.emecas.net/posts/2026-12-21-multica-ai-andrej-karpathy-skills/</link><pubDate>Mon, 21 Dec 2026 12:13:11 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-21-multica-ai-andrej-karpathy-skills/</guid><description><![CDATA[<p>multica-ai/andrej-karpathy-skills</p>
+<p>A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy&rsquo;s observations on LLM coding pitfalls.</p>
+<p>The file has four principles: think before coding (state assumptions, ask when unsure), keep it simple, change only what the request needs, and turn the task into a goal that can be checked, such as a failing test to make pass. It installs as a Claude Code plugin or is copied into a project, with a version for Cursor; it favors caution over speed, so trivial tasks don&rsquo;t need all of it (its README). Claude Code is another star: <a href="https://github.com/anthropics/claude-code" target="_blank" rel="noopener noreffer ">https://github.com/anthropics/claude-code</a> <a class="star-note-link" href="/posts/2026-12-11-anthropics-claude-code/" title="anthropics/claude-code: my star note">★&nbsp;star&nbsp;note</a>.</p>]]></description></item></channel></rss>

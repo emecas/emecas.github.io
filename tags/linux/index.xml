@@ -1,4 +1,7 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Linux - Tag - My Notes</title><link>https://blog.emecas.net/tags/linux/</link><description>Linux - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 14 Dec 2026 17:32:57 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/tags/linux/" rel="self" type="application/rss+xml"/><item><title>The report that stopped updating</title><link>https://blog.emecas.net/posts/2026-12-14-the-report-that-stopped-updating/</link><pubDate>Mon, 14 Dec 2026 17:32:57 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-14-the-report-that-stopped-updating/</guid><description><![CDATA[<style>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Linux - Tag - My Notes</title><link>https://blog.emecas.net/tags/linux/</link><description>Linux - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 21 Dec 2026 17:08:05 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/linux/" rel="self" type="application/rss+xml"/><item><title>igorsyrbu/openboard</title><link>https://blog.emecas.net/posts/2026-12-21-igorsyrbu-openboard/</link><pubDate>Mon, 21 Dec 2026 17:08:05 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-21-igorsyrbu-openboard/</guid><description><![CDATA[<p>igorsyrbu/openboard</p>
+<p><a class="note-image note-image-logo" href="https://igorsyrbu.github.io/openboard/" title="https://igorsyrbu.github.io/openboard/"></a></p>
+<p>A modern local-first project manager for Mac, Windows, and Linux, with a CLI and MCP server for AI agents.</p>
+<p>Made for one person, with no account or cloud: Kanban or list views, work items with priorities, labels, due dates and a history of every change, search across all projects, and tasks linked to Git commits. Everything is in one SQLite file that exports to JSON. An agent can claim a work item so that two never take the same one, and its card shows who holds it (its README).</p>]]></description></item><item><title>The report that stopped updating</title><link>https://blog.emecas.net/posts/2026-12-14-the-report-that-stopped-updating/</link><pubDate>Mon, 14 Dec 2026 17:32:57 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-14-the-report-that-stopped-updating/</guid><description><![CDATA[<style>
 .single .content .rpt{--muted:#4d5c56;--rule:#dfe6e2;--mark:#00463c}
 [theme=dark] .single .content .rpt{--muted:#a3b2ab;--rule:#2c3d37;--mark:#9fd8b4}
 .single .content .rpt *{box-sizing:border-box;min-width:0}
@@ -123,19 +126,4 @@ Unified monitoring wallboard — Light, ergonomic and reliable monitoring for an
 <a href="https://github.com/monitoror/monitoror" target="_blank" rel="noopener noreffer ">https://github.com/monitoror/monitoror</a> <a class="star-note-link" href="/posts/2020-03-07-monitoror-monitoror/" title="monitoror/monitoror: my star note">★&nbsp;star&nbsp;note</a><br>
 <a href="https://demo.monitoror.com/" target="_blank" rel="noopener noreffer ">https://demo.monitoror.com/</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/e53666b372f9c2c54da467b48bf49dbfaeeebb5a" target="_blank" rel="noopener noreffer "><code>e53666b</code></a> in My-Notes.</em></p>]]></description></item><item><title>Open Hospital</title><link>https://blog.emecas.net/posts/2020-03-05-open-hospital/</link><pubDate>Thu, 05 Mar 2020 20:28:27 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-03-05-open-hospital/</guid><description><![CDATA[<p>Open Hospital<br>
-is a free and open source software for healthcare data management.</p>
-<p>The organization web page:<br>
-<a href="https://www.open-hospital.org/en/" target="_blank" rel="noopener noreffer ">https://www.open-hospital.org/en/</a></p>
-<p>contribution section:<br>
-<a href="https://www.open-hospital.org/en/contribute-actively/" target="_blank" rel="noopener noreffer ">https://www.open-hospital.org/en/contribute-actively/</a></p>
-<p>The git repo:<br>
-<a href="https://github.com/informatici/openhospital" target="_blank" rel="noopener noreffer ">https://github.com/informatici/openhospital</a> <a class="star-note-link" href="/posts/2020-03-01-informatici-openhospital/" title="informatici/openhospital: my star note">★&nbsp;star&nbsp;note</a><br>
-This repository is used to build its portable releases.</p>
-<p>Other repos:<br>
-<a href="https://github.com/informatici/openhospital-gui" target="_blank" rel="noopener noreffer ">https://github.com/informatici/openhospital-gui</a><br>
-<a href="https://github.com/informatici/openhospital-doc" target="_blank" rel="noopener noreffer ">https://github.com/informatici/openhospital-doc</a><br>
-<a href="https://github.com/informatici/openhospital-core" target="_blank" rel="noopener noreffer ">https://github.com/informatici/openhospital-core</a><br>
-<a href="https://github.com/informatici/openhospital-api" target="_blank" rel="noopener noreffer ">https://github.com/informatici/openhospital-api</a></p>
-<hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/f262870586c0479dda30a4f580eb343a4cde0c74" target="_blank" rel="noopener noreffer "><code>f262870</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/e53666b372f9c2c54da467b48bf49dbfaeeebb5a" target="_blank" rel="noopener noreffer "><code>e53666b</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
