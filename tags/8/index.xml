@@ -1,4 +1,12 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>8 - Tag - My Notes</title><link>https://blog.emecas.net/tags/8/</link><description>8 - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sat, 11 May 2013 02:17:41 +0200</lastBuildDate><atom:link href="https://blog.emecas.net/tags/8/" rel="self" type="application/rss+xml"/><item><title>Windows Phone 8 Run Tracking App</title><link>https://blog.emecas.net/posts/2013-05-11-windows-phone-8-run-tracking-app/</link><pubDate>Sat, 11 May 2013 02:17:41 +0200</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-05-11-windows-phone-8-run-tracking-app/</guid><description><![CDATA[<p>A Windows Phone 8 Run Tracking App in 100 Lines of Code!<br>
-<a href="http://www.developer.nokia.com/Community/Wiki/A_Windows_Phone_8_Run_Tracking_App_in_100_Lines_of_Code" target="_blank" rel="noopener noreffer ">http://www.developer.nokia.com/Community/Wiki/A_Windows_Phone_8_Run_Tracking_App_in_100_Lines_of_Code</a>!</p>
+<del>http://www.developer.nokia.com/Community/Wiki/A_Windows_Phone_8_Run_Tracking_App_in_100_Lines_of_Code</del><sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup>!<br>
+Archived copy (2013): <a href="https://web.archive.org/web/20130331003231/http://www.developer.nokia.com/Community/Wiki/A_Windows_Phone_8_Run_Tracking_App_in_100_Lines_of_Code%21" target="_blank" rel="noopener noreffer ">https://web.archive.org/web/20130331003231/http://www.developer.nokia.com/Community/Wiki/A_Windows_Phone_8_Run_Tracking_App_in_100_Lines_of_Code%21</a><br>
+An article by Colin E. on the Nokia Developer Wiki (2012-11-28), with the source code of a small app that uses what was new in Windows Phone 8:</p>
+<ul>
+<li>The new map control, with the route drawn as a line</li>
+<li>Location tracking that goes on in the background</li>
+<li>The pitch and heading of a 3D map</li>
+<li>A live tile</li>
+</ul>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/32dc308b7bda6c78b9fd656b554b650d1d194c64" target="_blank" rel="noopener noreffer "><code>32dc308</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/32dc308b7bda6c78b9fd656b554b650d1d194c64" target="_blank" rel="noopener noreffer "><code>32dc308</code></a> in My-Notes, improved in <a href="https://github.com/emecas/My-Notes/commit/a2879fc0940974c67cd389fdb84425474b26bb1a" target="_blank" rel="noopener noreffer "><code>a2879fc</code></a> (2026-12-23).</em></p>]]></description></item></channel></rss>

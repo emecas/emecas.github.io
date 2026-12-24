@@ -38,7 +38,21 @@ Generation</p>]]></description></item><item><title>mpanteli/music-outliers</titl
 <p>Android, PureData and Processing Music App</p>
 <p>Plasma Sound makes an Android device an instrument between a theremin, a Continuum and a keyboard, with its sound from Pure Data, through libpd, its graphics from Processing and an MSAFluid background. The code is BSD licensed; its artwork and name are under Creative Commons BY-NC-SA (its README).</p>
 <p>Pure Data repository by rjmarsan, created in 2011, with 43 stars and 12 forks. License: BSD-3-Clause. Starred on 2015-07-11.<br>
-<a href="https://github.com/rjmarsan/PlasmaSound" target="_blank" rel="noopener noreffer ">https://github.com/rjmarsan/PlasmaSound</a></p>]]></description></item><item><title>Latex Slides &amp;&amp; MOOC music</title><link>https://blog.emecas.net/posts/2013-11-26-latex-slides-mooc-music/</link><pubDate>Tue, 26 Nov 2013 01:21:53 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-11-26-latex-slides-mooc-music/</guid><description><![CDATA[<p>LaTex Transparencies - Slides &amp; Python Material<br>
+<a href="https://github.com/rjmarsan/PlasmaSound" target="_blank" rel="noopener noreffer ">https://github.com/rjmarsan/PlasmaSound</a></p>]]></description></item><item><title>New Orleans Jazz &amp; Heritage Festival</title><link>https://blog.emecas.net/posts/2014-01-31-new-orleans-jazz-heritage-festiva/</link><pubDate>Fri, 31 Jan 2014 18:34:31 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2014-01-31-new-orleans-jazz-heritage-festiva/</guid><description><![CDATA[<p>New Orleans Jazz &amp; Heritage Festival<br>
+<a href="https://www.nojazzfest.com/" target="_blank" rel="noopener noreffer ">https://www.nojazzfest.com/</a><sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup><br>
+Archived copy (2014): <a href="https://web.archive.org/web/20140110073110/http://www.nojazzfest.com/" target="_blank" rel="noopener noreffer ">https://web.archive.org/web/20140110073110/http://www.nojazzfest.com/</a><br>
+Every spring in New Orleans, with music, crafts, the Congo Square African Marketplace and the Louisiana Folklife Village. It belongs to a nonprofit, the New Orleans Jazz &amp; Heritage Foundation.<br>
+The next one is Jazz Fest 2027, from April 22 to May 2.</p>
+<hr>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/45b23fc2c99ae1af7b178cf8b26d28c3c1d1aadf" target="_blank" rel="noopener noreffer "><code>45b23fc</code></a> in My-Notes, improved in <a href="https://github.com/emecas/My-Notes/commit/e50dccba4e7b632f659141deb517b0720242c1fa" target="_blank" rel="noopener noreffer "><code>e50dccb</code></a> (2026-12-23).</em></p>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>Originally linked as <a href="http://www.nojazzfest.com" target="_blank" rel="noopener noreffer ">http://www.nojazzfest.com</a>.&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>]]></description></item><item><title>Latex Slides &amp;&amp; MOOC music</title><link>https://blog.emecas.net/posts/2013-11-26-latex-slides-mooc-music/</link><pubDate>Tue, 26 Nov 2013 01:21:53 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-11-26-latex-slides-mooc-music/</guid><description><![CDATA[<p>LaTex Transparencies - Slides &amp; Python Material<br>
 A real good sample how to do it<br>
 <a href="https://github.com/vterron/PyConES-2013" target="_blank" rel="noopener noreffer ">https://github.com/vterron/PyConES-2013</a></p>
 <p>Play With Your Music<br>

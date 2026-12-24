@@ -4,8 +4,18 @@
 <p>Brightscript repository by rokudev, created in 2016, with 27 stars and 12 forks. Archived by its owner. Starred on 2019-04-08.<br>
 <a href="https://github.com/rokudev/videoplayer-channel" target="_blank" rel="noopener noreffer ">https://github.com/rokudev/videoplayer-channel</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2019-04-08: <a href="https://github.com/rokudev/videoplayer-channel" target="_blank" rel="noopener noreffer ">rokudev/videoplayer-channel</a>.</em></p>]]></description></item><item><title>Added BrightScript section</title><link>https://blog.emecas.net/posts/2016-12-06-added-brightscript-section/</link><pubDate>Tue, 06 Dec 2016 08:26:05 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2016-12-06-added-brightscript-section/</guid><description><![CDATA[<p>BrightScript</p>
-<p>Pluging for Visual Studio<br>
-<a href="https://marketplace.visualstudio.com/items?itemName=MattDuffield.BrightScript" target="_blank" rel="noopener noreffer ">https://marketplace.visualstudio.com/items?itemName=MattDuffield.BrightScript</a></p>
+<p><em>Source: starred on GitHub on 2019-04-08: <a href="https://github.com/rokudev/videoplayer-channel" target="_blank" rel="noopener noreffer ">rokudev/videoplayer-channel</a>.</em></p>]]></description></item><item><title>BrightScript extension for Visual Studio</title><link>https://blog.emecas.net/posts/2016-12-06-added-brightscript-section/</link><pubDate>Tue, 06 Dec 2016 08:26:05 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2016-12-06-added-brightscript-section/</guid><description><![CDATA[<p>BrightScript</p>
+<p>Plugin for Visual Studio<br>
+<a href="https://marketplace.visualstudio.com/items?itemName=MattDuffield.BrightScript" target="_blank" rel="noopener noreffer ">https://marketplace.visualstudio.com/items?itemName=MattDuffield.BrightScript</a><br>
+Matt Duffield&rsquo;s extension for writing BrightScript, the language of Roku apps, in Visual Studio:</p>
+<blockquote>
+<p>If you have ever needed to do BrightScript development for Roku, you can still use your favorite IDE and let the goodness of Visual Studio work for you.</p>
+</blockquote>
+<ul>
+<li>Syntax highlighting, and Sub and Function blocks that collapse</li>
+<li>Quick info when hovering over a keyword</li>
+<li>Statement completion with Ctrl+Spacebar</li>
+<li>F12 to go to the definition of a Sub or Function</li>
+</ul>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/d9b5e26134cf2b1582d039932f3ccc656c62e86a" target="_blank" rel="noopener noreffer "><code>d9b5e26</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/d9b5e26134cf2b1582d039932f3ccc656c62e86a" target="_blank" rel="noopener noreffer "><code>d9b5e26</code></a> in My-Notes, improved in <a href="https://github.com/emecas/My-Notes/commit/43f8deffc5b27c74e95413eeed50ca34e1659a29" target="_blank" rel="noopener noreffer "><code>43f8def</code></a> (2026-12-23).</em></p>]]></description></item></channel></rss>

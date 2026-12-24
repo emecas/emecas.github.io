@@ -7,8 +7,23 @@
 <p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/126" target="_blank" rel="noopener noreffer ">#126</a> in emecas/commitit, opened on 2023-06-08.</em></p>]]></description></item><item><title>concordion/concordion</title><link>https://blog.emecas.net/posts/2020-10-16-concordion-concordion/</link><pubDate>Fri, 16 Oct 2020 14:03:53 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-16-concordion-concordion/</guid><description><![CDATA[<p>concordion/concordion</p>
 <p><a class="note-image note-image-logo" href="http://www.concordion.org" title="http://www.concordion.org"></a></p>
 <p>Concordion is an open source framework for Java that lets you turn a plain English description of a requirement into an automated test. Concordion is the most flexible tool for creating high-quality living documentation. It is often used with Specification by Example (SbE) and Behaviour Driven Development (BDD) processes.</p>
-<p>Concordion runs executable specifications and creates living documentation from them; this repository is the Java version, built with Gradle, while the versions for other languages are no longer maintained (its README).</p>]]></description></item><item><title>Web development Tutoriales/Libros Web / English/Spanish</title><link>https://blog.emecas.net/posts/2014-02-13-web-development-tutoriales-libros-web-english-spanish/</link><pubDate>Thu, 13 Feb 2014 15:11:36 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2014-02-13-web-development-tutoriales-libros-web-english-spanish/</guid><description><![CDATA[<p>Tutoriales/Libros Web -  English/Spanish<br>
-<a href="http://www.w3schools.com" target="_blank" rel="noopener noreffer ">http://www.w3schools.com</a><br>
-<a href="http://librosweb.es" target="_blank" rel="noopener noreffer ">http://librosweb.es</a></p>
+<p>Concordion runs executable specifications and creates living documentation from them; this repository is the Java version, built with Gradle, while the versions for other languages are no longer maintained (its README).</p>]]></description></item><item><title>Web development tutorials and books, in English and Spanish</title><link>https://blog.emecas.net/posts/2014-02-13-web-development-tutoriales-libros-web-english-spanish/</link><pubDate>Thu, 13 Feb 2014 15:11:36 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2014-02-13-web-development-tutoriales-libros-web-english-spanish/</guid><description><![CDATA[<p>Tutoriales/Libros Web -  English/Spanish</p>
+<p>English: W3Schools, tutorials and references for HTML, CSS, JavaScript, SQL, PHP and more, with examples to try<br>
+<a href="https://www.w3schools.com/" target="_blank" rel="noopener noreffer ">https://www.w3schools.com/</a><sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup></p>
+<p>Spanish: LibrosWeb, libros y tutoriales gratuitos sobre HTML, CSS, JavaScript, Symfony, Bootstrap, Python o Git<br>
+<del>http://librosweb.es</del><sup id="fnref:2"><a href="#fn:2" class="footnote-ref" role="doc-noteref">2</a></sup><br>
+Archived copy (2014): <a href="https://web.archive.org/web/20140214122837/http://librosweb.es/" target="_blank" rel="noopener noreffer ">https://web.archive.org/web/20140214122837/http://librosweb.es/</a><br>
+LibrosWeb was later renamed Uniwebsidad, and closed after 18 years: <a href="https://uniwebsidad.com/" target="_blank" rel="noopener noreffer ">https://uniwebsidad.com/</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/4ff3506fa3cdbaa8322252f0e3ffba3a3ea74707" target="_blank" rel="noopener noreffer "><code>4ff3506</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/4ff3506fa3cdbaa8322252f0e3ffba3a3ea74707" target="_blank" rel="noopener noreffer "><code>4ff3506</code></a> in My-Notes, improved in <a href="https://github.com/emecas/My-Notes/commit/b0199bcbf8b2b3069ffa8cb5bb43f3913f63a180" target="_blank" rel="noopener noreffer "><code>b0199bc</code></a> (2026-12-23).</em></p>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>Originally linked as <a href="http://www.w3schools.com" target="_blank" rel="noopener noreffer ">http://www.w3schools.com</a>.&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+<li id="fn:2">
+<p>Link found broken on 2026-12-23.&#160;<a href="#fnref:2" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>]]></description></item></channel></rss>

@@ -1,4 +1,18 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Roku - Tag - My Notes</title><link>https://blog.emecas.net/tags/roku/</link><description>Roku - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 30 Nov 2016 16:09:22 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/roku/" rel="self" type="application/rss+xml"/><item><title>jcarbaugh/python-roku</title><link>https://blog.emecas.net/posts/2016-11-30-jcarbaugh-python-roku/</link><pubDate>Wed, 30 Nov 2016 16:09:22 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2016-11-30-jcarbaugh-python-roku/</guid><description><![CDATA[<p>jcarbaugh/python-roku</p>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Roku - Tag - My Notes</title><link>https://blog.emecas.net/tags/roku/</link><description>Roku - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Tue, 06 Dec 2016 08:26:05 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/tags/roku/" rel="self" type="application/rss+xml"/><item><title>BrightScript extension for Visual Studio</title><link>https://blog.emecas.net/posts/2016-12-06-added-brightscript-section/</link><pubDate>Tue, 06 Dec 2016 08:26:05 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2016-12-06-added-brightscript-section/</guid><description><![CDATA[<p>BrightScript</p>
+<p>Plugin for Visual Studio<br>
+<a href="https://marketplace.visualstudio.com/items?itemName=MattDuffield.BrightScript" target="_blank" rel="noopener noreffer ">https://marketplace.visualstudio.com/items?itemName=MattDuffield.BrightScript</a><br>
+Matt Duffield&rsquo;s extension for writing BrightScript, the language of Roku apps, in Visual Studio:</p>
+<blockquote>
+<p>If you have ever needed to do BrightScript development for Roku, you can still use your favorite IDE and let the goodness of Visual Studio work for you.</p>
+</blockquote>
+<ul>
+<li>Syntax highlighting, and Sub and Function blocks that collapse</li>
+<li>Quick info when hovering over a keyword</li>
+<li>Statement completion with Ctrl+Spacebar</li>
+<li>F12 to go to the definition of a Sub or Function</li>
+</ul>
+<hr>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/d9b5e26134cf2b1582d039932f3ccc656c62e86a" target="_blank" rel="noopener noreffer "><code>d9b5e26</code></a> in My-Notes, improved in <a href="https://github.com/emecas/My-Notes/commit/43f8deffc5b27c74e95413eeed50ca34e1659a29" target="_blank" rel="noopener noreffer "><code>43f8def</code></a> (2026-12-23).</em></p>]]></description></item><item><title>jcarbaugh/python-roku</title><link>https://blog.emecas.net/posts/2016-11-30-jcarbaugh-python-roku/</link><pubDate>Wed, 30 Nov 2016 16:09:22 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2016-11-30-jcarbaugh-python-roku/</guid><description><![CDATA[<p>jcarbaugh/python-roku</p>
 <p>Screw remotes. Control your Roku with Python.</p>
 <p>A Python library, with an async client and a command line, for Python 3.10 to 3.14: the Roku object has a method for each button of the remote, and it lists the apps on the device and launches them (its README).</p>
 <p>Python repository by jcarbaugh, created in 2014, with 352 stars and 102 forks. License: BSD-3-Clause. Starred on 2016-11-30.<br>

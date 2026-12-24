@@ -47,15 +47,24 @@ serving up the info back room techs everywhere find interesting</p>
 <p>Ref: Determine IP Address From a MAC Address<br>
 <a href="http://thebackroomtech.com/2010/08/22/determine-ip-address-from-a-mac-address/" target="_blank" rel="noopener noreffer ">http://thebackroomtech.com/2010/08/22/determine-ip-address-from-a-mac-address/</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/49e9702fb75854e7c7b24afd3583647a706cf1c8" target="_blank" rel="noopener noreffer "><code>49e9702</code></a> in My-Notes.</em></p>]]></description></item><item><title>Lynx on Mac</title><link>https://blog.emecas.net/posts/2014-03-01-lynx-on-mac/</link><pubDate>Sat, 01 Mar 2014 22:40:34 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2014-03-01-lynx-on-mac/</guid><description><![CDATA[<p>Lynx on Mac<br>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/49e9702fb75854e7c7b24afd3583647a706cf1c8" target="_blank" rel="noopener noreffer "><code>49e9702</code></a> in My-Notes.</em></p>]]></description></item><item><title>Tips Before Upgrade to Mavericks</title><link>https://blog.emecas.net/posts/2014-03-05-tips-before-upgrade-to-mavericks/</link><pubDate>Wed, 05 Mar 2014 10:41:29 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2014-03-05-tips-before-upgrade-to-mavericks/</guid><description><![CDATA[<p>Diagnosis Tips and ToDoList before Upgrade to Mavericks<br>
+<a href="https://www.macworld.com/article/222083/get-your-mac-ready-for-mavericks-os-x-10-9.html" target="_blank" rel="noopener noreffer ">https://www.macworld.com/article/222083/get-your-mac-ready-for-mavericks-os-x-10-9.html</a><sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup><br>
+Macworld&rsquo;s list for OS X 10.9 (2013-10-22):</p>
+<ul>
+<li>Check that the Mac is supported and runs OS X 10.6.8 or later, with at least 2GB of RAM (better 4GB) and 8GB of free disk space (better 15GB to 20GB)</li>
+<li>Verify the startup drive with Disk Utility</li>
+<li>Back up, and test the backup</li>
+<li>Turn off FileVault if coming from Snow Leopard, and any third-party disk encryption</li>
+<li>Install the pending system updates</li>
+<li>Look for Mavericks-compatible versions of other apps; from Snow Leopard, also for old PowerPC programs, which won&rsquo;t run</li>
+<li>Set up the iCloud account</li>
+</ul>
+<hr>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/4b734509bb43dd713d72b6bd4e0084682784a2d0" target="_blank" rel="noopener noreffer "><code>4b73450</code></a> in My-Notes, improved in <a href="https://github.com/emecas/My-Notes/commit/6cf0438fb9231e7d61af119b1ab9dcc38c995cac" target="_blank" rel="noopener noreffer "><code>6cf0438</code></a> (2026-12-23).</em></p>]]></description></item><item><title>Lynx on Mac</title><link>https://blog.emecas.net/posts/2014-03-01-lynx-on-mac/</link><pubDate>Sat, 01 Mar 2014 22:40:34 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2014-03-01-lynx-on-mac/</guid><description><![CDATA[<p>Lynx on Mac<br>
 Installing Lynx 2.8.7 on Mac OS X 10.6 Snow Leopard<br>
 <a href="https://wincent.com/wiki/Installing_Lynx_2.8.7_on_Mac_OS_X_10.6_Snow_Leopard" target="_blank" rel="noopener noreffer ">https://wincent.com/wiki/Installing_Lynx_2.8.7_on_Mac_OS_X_10.6_Snow_Leopard</a><br>
 Last Stable Release: <a href="http://lynx.isc.org/lynx2.8.8/index.html" target="_blank" rel="noopener noreffer ">http://lynx.isc.org/lynx2.8.8/index.html</a></p>
 <p>REF: SO extensio<br>
 <a href="http://stackapps.com/questions/542/column-80-plain-text-optimised-sofu" target="_blank" rel="noopener noreffer ">http://stackapps.com/questions/542/column-80-plain-text-optimised-sofu</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/ba36592a1317ce33e40e4f3def72d1d8413b24fd" target="_blank" rel="noopener noreffer "><code>ba36592</code></a> in My-Notes.</em></p>]]></description></item><item><title>Sprite Kit</title><link>https://blog.emecas.net/posts/2014-02-13-sprite-kit/</link><pubDate>Thu, 13 Feb 2014 15:11:59 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2014-02-13-sprite-kit/</guid><description><![CDATA[<p>Sprite Kit<br>
-<a href="http://www.sprite-kit.com/" target="_blank" rel="noopener noreffer ">http://www.sprite-kit.com/</a><br>
-Sprite Kit is a powerful iOS/Mac graphics framework for 2D games (side-scrolling shooters, puzzle games, and platformers) introduced by Apple targetting games on iOS 7, OS X Mavericks and potentially Applet TV:</p>
-<p>A flexible API lets developers control sprite attributes such as position, size, rotation, gravity, and mass without requiring advanced knowledge of the underlying OpenGL code</p>
-<p>Built-in support for physics to depict the force of gravity and inertia</p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/ba36592a1317ce33e40e4f3def72d1d8413b24fd" target="_blank" rel="noopener noreffer "><code>ba36592</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>

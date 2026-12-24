@@ -25,14 +25,9 @@ Damian Kao&rsquo;s blog Next Genetics (2012-03-22), first of three parts, subtit
 <a href="https://blog.nextgenetics.net/?e=7" target="_blank" rel="noopener noreffer ">https://blog.nextgenetics.net/?e=7</a><br>
 Blog: <a href="https://blog.nextgenetics.net/" target="_blank" rel="noopener noreffer ">https://blog.nextgenetics.net/</a><sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup></p>]]></description></item><item><title>Processing &amp; Open Data</title><link>https://blog.emecas.net/posts/2013-06-13-processing-open-data/</link><pubDate>Thu, 13 Jun 2013 16:22:52 +0200</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2013-06-13-processing-open-data/</guid><description><![CDATA[<p>Processing &amp; Open Data<br>
 <del>http://freeartbureau.org/fab_activity/processing-open-data/</del><sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup><br>
-This tutorial is the result of work done during the Processing Workshop which took place in Rennes 4th and 5th November 2011. The original French version is available here. This English version is an adaptation of Julien’s tutorial using data from the Barclays Cycle Hire docking station.</p>
-<hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/f260c1717a721f45314f0ac9f43a4b6c00e3f399" target="_blank" rel="noopener noreffer "><code>f260c17</code></a> in My-Notes.</em></p>
-<div class="footnotes" role="doc-endnotes">
-<hr>
-<ol>
-<li id="fn:1">
-<p>Link found broken on 2026-11-27.&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
-</li>
-</ol>
-</div>]]></description></item></channel></rss>
+Archived copy (2013): <a href="https://web.archive.org/web/20130409083739/http://freeartbureau.org:80/fab_activity/processing-open-data/" target="_blank" rel="noopener noreffer ">https://web.archive.org/web/20130409083739/http://freeartbureau.org:80/fab_activity/processing-open-data/</a><br>
+Mark Webster, Free Art Bureau (2013-01-05):</p>
+<blockquote>
+<p>This tutorial is the result of work done during the Processing Workshop which took place in Rennes 4th and 5th November 2011. The original French version is available here. This English version is an adaptation of Julien’s tutorial using data from the Barclays Cycle Hire docking station.</p>
+<p>The aim will be to use Processing to gain access to the Open Data database for the Tfl Cycle Hire and create a visualization of the data collected.</p>
+</blockquote>]]></description></item></channel></rss>

@@ -1,4 +1,14 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Mavericks - Tag - My Notes</title><link>https://blog.emecas.net/tags/mavericks/</link><description>Mavericks - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 05 Mar 2014 10:41:29 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/tags/mavericks/" rel="self" type="application/rss+xml"/><item><title>Tips Before Upgrade to Mavericks</title><link>https://blog.emecas.net/posts/2014-03-05-tips-before-upgrade-to-mavericks/</link><pubDate>Wed, 05 Mar 2014 10:41:29 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2014-03-05-tips-before-upgrade-to-mavericks/</guid><description><![CDATA[<p>Diagnosis Tips and ToDoList before Upgrade to Mavericks<br>
-<a href="http://www.macworld.com/article/2052602/get-your-mac-ready-for-mavericks-os-x-10-9.html" target="_blank" rel="noopener noreffer ">http://www.macworld.com/article/2052602/get-your-mac-ready-for-mavericks-os-x-10-9.html</a></p>
+<a href="https://www.macworld.com/article/222083/get-your-mac-ready-for-mavericks-os-x-10-9.html" target="_blank" rel="noopener noreffer ">https://www.macworld.com/article/222083/get-your-mac-ready-for-mavericks-os-x-10-9.html</a><sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup><br>
+Macworld&rsquo;s list for OS X 10.9 (2013-10-22):</p>
+<ul>
+<li>Check that the Mac is supported and runs OS X 10.6.8 or later, with at least 2GB of RAM (better 4GB) and 8GB of free disk space (better 15GB to 20GB)</li>
+<li>Verify the startup drive with Disk Utility</li>
+<li>Back up, and test the backup</li>
+<li>Turn off FileVault if coming from Snow Leopard, and any third-party disk encryption</li>
+<li>Install the pending system updates</li>
+<li>Look for Mavericks-compatible versions of other apps; from Snow Leopard, also for old PowerPC programs, which won&rsquo;t run</li>
+<li>Set up the iCloud account</li>
+</ul>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/4b734509bb43dd713d72b6bd4e0084682784a2d0" target="_blank" rel="noopener noreffer "><code>4b73450</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/4b734509bb43dd713d72b6bd4e0084682784a2d0" target="_blank" rel="noopener noreffer "><code>4b73450</code></a> in My-Notes, improved in <a href="https://github.com/emecas/My-Notes/commit/6cf0438fb9231e7d61af119b1ab9dcc38c995cac" target="_blank" rel="noopener noreffer "><code>6cf0438</code></a> (2026-12-23).</em></p>]]></description></item></channel></rss>

@@ -4,4 +4,14 @@
 <p>HTML repository by 1EdTech, created in 2013, with 205 stars and 76 forks. Starred on 2019-02-11.<br>
 <a href="https://github.com/1EdTech/openbadges-specification" target="_blank" rel="noopener noreffer ">https://github.com/1EdTech/openbadges-specification</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2019-02-11: <a href="https://github.com/1EdTech/openbadges-specification" target="_blank" rel="noopener noreffer ">1EdTech/openbadges-specification</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: starred on GitHub on 2019-02-11: <a href="https://github.com/1EdTech/openbadges-specification" target="_blank" rel="noopener noreffer ">1EdTech/openbadges-specification</a>.</em></p>]]></description></item><item><title>README badges: indicators of progress on GitHub</title><link>https://blog.emecas.net/posts/2014-02-12-readme-md-notation-for-indicators-of-progress-github/</link><pubDate>Wed, 12 Feb 2014 09:29:34 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2014-02-12-readme-md-notation-for-indicators-of-progress-github/</guid><description><![CDATA[<p>Nice indicators for progress in a Github Readme File<br>
+<a href="https://raw.githubusercontent.com/FastFeed/FastFeed/master/README.md" target="_blank" rel="noopener noreffer ">https://raw.githubusercontent.com/FastFeed/FastFeed/master/README.md</a><sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup><br>
+The README of FastFeed, a PHP library to consume feeds, opened with a table of badges, each one an image kept up to date by a service:</p>
+<ul>
+<li>Build status, from Travis CI</li>
+<li>Quality score and code coverage, from Scrutinizer</li>
+<li>Latest stable and unstable versions, and downloads, from Packagist</li>
+<li>SensioLabsInsight&rsquo;s medal</li>
+<li>License</li>
+</ul>
+<p>As it was in February 2014: <a href="https://github.com/FastFeed/FastFeed/blob/f9e834997ea4e71fe602ada09b8994e023182149/README.md" target="_blank" rel="noopener noreffer ">https://github.com/FastFeed/FastFeed/blob/f9e834997ea4e71fe602ada09b8994e023182149/README.md</a></p>]]></description></item></channel></rss>
