@@ -1,161 +1,42 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>AI and Machine Learning - Category - My Notes</title><link>https://blog.emecas.net/categories/ai-and-machine-learning/</link><description>AI and Machine Learning - Category - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 23 Dec 2026 13:27:41 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/categories/ai-and-machine-learning/" rel="self" type="application/rss+xml"/><item><title>open-metadata/OpenMetadata</title><link>https://blog.emecas.net/posts/2026-12-23-open-metadata-openmetadata/</link><pubDate>Wed, 23 Dec 2026 13:27:41 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-23-open-metadata-openmetadata/</guid><description><![CDATA[<p>open-metadata/OpenMetadata</p>
 <p><a class="note-image note-image-logo" href="https://open-metadata.org" title="https://open-metadata.org"></a></p>
 <p>The Open Context Layer for Data and AI , OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents.</p>
-<p>It is a data catalog: more than 150 connectors collect metadata from warehouses, dashboards, pipelines and other systems into one graph that shows what data exists, what it means, who owns it, where it comes from, down to the column, and whether it passes its quality tests. People search it by keyword or by meaning, and AI assistants read and update it through its MCP server. It can be tried in an online sandbox; Collate is the managed version (its README).</p>]]></description></item><item><title>Design trails: how each design came about, step by step</title><link>https://blog.emecas.net/posts/2026-12-23-design-trails-how-each-design-came-about-step-by-step/</link><pubDate>Wed, 23 Dec 2026 00:00:00 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-23-design-trails-how-each-design-came-about-step-by-step/</guid><description><![CDATA[<style>
-.single .content .lean3{--ink:currentColor;--muted:#4d5c56;--rule:#dfe6e2;--mark:#00463c}
-[theme=dark] .single .content .lean3{--muted:#a3b2ab;--rule:#2c3d37;--mark:#9fd8b4}
-[theme=dark] .single .content .lean3 {color-scheme:dark}
-.single .content .lean3 *{box-sizing:border-box;min-width:0}
-.single .content .lean3 figure{margin:0}
-.single .content .lean3 .tl{list-style:none;margin:0;padding:0;position:relative;max-width:860px}
-.single .content .lean3 .tl::before{content:"";position:absolute;left:62px;top:8px;bottom:8px;border-left:2px solid rgba(255,255,255,.25)}
-.single .content .lean3 .tl li{display:grid;grid-template-columns:48px 28px minmax(0,1fr);align-items:start;padding:7px 0}
-.single .content .lean3 .tl time{font:500 14px/1.5 ui-monospace,Menlo,Consolas,monospace;color:var(--lime)}
-.single .content .lean3 .tl .dot{width:12px;height:12px;border-radius:50%;margin:5px 0 0 9px;box-shadow:0 0 0 3px var(--field)}
-.single .content .lean3 .tl .k{display:inline-block;font:600 11px/1 Inter,sans-serif;letter-spacing:.03em;border:1px solid currentColor;border-radius:4px;padding:3px 6px;margin-right:8px;vertical-align:2px}
-.single .content .lean3 .tl p{margin:0;font-size:16px;line-height:1.45}
-.single .content .lean3 .q{color:#c9c4ff}
-.single .content .lean3 .e{color:#7fe0d2}
-.single .content .lean3 .pr{color:#ffcf7a}
-.single .content .lean3 .d{color:#9cc8ff}
-.single .content .lean3 .b{color:#b6e8a0}
-.single .content .lean3 .q.dot{background:#c9c4ff}
-.single .content .lean3 .e.dot{background:#7fe0d2}
-.single .content .lean3 .pr.dot{background:#ffcf7a}
-.single .content .lean3 .d.dot{background:#9cc8ff}
-.single .content .lean3 .b.dot{background:#b6e8a0}
-@media(max-width:600px){.single .content .lean3 .krow{grid-template-columns:minmax(0,9em) minmax(0,1fr) 3em}.single .content .lean3 .tl li{grid-template-columns:44px 24px minmax(0,1fr)}.single .content .lean3 .tl::before{left:53px}.single .content .lean3 .tl .dot{margin-left:6px}.single .content .lean3 .tl p{font-size:15px}}
-.single .content .lean3 .next{margin:0 0 1.4em;padding-left:1.3em}
-.single .content .lean3 .next li{margin:0 0 .8em;padding-left:.2em}
-.single .content .lean3 .next li::marker{font-weight:700;color:var(--mark)}
-.single .content .lean3 .nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:12px;margin:4px 0 1.4em}
-.single .content .lean3 .num{border-top:2px solid var(--ink);padding-top:8px}
-.single .content .lean3 .num b{display:block;font:700 26px/1.1 "Inter Tight",Inter,sans-serif;white-space:nowrap}
-.single .content .lean3 .num span{font-size:13px;color:var(--muted)}
-.single .content .lean3 .bml{border:1px solid rgba(127,140,135,.4);border-radius:12px;padding:16px 18px 14px;margin:8px 0 1.8em;background:rgba(0,70,60,.04)}
-.single .content .lean3 .bml h3{font:700 17px/1.3 "Inter Tight",Inter,sans-serif;margin:0 0 12px}
-.single .content .lean3 .bml ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;list-style:none;padding:0;margin:0 0 12px}
-.single .content .lean3 .bml li{border-top:3px solid #00463c;padding-top:8px;font-size:14.5px;line-height:1.45}
-.single .content .lean3 .bml li:nth-child(2){border-top-color:#1f8a7a}
-.single .content .lean3 .bml li:nth-child(3){border-top-color:#ff6f59}
-.single .content .lean3 .bml li b{display:block;font:700 13px/1.3 Inter,sans-serif;letter-spacing:.02em;margin-bottom:4px}
-.single .content .lean3 .bml li time{font:500 12px/1 ui-monospace,Menlo,Consolas,monospace;color:var(--muted);margin-left:6px;font-weight:400}
-.single .content .lean3 .bml .cost{font-size:13.5px;color:var(--muted);margin:0;border-top:1px dashed rgba(127,140,135,.45);padding-top:8px}
-.single .content .lean3 .bml .cost b{color:var(--ink);font-variant-numeric:tabular-nums}
-@media(max-width:600px){.single .content .lean3 .bml ol{grid-template-columns:minmax(0,1fr)}}
-.single .content .lean3 .waffle{display:grid;grid-template-rows:repeat(5,auto);grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:3px;margin:10px 0 12px}
-.single .content .lean3 .waffle i{display:block;aspect-ratio:1;border-radius:3px}
-.single .content .lean3 .fam{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:8px 18px;margin:0 0 1.4em;padding:0;list-style:none}
-.single .content .lean3 .fam li{display:grid;grid-template-columns:14px minmax(0,1fr) auto;gap:8px;align-items:baseline;font-size:14px;border-bottom:1px solid rgba(127,140,135,.25);padding-bottom:6px}
-.single .content .lean3 .fam i{width:12px;height:12px;border-radius:3px;align-self:center}
-.single .content .lean3 .fam b{font-variant-numeric:tabular-nums;font-weight:600}
-.single .content .lean3 .fam small{display:block;color:var(--muted);font-size:12px}
-.single .content .lean3 .c-ship{background:#3c8f3c}
-.single .content .lean3 .c-evi{background:#1f8a7a}
-.single .content .lean3 .c-bug{background:#d0453a}
-.single .content .lean3 .c-dec{background:#2c5d8a}
-.single .content .lean3 .c-think{background:#6b63c4}
-.single .content .lean3 .c-fb{background:#c2457a}
-.single .content .lean3 .c-try{background:#c08a2b}
-.single .content .lean3 .burst{margin:14px 0 1.6em}
-.single .content .lean3 .burst .row{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:4px 14px;align-items:center;margin:0 0 10px}
-.single .content .lean3 .burst .who{font-size:14px;line-height:1.3}
-.single .content .lean3 .burst .who b{display:block;font:600 14px/1.25 "Inter Tight",Inter,sans-serif}
-.single .content .lean3 .burst .who span{color:var(--muted);font-size:12.5px}
-.single .content .lean3 .burst .track{position:relative;height:26px;border-left:1px dashed rgba(127,140,135,.45);border-right:1px dashed rgba(127,140,135,.45)}
-.single .content .lean3 .burst .piece{position:absolute;top:0;bottom:0;border-radius:5px;color:#fff;font:600 12.5px/26px Inter,sans-serif;padding:0 7px;white-space:nowrap}
-.single .content .lean3 .burst .grew{position:absolute;top:4px;bottom:4px;border-radius:0 5px 5px 0;opacity:.35}
-.single .content .lean3 .burst .grewlbl{position:absolute;top:0;font:500 12px/26px Inter,sans-serif;color:var(--muted);white-space:nowrap;padding-left:6px}
-.single .content .lean3 .burst .whole .piece{background:#14201c}
-.single .content .lean3 .burst .gap{height:1px;margin:2px 0 12px;background:rgba(127,140,135,.3)}
-.single .content .lean3 .burst .note{font-size:12.5px;color:var(--muted);margin:2px 0 0}
-@media(max-width:600px){.single .content .lean3 .waffle{grid-template-rows:repeat(10,auto)}.single .content .lean3 .burst .row{grid-template-columns:minmax(0,1fr);margin-bottom:12px}}
-.single .content .lean3 .fb{margin:22px 0 8px}
-.single .content .lean3 .fb .r{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 5.5em;gap:12px;align-items:center;margin:0 0 12px}
-.single .content .lean3 .fb .r b{font-size:15px;font-weight:600;line-height:1.3}
-.single .content .lean3 .fb .r small{display:block;font-size:13px;font-weight:400;color:#4d5c56}
-.single .content .lean3 .fb .t{position:relative;height:18px;background:#eef3f1;border-radius:3px}
-.single .content .lean3 .fb .t i{position:absolute;top:0;bottom:0;border-radius:3px}
-.single .content .lean3 .fb .v{font:600 15px/1 Inter,sans-serif;text-align:right}
-.single .content .lean3 .fb .ax{margin:-4px 0 0}
-.single .content .lean3 .fb .sc{display:flex;justify-content:space-between;font-size:12px;color:#4d5c56}
-.single .content .lean3 .fb{margin-bottom:24px}
-@media(max-width:600px){.single .content .lean3 .fb .r{grid-template-columns:minmax(0,1fr) 4.5em}.single .content .lean3 .fb .r b{grid-column:1/-1}.single .content .lean3 .fb .ax>span:first-child{display:none}}
-.single .content .lean3 .fbx{width:100%;border-collapse:collapse;font-size:15px;line-height:1.45;margin:4px 0 26px}
-.single .content .lean3 .fbx th,.single .content .lean3 .fbx td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid #dfe6e2}
-.single .content .lean3 .fbx thead th{font:600 13px/1.3 Inter,sans-serif;color:#4d5c56}
-.single .content .lean3 .fbx tbody th{font-weight:600;white-space:nowrap}
-.single .content .lean3 .fbx tbody th small{display:block;font-weight:400;color:#4d5c56}
-.single .content .lean3 .fbx ul{margin:0;padding-left:1.1em}
-.single .content .lean3 .fbx li{margin:0 0 6px}
-@media(max-width:600px){.single .content .lean3 .fbx,.single .content .lean3 .fbx tbody,.single .content .lean3 .fbx tr,.single .content .lean3 .fbx td,.single .content .lean3 .fbx th{display:block}.single .content .lean3 .fbx thead{display:none}.single .content .lean3 .fbx td{padding-top:4px}.single .content .lean3 .fbx td::before{display:block;font:600 12px/1.3 Inter,sans-serif;color:#4d5c56;margin-bottom:4px}.single .content .lean3 .fbx td:nth-of-type(1)::before{content:"From the records"}.single .content .lean3 .fbx td:nth-of-type(2)::before{content:"Added by the chat (three of them)"}}
-.single .content figure.lean3,.single .content .lean3 figure{text-align:left;margin:6px 0 1.6em}
-.single .content .lean3 figcaption{color:var(--muted);font-size:13px;margin-top:8px;text-align:left}
-.single .content .lean3 table{display:table;width:100%;overflow:visible;background:none;border:0}
-.single .content .lean3 thead,.single .content .lean3 th,.single .content .lean3 td,.single .content .lean3 tr{background:none;border-left:0;border-right:0;border-top:0}
-.single .content .lean3 pre.term{margin:0}
-.single .content .lean3 .bml .bml-title{font-weight:700;font-size:17px;line-height:1.3;margin:0 0 12px}
-[theme=dark] .single .content .lean3 table,[theme=dark] .single .content .lean3 thead,[theme=dark] .single .content .lean3 th,[theme=dark] .single .content .lean3 td,[theme=dark] .single .content .lean3 tr{background:none}
-[theme=dark] .single .content .lean3 .card{background:#111d19}
-[theme=dark] .single .content .lean3 .bml li:first-child{border-top-color:#9fd8b4}
-[theme=dark] .single .content .lean3 .cmp .grp th,[theme=dark] .single .content .lean3 .next li::marker{color:#9fd8b4}
-[theme=dark] .single .content .lean3 .reqs svg rect[fill="#00463c"]{fill:#2f8f7a}
-[theme=dark] .single .content .lean3 .fb .t{background:#1d2b26}
-[theme=dark] .single .content .lean3 .fb .r small,[theme=dark] .single .content .lean3 .fb .sc,[theme=dark] .single .content .lean3 .fbx thead th,[theme=dark] .single .content .lean3 .fbx tbody th small,[theme=dark] .single .content .lean3 .fbx td::before{color:#a3b2ab}
-[theme=dark] .single .content .lean3 .fbx th,[theme=dark] .single .content .lean3 .fbx td{border-bottom-color:#2c3d37}
-[theme=dark] .single .content .lean3 .burst .whole .piece{background:#3a4a44}
-.single .content .lean3 .num{border-top-color:currentColor}
-[theme=dark] .single .content .lean3 [style*="background:#00463c"]{background:#2f8f7a!important}
-.single .content figure.lean3.hdrB{text-align:left;margin:0 0 1.6em;--muted:#4d5c56;--rule:#dfe6e2;--mark:#00463c;--box:#00463c;--boxInk:#ffffff}
-[theme=dark] .single .content figure.lean3.hdrB{--muted:#a3b2ab;--rule:#2c3d37;--mark:#9fd8b4;--box:#9fd8b4;--boxInk:#0d1613}
-.single .content .lean3.hdrB .top{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;align-items:end;margin-bottom:24px}
-.single .content .lean3.hdrB .big{display:block;font-weight:700;font-size:64px;line-height:.95;letter-spacing:-.02em;color:var(--mark);margin-bottom:6px}
-.single .content .lean3.hdrB .bigsub{font-size:14px;line-height:1.4;color:var(--muted)}
-.single .content .lean3.hdrB .dek{font-size:1.1em;line-height:1.5;margin:0}
-.single .content .lean3.hdrB figcaption{font-size:13px;line-height:1.5;color:var(--muted);border-top:1px solid var(--rule);padding-top:10px;margin-top:14px;text-align:left}
-@media(max-width:600px){.single .content .lean3.hdrB .top{grid-template-columns:minmax(0,1fr);gap:12px}.single .content .lean3.hdrB .big{font-size:48px}}
-.single .content .lean3.hdrB .tl::before{border-left-color:var(--rule)}
-.single .content .lean3.hdrB .tl time{color:var(--muted)}
-.single .content .lean3.hdrB .tl p{color:inherit}
-.single .content .lean3.hdrB .tl .dot{box-shadow:0 0 0 3px #ffffff;position:relative}
-[theme=dark] .single .content .lean3.hdrB .tl .dot{box-shadow:0 0 0 3px #292a2d}
-.single .content .lean3.hdrB .q{color:#5b4fc4}.single .content .lean3.hdrB .e{color:#1f7a6c}.single .content .lean3.hdrB .pr{color:#9a6a08}.single .content .lean3.hdrB .d{color:#2c5d8a}.single .content .lean3.hdrB .b{color:#3c7f2c}
-.single .content .lean3.hdrB .q.dot{background:#5b4fc4}.single .content .lean3.hdrB .e.dot{background:#1f7a6c}.single .content .lean3.hdrB .pr.dot{background:#9a6a08}.single .content .lean3.hdrB .d.dot{background:#2c5d8a}.single .content .lean3.hdrB .b.dot{background:#3c7f2c}
-[theme=dark] .single .content .lean3.hdrB .q{color:#c9c4ff}[theme=dark] .single .content .lean3.hdrB .e{color:#7fe0d2}[theme=dark] .single .content .lean3.hdrB .pr{color:#ffcf7a}[theme=dark] .single .content .lean3.hdrB .d{color:#9cc8ff}[theme=dark] .single .content .lean3.hdrB .b{color:#b6e8a0}
-[theme=dark] .single .content .lean3.hdrB .q.dot{background:#c9c4ff}[theme=dark] .single .content .lean3.hdrB .e.dot{background:#7fe0d2}[theme=dark] .single .content .lean3.hdrB .pr.dot{background:#ffcf7a}[theme=dark] .single .content .lean3.hdrB .d.dot{background:#9cc8ff}[theme=dark] .single .content .lean3.hdrB .b.dot{background:#b6e8a0}
-</style>
-<p class="series-line"><b class="series-name"><a href="/series/lean-with-ai-coding-agents/">Lean with AI coding agents</a></b> · part 3: <b class="series-this">Design trails: how each design came about, step by step</b> <span class="series-rest">· <a href="/posts/2026-12-09-where-did-my-time-go/">Where did my time go?</a> · <a href="/posts/2026-12-16-one-clock-for-every-coding-agent/">One clock for every coding agent</a> · Toward a software factory · Teaching three agents one standard</span></p>
-<figure class="lean3 hdrB">
-<div class="top"><div><span class="big">2,234 steps</span><span class="bigsub">in 26 trails, one per design</span></div><p class="dek">The decisions behind my software were written down, but not the order they came in or what set them off. A design trail keeps both, one step at a time, as the work happens.</p></div>
-<ol class="tl">
-        <li><time>1</time><span class="dot q"></span><p><span class="k q">QUESTION</span>How traceable is today's work, from the idea until now?</p></li>
-        <li><time>2</time><span class="dot e"></span><p><span class="k e">MEASURE</span>The design docs hold the decisions, but not their order or what triggered them; the changelog has one squeezed row</p></li>
-        <li><time>3</time><span class="dot d"></span><p><span class="k d">DECISION</span>A timeline for each design, the prototypes kept, and a page that tells the story</p></li>
-        <li><time>4</time><span class="dot pr"></span><p><span class="k pr">PROTOTYPE</span>One page for both designs, filtered by kind, with the screenshots at their steps</p></li>
-        <li><time>5</time><span class="dot q"></span><p><span class="k q">IDEA</span>A page like that for every piece of work from now on</p></li>
-        <li><time>6</time><span class="dot d"></span><p><span class="k d">DECISION</span>One folder per project and design, a registry, and the page generator</p></li>
-        <li><time>7</time><span class="dot b"></span><p><span class="k b">BUILD</span>The repository created, and the first trails moved into it</p></li>
-      </ol>
-<figcaption>The first 37 minutes of the design trails' own trail: the question that started it, and the repository that answered it.</figcaption>
-</figure>]]></description></item><item><title>EnkrateiaLucca/claude-architect-pro-cert</title><link>https://blog.emecas.net/posts/2026-12-22-enkrateialucca-claude-architect-pro-cert/</link><pubDate>Tue, 22 Dec 2026 13:17:57 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-22-enkrateialucca-claude-architect-pro-cert/</guid><description><![CDATA[<p>EnkrateiaLucca/claude-architect-pro-cert</p>
-<p>Claude Certified Architect – Professional (CCAR-P) exam prep: slides, lessons, exercises, 60 practice questions, 60 Anki cards, cheatsheet</p>
-<p>Materials for a two-hour O&rsquo;Reilly live training, based on the official exam guide of December 2026. The lessons follow the seven exam domains, from solution design, models and integration to evaluation, governance, stakeholders and team enablement; the practice questions are original, not taken from the exam, and also come as a quiz with a score. Registering for the exam currently requires a company email from the Claude Partner Network (its README).</p>]]></description></item><item><title>lfnovo/open-notebook</title><link>https://blog.emecas.net/posts/2026-12-22-lfnovo-open-notebook/</link><pubDate>Tue, 22 Dec 2026 13:00:21 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-22-lfnovo-open-notebook/</guid><description><![CDATA[<p>lfnovo/open-notebook</p>
+<p>It is a data catalog: more than 150 connectors collect metadata from warehouses, dashboards, pipelines and other systems into one graph that shows what data exists, what it means, who owns it, where it comes from, down to the column, and whether it passes its quality tests. People search it by keyword or by meaning, and AI assistants read and update it through its MCP server. It can be tried in an online sandbox; Collate is the managed version (its README).</p>]]></description></item><item><title>lfnovo/open-notebook</title><link>https://blog.emecas.net/posts/2026-12-22-lfnovo-open-notebook/</link><pubDate>Tue, 22 Dec 2026 13:00:21 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-22-lfnovo-open-notebook/</guid><description><![CDATA[<p>lfnovo/open-notebook</p>
 <p><a class="note-image note-image-logo" href="https://www.open-notebook.ai" title="https://www.open-notebook.ai"></a></p>
 <p>An Open Source implementation of Notebook LM with more flexibility and features</p>
-<p>You collect PDFs, videos, audio, web pages and Office documents in notebooks, then search them, chat with them, get answers that cite their sources, and turn them into podcasts with one to four speakers. It is self-hosted with Docker and works with more than 20 AI providers or with local models through Ollama or LM Studio, in which case nothing leaves your machine; it also has a REST API (its README).</p>]]></description></item><item><title>AminBlg/SimpleEnglish</title><link>https://blog.emecas.net/posts/2026-12-21-aminblg-simpleenglish/</link><pubDate>Mon, 21 Dec 2026 22:24:04 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-21-aminblg-simpleenglish/</guid><description><![CDATA[<p>AminBlg/SimpleEnglish</p>
-<p>Agent skill: make LLMs write docs in ASD-STE100 Simplified Technical</p>
-<p>ASD-STE100 is the controlled English of aerospace manuals, in use since 1983. By default the skill writes plain English, without filler, stacked formatting or claims the source never made, and it applies the strict standard only when asked; it can also check a text and quote the rule behind each violation. It works in Claude Code, Cursor, Codex, Gemini CLI and other agents that read the Agent Skills format; it is unofficial, and no tool can make a text STE-certified (its README). It installs with the skills command-line tool, another star: <a href="https://github.com/vercel-labs/skills" target="_blank" rel="noopener noreffer ">https://github.com/vercel-labs/skills</a> <a class="star-note-link" href="/posts/2026-12-21-vercel-labs-skills/" title="vercel-labs/skills: my star note">★&nbsp;star&nbsp;note</a>.</p>]]></description></item><item><title>mistralai/mistral-vibe</title><link>https://blog.emecas.net/posts/2026-12-21-mistralai-mistral-vibe/</link><pubDate>Mon, 21 Dec 2026 22:23:44 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-21-mistralai-mistral-vibe/</guid><description><![CDATA[<p>mistralai/mistral-vibe</p>
-<p><a class="note-image note-image-logo" href="https://github.com/mistralai/mistral-vibe" title="https://github.com/mistralai/mistral-vibe"></a></p>
-<p>Minimal CLI coding agent by Mistral</p>
-<p>The vibe command reads your code, edits files and runs shell commands from a request in plain language; by default it asks before running commands but applies file edits without asking, which a setting changes. It runs on macOS, Linux and Windows, signs in with a Mistral account or an API key, and also works in VS Code and in editors that support the Agent Client Protocol (its README and documentation).</p>]]></description></item><item><title>rtk-ai/rtk</title><link>https://blog.emecas.net/posts/2026-12-21-rtk-ai-rtk/</link><pubDate>Mon, 21 Dec 2026 22:23:21 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-21-rtk-ai-rtk/</guid><description><![CDATA[<p>rtk-ai/rtk</p>
-<p><a class="note-image note-image-logo" href="https://www.rtk-ai.app" title="https://www.rtk-ai.app"></a></p>
-<p>CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies</p>
-<p>RTK (Rust Token Killer) hooks into Claude Code, Cursor, Codex, Gemini CLI and other coding agents and shortens what a command prints before the agent reads it: a test run becomes its failures and a count, git status a few lines. The full output stays available, and rtk gain shows the savings; they are on command output, not on the whole bill. Optional pipelines go further, for example handing big files to a cheaper model; the pipeline engine and the proxy are under the BUSL-1.1 license, not Apache-2.0 (its README).</p>]]></description></item><item><title>igorsyrbu/openboard</title><link>https://blog.emecas.net/posts/2026-12-21-igorsyrbu-openboard/</link><pubDate>Mon, 21 Dec 2026 17:08:05 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-21-igorsyrbu-openboard/</guid><description><![CDATA[<p>igorsyrbu/openboard</p>
-<p><a class="note-image note-image-logo" href="https://igorsyrbu.github.io/openboard/" title="https://igorsyrbu.github.io/openboard/"></a></p>
-<p>A modern local-first project manager for Mac, Windows, and Linux, with a CLI and MCP server for AI agents.</p>
-<p>Made for one person, with no account or cloud: Kanban or list views, work items with priorities, labels, due dates and a history of every change, search across all projects, and tasks linked to Git commits. Everything is in one SQLite file that exports to JSON. An agent can claim a work item so that two never take the same one, and its card shows who holds it (its README).</p>]]></description></item><item><title>sickn33/agentic-awesome-skills</title><link>https://blog.emecas.net/posts/2026-12-21-sickn33-agentic-awesome-skills/</link><pubDate>Mon, 21 Dec 2026 12:14:21 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-21-sickn33-agentic-awesome-skills/</guid><description><![CDATA[<p>sickn33/agentic-awesome-skills</p>
-<p><a class="note-image note-image-logo" href="https://aaskills.tech/" title="https://aaskills.tech/"></a></p>
-<p>3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</p>
-<p>Each skill is a SKILL.md file that gives an agent a repeatable way to do a task, such as reviewing a pull request or planning a database migration. Skills install one by one with the GitHub CLI, pinned to a release, or in packs for a job such as web apps, product design or security. AAS Core, still a preview, lets the agent search and compare the catalog, but does not rank the skills or certify that they are safe (its README).</p>]]></description></item><item><title>obra/superpowers</title><link>https://blog.emecas.net/posts/2026-12-21-obra-superpowers/</link><pubDate>Mon, 21 Dec 2026 12:13:30 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-21-obra-superpowers/</guid><description><![CDATA[<p>obra/superpowers</p>
-<p>An agentic skills framework &amp; software development methodology that works.</p>
-<p>Its skills start on their own and take a coding agent through fixed steps: questions until the design is agreed, a plan of small tasks, a separate Git worktree, tests written before the code, and a code review before merging. Subagents can do each task and have it reviewed, so the agent can work for a couple of hours without leaving the plan. It is made by Jesse Vincent and Prime Radiant, and installs as a plugin in Claude Code, Codex, Cursor, Gemini CLI and others (its README). A list of Claude skills that includes several of these is another star: <a href="https://github.com/ComposioHQ/awesome-claude-skills" target="_blank" rel="noopener noreffer ">https://github.com/ComposioHQ/awesome-claude-skills</a> <a class="star-note-link" href="/posts/2026-12-21-composiohq-awesome-claude-skills/" title="ComposioHQ/awesome-claude-skills: my star note">★&nbsp;star&nbsp;note</a>.</p>]]></description></item></channel></rss>
+<p>You collect PDFs, videos, audio, web pages and Office documents in notebooks, then search them, chat with them, get answers that cite their sources, and turn them into podcasts with one to four speakers. It is self-hosted with Docker and works with more than 20 AI providers or with local models through Ollama or LM Studio, in which case nothing leaves your machine; it also has a REST API (its README).</p>]]></description></item><item><title>anthropics/rattle</title><link>https://blog.emecas.net/posts/2026-12-21-anthropics-rattle/</link><pubDate>Mon, 21 Dec 2026 03:46:14 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-21-anthropics-rattle/</guid><description><![CDATA[<p>anthropics/rattle</p>
+<p><a class="note-image note-image-logo" href="https://github.com/anthropics/rattle" title="https://github.com/anthropics/rattle"></a></p>
+<p>Rattle is a Rust-like programming language in which functions carry contracts, and proofs that the program meets them reach down to the bytes of its x86 Linux executable. The repository has the compiler, the proof assistant (AnTT) and a formal model of x86 processors, with a verified zlib and a verified ray tracer among the examples. It is a research preview, not maintained and not security audited, with known holes, and not meant for production use (its README). Lean, in which the processor model is also written and whose Mathlib library was translated to AnTT, is another star: <a href="https://github.com/leanprover/lean4" target="_blank" rel="noopener noreffer ">https://github.com/leanprover/lean4</a> <a class="star-note-link" href="/posts/2026-12-17-leanprover-lean4/" title="leanprover/lean4: my star note">★&nbsp;star&nbsp;note</a>.</p>]]></description></item><item><title>12britz/awesome-free-models</title><link>https://blog.emecas.net/posts/2026-12-08-12britz-awesome-free-models/</link><pubDate>Tue, 08 Dec 2026 16:17:13 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-08-12britz-awesome-free-models/</guid><description><![CDATA[<p>12britz/awesome-free-models</p>
+<p><a class="note-image note-image-logo" href="https://12britz.github.io/awesome-free-models/" title="https://12britz.github.io/awesome-free-models/"></a></p>
+<p>A curated list of free AI models, APIs, and tools you can use without paying a cent.</p>
+<p>Its 21 sections go from open-weight models and free API providers to local inference tools, coding assistants, MCP servers, fine-tuning tools, datasets, leaderboards and communities. Each section gives the date it was last checked, and entries say when a free tier ended, shrank or needs a card. The list is public domain (CC0) and can also be browsed on its website (its README).</p>]]></description></item><item><title>langchain4j/langchain4j</title><link>https://blog.emecas.net/posts/2026-12-04-langchain4j-langchain4j/</link><pubDate>Fri, 04 Dec 2026 00:36:31 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-04-langchain4j-langchain4j/</guid><description><![CDATA[<p>langchain4j/langchain4j<br>
+<a class="note-image note-image-logo" href="https://docs.langchain4j.dev/" title="https://docs.langchain4j.dev/"></a><br>
+LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agents and RAG easy. It integrates seamlessly with enterprise Java frameworks like Quarkus and Spring Boot.<br>
+Java repository by langchain4j, created in 2023, with 13,481 stars and 2,730 forks. License: Apache-2.0. Starred on 2026-12-04.<br>
+Homepage: <a href="https://docs.langchain4j.dev" target="_blank" rel="noopener noreffer ">https://docs.langchain4j.dev</a><br>
+<a href="https://github.com/langchain4j/langchain4j" target="_blank" rel="noopener noreffer ">https://github.com/langchain4j/langchain4j</a></p>]]></description></item><item><title>Call for Papers: AI-Enhanced Multimedia Systems for Cross-Cultural Communication and Social Impact 2026-10-05</title><link>https://blog.emecas.net/posts/2026-11-16-call-for-papers-ai-enhanced-multimedia-systems-for-cross-cul/</link><pubDate>Mon, 16 Nov 2026 10:56:20 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-16-call-for-papers-ai-enhanced-multimedia-systems-for-cross-cul/</guid><description><![CDATA[<p>Call for Papers: AI-Enhanced Multimedia Systems for Cross-Cultural Communication and Social Impact 2026-10-05<br>
+<a href="https://www.ijimai.org/index.php/ijimai/announcement/view/15" target="_blank" rel="noopener noreffer ">https://www.ijimai.org/index.php/ijimai/announcement/view/15</a></p>
+<p>The International Journal of Interactive Multimedia and Artificial Intelligence (IJIMAI) invites researchers and practitioners to submit their contributions to the special section: AI-Enhanced Multimedia Systems for Cross-Cultural Communication and Social Impact, edited by Gwanggil Jeon, Richard Chbeir and Mahmoud Barhamgi.</p>
+<p>The special section aims to showcase groundbreaking research on the integration of AI in multimedia systems to Foster cross-cultural communication and drive social impact. The focus is on leveraging AI to bridge cultural divides, enhance inclusivity, and amplify diverse narratives, while also addressing the ethical challenges and potential biases introduced by AI-generated content. This initiative seeks to advance the scientific understanding of AI’s transformative role in shaping culturally adaptive multimedia platforms and to provide insights into the future of AI-driven communication in an increasingly interconnected global landscape.</p>]]></description></item><item><title>debpalash/VoiceStudio</title><link>https://blog.emecas.net/posts/2026-09-27-debpalash-voicestudio/</link><pubDate>Sun, 27 Sep 2026 13:22:15 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-09-27-debpalash-voicestudio/</guid><description><![CDATA[<p>debpalash/VoiceStudio<br>
+VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.<br>
+Python repository by debpalash, created in 2026, with 107,396 stars and 11,902 forks. License: AGPL-3.0. Starred on 2026-09-27.<br>
+Homepage: <a href="https://voicestudio.sh" target="_blank" rel="noopener noreffer ">https://voicestudio.sh</a><br>
+<a href="https://github.com/debpalash/VoiceStudio" target="_blank" rel="noopener noreffer ">https://github.com/debpalash/VoiceStudio</a></p>
+<hr>
+<p><em>Source: starred on GitHub on 2026-09-27: <a href="https://github.com/debpalash/VoiceStudio" target="_blank" rel="noopener noreffer ">debpalash/VoiceStudio</a>.</em></p>]]></description></item><item><title>cyberark/FuzzyAI</title><link>https://blog.emecas.net/posts/2026-07-18-cyberark-fuzzyai/</link><pubDate>Sat, 18 Jul 2026 00:37:35 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-07-18-cyberark-fuzzyai/</guid><description><![CDATA[<p>cyberark/FuzzyAI<br>
+A powerful tool for automated LLM fuzzing. It is designed to help developers and security researchers identify and mitigate potential jailbreaks in their LLM APIs.<br>
+Jupyter Notebook repository by cyberark, created in 2024, with 1,603 stars and 220 forks. License: Apache-2.0. Starred on 2026-07-18.<br>
+<a href="https://github.com/cyberark/FuzzyAI" target="_blank" rel="noopener noreffer ">https://github.com/cyberark/FuzzyAI</a></p>
+<hr>
+<p><em>Source: starred on GitHub on 2026-07-18: <a href="https://github.com/cyberark/FuzzyAI" target="_blank" rel="noopener noreffer ">cyberark/FuzzyAI</a>.</em></p>]]></description></item><item><title>vas3k/TaxHacker</title><link>https://blog.emecas.net/posts/2026-07-06-vas3k-taxhacker/</link><pubDate>Mon, 06 Jul 2026 22:38:14 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-07-06-vas3k-taxhacker/</guid><description><![CDATA[<p>vas3k/TaxHacker<br>
+Self-hosted AI accounting app. LLM analyzer for receipts, invoices, transactions with custom prompts and categories<br>
+TypeScript repository by vas3k, created in 2025, with 6,817 stars and 1,099 forks. License: MIT. Starred on 2026-07-06.<br>
+Homepage: <a href="https://taxhacker.app" target="_blank" rel="noopener noreffer ">https://taxhacker.app</a><br>
+<a href="https://github.com/vas3k/TaxHacker" target="_blank" rel="noopener noreffer ">https://github.com/vas3k/TaxHacker</a></p>
+<hr>
+<p><em>Source: starred on GitHub on 2026-07-06: <a href="https://github.com/vas3k/TaxHacker" target="_blank" rel="noopener noreffer ">vas3k/TaxHacker</a>.</em></p>]]></description></item><item><title>Generative AI tools and assessment: Guidelines of the world's top-ranking universities - ScienceDirect</title><link>https://blog.emecas.net/posts/2026-06-04-generative-ai-tools-and-assessment-guidelines-of-the-world-s/</link><pubDate>Thu, 04 Jun 2026 23:25:06 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-06-04-generative-ai-tools-and-assessment-guidelines-of-the-world-s/</guid><description><![CDATA[<p>Generative AI tools and assessment: Guidelines of the world&rsquo;s top-ranking universities - ScienceDirect<br>
+<a href="https://www.sciencedirect.com/science/article/pii/S2666557323000290?via=ihub=" target="_blank" rel="noopener noreffer ">https://www.sciencedirect.com/science/article/pii/S2666557323000290?via=ihub=</a></p>
+<p>Issue #207 in emecas/commitit, open, opened on 2026-06-04.<br>
+<a href="https://github.com/emecas/commitit/issues/207" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/207</a></p>
+<hr>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/207" target="_blank" rel="noopener noreffer ">#207</a> in emecas/commitit, opened on 2026-06-04.</em></p>]]></description></item></channel></rss>

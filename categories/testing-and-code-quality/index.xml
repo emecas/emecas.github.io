@@ -2,7 +2,18 @@
 in a Git repository: a title, a link, sometimes a line or two about why it mattered. Later came notes
 from the repositories I star on GitHub, from issues I open as reminders, and from articles. Today
 there are 1,432 of them on this site, and more are coming: I have more than 20 other data sources still
-to process and include, such as bookmarks, podcast notes, notes on my favorite blogs and the books I read.&lt;/p></description></item><item><title>Oha</title><link>https://blog.emecas.net/posts/2024-10-18-oha/</link><pubDate>Fri, 18 Oct 2024 13:08:24 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-10-18-oha/</guid><description><![CDATA[<p>oha<br>
+to process and include, such as bookmarks, podcast notes, notes on my favorite blogs and the books I read.&lt;/p></description></item><item><title>microsoft/restler-fuzzer</title><link>https://blog.emecas.net/posts/2025-05-25-microsoft-restler-fuzzer/</link><pubDate>Sun, 25 May 2025 01:17:23 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2025-05-25-microsoft-restler-fuzzer/</guid><description><![CDATA[<p>microsoft/restler-fuzzer<br>
+RESTler is the first stateful REST API fuzzing tool for automatically testing cloud services through their REST APIs and finding security and reliability bugs in these services.<br>
+Python repository by microsoft, created in 2020, with 2,969 stars and 331 forks. License: MIT. Starred on 2025-05-25.<br>
+<a href="https://github.com/microsoft/restler-fuzzer" target="_blank" rel="noopener noreffer ">https://github.com/microsoft/restler-fuzzer</a></p>
+<hr>
+<p><em>Source: starred on GitHub on 2025-05-25: <a href="https://github.com/microsoft/restler-fuzzer" target="_blank" rel="noopener noreffer ">microsoft/restler-fuzzer</a>.</em></p>]]></description></item><item><title>alumnium-hq/alumnium</title><link>https://blog.emecas.net/posts/2025-05-20-alumnium-hq-alumnium/</link><pubDate>Tue, 20 May 2025 03:41:35 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2025-05-20-alumnium-hq-alumnium/</guid><description><![CDATA[<p>alumnium-hq/alumnium<br>
+End-to-End Testing Harness<br>
+TypeScript repository by alumnium-hq, created in 2024, with 1,022 stars and 103 forks. License: MIT. Starred on 2025-05-20.<br>
+Homepage: <a href="https://alumnium.ai" target="_blank" rel="noopener noreffer ">https://alumnium.ai</a><br>
+<a href="https://github.com/alumnium-hq/alumnium" target="_blank" rel="noopener noreffer ">https://github.com/alumnium-hq/alumnium</a></p>
+<hr>
+<p><em>Source: starred on GitHub on 2025-05-20: <a href="https://github.com/alumnium-hq/alumnium" target="_blank" rel="noopener noreffer ">alumnium-hq/alumnium</a>.</em></p>]]></description></item><item><title>Oha</title><link>https://blog.emecas.net/posts/2024-10-18-oha/</link><pubDate>Fri, 18 Oct 2024 13:08:24 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-10-18-oha/</guid><description><![CDATA[<p>oha<br>
 <a href="https://github.com/hatoo/oha" target="_blank" rel="noopener noreffer ">https://github.com/hatoo/oha</a><br>
 Ohayou(おはよう), HTTP load generator, inspired by rakyll/hey with tui animation.</p>
 <p>oha is a tiny program that sends some load to a web application and show realtime tui inspired by rakyll/hey.</p>
@@ -62,20 +73,4 @@ Code quality done right</p>
 <p>* 2,500+ code checks<br>
 Use Qodana’s extensive inspection portfolio to spot performance issues, probable bugs, unused declarations, confusing code constructs, violations of naming and style conventions, and much more.</p>
 <p>* Third-party license audit<br>
-Detect when third-party libraries and framework licenses used by your application are incompatible with your application’s license and cannot be used for a commercial project.</p>]]></description></item><item><title>TypedDevs/bashunit</title><link>https://blog.emecas.net/posts/2023-12-08-typeddevs-bashunit/</link><pubDate>Fri, 08 Dec 2023 21:36:14 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-12-08-typeddevs-bashunit/</guid><description><![CDATA[<p>TypedDevs/bashunit</p>
-<p><a class="note-image note-image-logo" href="https://bashunit.com/" title="https://bashunit.com/"></a></p>
-<p>A simple yet powerfull testing library for bash scripts.</p>
-<p>A testing framework for Bash 3.0 and later, with 93 assertions, spies, mocks, data providers and snapshots (its README).</p>
-<p>Shell repository by TypedDevs, created in 2023, with 441 stars and 59 forks. License: MIT. Starred on 2023-12-08.<br>
-Homepage: <a href="https://bashunit.com/" target="_blank" rel="noopener noreffer ">https://bashunit.com/</a><br>
-<a href="https://github.com/TypedDevs/bashunit" target="_blank" rel="noopener noreffer ">https://github.com/TypedDevs/bashunit</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2023-12-08: <a href="https://github.com/TypedDevs/bashunit" target="_blank" rel="noopener noreffer ">TypedDevs/bashunit</a>.</em></p>]]></description></item><item><title>pybuilder/pybuilder</title><link>https://blog.emecas.net/posts/2023-08-11-pybuilder-pybuilder/</link><pubDate>Fri, 11 Aug 2023 19:17:46 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-08-11-pybuilder-pybuilder/</guid><description><![CDATA[<p>pybuilder/pybuilder</p>
-<p><a class="note-image note-image-logo" href="https://pybuilder.io" title="https://pybuilder.io"></a></p>
-<p>Software build automation tool for Python.</p>
-<p>PyBuilder is a build tool written in pure Python, based on dependency-based programming, whose plugins build life cycles like those of Java&rsquo;s build tools (its README).</p>
-<p>Python repository by pybuilder, created in 2012, with 2,067 stars and 276 forks. License: Apache-2.0. Starred on 2023-08-11.<br>
-Homepage: <a href="https://pybuilder.io" target="_blank" rel="noopener noreffer ">https://pybuilder.io</a><br>
-<a href="https://github.com/pybuilder/pybuilder" target="_blank" rel="noopener noreffer ">https://github.com/pybuilder/pybuilder</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2023-08-11: <a href="https://github.com/pybuilder/pybuilder" target="_blank" rel="noopener noreffer ">pybuilder/pybuilder</a>.</em></p>]]></description></item></channel></rss>
+Detect when third-party libraries and framework licenses used by your application are incompatible with your application’s license and cannot be used for a commercial project.</p>]]></description></item></channel></rss>

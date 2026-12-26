@@ -33,7 +33,13 @@ Java native API Gateway for service proxy, protocol conversion and API governanc
 - Observability: Tracing, metrics, logging plugin<br>
 - Extensions: Plugin hot-swapping, dynamic loading<br>
 - Dashboard: Dynamic traffic control, visual backend for user menu permissions<br>
-- Cluster: NGINX, Docker, Kubernetes</p>]]></description></item><item><title>rohitbhardwaj/MicroservicesAPIsBootcamp</title><link>https://blog.emecas.net/posts/2024-05-20-rohitbhardwaj-microservicesapisbootcamp/</link><pubDate>Mon, 20 May 2024 10:55:53 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-05-20-rohitbhardwaj-microservicesapisbootcamp/</guid><description><![CDATA[<p>rohitbhardwaj/MicroservicesAPIsBootcamp</p>
+- Cluster: NGINX, Docker, Kubernetes</p>]]></description></item><item><title>seatgeek/mailroom</title><link>https://blog.emecas.net/posts/2024-12-10-seatgeek-mailroom/</link><pubDate>Tue, 10 Dec 2024 14:49:48 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-12-10-seatgeek-mailroom/</guid><description><![CDATA[<p>seatgeek/mailroom</p>
+<p><a class="note-image note-image-logo" href="https://chairnerd.seatgeek.com/mailroom-notification-framework/" title="https://chairnerd.seatgeek.com/mailroom-notification-framework/"></a></p>
+<p>Framework for creating, routing, and delivering user notifications based on events from external systems</p>
+<p>SeatGeek&rsquo;s Go framework turns events from incoming webhooks into notifications, sent by each user&rsquo;s preference (for example pull request reviews by email and failed builds on Slack), formatted for each transport, with users matched across systems and logging and retries handled (its README).</p>
+<p>Go repository by seatgeek, created in 2024, with 576 stars and 19 forks. License: Apache-2.0. Archived by its owner. Starred on 2024-12-10.<br>
+Homepage: <a href="https://chairnerd.seatgeek.com/mailroom-notification-framework/" target="_blank" rel="noopener noreffer ">https://chairnerd.seatgeek.com/mailroom-notification-framework/</a><br>
+<a href="https://github.com/seatgeek/mailroom" target="_blank" rel="noopener noreffer ">https://github.com/seatgeek/mailroom</a></p>]]></description></item><item><title>rohitbhardwaj/MicroservicesAPIsBootcamp</title><link>https://blog.emecas.net/posts/2024-05-20-rohitbhardwaj-microservicesapisbootcamp/</link><pubDate>Mon, 20 May 2024 10:55:53 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-05-20-rohitbhardwaj-microservicesapisbootcamp/</guid><description><![CDATA[<p>rohitbhardwaj/MicroservicesAPIsBootcamp</p>
 <p>RESTFul Microservices APIs Bootcamp</p>
 <p>Assignments as Word documents for the bootcamp&rsquo;s nine parts: a method for designing APIs, use cases, integration challenges, designing integrations, the twelve-factor app on Heroku, designing APIs, API security, performance and versioning, and case studies (the repository).</p>
 <p>HTML repository by rohitbhardwaj, created in 2023, with 21 stars and 33 forks. Starred on 2024-05-20.<br>
@@ -58,10 +64,4 @@ Java native API Gateway for service proxy, protocol conversion and API governanc
 <p>Issue #143 in emecas/commitit, open, opened on 2024-03-11.<br>
 <a href="https://github.com/emecas/commitit/issues/143" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/143</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/143" target="_blank" rel="noopener noreffer ">#143</a> in emecas/commitit, opened on 2024-03-11.</em></p>]]></description></item><item><title>apache/shenyu</title><link>https://blog.emecas.net/posts/2021-01-16-apache-shenyu/</link><pubDate>Sat, 16 Jan 2021 05:42:48 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2021-01-16-apache-shenyu/</guid><description><![CDATA[<p>apache/shenyu</p>
-<p><a class="note-image note-image-logo" href="https://shenyu.apache.org/" title="https://shenyu.apache.org/"></a></p>
-<p>Apache ShenYu is a Java native API Gateway for service proxy, protocol conversion and API governance.</p>
-<p>Requests pass through an ordered chain of plugins, for routing, protocol conversion, security and rate limiting, while ShenYu Admin manages the configuration and distributes it to the gateway&rsquo;s replicas (its README).</p>
-<p>Java repository by apache, created in 2018, with 8,919 stars and 3,111 forks. License: Apache-2.0. Starred on 2021-01-16.<br>
-Homepage: <a href="https://shenyu.apache.org/" target="_blank" rel="noopener noreffer ">https://shenyu.apache.org/</a><br>
-<a href="https://github.com/apache/shenyu" target="_blank" rel="noopener noreffer ">https://github.com/apache/shenyu</a></p>]]></description></item></channel></rss>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/143" target="_blank" rel="noopener noreffer ">#143</a> in emecas/commitit, opened on 2024-03-11.</em></p>]]></description></item></channel></rss>

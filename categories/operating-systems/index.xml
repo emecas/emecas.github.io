@@ -73,25 +73,20 @@
 <p>Issue #203 in emecas/commitit, open, opened on 2025-12-05.<br>
 <a href="https://github.com/emecas/commitit/issues/203" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/203</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/203" target="_blank" rel="noopener noreffer ">#203</a> in emecas/commitit, opened on 2025-12-05.</em></p>]]></description></item><item><title>ystyle/jvms</title><link>https://blog.emecas.net/posts/2023-07-26-ystyle-jvms/</link><pubDate>Wed, 26 Jul 2023 15:44:43 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-07-26-ystyle-jvms/</guid><description><![CDATA[<p>ystyle/jvms</p>
-<p>JDK Version Manager (JVMS) for Windows</p>
-<p>Switch between several JDK installations on Windows, for example testing a project on the newest JDK without removing the stable one (its README).</p>
-<p>Go repository by ystyle, created in 2015, with 1,040 stars and 108 forks. License: MIT. Starred on 2023-07-26.<br>
-<a href="https://github.com/ystyle/jvms" target="_blank" rel="noopener noreffer ">https://github.com/ystyle/jvms</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2023-07-26: <a href="https://github.com/ystyle/jvms" target="_blank" rel="noopener noreffer ">ystyle/jvms</a>.</em></p>]]></description></item><item><title>Flathub</title><link>https://blog.emecas.net/posts/2023-06-03-flathub/</link><pubDate>Sat, 03 Jun 2023 15:14:01 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-06-03-flathub/</guid><description><![CDATA[<p>Flathub<br>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/203" target="_blank" rel="noopener noreffer ">#203</a> in emecas/commitit, opened on 2025-12-05.</em></p>]]></description></item><item><title>Flathub</title><link>https://blog.emecas.net/posts/2023-06-03-flathub/</link><pubDate>Sat, 03 Jun 2023 15:14:01 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-06-03-flathub/</guid><description><![CDATA[<p>Flathub<br>
 <a href="https://flathub.org/" target="_blank" rel="noopener noreffer ">https://flathub.org/</a><br>
 Apps for Linux, right here</p>
 <p>Welcome to Flathub, the home of hundreds of apps which can be easily installed on any Linux distribution. Browse the apps online, from your app center or the command line.</p>
 <p>About Flathub</p>
 <p>Flathub is the place to get and distribute apps for all of desktop Linux. It is powered by Flatpak, allowing Flathub apps to run on almost any Linux distribution.<br>
-Use Flathub to gain access to a growing collection of Flatpaks by following the setup instructions.</p>]]></description></item><item><title>cmderdev/cmder</title><link>https://blog.emecas.net/posts/2022-02-15-cmderdev-cmder/</link><pubDate>Tue, 15 Feb 2022 03:35:59 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-02-15-cmderdev-cmder/</guid><description><![CDATA[<p>cmderdev/cmder</p>
-<p><a class="note-image note-image-logo" href="https://cmder.app" title="https://cmder.app"></a></p>
-<p>Lovely console emulator package for Windows</p>
-<p>Cmder bundles a terminal for Windows, Windows Terminal or ConEmu, with clink, a Monokai color scheme and a custom prompt, all self-contained so it runs from a USB stick (its README). ConEmu is another star: <a href="https://github.com/ConEmu/ConEmu" target="_blank" rel="noopener noreffer ">https://github.com/ConEmu/ConEmu</a> <a class="star-note-link" href="/posts/2021-08-27-conemu-conemu/" title="ConEmu/ConEmu: my star note">★&nbsp;star&nbsp;note</a>.</p>
-<p>PowerShell repository by cmderdev, created in 2013, with 27,008 stars and 2,074 forks. License: MIT. Starred on 2022-02-15.<br>
-Homepage: <a href="https://cmder.app" target="_blank" rel="noopener noreffer ">https://cmder.app</a><br>
-<a href="https://github.com/cmderdev/cmder" target="_blank" rel="noopener noreffer ">https://github.com/cmderdev/cmder</a></p>]]></description></item><item><title/><link>https://blog.emecas.net/posts/2021-06-23-note/</link><pubDate>Wed, 23 Jun 2021 16:56:32 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2021-06-23-note/</guid><description><![CDATA[<p>Howto Install lombok to Eclipse snap (Ubuntu)<br>
+Use Flathub to gain access to a growing collection of Flatpaks by following the setup instructions.</p>]]></description></item><item><title>cugu/afro</title><link>https://blog.emecas.net/posts/2021-09-18-cugu-afro/</link><pubDate>Sat, 18 Sep 2021 13:58:50 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2021-09-18-cugu-afro/</guid><description><![CDATA[<p>cugu/afro</p>
+<p><a class="note-image note-image-logo" href="https://github.com/cugu/afro" title="https://github.com/cugu/afro"></a></p>
+<p>File recovery for APFS</p>
+<p>afro parses APFS volumes and recovers deleted files from them that other tools do not find. It is no longer maintained, and its author invites forks (its README).</p>
+<p>Python repository by cugu, created in 2018, with 161 stars and 17 forks. Archived by its owner. Starred on 2021-09-18.<br>
+<a href="https://github.com/cugu/afro" target="_blank" rel="noopener noreffer ">https://github.com/cugu/afro</a></p>
+<hr>
+<p><em>Source: starred on GitHub on 2021-09-18: <a href="https://github.com/cugu/afro" target="_blank" rel="noopener noreffer ">cugu/afro</a>.</em></p>]]></description></item><item><title/><link>https://blog.emecas.net/posts/2021-06-23-note/</link><pubDate>Wed, 23 Jun 2021 16:56:32 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2021-06-23-note/</guid><description><![CDATA[<p>Howto Install lombok to Eclipse snap (Ubuntu)<br>
 <a href="https://www.xceno.io/posts/2019-05-15-install-lombok-to-eclipse-snap" target="_blank" rel="noopener noreffer ">https://www.xceno.io/posts/2019-05-15-install-lombok-to-eclipse-snap</a><br>
 ref: <a href="https://stackoverflow.com/a/67207195" target="_blank" rel="noopener noreffer ">https://stackoverflow.com/a/67207195</a></p>
 <hr>
@@ -100,13 +95,7 @@ ref: <a href="https://stackoverflow.com/a/67207195" target="_blank" rel="noopene
 Huayra GNU/Linux es el primer sistema operativo libre desarrollado por el Estado Nacional que incluye una selección de software ideal para el trabajo en clase y mucho más. Con un escritorio liviano y ágil, realiza un uso óptimo de recursos y es seguro, sin necesidad de antivirus.</p>
 <p>FAQs: <a href="https://huayra.educar.gob.ar/preguntas-frecuentes/" target="_blank" rel="noopener noreffer ">https://huayra.educar.gob.ar/preguntas-frecuentes/</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/b33b8942347c37abde8642c3da2d27727e2225ea" target="_blank" rel="noopener noreffer "><code>b33b894</code></a> in My-Notes.</em></p>]]></description></item><item><title>happynear/caffe-windows</title><link>https://blog.emecas.net/posts/2020-11-01-happynear-caffe-windows/</link><pubDate>Sun, 01 Nov 2020 01:19:56 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-11-01-happynear-caffe-windows/</guid><description><![CDATA[<p>happynear/caffe-windows</p>
-<p>Configure Caffe in one hour for Windows users.</p>
-<p>Caffe, the deep learning framework from Berkeley AI Research, set up for Windows with Visual Studio 2015, CUDA 9.0 and prepackaged third-party libraries (its README). Caffe itself is another star: <a href="https://github.com/BVLC/caffe" target="_blank" rel="noopener noreffer ">https://github.com/BVLC/caffe</a> <a class="star-note-link" href="/posts/2016-07-05-bvlc-caffe/" title="BVLC/caffe: my star note">★&nbsp;star&nbsp;note</a>.</p>
-<p>C++ repository by happynear, created in 2015, with 1,310 stars and 637 forks. Starred on 2020-11-01.<br>
-<a href="https://github.com/happynear/caffe-windows" target="_blank" rel="noopener noreffer ">https://github.com/happynear/caffe-windows</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2020-11-01: <a href="https://github.com/happynear/caffe-windows" target="_blank" rel="noopener noreffer ">happynear/caffe-windows</a>.</em></p>]]></description></item><item><title>msys2/msys2</title><link>https://blog.emecas.net/posts/2020-10-24-msys2-msys2/</link><pubDate>Sat, 24 Oct 2020 11:17:42 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-24-msys2-msys2/</guid><description><![CDATA[<p>msys2/msys2</p>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/b33b8942347c37abde8642c3da2d27727e2225ea" target="_blank" rel="noopener noreffer "><code>b33b894</code></a> in My-Notes.</em></p>]]></description></item><item><title>msys2/msys2</title><link>https://blog.emecas.net/posts/2020-10-24-msys2-msys2/</link><pubDate>Sat, 24 Oct 2020 11:17:42 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-24-msys2-msys2/</guid><description><![CDATA[<p>msys2/msys2</p>
 <p>A software distro and building platform for Windows</p>
 <p>MSYS2&rsquo;s GitHub homepage: users start on its website, and developers find the MINGW and MSYS package repositories on the organization&rsquo;s page (its README).</p>
 <p>Repository by msys2, created in 2017, with 1,843 stars and 141 forks. Starred on 2020-10-24.<br>
@@ -117,4 +106,18 @@ Huayra GNU/Linux es el primer sistema operativo libre desarrollado por el Estado
 open, distributed, real-time capable and secure operating system for production.</p>
 <p>FabOS is the IT backbone for the versatile automation of the factory of the future and the foundation of an ecosystem for data-driven services and AI applications.<br>
 German companies can benefit from their deep domain knowledge and experience of industrial products, complex and high-quality manufacturing processes, and versatile and highly networked production systems (Internet of Things, Industry 4.0).<br>
-This strong industrial competence is essential to develop AI solutions for industrial applications and to drive AI technology beyond the state of the art.</p>]]></description></item></channel></rss>
+This strong industrial competence is essential to develop AI solutions for industrial applications and to drive AI technology beyond the state of the art.</p>]]></description></item><item><title>sdaschner/dotfiles</title><link>https://blog.emecas.net/posts/2020-10-13-sdaschner-dotfiles/</link><pubDate>Tue, 13 Oct 2020 23:14:33 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-10-13-sdaschner-dotfiles/</guid><description><![CDATA[<p>sdaschner/dotfiles</p>
+<p>Dotfiles</p>
+<p>Sebastian Daschner&rsquo;s dotfiles, with scripts, examples from his developer productivity courses, his Ultimate Hacking Keyboard configuration and IntelliJ live templates (its README).</p>
+<p>Shell repository by sdaschner, created in 2015, with 296 stars and 63 forks. License: Apache-2.0. Starred on 2020-10-13.<br>
+<a href="https://github.com/sdaschner/dotfiles" target="_blank" rel="noopener noreffer ">https://github.com/sdaschner/dotfiles</a></p>
+<hr>
+<p><em>Source: starred on GitHub on 2020-10-13: <a href="https://github.com/sdaschner/dotfiles" target="_blank" rel="noopener noreffer ">sdaschner/dotfiles</a>.</em></p>]]></description></item><item><title>utmapp/UTM</title><link>https://blog.emecas.net/posts/2020-09-14-utmapp-utm/</link><pubDate>Mon, 14 Sep 2020 12:58:42 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-09-14-utmapp-utm/</guid><description><![CDATA[<p>utmapp/UTM</p>
+<p><a class="note-image note-image-logo" href="https://getutm.app" title="https://getutm.app"></a></p>
+<p>Virtual machines for iOS and macOS</p>
+<p>Based on QEMU, UTM runs Windows, Linux and more on a Mac, iPhone or iPad, emulating more than 30 processors, among them x86_64, ARM64 and RISC-V (its README).</p>
+<p>Swift repository by utmapp, created in 2019, with 36,829 stars and 1,914 forks. License: Apache-2.0. Starred on 2020-09-14.<br>
+Homepage: <a href="https://getutm.app" target="_blank" rel="noopener noreffer ">https://getutm.app</a><br>
+<a href="https://github.com/utmapp/UTM" target="_blank" rel="noopener noreffer ">https://github.com/utmapp/UTM</a></p>
+<hr>
+<p><em>Source: starred on GitHub on 2020-09-14: <a href="https://github.com/utmapp/UTM" target="_blank" rel="noopener noreffer ">utmapp/UTM</a>.</em></p>]]></description></item></channel></rss>

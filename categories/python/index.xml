@@ -1,57 +1,65 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Python - Category - My Notes</title><link>https://blog.emecas.net/categories/python/</link><description>Python - Category - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Fri, 04 Dec 2026 15:38:03 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/categories/python/" rel="self" type="application/rss+xml"/><item><title>NousResearch/hermes-agent</title><link>https://blog.emecas.net/posts/2026-12-04-nousresearch-hermes-agent/</link><pubDate>Fri, 04 Dec 2026 15:38:03 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-04-nousresearch-hermes-agent/</guid><description><![CDATA[<p>NousResearch/hermes-agent<br>
-<a class="note-image note-image-logo" href="https://hermes-agent.nousresearch.com/" title="https://hermes-agent.nousresearch.com/"></a><br>
-The agent that grows with you<br>
-Python repository by NousResearch, created in 2025, with 268,271 stars and 61,132 forks. License: MIT. Starred on 2026-12-04.<br>
-Homepage: <a href="https://hermes-agent.nousresearch.com" target="_blank" rel="noopener noreffer ">https://hermes-agent.nousresearch.com</a><br>
-<a href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener noreffer ">https://github.com/NousResearch/hermes-agent</a></p>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Python - Category - My Notes</title><link>https://blog.emecas.net/categories/python/</link><description>Python - Category - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sat, 25 Oct 2025 14:54:18 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/categories/python/" rel="self" type="application/rss+xml"/><item><title>Python has a friend in Rust | InfoWorld</title><link>https://blog.emecas.net/posts/2025-10-25-python-has-a-friend-in-rust-infoworld/</link><pubDate>Sat, 25 Oct 2025 14:54:18 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2025-10-25-python-has-a-friend-in-rust-infoworld/</guid><description><![CDATA[<p>Python has a friend in Rust | InfoWorld<br>
+<a href="https://www.infoworld.com/article/4078252/python-has-a-friend-in-rust.html" target="_blank" rel="noopener noreffer ">https://www.infoworld.com/article/4078252/python-has-a-friend-in-rust.html</a></p>
+<p>Issue #196 in emecas/commitit, open, opened on 2025-10-25.<br>
+<a href="https://github.com/emecas/commitit/issues/196" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/196</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-12-04: <a href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener noreffer ">NousResearch/hermes-agent</a>.</em></p>]]></description></item><item><title>harbor-framework/terminal-bench</title><link>https://blog.emecas.net/posts/2026-11-23-harbor-framework-terminal-bench/</link><pubDate>Mon, 23 Nov 2026 16:44:38 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-23-harbor-framework-terminal-bench/</guid><description><![CDATA[<p>harbor-framework/terminal-bench<br>
-Measuring and evolving with the frontier of agent work<br>
-Python repository by harbor-framework, created in 2026, with 1,133 stars and 667 forks. License: Apache-2.0. Starred on 2026-11-23.<br>
-Homepage: <a href="https://tbench.ai" target="_blank" rel="noopener noreffer ">https://tbench.ai</a><br>
-<a href="https://github.com/harbor-framework/terminal-bench" target="_blank" rel="noopener noreffer ">https://github.com/harbor-framework/terminal-bench</a></p>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/196" target="_blank" rel="noopener noreffer ">#196</a> in emecas/commitit, opened on 2025-10-25.</em></p>]]></description></item><item><title>Poetry</title><link>https://blog.emecas.net/posts/2024-09-18-poetry/</link><pubDate>Wed, 18 Sep 2024 14:41:06 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-09-18-poetry/</guid><description><![CDATA[<p>Poetry<br>
+<a href="https://python-poetry.org/" target="_blank" rel="noopener noreffer ">https://python-poetry.org/</a><br>
+Python packaging and dependency management made easy<br>
+REPO: <a href="https://github.com/python-poetry/poetry" target="_blank" rel="noopener noreffer ">https://github.com/python-poetry/poetry</a></p>
+<p>- Deterministic builds Develop<br>
+Poetry comes with all the tools you might need to manage your projects in a deterministic way.</p>
+<p>- Package with ease Build<br>
+Easily build and package your projects with a single command.</p>
+<p>- Share your work Publish<br>
+Make your work known by publishing it to PyPI.</p>
+<p>- Check the state of your dependencies Track<br>
+Having an insight of your project&rsquo;s dependencies is just one command away.</p>]]></description></item><item><title>adr-viewer</title><link>https://blog.emecas.net/posts/2024-05-14-adr-viewer/</link><pubDate>Tue, 14 May 2024 12:13:58 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-05-14-adr-viewer/</guid><description><![CDATA[<p>adr-viewer<br>
+Generate easy-to-read web pages for your Architecture Decision Records<br>
+<a href="https://formulae.brew.sh/formula/adr-viewer" target="_blank" rel="noopener noreffer ">https://formulae.brew.sh/formula/adr-viewer</a><br>
+repo: <a href="https://github.com/mrwilson/adr-viewer" target="_blank" rel="noopener noreffer ">https://github.com/mrwilson/adr-viewer</a><br>
+demo: <a href="https://mrwilson.github.io/adr-viewer/index.html" target="_blank" rel="noopener noreffer ">https://mrwilson.github.io/adr-viewer/index.html</a></p>
+<p>Ref: in <a href="https://formulae.brew.sh/formula/" target="_blank" rel="noopener noreffer ">https://formulae.brew.sh/formula/</a> index</p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-11-23: <a href="https://github.com/harbor-framework/terminal-bench" target="_blank" rel="noopener noreffer ">harbor-framework/terminal-bench</a>.</em></p>]]></description></item><item><title>RichmondAlake/agent_harness_course</title><link>https://blog.emecas.net/posts/2026-11-23-richmondalake-agent-harness-course/</link><pubDate>Mon, 23 Nov 2026 16:18:48 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-23-richmondalake-agent-harness-course/</guid><description><![CDATA[<p>RichmondAlake/agent_harness_course<br>
-Technical companion to the O&rsquo;Reilly Harness Engineering for AI Agents workshop<br>
-Jupyter Notebook repository by RichmondAlake, created in 2026, with 47 stars and 23 forks. Starred on 2026-11-23.<br>
-Homepage: <a href="https://www.oreilly.com/live-events/harness-engineering-for-ai-agents/0642572381264" target="_blank" rel="noopener noreffer ">https://www.oreilly.com/live-events/harness-engineering-for-ai-agents/0642572381264</a><br>
-<a href="https://github.com/RichmondAlake/agent_harness_course" target="_blank" rel="noopener noreffer ">https://github.com/RichmondAlake/agent_harness_course</a></p>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/ed9f24c0d047a498fd2d537a0dca09f285816802" target="_blank" rel="noopener noreffer "><code>ed9f24c</code></a> in My-Notes.</em></p>]]></description></item><item><title>mementum/backtrader</title><link>https://blog.emecas.net/posts/2024-04-17-mementum-backtrader/</link><pubDate>Wed, 17 Apr 2024 00:52:45 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-04-17-mementum-backtrader/</guid><description><![CDATA[<p>mementum/backtrader</p>
+<p><a class="note-image note-image-logo" href="https://www.backtrader.com" title="https://www.backtrader.com"></a></p>
+<p>Python Backtesting library for trading strategies</p>
+<p>A Python platform for backtesting and live trading: a strategy is a class built from its indicators, such as a crossover of two moving averages, and an engine called Cerebro runs it over data feeds (its README).</p>
+<p>Python repository by mementum, created in 2015, with 23,714 stars and 5,324 forks. License: GPL-3.0. Starred on 2024-04-17.<br>
+Homepage: <a href="https://www.backtrader.com" target="_blank" rel="noopener noreffer ">https://www.backtrader.com</a><br>
+<a href="https://github.com/mementum/backtrader" target="_blank" rel="noopener noreffer ">https://github.com/mementum/backtrader</a></p>]]></description></item><item><title>Mojo, 90,000 Times Faster Than Python, Finally Open Sourced! Just Launched, Already Surpassing 17,000 Stars | by Dylan Cooper | Apr, 2024 | Stackademic</title><link>https://blog.emecas.net/posts/2024-04-16-mojo-90-000-times-faster-than-python-finally-open-sourced-ju/</link><pubDate>Tue, 16 Apr 2024 02:47:18 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-04-16-mojo-90-000-times-faster-than-python-finally-open-sourced-ju/</guid><description><![CDATA[<p>Mojo, 90,000 Times Faster Than Python, Finally Open Sourced! Just Launched, Already Surpassing 17,000 Stars | by Dylan Cooper | Apr, 2024 | Stackademic<br>
+<a href="https://blog.stackademic.com/mojo-90-000-times-faster-than-python-finally-open-sourced-777bdd9a1896" target="_blank" rel="noopener noreffer ">https://blog.stackademic.com/mojo-90-000-times-faster-than-python-finally-open-sourced-777bdd9a1896</a></p>
+<p>Issue #163 in emecas/commitit, open, opened on 2024-04-16.<br>
+<a href="https://github.com/emecas/commitit/issues/163" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/163</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-11-23: <a href="https://github.com/RichmondAlake/agent_harness_course" target="_blank" rel="noopener noreffer ">RichmondAlake/agent_harness_course</a>.</em></p>]]></description></item><item><title>sajal2692/getting_started_with_claude_agent_sdk</title><link>https://blog.emecas.net/posts/2026-11-16-sajal2692-getting-started-with-claude-agent-sdk/</link><pubDate>Mon, 16 Nov 2026 17:54:26 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-16-sajal2692-getting-started-with-claude-agent-sdk/</guid><description><![CDATA[<p>sajal2692/getting_started_with_claude_agent_sdk<br>
-Exercises for the &ldquo;Getting Started with Claude Agent SDK&rdquo; live course for O&rsquo;Reilly.<br>
-Python repository by sajal2692, created in 2026, with 24 stars and 27 forks. Starred on 2026-11-16.<br>
-<a href="https://github.com/sajal2692/getting_started_with_claude_agent_sdk" target="_blank" rel="noopener noreffer ">https://github.com/sajal2692/getting_started_with_claude_agent_sdk</a></p>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/163" target="_blank" rel="noopener noreffer ">#163</a> in emecas/commitit, opened on 2024-04-16.</em></p>]]></description></item><item><title>Getting Started With Claude 3 Opus That Just Destroyed GPT-4 and Gemini - KDnuggets</title><link>https://blog.emecas.net/posts/2024-03-12-getting-started-with-claude-3-opus-that-just-destroyed-gpt-4/</link><pubDate>Tue, 12 Mar 2024 00:43:18 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-03-12-getting-started-with-claude-3-opus-that-just-destroyed-gpt-4/</guid><description><![CDATA[<p>Getting Started With Claude 3 Opus That Just Destroyed GPT-4 and Gemini - KDnuggets<br>
+<a href="https://www.kdnuggets.com/getting-started-with-claude-3-opus-that-just-destroyed-gpt-4-and-gemini" target="_blank" rel="noopener noreffer ">https://www.kdnuggets.com/getting-started-with-claude-3-opus-that-just-destroyed-gpt-4-and-gemini</a></p>
+<p>Anthropic has released a new series of large language models and an updated Python API to access them.<br>
+By Abid Ali Awan, KDnuggets on March 8, 2024 in Language Models</p>
+<p>Issue #144 in emecas/commitit, open, opened on 2024-03-12.<br>
+<a href="https://github.com/emecas/commitit/issues/144" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/144</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-11-16: <a href="https://github.com/sajal2692/getting_started_with_claude_agent_sdk" target="_blank" rel="noopener noreffer ">sajal2692/getting_started_with_claude_agent_sdk</a>.</em></p>]]></description></item><item><title>paperless-ngx/paperless-ngx</title><link>https://blog.emecas.net/posts/2026-10-09-paperless-ngx-paperless-ngx/</link><pubDate>Fri, 09 Oct 2026 02:16:27 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-10-09-paperless-ngx-paperless-ngx/</guid><description><![CDATA[<p>paperless-ngx/paperless-ngx<br>
-A community-supported supercharged document management system: scan, index and archive all your documents<br>
-Python repository by paperless-ngx, created in 2022, with 47,991 stars and 3,373 forks. License: GPL-3.0. Starred on 2026-10-09.<br>
-Homepage: <a href="http://docs.paperless-ngx.com/" target="_blank" rel="noopener noreffer ">http://docs.paperless-ngx.com/</a><br>
-<a href="https://github.com/paperless-ngx/paperless-ngx" target="_blank" rel="noopener noreffer ">https://github.com/paperless-ngx/paperless-ngx</a></p>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/144" target="_blank" rel="noopener noreffer ">#144</a> in emecas/commitit, opened on 2024-03-12.</em></p>]]></description></item><item><title>pybuilder/pybuilder</title><link>https://blog.emecas.net/posts/2023-08-11-pybuilder-pybuilder/</link><pubDate>Fri, 11 Aug 2023 19:17:46 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-08-11-pybuilder-pybuilder/</guid><description><![CDATA[<p>pybuilder/pybuilder</p>
+<p><a class="note-image note-image-logo" href="https://pybuilder.io" title="https://pybuilder.io"></a></p>
+<p>Software build automation tool for Python.</p>
+<p>PyBuilder is a build tool written in pure Python, based on dependency-based programming, whose plugins build life cycles like those of Java&rsquo;s build tools (its README).</p>
+<p>Python repository by pybuilder, created in 2012, with 2,067 stars and 276 forks. License: Apache-2.0. Starred on 2023-08-11.<br>
+Homepage: <a href="https://pybuilder.io" target="_blank" rel="noopener noreffer ">https://pybuilder.io</a><br>
+<a href="https://github.com/pybuilder/pybuilder" target="_blank" rel="noopener noreffer ">https://github.com/pybuilder/pybuilder</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-10-09: <a href="https://github.com/paperless-ngx/paperless-ngx" target="_blank" rel="noopener noreffer ">paperless-ngx/paperless-ngx</a>.</em></p>]]></description></item><item><title>debpalash/VoiceStudio</title><link>https://blog.emecas.net/posts/2026-09-27-debpalash-voicestudio/</link><pubDate>Sun, 27 Sep 2026 13:22:15 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-09-27-debpalash-voicestudio/</guid><description><![CDATA[<p>debpalash/VoiceStudio<br>
-VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.<br>
-Python repository by debpalash, created in 2026, with 107,396 stars and 11,902 forks. License: AGPL-3.0. Starred on 2026-09-27.<br>
-Homepage: <a href="https://voicestudio.sh" target="_blank" rel="noopener noreffer ">https://voicestudio.sh</a><br>
-<a href="https://github.com/debpalash/VoiceStudio" target="_blank" rel="noopener noreffer ">https://github.com/debpalash/VoiceStudio</a></p>
+<p><em>Source: starred on GitHub on 2023-08-11: <a href="https://github.com/pybuilder/pybuilder" target="_blank" rel="noopener noreffer ">pybuilder/pybuilder</a>.</em></p>]]></description></item><item><title>pdeitel/PythonDataScienceFullThrottle</title><link>https://blog.emecas.net/posts/2023-06-22-pdeitel-pythondatasciencefullthrottle/</link><pubDate>Thu, 22 Jun 2023 17:32:38 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2023-06-22-pdeitel-pythondatasciencefullthrottle/</guid><description><![CDATA[<p>pdeitel/PythonDataScienceFullThrottle</p>
+<p>Downloads for my Safari Online Learning live training course Python Data Science Full Throttle: Introductory Artificial Intelligence (AI), Big Data and Cloud Case Studies</p>
+<p>Downloads for Paul Deitel&rsquo;s O&rsquo;Reilly live training on Python data science, AI, big data and the cloud; since Twitter changed its API access in March 2023, most Twitter examples need a paid plan (its README).</p>
+<p>Jupyter Notebook repository by pdeitel, created in 2019, with 272 stars and 227 forks. Archived by its owner. Starred on 2023-06-22.<br>
+<a href="https://github.com/pdeitel/PythonDataScienceFullThrottle" target="_blank" rel="noopener noreffer ">https://github.com/pdeitel/PythonDataScienceFullThrottle</a></p>]]></description></item><item><title>nickrusso42518/slt-py-example</title><link>https://blog.emecas.net/posts/2022-03-31-nickrusso42518-slt-py-example/</link><pubDate>Thu, 31 Mar 2022 02:53:22 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-03-31-nickrusso42518-slt-py-example/</guid><description><![CDATA[<p>nickrusso42518/slt-py-example</p>
+<p>Safari Live Training - Python by Example</p>
+<p>Source code for Nick Russo&rsquo;s live training on O&rsquo;Reilly, Python by Example (its README). His training on web services with httpx is another star: <a href="https://github.com/nickrusso42518/slt-py-httpx" target="_blank" rel="noopener noreffer ">https://github.com/nickrusso42518/slt-py-httpx</a> <a class="star-note-link" href="/posts/2023-06-15-nickrusso42518-slt-py-httpx/" title="nickrusso42518/slt-py-httpx: my star note">★&nbsp;star&nbsp;note</a>.</p>
+<p>Python repository by nickrusso42518, created in 2018, with 149 stars and 189 forks. License: GPL-3.0. Starred on 2022-03-31.<br>
+<a href="https://github.com/nickrusso42518/slt-py-example" target="_blank" rel="noopener noreffer ">https://github.com/nickrusso42518/slt-py-example</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-09-27: <a href="https://github.com/debpalash/VoiceStudio" target="_blank" rel="noopener noreffer ">debpalash/VoiceStudio</a>.</em></p>]]></description></item><item><title>fastapi/fastapi</title><link>https://blog.emecas.net/posts/2026-08-24-fastapi-fastapi/</link><pubDate>Mon, 24 Aug 2026 20:13:40 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-08-24-fastapi-fastapi/</guid><description><![CDATA[<p>fastapi/fastapi<br>
-FastAPI framework, high performance, easy to learn, fast to code, ready for production<br>
-Python repository by fastapi, created in 2018, with 105,161 stars and 10,423 forks. License: MIT. Starred on 2026-08-24.<br>
-Homepage: <a href="https://fastapi.tiangolo.com/" target="_blank" rel="noopener noreffer ">https://fastapi.tiangolo.com/</a><br>
-<a href="https://github.com/fastapi/fastapi" target="_blank" rel="noopener noreffer ">https://github.com/fastapi/fastapi</a></p>
+<p><em>Source: starred on GitHub on 2022-03-31: <a href="https://github.com/nickrusso42518/slt-py-example" target="_blank" rel="noopener noreffer ">nickrusso42518/slt-py-example</a>.</em></p>]]></description></item><item><title>CherryTree</title><link>https://blog.emecas.net/posts/2020-04-23-cherrytree/</link><pubDate>Thu, 23 Apr 2020 19:08:57 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-04-23-cherrytree/</guid><description><![CDATA[<p>CherryTree 0.39.2<br>
+A Hierarchical Note Taking Application, featuring Rich Text and Syntax Highlighting<br>
+<a href="http://www.giuspen.com/cherrytree/" target="_blank" rel="noopener noreffer ">http://www.giuspen.com/cherrytree/</a><br>
+<a href="http://giuspen.com/cherrytreemanual/" target="_blank" rel="noopener noreffer ">http://giuspen.com/cherrytreemanual/</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2026-08-24: <a href="https://github.com/fastapi/fastapi" target="_blank" rel="noopener noreffer ">fastapi/fastapi</a>.</em></p>]]></description></item><item><title>cyberark/FuzzyAI</title><link>https://blog.emecas.net/posts/2026-07-18-cyberark-fuzzyai/</link><pubDate>Sat, 18 Jul 2026 00:37:35 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-07-18-cyberark-fuzzyai/</guid><description><![CDATA[<p>cyberark/FuzzyAI<br>
-A powerful tool for automated LLM fuzzing. It is designed to help developers and security researchers identify and mitigate potential jailbreaks in their LLM APIs.<br>
-Jupyter Notebook repository by cyberark, created in 2024, with 1,603 stars and 220 forks. License: Apache-2.0. Starred on 2026-07-18.<br>
-<a href="https://github.com/cyberark/FuzzyAI" target="_blank" rel="noopener noreffer ">https://github.com/cyberark/FuzzyAI</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2026-07-18: <a href="https://github.com/cyberark/FuzzyAI" target="_blank" rel="noopener noreffer ">cyberark/FuzzyAI</a>.</em></p>]]></description></item><item><title>henryhabib/CopilotResources</title><link>https://blog.emecas.net/posts/2026-07-02-henryhabib-copilotresources/</link><pubDate>Thu, 02 Jul 2026 15:17:52 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-07-02-henryhabib-copilotresources/</guid><description><![CDATA[<p>henryhabib/CopilotResources<br>
-Python repository by henryhabib, created in 2025, with 15 stars and 17 forks. Starred on 2026-07-02.<br>
-<a href="https://github.com/henryhabib/CopilotResources" target="_blank" rel="noopener noreffer ">https://github.com/henryhabib/CopilotResources</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2026-07-02: <a href="https://github.com/henryhabib/CopilotResources" target="_blank" rel="noopener noreffer ">henryhabib/CopilotResources</a>.</em></p>]]></description></item><item><title>xdavidhu/awesome-google-vrp-writeups</title><link>https://blog.emecas.net/posts/2026-05-11-xdavidhu-awesome-google-vrp-writeups/</link><pubDate>Mon, 11 May 2026 20:54:59 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-05-11-xdavidhu-awesome-google-vrp-writeups/</guid><description><![CDATA[<p>xdavidhu/awesome-google-vrp-writeups<br>
-🐛 A list of writeups from the Google VRP Bug Bounty program<br>
-Python repository by xdavidhu, created in 2020, with 1,692 stars and 280 forks. Starred on 2026-05-11.<br>
-<a href="https://github.com/xdavidhu/awesome-google-vrp-writeups" target="_blank" rel="noopener noreffer ">https://github.com/xdavidhu/awesome-google-vrp-writeups</a></p>
-<hr>
-<p><em>Source: starred on GitHub on 2026-05-11: <a href="https://github.com/xdavidhu/awesome-google-vrp-writeups" target="_blank" rel="noopener noreffer ">xdavidhu/awesome-google-vrp-writeups</a>.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/1dcda5f6496f48ecedc85f142003040c0b8a69c7" target="_blank" rel="noopener noreffer "><code>1dcda5f</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
