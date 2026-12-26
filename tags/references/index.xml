@@ -13,10 +13,18 @@
 <p>References and practical information on Software Engineering</p>
 <p>Its guides, topics and navigation files built the Software Engineering Handbook website (its README), which no longer answers at software-engineering-handbook.com.</p>
 <p>Shell repository by uribench, created in 2018, with 33 stars and 20 forks. License: Unlicense. Starred on 2020-02-18.<br>
-Homepage: <a href="http://software-engineering-handbook.com/" target="_blank" rel="noopener noreffer ">http://software-engineering-handbook.com/</a><br>
+Homepage: <del>http://software-engineering-handbook.com/</del><sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup><br>
 <a href="https://github.com/uribench/software-engineering-handbook" target="_blank" rel="noopener noreffer ">https://github.com/uribench/software-engineering-handbook</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-02-18: <a href="https://github.com/uribench/software-engineering-handbook" target="_blank" rel="noopener noreffer ">uribench/software-engineering-handbook</a>.</em></p>]]></description></item><item><title>correlation-ids</title><link>https://blog.emecas.net/posts/2020-02-05-correlation-ids/</link><pubDate>Wed, 05 Feb 2020 19:53:46 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-05-correlation-ids/</guid><description><![CDATA[<p>correlation-ids</p>
+<p><em>Source: starred on GitHub on 2020-02-18: <a href="https://github.com/uribench/software-engineering-handbook" target="_blank" rel="noopener noreffer ">uribench/software-engineering-handbook</a>.</em></p>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>Link found broken on 2026-12-25.&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>]]></description></item><item><title>correlation-ids</title><link>https://blog.emecas.net/posts/2020-02-05-correlation-ids/</link><pubDate>Wed, 05 Feb 2020 19:53:46 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-02-05-correlation-ids/</guid><description><![CDATA[<p>correlation-ids</p>
 <p>- The Value of Correlation IDs<br>
 <a href="https://blog.rapid7.com/2016/12/23/the-value-of-correlation-ids/" target="_blank" rel="noopener noreffer ">https://blog.rapid7.com/2016/12/23/the-value-of-correlation-ids/</a><br>
 - Correlation IDs for microservices architectures<br>

@@ -10,7 +10,7 @@ Homepage: <a href="http://baldphone.com" target="_blank" rel="noopener noreffer 
 <p>coala provides a unified command-line interface for linting and fixing all your code, regardless of the programming languages you use.</p>
 <p>One configuration file drives it for Python, C/C++, Java, JavaScript, CSS and other languages; it works from editors and CI and can return its results as JSON (its README). Its website, coala.io, now shows an expired domain.</p>
 <p>Python repository by coala, created in 2014, with 3,598 stars and 1,287 forks. License: AGPL-3.0. Starred on 2020-02-23.<br>
-Homepage: <a href="https://coala.io/" target="_blank" rel="noopener noreffer ">https://coala.io/</a><br>
+Homepage (archived): <a href="https://web.archive.org/web/20191229183000/https://coala.io/" target="_blank" rel="noopener noreffer ">https://web.archive.org/web/20191229183000/https://coala.io/</a><br>
 <a href="https://github.com/coala/coala" target="_blank" rel="noopener noreffer ">https://github.com/coala/coala</a></p>]]></description></item><item><title>TIG: Text-mode interface for git</title><link>https://blog.emecas.net/posts/2017-12-07-tig-text-mode-interface-for-git/</link><pubDate>Thu, 07 Dec 2017 10:26:16 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-12-07-tig-text-mode-interface-for-git/</guid><description><![CDATA[<p>TIG<br>
 Text-mode interface for git<br>
 <a href="https://jonas.github.io/tig/" target="_blank" rel="noopener noreffer ">https://jonas.github.io/tig/</a> <a class="star-note-link" href="/posts/2017-11-21-jonas-tig/" title="jonas/tig: my star note">★&nbsp;star&nbsp;note</a><br>

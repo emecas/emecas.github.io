@@ -31,10 +31,18 @@ Founded on the core mission of connecting likeminded engineers around the globe,
 <p>References and practical information on Software Engineering</p>
 <p>Its guides, topics and navigation files built the Software Engineering Handbook website (its README), which no longer answers at software-engineering-handbook.com.</p>
 <p>Shell repository by uribench, created in 2018, with 33 stars and 20 forks. License: Unlicense. Starred on 2020-02-18.<br>
-Homepage: <a href="http://software-engineering-handbook.com/" target="_blank" rel="noopener noreffer ">http://software-engineering-handbook.com/</a><br>
+Homepage: <del>http://software-engineering-handbook.com/</del><sup id="fnref:1"><a href="#fn:1" class="footnote-ref" role="doc-noteref">1</a></sup><br>
 <a href="https://github.com/uribench/software-engineering-handbook" target="_blank" rel="noopener noreffer ">https://github.com/uribench/software-engineering-handbook</a></p>
 <hr>
-<p><em>Source: starred on GitHub on 2020-02-18: <a href="https://github.com/uribench/software-engineering-handbook" target="_blank" rel="noopener noreffer ">uribench/software-engineering-handbook</a>.</em></p>]]></description></item><item><title>Threat Modeling</title><link>https://blog.emecas.net/posts/2019-03-27-threat-modeling/</link><pubDate>Wed, 27 Mar 2019 20:49:48 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-03-27-threat-modeling/</guid><description><![CDATA[<p>Threat Modeling</p>
+<p><em>Source: starred on GitHub on 2020-02-18: <a href="https://github.com/uribench/software-engineering-handbook" target="_blank" rel="noopener noreffer ">uribench/software-engineering-handbook</a>.</em></p>
+<div class="footnotes" role="doc-endnotes">
+<hr>
+<ol>
+<li id="fn:1">
+<p>Link found broken on 2026-12-25.&#160;<a href="#fnref:1" class="footnote-backref" role="doc-backlink">&#x21a9;&#xfe0e;</a></p>
+</li>
+</ol>
+</div>]]></description></item><item><title>Threat Modeling</title><link>https://blog.emecas.net/posts/2019-03-27-threat-modeling/</link><pubDate>Wed, 27 Mar 2019 20:49:48 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-03-27-threat-modeling/</guid><description><![CDATA[<p>Threat Modeling</p>
 <p><a href="https://www.microsoft.com/en-us/securityengineering/sdl/threatmodeling" target="_blank" rel="noopener noreffer ">https://www.microsoft.com/en-us/securityengineering/sdl/threatmodeling</a></p>
 <p>Threat modeling is a core element of the Microsoft Security Development Lifecycle (SDL). It’s an engineering technique you can use to help you identify threats, attacks, vulnerabilities, and countermeasures that could affect your application. You can use threat modeling to shape your application&rsquo;s design, meet your company&rsquo;s security objectives, and reduce risk.</p>
 <p>There are five major threat modeling steps:<br>

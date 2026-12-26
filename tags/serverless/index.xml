@@ -43,7 +43,7 @@ Core repository: <a href="https://github.com/micronaut-projects/micronaut-core" 
 <p>Code and walkthrough labs to set up serverless applications for Wild Rydes workshops</p>
 <p>Workshops that build Wild Rydes, a made-up unicorn ride service, with AWS Lambda, API Gateway, DynamoDB, Step Functions and Kinesis. They are deprecated and archived, and wildrydes.com no longer answers; AWS points to Serverless Land for current workshops (its README).</p>
 <p>JavaScript repository by aws-samples, created in 2016, with 4,250 stars and 2,591 forks. License: Apache-2.0. Archived by its owner. Starred on 2017-12-22.<br>
-Homepage: <a href="http://wildrydes.com" target="_blank" rel="noopener noreffer ">http://wildrydes.com</a><br>
+Homepage (archived): <a href="https://web.archive.org/web/20171218030005/http://wildrydes.com/" target="_blank" rel="noopener noreffer ">https://web.archive.org/web/20171218030005/http://wildrydes.com/</a><br>
 <a href="https://github.com/aws-samples/aws-serverless-workshops" target="_blank" rel="noopener noreffer ">https://github.com/aws-samples/aws-serverless-workshops</a></p>]]></description></item><item><title>Serverless Architectures</title><link>https://blog.emecas.net/posts/2017-03-14-serverless-architectures/</link><pubDate>Tue, 14 Mar 2017 09:12:06 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-03-14-serverless-architectures/</guid><description><![CDATA[<p>Serverless Architectures<br>
 <a href="https://www.martinfowler.com/articles/serverless.html" target="_blank" rel="noopener noreffer ">https://www.martinfowler.com/articles/serverless.html</a><br>
 By Mike Roberts<br>

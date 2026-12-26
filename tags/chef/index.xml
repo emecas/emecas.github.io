@@ -2,5 +2,5 @@
 <p>Write RSpec examples and generate coverage reports for Chef recipes!</p>
 <p>ChefSpec runs your Chef cookbooks locally without making any changes, so tests are fast and can vary node attributes, operating systems and other system data, without virtual machines or cloud servers (its README). An exploration of ChefSpec 3.0 is another star: <a href="https://github.com/jimhopp/chefspec_exploration" target="_blank" rel="noopener noreffer ">https://github.com/jimhopp/chefspec_exploration</a> <a class="star-note-link" href="/posts/2020-10-16-jimhopp-chefspec-exploration/" title="jimhopp/chefspec_exploration: my star note">★&nbsp;star&nbsp;note</a>.</p>
 <p>Ruby repository by chefspec, created in 2011, with 820 stars and 331 forks. License: MIT. Starred on 2020-10-16.<br>
-Homepage: <a href="https://chefspec.github.io/chefspec/" target="_blank" rel="noopener noreffer ">https://chefspec.github.io/chefspec/</a><br>
+Homepage (archived): <a href="https://web.archive.org/web/20180731125458/http://chefspec.github.io/chefspec/" target="_blank" rel="noopener noreffer ">https://web.archive.org/web/20180731125458/http://chefspec.github.io/chefspec/</a><br>
 <a href="https://github.com/chefspec/chefspec" target="_blank" rel="noopener noreffer ">https://github.com/chefspec/chefspec</a></p>]]></description></item></channel></rss>

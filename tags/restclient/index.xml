@@ -2,5 +2,5 @@
 <p>RESTClient, a debugger for RESTful web services.</p>
 <p>RESTClient is a Firefox add-on for sending requests to REST web services and reading their responses, with basic, OAuth 1.0 and OAuth 2.0 authentication and requests copied as or pasted from curl commands. Its website, restclient.net, no longer answers (its README).</p>
 <p>JavaScript repository by chao, created in 2009, with 704 stars and 168 forks. License: BSD-3-Clause. Starred on 2017-03-27.<br>
-Homepage: <a href="http://www.restclient.net" target="_blank" rel="noopener noreffer ">http://www.restclient.net</a><br>
+Homepage: <a href="http://restclient.net" target="_blank" rel="noopener noreffer ">http://restclient.net</a><br>
 <a href="https://github.com/chao/RESTClient" target="_blank" rel="noopener noreffer ">https://github.com/chao/RESTClient</a></p>]]></description></item></channel></rss>

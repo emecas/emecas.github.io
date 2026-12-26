@@ -20,9 +20,9 @@ Homepage: <a href="https://javaoperatorsdk.io/" target="_blank" rel="noopener no
 <a href="https://github.com/operator-framework/java-operator-sdk" target="_blank" rel="noopener noreffer ">https://github.com/operator-framework/java-operator-sdk</a></p>
 <hr>
 <p><em>Source: starred on GitHub on 2020-10-03: <a href="https://github.com/operator-framework/java-operator-sdk" target="_blank" rel="noopener noreffer ">operator-framework/java-operator-sdk</a>.</em></p>]]></description></item><item><title>alexa/alexa-skills-kit-sdk-for-java</title><link>https://blog.emecas.net/posts/2019-10-03-alexa-alexa-skills-kit-sdk-for-java/</link><pubDate>Thu, 03 Oct 2019 16:42:54 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-10-03-alexa-alexa-skills-kit-sdk-for-java/</guid><description><![CDATA[<p>alexa/alexa-skills-kit-sdk-for-java</p>
-<p><a class="note-image note-image-logo" href="http://developer.amazon.com/ask" title="http://developer.amazon.com/ask"></a></p>
+<p><a class="note-image note-image-logo" href="https://developer.amazon.com/en-US/alexa/alexa-skills-kit" title="https://developer.amazon.com/en-US/alexa/alexa-skills-kit"></a></p>
 <p>The Alexa Skills Kit SDK for Java helps you get a skill up and running quickly, letting you focus on skill logic instead of boilerplate code.</p>
 <p>The SDK comes as modules: the core, support for AWS Lambda and servlets, a DynamoDB persistence adapter, an Apache HTTP client, FreeMarker templates and a runtime; it supports Alexa features such as Amazon Pay (its README).</p>
 <p>Java repository by alexa, created in 2015, with 829 stars and 734 forks. License: Apache-2.0. Starred on 2019-10-03.<br>
-Homepage: <a href="http://developer.amazon.com/ask" target="_blank" rel="noopener noreffer ">http://developer.amazon.com/ask</a><br>
+Homepage: <a href="https://developer.amazon.com/en-US/alexa/alexa-skills-kit" target="_blank" rel="noopener noreffer ">https://developer.amazon.com/en-US/alexa/alexa-skills-kit</a><br>
 <a href="https://github.com/alexa/alexa-skills-kit-sdk-for-java" target="_blank" rel="noopener noreffer ">https://github.com/alexa/alexa-skills-kit-sdk-for-java</a></p>]]></description></item></channel></rss>

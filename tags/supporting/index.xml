@@ -3,5 +3,5 @@
 <p>Supporting libraries for templates and arXiv services</p>
 <p>A base Flask application and Docker image for the next generation of arXiv services, with shared templates and CSS; a component belongs here only if it is used across services and changes the same way for all of them (its README).</p>
 <p>Python repository by arXiv, created in 2017, with 61 stars and 14 forks. Starred on 2020-08-16.<br>
-Homepage: <a href="https://arxiv.github.io/arxiv-base/" target="_blank" rel="noopener noreffer ">https://arxiv.github.io/arxiv-base/</a><br>
+Homepage (archived): <a href="https://web.archive.org/web/20201031045915/https://arxiv.github.io/arxiv-base/" target="_blank" rel="noopener noreffer ">https://web.archive.org/web/20201031045915/https://arxiv.github.io/arxiv-base/</a><br>
 <a href="https://github.com/arXiv/arxiv-base" target="_blank" rel="noopener noreffer ">https://github.com/arXiv/arxiv-base</a></p>]]></description></item></channel></rss>
