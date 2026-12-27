@@ -1,4 +1,71 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Testing and Code Quality - Category - My Notes</title><link>https://blog.emecas.net/categories/testing-and-code-quality/</link><description>Testing and Code Quality - Category - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 22 Nov 2026 20:31:20 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/categories/testing-and-code-quality/" rel="self" type="application/rss+xml"/><item><title>Measuring and improving the quality of my notes</title><link>https://blog.emecas.net/posts/2026-11-22-measuring-and-improving-the-quality-of-my-notes/</link><pubDate>Sun, 22 Nov 2026 20:31:20 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-22-measuring-and-improving-the-quality-of-my-notes/</guid><description>&lt;p>This blog started as a text file. For more than ten years I kept short notes in one file, &lt;code>Index.txt&lt;/code>,
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Testing and Code Quality - Category - My Notes</title><link>https://blog.emecas.net/categories/testing-and-code-quality/</link><description>Testing and Code Quality - Category - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 27 Dec 2026 00:00:00 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/categories/testing-and-code-quality/" rel="self" type="application/rss+xml"/><item><title>Curated since 2013: keeping old notes available and up to date</title><link>https://blog.emecas.net/posts/2026-12-27-curated-since-2013-keeping-old-notes-available/</link><pubDate>Sun, 27 Dec 2026 00:00:00 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-27-curated-since-2013-keeping-old-notes-available/</guid><description><![CDATA[<style>
+.single .content .rpt{--muted:#4d5c56;--rule:#dfe6e2;--mark:#00463c}
+[theme=dark] .single .content .rpt{--muted:#a3b2ab;--rule:#2c3d37;--mark:#9fd8b4}
+.single .content .rpt *{box-sizing:border-box;min-width:0}
+.single .content figure.rpt{margin:0 0 1.6em;text-align:left}
+.single .content .rpt .dia{color:inherit;width:100%;height:auto;display:block}
+.single .content .rpt .dia.narrow{display:none;max-width:420px;margin:0 auto}
+@media(max-width:640px){.single .content .rpt .dia.wide{display:none}.single .content .rpt .dia.narrow{display:block}}
+.single .content .rpt .dia circle[fill="#e6f5c8"]{fill:var(--mark)}
+.single .content .rpt figcaption{font-size:13px;line-height:1.5;color:var(--muted);margin-top:8px;text-align:left}
+.single .content .rpt.hdr figcaption{border-top:1px solid var(--rule);padding-top:10px;margin-top:14px}
+.single .content .rpt pre.term{background:#0d1613;color:#e6f5c8;border-radius:10px;padding:16px 18px;margin:0;overflow-x:auto;font:13px/1.55 ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;white-space:pre}
+.single .content .rpt .term .cmd{color:#ffffff}
+.single .content .rpt .term .dim{color:#8fa79c}
+.single .content .rpt .term .hi{color:#ff6f59}
+.single .content .rpt .fit{width:100%;border-collapse:collapse;font-size:14px;margin:4px 0 1.4em;display:table}
+.single .content .rpt .fit th,.single .content .rpt .fit td{text-align:left;vertical-align:top;padding:8px 10px 8px 0;border:0;border-bottom:1px solid var(--rule);background:none}
+.single .content .rpt .fit th{font-weight:600;font-size:13px;color:var(--muted)}
+.single .content .rpt .fit td:first-child{font-weight:600;white-space:nowrap}
+@media(max-width:600px){.single .content .rpt .fit thead{display:none}.single .content .rpt .fit tr{display:block;padding:10px 0;border-bottom:1px solid var(--rule)}
+ .single .content .rpt .fit td{display:block;border:0;padding:3px 0;white-space:normal}.single .content .rpt .fit td:not(:first-child)::before{content:attr(data-l) ": ";font-weight:600;color:var(--muted)}}
+.single .content .rpt .dia text{font-family:system-ui,sans-serif;fill:currentColor}
+.single .content .rpt .dia .me{fill:var(--mark)}
+.single .content .rpt .dia text.on{fill:#ffffff}
+[theme=dark] .single .content .rpt .dia text.on{fill:#0b1512}
+.single .content .rpt .dia .bot{fill:none;stroke:var(--mark);stroke-width:2;stroke-dasharray:5 4}
+.single .content .rpt .dia .arw{stroke:currentColor;stroke-opacity:.6;stroke-width:1.5;fill:none}
+.single .content .rpt .dia .g5{fill:var(--mark)}
+.single .content .rpt .dia .g4{fill:var(--mark);fill-opacity:.35}
+.single .content .rpt .dia .g3{fill:#ff6f59}
+</style>
+<figure class="rpt hdr">
+<svg class="dia wide" viewBox="0 0 760 170" role="img" aria-label="Seven steps in a row: Select, Draft, Review, Pull request, Merge, Import, Release. The draft is prepared with a coding agent; the other six are buttons I press. From Review, an arrow goes back to Draft when I ask for changes.">
+<defs><marker id="nqa" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="currentColor" fill-opacity=".6"/></marker></defs>
+<g font-size="14.5">
+<rect class="me" x="1" y="66" width="98" height="42" rx="8"/><text x="50" y="92" text-anchor="middle" font-weight="600" class="on">Select</text>
+<path class="arw" d="M100 87H110" marker-end="url(#nqa)"/>
+<rect class="bot" x="111" y="66" width="98" height="42" rx="8"/><text x="160" y="92" text-anchor="middle" font-weight="600">Draft</text>
+<path class="arw" d="M210 87H220" marker-end="url(#nqa)"/>
+<rect class="me" x="221" y="66" width="98" height="42" rx="8"/><text x="270" y="92" text-anchor="middle" font-weight="600" class="on">Review</text>
+<path class="arw" d="M320 87H330" marker-end="url(#nqa)"/>
+<rect class="me" x="331" y="66" width="98" height="42" rx="8"/><text x="380" y="92" text-anchor="middle" font-weight="600" class="on">Pull request</text>
+<path class="arw" d="M430 87H440" marker-end="url(#nqa)"/>
+<rect class="me" x="441" y="66" width="98" height="42" rx="8"/><text x="490" y="92" text-anchor="middle" font-weight="600" class="on">Merge</text>
+<path class="arw" d="M540 87H550" marker-end="url(#nqa)"/>
+<rect class="me" x="551" y="66" width="98" height="42" rx="8"/><text x="600" y="92" text-anchor="middle" font-weight="600" class="on">Import</text>
+<path class="arw" d="M650 87H660" marker-end="url(#nqa)"/>
+<rect class="me" x="661" y="66" width="98" height="42" rx="8"/><text x="710" y="92" text-anchor="middle" font-weight="600" class="on">Release</text>
+<path class="arw" d="M270 65V40H160V63" marker-end="url(#nqa)"/><text x="215" y="30" text-anchor="middle">ask for changes</text>
+<rect class="me" x="6" y="140" width="16" height="14" rx="3"/><text x="30" y="152">a button I press</text><rect class="bot" x="186" y="140" width="16" height="14" rx="3"/><text x="210" y="152">drafted with a coding agent</text></g></svg>
+<svg class="dia narrow" viewBox="0 0 340 372" role="img" aria-label="The same seven steps from top to bottom: Select, Draft, Review, Pull request, Merge, Import, Release. The draft is prepared with a coding agent; the rest are buttons I press."><g font-size="13">
+<rect class="me" x="4" y="4" width="112" height="36" rx="8"/><text x="60" y="27" text-anchor="middle" font-weight="600" class="on">Select</text><text x="130" y="27">I pick the note</text>
+<path class="arw" d="M60 41V55"/>
+<rect class="bot" x="4" y="56" width="112" height="36" rx="8"/><text x="60" y="79" text-anchor="middle" font-weight="600">Draft</text><text x="130" y="79">links checked, text prepared</text>
+<path class="arw" d="M60 93V107"/>
+<rect class="me" x="4" y="108" width="112" height="36" rx="8"/><text x="60" y="131" text-anchor="middle" font-weight="600" class="on">Review</text><text x="130" y="131">approve, or back to Draft</text>
+<path class="arw" d="M60 145V159"/>
+<rect class="me" x="4" y="160" width="112" height="36" rx="8"/><text x="60" y="183" text-anchor="middle" font-weight="600" class="on">Pull request</text><text x="130" y="183">opened in public</text>
+<path class="arw" d="M60 197V211"/>
+<rect class="me" x="4" y="212" width="112" height="36" rx="8"/><text x="60" y="235" text-anchor="middle" font-weight="600" class="on">Merge</text><text x="130" y="235">into the notes file</text>
+<path class="arw" d="M60 249V263"/>
+<rect class="me" x="4" y="264" width="112" height="36" rx="8"/><text x="60" y="287" text-anchor="middle" font-weight="600" class="on">Import</text><text x="130" y="287">into the site</text>
+<path class="arw" d="M60 301V315"/>
+<rect class="me" x="4" y="316" width="112" height="36" rx="8"/><text x="60" y="339" text-anchor="middle" font-weight="600" class="on">Release</text><text x="130" y="339">live on the blog</text>
+</g></svg>
+<figcaption>The path of one note, from the moment I pick it to the blog.</figcaption>
+</figure>
+<p>In November I <a href="/posts/2026-11-22-measuring-and-improving-the-quality-of-my-notes/" rel="">graded every note on this blog</a> with five simple checks and ended with a plan: find the notes that fail, and improve them one by one. There were about fourteen hundred notes, the oldest from 2013. Many were a title and a link I had saved in a hurry.</p>]]></description></item><item><title>Measuring and improving the quality of my notes</title><link>https://blog.emecas.net/posts/2026-11-22-measuring-and-improving-the-quality-of-my-notes/</link><pubDate>Sun, 22 Nov 2026 20:31:20 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-22-measuring-and-improving-the-quality-of-my-notes/</guid><description>&lt;p>This blog started as a text file. For more than ten years I kept short notes in one file, &lt;code>Index.txt&lt;/code>,
 in a Git repository: a title, a link, sometimes a line or two about why it mattered. Later came notes
 from the repositories I star on GitHub, from issues I open as reminders, and from articles. Today
 there are 1,432 of them on this site, and more are coming: I have more than 20 other data sources still
@@ -66,11 +133,4 @@ Homepage: <a href="https://www.utplsql.org/" target="_blank" rel="noopener noref
 <p>Issue #147 in emecas/commitit, open, opened on 2024-03-15.<br>
 <a href="https://github.com/emecas/commitit/issues/147" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/147</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/147" target="_blank" rel="noopener noreffer ">#147</a> in emecas/commitit, opened on 2024-03-15.</em></p>]]></description></item><item><title>Qodana</title><link>https://blog.emecas.net/posts/2024-02-29-qodana/</link><pubDate>Thu, 29 Feb 2024 10:15:29 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-02-29-qodana/</guid><description><![CDATA[<p>Qodana<br>
-<a href="https://www.jetbrains.com/qodana/" target="_blank" rel="noopener noreffer ">https://www.jetbrains.com/qodana/</a><br>
-Code quality done right</p>
-<p>Static code analysis by Qodana helps development teams follow agreed quality standards, and deliver readable, maintainable, and secure code. Powered by JetBrains.</p>
-<p>* 2,500+ code checks<br>
-Use Qodana’s extensive inspection portfolio to spot performance issues, probable bugs, unused declarations, confusing code constructs, violations of naming and style conventions, and much more.</p>
-<p>* Third-party license audit<br>
-Detect when third-party libraries and framework licenses used by your application are incompatible with your application’s license and cannot be used for a commercial project.</p>]]></description></item></channel></rss>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/147" target="_blank" rel="noopener noreffer ">#147</a> in emecas/commitit, opened on 2024-03-15.</em></p>]]></description></item></channel></rss>
