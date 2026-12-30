@@ -1,4 +1,146 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Agents - Tag - My Notes</title><link>https://blog.emecas.net/tags/agents/</link><description>Agents - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 27 Dec 2026 00:00:00 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/tags/agents/" rel="self" type="application/rss+xml"/><item><title>Curated since 2013: keeping old notes available and up to date</title><link>https://blog.emecas.net/posts/2026-12-27-curated-since-2013-keeping-old-notes-available/</link><pubDate>Sun, 27 Dec 2026 00:00:00 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-27-curated-since-2013-keeping-old-notes-available/</guid><description><![CDATA[<style>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Agents - Tag - My Notes</title><link>https://blog.emecas.net/tags/agents/</link><description>Agents - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 30 Dec 2026 00:00:00 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/tags/agents/" rel="self" type="application/rss+xml"/><item><title>Teaching three agents one standard: design trails beyond a single agent</title><link>https://blog.emecas.net/posts/2026-12-30-teaching-three-agents-one-standard-design-trails-beyond-a-si/</link><pubDate>Wed, 30 Dec 2026 00:00:00 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-30-teaching-three-agents-one-standard-design-trails-beyond-a-si/</guid><description><![CDATA[<style>
+.single .content .lean3{--ink:currentColor;--muted:#4d5c56;--rule:#dfe6e2;--mark:#00463c}
+[theme=dark] .single .content .lean3{--muted:#a3b2ab;--rule:#2c3d37;--mark:#9fd8b4}
+[theme=dark] .single .content .lean3 {color-scheme:dark}
+.single .content .lean3 *{box-sizing:border-box;min-width:0}
+.single .content .lean3 figure{margin:0}
+.single .content .lean3 .tl{list-style:none;margin:0;padding:0;position:relative;max-width:860px}
+.single .content .lean3 .tl::before{content:"";position:absolute;left:62px;top:8px;bottom:8px;border-left:2px solid rgba(255,255,255,.25)}
+.single .content .lean3 .tl li{display:grid;grid-template-columns:48px 28px minmax(0,1fr);align-items:start;padding:7px 0}
+.single .content .lean3 .tl time{font:500 14px/1.5 ui-monospace,Menlo,Consolas,monospace;color:var(--lime)}
+.single .content .lean3 .tl .dot{width:12px;height:12px;border-radius:50%;margin:5px 0 0 9px;box-shadow:0 0 0 3px var(--field)}
+.single .content .lean3 .tl .k{display:inline-block;font:600 11px/1 Inter,sans-serif;letter-spacing:.03em;border:1px solid currentColor;border-radius:4px;padding:3px 6px;margin-right:8px;vertical-align:2px}
+.single .content .lean3 .tl p{margin:0;font-size:16px;line-height:1.45}
+.single .content .lean3 .q{color:#c9c4ff}
+.single .content .lean3 .e{color:#7fe0d2}
+.single .content .lean3 .pr{color:#ffcf7a}
+.single .content .lean3 .d{color:#9cc8ff}
+.single .content .lean3 .b{color:#b6e8a0}
+.single .content .lean3 .q.dot{background:#c9c4ff}
+.single .content .lean3 .e.dot{background:#7fe0d2}
+.single .content .lean3 .pr.dot{background:#ffcf7a}
+.single .content .lean3 .d.dot{background:#9cc8ff}
+.single .content .lean3 .b.dot{background:#b6e8a0}
+@media(max-width:600px){.single .content .lean3 .krow{grid-template-columns:minmax(0,9em) minmax(0,1fr) 3em}.single .content .lean3 .tl li{grid-template-columns:44px 24px minmax(0,1fr)}.single .content .lean3 .tl::before{left:53px}.single .content .lean3 .tl .dot{margin-left:6px}.single .content .lean3 .tl p{font-size:15px}}
+.single .content .lean3 .next{margin:0 0 1.4em;padding-left:1.3em}
+.single .content .lean3 .next li{margin:0 0 .8em;padding-left:.2em}
+.single .content .lean3 .next li::marker{font-weight:700;color:var(--mark)}
+.single .content .lean3 .nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:12px;margin:4px 0 1.4em}
+.single .content .lean3 .num{border-top:2px solid var(--ink);padding-top:8px}
+.single .content .lean3 .num b{display:block;font:700 26px/1.1 "Inter Tight",Inter,sans-serif;white-space:nowrap}
+.single .content .lean3 .num span{font-size:13px;color:var(--muted)}
+.single .content .lean3 .bml{border:1px solid rgba(127,140,135,.4);border-radius:12px;padding:16px 18px 14px;margin:8px 0 1.8em;background:rgba(0,70,60,.04)}
+.single .content .lean3 .bml h3{font:700 17px/1.3 "Inter Tight",Inter,sans-serif;margin:0 0 12px}
+.single .content .lean3 .bml ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;list-style:none;padding:0;margin:0 0 12px}
+.single .content .lean3 .bml li{border-top:3px solid #00463c;padding-top:8px;font-size:14.5px;line-height:1.45}
+.single .content .lean3 .bml li:nth-child(2){border-top-color:#1f8a7a}
+.single .content .lean3 .bml li:nth-child(3){border-top-color:#ff6f59}
+.single .content .lean3 .bml li b{display:block;font:700 13px/1.3 Inter,sans-serif;letter-spacing:.02em;margin-bottom:4px}
+.single .content .lean3 .bml li time{font:500 12px/1 ui-monospace,Menlo,Consolas,monospace;color:var(--muted);margin-left:6px;font-weight:400}
+.single .content .lean3 .bml .cost{font-size:13.5px;color:var(--muted);margin:0;border-top:1px dashed rgba(127,140,135,.45);padding-top:8px}
+.single .content .lean3 .bml .cost b{color:var(--ink);font-variant-numeric:tabular-nums}
+@media(max-width:600px){.single .content .lean3 .bml ol{grid-template-columns:minmax(0,1fr)}}
+.single .content .lean3 .waffle{display:grid;grid-template-rows:repeat(5,auto);grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:3px;margin:10px 0 12px}
+.single .content .lean3 .waffle i{display:block;aspect-ratio:1;border-radius:3px}
+.single .content .lean3 .fam{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:8px 18px;margin:0 0 1.4em;padding:0;list-style:none}
+.single .content .lean3 .fam li{display:grid;grid-template-columns:14px minmax(0,1fr) auto;gap:8px;align-items:baseline;font-size:14px;border-bottom:1px solid rgba(127,140,135,.25);padding-bottom:6px}
+.single .content .lean3 .fam i{width:12px;height:12px;border-radius:3px;align-self:center}
+.single .content .lean3 .fam b{font-variant-numeric:tabular-nums;font-weight:600}
+.single .content .lean3 .fam small{display:block;color:var(--muted);font-size:12px}
+.single .content .lean3 .c-ship{background:#3c8f3c}
+.single .content .lean3 .c-evi{background:#1f8a7a}
+.single .content .lean3 .c-bug{background:#d0453a}
+.single .content .lean3 .c-dec{background:#2c5d8a}
+.single .content .lean3 .c-think{background:#6b63c4}
+.single .content .lean3 .c-fb{background:#c2457a}
+.single .content .lean3 .c-try{background:#c08a2b}
+.single .content .lean3 .burst{margin:14px 0 1.6em}
+.single .content .lean3 .burst .row{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:4px 14px;align-items:center;margin:0 0 10px}
+.single .content .lean3 .burst .who{font-size:14px;line-height:1.3}
+.single .content .lean3 .burst .who b{display:block;font:600 14px/1.25 "Inter Tight",Inter,sans-serif}
+.single .content .lean3 .burst .who span{color:var(--muted);font-size:12.5px}
+.single .content .lean3 .burst .track{position:relative;height:26px;border-left:1px dashed rgba(127,140,135,.45);border-right:1px dashed rgba(127,140,135,.45)}
+.single .content .lean3 .burst .piece{position:absolute;top:0;bottom:0;border-radius:5px;color:#fff;font:600 12.5px/26px Inter,sans-serif;padding:0 7px;white-space:nowrap}
+.single .content .lean3 .burst .grew{position:absolute;top:4px;bottom:4px;border-radius:0 5px 5px 0;opacity:.35}
+.single .content .lean3 .burst .grewlbl{position:absolute;top:0;font:500 12px/26px Inter,sans-serif;color:var(--muted);white-space:nowrap;padding-left:6px}
+.single .content .lean3 .burst .whole .piece{background:#14201c}
+.single .content .lean3 .burst .gap{height:1px;margin:2px 0 12px;background:rgba(127,140,135,.3)}
+.single .content .lean3 .burst .note{font-size:12.5px;color:var(--muted);margin:2px 0 0}
+@media(max-width:600px){.single .content .lean3 .waffle{grid-template-rows:repeat(10,auto)}.single .content .lean3 .burst .row{grid-template-columns:minmax(0,1fr);margin-bottom:12px}}
+.single .content .lean3 .fb{margin:22px 0 8px}
+.single .content .lean3 .fb .r{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 5.5em;gap:12px;align-items:center;margin:0 0 12px}
+.single .content .lean3 .fb .r b{font-size:15px;font-weight:600;line-height:1.3}
+.single .content .lean3 .fb .r small{display:block;font-size:13px;font-weight:400;color:#4d5c56}
+.single .content .lean3 .fb .t{position:relative;height:18px;background:#eef3f1;border-radius:3px}
+.single .content .lean3 .fb .t i{position:absolute;top:0;bottom:0;border-radius:3px}
+.single .content .lean3 .fb .v{font:600 15px/1 Inter,sans-serif;text-align:right}
+.single .content .lean3 .fb .ax{margin:-4px 0 0}
+.single .content .lean3 .fb .sc{display:flex;justify-content:space-between;font-size:12px;color:#4d5c56}
+.single .content .lean3 .fb{margin-bottom:24px}
+@media(max-width:600px){.single .content .lean3 .fb .r{grid-template-columns:minmax(0,1fr) 4.5em}.single .content .lean3 .fb .r b{grid-column:1/-1}.single .content .lean3 .fb .ax>span:first-child{display:none}}
+.single .content .lean3 .fbx{width:100%;border-collapse:collapse;font-size:15px;line-height:1.45;margin:4px 0 26px}
+.single .content .lean3 .fbx th,.single .content .lean3 .fbx td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid #dfe6e2}
+.single .content .lean3 .fbx thead th{font:600 13px/1.3 Inter,sans-serif;color:#4d5c56}
+.single .content .lean3 .fbx tbody th{font-weight:600;white-space:nowrap}
+.single .content .lean3 .fbx tbody th small{display:block;font-weight:400;color:#4d5c56}
+.single .content .lean3 .fbx ul{margin:0;padding-left:1.1em}
+.single .content .lean3 .fbx li{margin:0 0 6px}
+@media(max-width:600px){.single .content .lean3 .fbx,.single .content .lean3 .fbx tbody,.single .content .lean3 .fbx tr,.single .content .lean3 .fbx td,.single .content .lean3 .fbx th{display:block}.single .content .lean3 .fbx thead{display:none}.single .content .lean3 .fbx td{padding-top:4px}.single .content .lean3 .fbx td::before{display:block;font:600 12px/1.3 Inter,sans-serif;color:#4d5c56;margin-bottom:4px}.single .content .lean3 .fbx td:nth-of-type(1)::before{content:"From the records"}.single .content .lean3 .fbx td:nth-of-type(2)::before{content:"Added by the chat (three of them)"}}
+.single .content figure.lean3,.single .content .lean3 figure{text-align:left;margin:6px 0 1.6em}
+.single .content .lean3 figcaption{color:var(--muted);font-size:13px;margin-top:8px;text-align:left}
+.single .content .lean3 table{display:table;width:100%;overflow:visible;background:none;border:0}
+.single .content .lean3 thead,.single .content .lean3 th,.single .content .lean3 td,.single .content .lean3 tr{background:none;border-left:0;border-right:0;border-top:0}
+.single .content .lean3 pre.term{margin:0}
+.single .content .lean3 .bml .bml-title{font-weight:700;font-size:17px;line-height:1.3;margin:0 0 12px}
+[theme=dark] .single .content .lean3 table,[theme=dark] .single .content .lean3 thead,[theme=dark] .single .content .lean3 th,[theme=dark] .single .content .lean3 td,[theme=dark] .single .content .lean3 tr{background:none}
+[theme=dark] .single .content .lean3 .card{background:#111d19}
+[theme=dark] .single .content .lean3 .bml li:first-child{border-top-color:#9fd8b4}
+[theme=dark] .single .content .lean3 .cmp .grp th,[theme=dark] .single .content .lean3 .next li::marker{color:#9fd8b4}
+[theme=dark] .single .content .lean3 .reqs svg rect[fill="#00463c"]{fill:#2f8f7a}
+[theme=dark] .single .content .lean3 .fb .t{background:#1d2b26}
+[theme=dark] .single .content .lean3 .fb .r small,[theme=dark] .single .content .lean3 .fb .sc,[theme=dark] .single .content .lean3 .fbx thead th,[theme=dark] .single .content .lean3 .fbx tbody th small,[theme=dark] .single .content .lean3 .fbx td::before{color:#a3b2ab}
+[theme=dark] .single .content .lean3 .fbx th,[theme=dark] .single .content .lean3 .fbx td{border-bottom-color:#2c3d37}
+[theme=dark] .single .content .lean3 .burst .whole .piece{background:#3a4a44}
+.single .content .lean3 .num{border-top-color:currentColor}
+[theme=dark] .single .content .lean3 [style*="background:#00463c"]{background:#2f8f7a!important}
+.single .content figure.lean3.hdrB{text-align:left;margin:0 0 1.6em;--muted:#4d5c56;--rule:#dfe6e2;--mark:#00463c;--box:#00463c;--boxInk:#ffffff}
+[theme=dark] .single .content figure.lean3.hdrB{--muted:#a3b2ab;--rule:#2c3d37;--mark:#9fd8b4;--box:#9fd8b4;--boxInk:#0d1613}
+.single .content .lean3.hdrB .top{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;align-items:end;margin-bottom:24px}
+.single .content .lean3.hdrB .big{display:block;font-weight:700;font-size:64px;line-height:.95;letter-spacing:-.02em;color:var(--mark);margin-bottom:6px}
+.single .content .lean3.hdrB .bigsub{font-size:14px;line-height:1.4;color:var(--muted)}
+.single .content .lean3.hdrB .dek{font-size:1.1em;line-height:1.5;margin:0}
+.single .content .lean3.hdrB figcaption{font-size:13px;line-height:1.5;color:var(--muted);border-top:1px solid var(--rule);padding-top:10px;margin-top:14px;text-align:left}
+@media(max-width:600px){.single .content .lean3.hdrB .top{grid-template-columns:minmax(0,1fr);gap:12px}.single .content .lean3.hdrB .big{font-size:48px}}
+.single .content .lean3.hdrB .tl::before{border-left-color:var(--rule)}
+.single .content .lean3.hdrB .tl time{color:var(--muted)}
+.single .content .lean3.hdrB .tl p{color:inherit}
+.single .content .lean3.hdrB .tl .dot{box-shadow:0 0 0 3px #ffffff;position:relative}
+[theme=dark] .single .content .lean3.hdrB .tl .dot{box-shadow:0 0 0 3px #292a2d}
+.single .content .lean3.hdrB .q{color:#5b4fc4}.single .content .lean3.hdrB .e{color:#1f7a6c}.single .content .lean3.hdrB .pr{color:#9a6a08}.single .content .lean3.hdrB .d{color:#2c5d8a}.single .content .lean3.hdrB .b{color:#3c7f2c}
+.single .content .lean3.hdrB .q.dot{background:#5b4fc4}.single .content .lean3.hdrB .e.dot{background:#1f7a6c}.single .content .lean3.hdrB .pr.dot{background:#9a6a08}.single .content .lean3.hdrB .d.dot{background:#2c5d8a}.single .content .lean3.hdrB .b.dot{background:#3c7f2c}
+[theme=dark] .single .content .lean3.hdrB .q{color:#c9c4ff}[theme=dark] .single .content .lean3.hdrB .e{color:#7fe0d2}[theme=dark] .single .content .lean3.hdrB .pr{color:#ffcf7a}[theme=dark] .single .content .lean3.hdrB .d{color:#9cc8ff}[theme=dark] .single .content .lean3.hdrB .b{color:#b6e8a0}
+[theme=dark] .single .content .lean3.hdrB .q.dot{background:#c9c4ff}[theme=dark] .single .content .lean3.hdrB .e.dot{background:#7fe0d2}[theme=dark] .single .content .lean3.hdrB .pr.dot{background:#ffcf7a}[theme=dark] .single .content .lean3.hdrB .d.dot{background:#9cc8ff}[theme=dark] .single .content .lean3.hdrB .b.dot{background:#b6e8a0}
+.single .content .ag{font-weight:700;white-space:nowrap}
+.single .content .ag::before{content:"";display:inline-block;width:.6em;height:.6em;border-radius:50%;margin-right:.3em;vertical-align:.04em;background:var(--ag)}
+.single .content .ag.claude{--ag:#7c5cff}
+.single .content .ag.junie{--ag:#2e9d5b}
+.single .content .ag.omp{--ag:#d63c8c}
+.single .content .ag.vibe{--ag:#fa500f}
+.single .content ul.agents{list-style:none;margin:0 0 1.6em;padding:0}
+.single .content ul.agents li{margin:0 0 4px;padding:0}
+</style>
+<p class="series-line"><b class="series-name"><a href="/series/lean-with-ai-coding-agents/">Lean with AI coding agents</a></b> · part 4: <b class="series-this">Teaching three agents one standard</b> <span class="series-rest">· <a href="/posts/2026-12-09-where-did-my-time-go/">Where did my time go?</a> · <a href="/posts/2026-12-16-one-clock-for-every-coding-agent/">One clock for every coding agent</a> · <a href="/posts/2026-12-23-design-trails-how-each-design-came-about-step-by-step/">Design trails: how each design came about, step by step</a> · Who checks the meter? · Toward a software factory</span></p>
+<figure class="lean3 hdrB">
+<div class="top"><div><span class="big">1 sentence</span><span class="bigsub">and two agents fixed their own records</span></div><p class="dek">Design trails worked while one agent kept them. When a second agent wrote its first trail, it missed most of the rules, because they had never left the first agent's memory. Making the standard hold for any agent took a day of short loops, and most of the rules ended up as checks.</p></div>
+<ol class="tl">
+        <li><time>1</time><span class="dot q"></span><p><span class="k q">QUESTION</span>What in the recent changes is worth a look?</p></li>
+        <li><time>2</time><span class="dot e"></span><p><span class="k e">DISCOVERY</span>The newest trail, the first written by another agent, has no times, nine topics for ten steps, and the agent's proposals recorded as my decisions</p></li>
+        <li><time>3</time><span class="dot e"></span><p><span class="k e">DISCOVERY</span>The rules it broke were never in the repository; they lived in one agent's private memory</p></li>
+        <li><time>4</time><span class="dot d"></span><p><span class="k d">DECISION</span>Move the rules into the repository, for every agent, with a pointer from each agent's own file</p></li>
+        <li><time>5</time><span class="dot b"></span><p><span class="k b">BUILD</span>One rules file, read by Claude Code, Junie and omp alike</p></li>
+      </ol>
+<figcaption>The first steps of the trail about this work: the question that started it, and the first answer.</figcaption>
+</figure>]]></description></item><item><title>Curated since 2013: keeping old notes available and up to date</title><link>https://blog.emecas.net/posts/2026-12-27-curated-since-2013-keeping-old-notes-available/</link><pubDate>Sun, 27 Dec 2026 00:00:00 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-27-curated-since-2013-keeping-old-notes-available/</guid><description><![CDATA[<style>
 .single .content .rpt{--muted:#4d5c56;--rule:#dfe6e2;--mark:#00463c}
 [theme=dark] .single .content .rpt{--muted:#a3b2ab;--rule:#2c3d37;--mark:#9fd8b4}
 .single .content .rpt *{box-sizing:border-box;min-width:0}
@@ -172,7 +314,4 @@
 </figure>]]></description></item><item><title>KnockOutEZ/wigolo</title><link>https://blog.emecas.net/posts/2026-12-18-knockoutez-wigolo/</link><pubDate>Fri, 18 Dec 2026 05:38:34 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-18-knockoutez-wigolo/</guid><description><![CDATA[<p>KnockOutEZ/wigolo</p>
 <p><a class="note-image note-image-logo" href="https://wigolo.app" title="https://wigolo.app"></a></p>
 <p>The go-to web for your AI coding agent — local-first search, fetch, crawl &amp; research over MCP. No API keys, no cloud, $0/query. Public beta.</p>
-<p>Its tools search across 18 engines with rank fusion, fetch pages (switching to a headless browser on anti-bot pages or single-page apps), crawl, extract tables and structured data, query the local cache, find similar pages, and write cited research reports. Results carry verbatim excerpts with citation IDs; the research tools need an LLM, a free Gemini key or a local model with Ollama, and everything else works with no key. It runs as an MCP server, over REST or from the command line, under the AGPL-3.0 (its README).</p>]]></description></item><item><title>BoundaryML/baml</title><link>https://blog.emecas.net/posts/2026-12-17-boundaryml-baml/</link><pubDate>Thu, 17 Dec 2026 18:24:24 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-17-boundaryml-baml/</guid><description><![CDATA[<p>BoundaryML/baml</p>
-<p><a class="note-image note-image-logo" href="https://boundaryml.com/explore" title="https://boundaryml.com/explore"></a></p>
-<p>The programming language for agents</p>
-<p>BAML (&ldquo;Basically A Made-up Language&rdquo;) looks like TypeScript, with a Rust-like type system whose types persist at runtime, typed errors that are checked statically, Go-style green threads, and a built-in test and eval framework and standard library for agents. It runs on its own or one function at a time, called from TypeScript, Python, Go, C# or Java; it is made by Boundary in Seattle (its README).</p>]]></description></item></channel></rss>
+<p>Its tools search across 18 engines with rank fusion, fetch pages (switching to a headless browser on anti-bot pages or single-page apps), crawl, extract tables and structured data, query the local cache, find similar pages, and write cited research reports. Results carry verbatim excerpts with citation IDs; the research tools need an LLM, a free Gemini key or a local model with Ollama, and everything else works with no key. It runs as an MCP server, over REST or from the command line, under the AGPL-3.0 (its README).</p>]]></description></item></channel></rss>
