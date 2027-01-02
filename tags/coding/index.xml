@@ -10,7 +10,15 @@
 <p>Short articles on JavaScript, CSS, HTML, React, Python and Git, each with code snippets, an explanation and examples, grouped in collections and searchable on the website. Angelos Chalaris maintains it; it takes problem reports but no new content from contributors (its README and the repository).</p>
 <p>JavaScript repository by Chalarangelo, created in 2017, with 129,832 stars and 12,511 forks. License: CC-BY-4.0. Starred on 2026-12-21.<br>
 Homepage: <a href="https://30secondsofcode.org/" target="_blank" rel="noopener noreffer ">https://30secondsofcode.org/</a><br>
-<a href="https://github.com/Chalarangelo/30-seconds-of-code" target="_blank" rel="noopener noreffer ">https://github.com/Chalarangelo/30-seconds-of-code</a></p>]]></description></item><item><title>anthropics/claude-code</title><link>https://blog.emecas.net/posts/2026-12-11-anthropics-claude-code/</link><pubDate>Fri, 11 Dec 2026 05:17:39 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-11-anthropics-claude-code/</guid><description><![CDATA[<p>anthropics/claude-code</p>
+<a href="https://github.com/Chalarangelo/30-seconds-of-code" target="_blank" rel="noopener noreffer ">https://github.com/Chalarangelo/30-seconds-of-code</a></p>]]></description></item><item><title>ward-ai</title><link>https://blog.emecas.net/posts/2026-12-19-ward-ai/</link><pubDate>Sat, 19 Dec 2026 20:53:15 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-19-ward-ai/</guid><description><![CDATA[<p>ward-ai</p>
+<p><a class="note-image note-image-logo" href="https://ricardorb.github.io/ward-ai/" title="https://ricardorb.github.io/ward-ai/"></a></p>
+<p>ward-ai</p>
+<p><a href="https://github.com/RicardoRB/ward-ai" target="_blank" rel="noopener noreffer ">https://github.com/RicardoRB/ward-ai</a></p>
+<p>The quality gate for Al coding agents. Your agent says it&rsquo;s done; Ward checks every edit against your tests, linters and architecture rules, and the agent fixes what fails.</p>
+<p>Issue #228 in emecas/commitit, open, opened on 2026-12-19.<br>
+<a href="https://github.com/emecas/commitit/issues/228" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/228</a></p>
+<hr>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/228" target="_blank" rel="noopener noreffer ">#228</a> in emecas/commitit, opened on 2026-12-19.</em></p>]]></description></item><item><title>anthropics/claude-code</title><link>https://blog.emecas.net/posts/2026-12-11-anthropics-claude-code/</link><pubDate>Fri, 11 Dec 2026 05:17:39 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-11-anthropics-claude-code/</guid><description><![CDATA[<p>anthropics/claude-code</p>
 <p><a class="note-image note-image-logo" href="https://code.claude.com/docs/en/overview" title="https://code.claude.com/docs/en/overview"></a></p>
 <p>Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.</p>
 <p>Besides the terminal, it runs in the IDE and answers when someone tags @claude on GitHub; it installs with a script, Homebrew or WinGet, and bugs are reported from inside it with /bug. This repository holds its issues and a directory of plugins, while Anthropic&rsquo;s official plugins are developed in claude-plugins-official (its README). Anthropic&rsquo;s skills, which install in it as a plugin marketplace, are another star: <a href="https://github.com/anthropics/skills" target="_blank" rel="noopener noreffer ">https://github.com/anthropics/skills</a> <a class="star-note-link" href="/posts/2026-12-11-anthropics-skills/" title="anthropics/skills: my star note">★&nbsp;star&nbsp;note</a>.</p>]]></description></item><item><title>addyosmani/agent-skills</title><link>https://blog.emecas.net/posts/2026-08-16-addyosmani-agent-skills/</link><pubDate>Sun, 16 Aug 2026 15:50:45 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-08-16-addyosmani-agent-skills/</guid><description><![CDATA[<p>addyosmani/agent-skills<br>
@@ -46,34 +54,4 @@ openFrameworks is an open source C++ toolkit for creative coding.</p>
 <p>Automating unit testing and ToString() coding</p>
 <p>StatePrinter writes ToString() methods and the asserts of unit tests for you, with code generated at run time and cached, so testing an object graph no longer means screens of asserts, and failing tests can be corrected automatically. It is being superseded by ReassureTest (its README): <a href="https://github.com/kbilsted/ReassureTest.Net" target="_blank" rel="noopener noreffer ">https://github.com/kbilsted/ReassureTest.Net</a>.</p>
 <p>C# repository by kbilsted, created in 2014, with 94 stars and 31 forks. License: Apache-2.0. Starred on 2019-05-29.<br>
-<a href="https://github.com/kbilsted/StatePrinter" target="_blank" rel="noopener noreffer ">https://github.com/kbilsted/StatePrinter</a></p>]]></description></item><item><title>Program Creek</title><link>https://blog.emecas.net/posts/2017-02-09-program-creek/</link><pubDate>Thu, 09 Feb 2017 15:42:07 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-02-09-program-creek/</guid><description><![CDATA[<p>Program Creek<br>
-<a href="http://www.programcreek.com/" target="_blank" rel="noopener noreffer ">http://www.programcreek.com/</a><br>
-A place to submit articles</p>
-<p>Articles about:<br>
-Additional Categories<br>
-R<br>
-Research<br>
-Machine Learning<br>
-Simple Java<br>
-Java 8<br>
-Coding Interview<br>
-Java<br>
-Basics<br>
-Object-oriented Features<br>
-Collection &amp; Generics<br>
-Thread, Concurrency, and Synchronization<br>
-File I/O<br>
-Database<br>
-Advanced Topics<br>
-DP Stories<br>
-Java Examples<br>
-Frameworks<br>
-Struts 2<br>
-GWT(Google Web Toolkit)<br>
-Spring<br>
-Eclipse<br>
-RCP<br>
-JDT<br>
-Python Examples</p>
-<hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/3465d5af2132f0d924c705aacdcebaac20643c68" target="_blank" rel="noopener noreffer "><code>3465d5a</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<a href="https://github.com/kbilsted/StatePrinter" target="_blank" rel="noopener noreffer ">https://github.com/kbilsted/StatePrinter</a></p>]]></description></item></channel></rss>

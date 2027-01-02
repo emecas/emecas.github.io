@@ -65,7 +65,15 @@
 </g></svg>
 <figcaption>The path of one note, from the moment I pick it to the blog.</figcaption>
 </figure>
-<p>In November I <a href="/posts/2026-11-22-measuring-and-improving-the-quality-of-my-notes/" rel="">graded every note on this blog</a> with five simple checks and ended with a plan: find the notes that fail, and improve them one by one. There were about fourteen hundred notes, the oldest from 2013. Many were a title and a link I had saved in a hurry.</p>]]></description></item><item><title>Measuring and improving the quality of my notes</title><link>https://blog.emecas.net/posts/2026-11-22-measuring-and-improving-the-quality-of-my-notes/</link><pubDate>Sun, 22 Nov 2026 20:31:20 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-22-measuring-and-improving-the-quality-of-my-notes/</guid><description>&lt;p>This blog started as a text file. For more than ten years I kept short notes in one file, &lt;code>Index.txt&lt;/code>,
+<p>In November I <a href="/posts/2026-11-22-measuring-and-improving-the-quality-of-my-notes/" rel="">graded every note on this blog</a> with five simple checks and ended with a plan: find the notes that fail, and improve them one by one. There were about fourteen hundred notes, the oldest from 2013. Many were a title and a link I had saved in a hurry.</p>]]></description></item><item><title>ward-ai</title><link>https://blog.emecas.net/posts/2026-12-19-ward-ai/</link><pubDate>Sat, 19 Dec 2026 20:53:15 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-19-ward-ai/</guid><description><![CDATA[<p>ward-ai</p>
+<p><a class="note-image note-image-logo" href="https://ricardorb.github.io/ward-ai/" title="https://ricardorb.github.io/ward-ai/"></a></p>
+<p>ward-ai</p>
+<p><a href="https://github.com/RicardoRB/ward-ai" target="_blank" rel="noopener noreffer ">https://github.com/RicardoRB/ward-ai</a></p>
+<p>The quality gate for Al coding agents. Your agent says it&rsquo;s done; Ward checks every edit against your tests, linters and architecture rules, and the agent fixes what fails.</p>
+<p>Issue #228 in emecas/commitit, open, opened on 2026-12-19.<br>
+<a href="https://github.com/emecas/commitit/issues/228" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/228</a></p>
+<hr>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/228" target="_blank" rel="noopener noreffer ">#228</a> in emecas/commitit, opened on 2026-12-19.</em></p>]]></description></item><item><title>Measuring and improving the quality of my notes</title><link>https://blog.emecas.net/posts/2026-11-22-measuring-and-improving-the-quality-of-my-notes/</link><pubDate>Sun, 22 Nov 2026 20:31:20 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-22-measuring-and-improving-the-quality-of-my-notes/</guid><description>&lt;p>This blog started as a text file. For more than ten years I kept short notes in one file, &lt;code>Index.txt&lt;/code>,
 in a Git repository: a title, a link, sometimes a line or two about why it mattered. Later came notes
 from the repositories I star on GitHub, from issues I open as reminders, and from articles. Today
 there are 1,432 of them on this site, and more are coming: I have more than 20 other data sources still
@@ -105,22 +113,4 @@ A podcast all about software, team and quality</p>
 Welcome to Testing In The Pub!<br>
 Listen to Steve and Dan talk about topics of interest, and sometimes interview leading members of the software community too.<br>
 You can subscribe via RSS or iTunes, or stream or download directly from this site. You can also find us on YouTube.<br>
-We appreciate your comments so please let us know what sort of topics you&rsquo;d like to hear about.</p>]]></description></item><item><title>Don't Measure Unit Test Code Coverage</title><link>https://blog.emecas.net/posts/2019-02-02-don-t-measure-unit-test-code-coverage/</link><pubDate>Sat, 02 Feb 2019 14:53:12 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2019-02-02-don-t-measure-unit-test-code-coverage/</guid><description><![CDATA[<p>Don&rsquo;t Measure Unit Test Code Coverage<br>
-By James Shore<br>
-01 Feb, 2019<br>
-<a href="https://www.jamesshore.com/v2/blog/2019/dont-measure-unit-test-code-coverage" target="_blank" rel="noopener noreffer ">https://www.jamesshore.com/v2/blog/2019/dont-measure-unit-test-code-coverage</a></p>
-<blockquote>
-<p>If you&rsquo;re using test-driven development, don&rsquo;t measure unit test code coverage. It&rsquo;s worse than a useless statistic; it will actively lead you astray.</p>
-</blockquote>
-<p>What should you do instead? That depends on what you want to accomplish.</p>
-<ul>
-<li>To improve code and test practices: perform root-cause analysis of escaped defects, then improve your design and process to prevent that sort of defect from happening again</li>
-<li>To improve programmer code quality: teach testing skills, speed up the test loop, refactor more, use evolutionary design, and try pairing or mobbing</li>
-<li>To improve test discipline: use coaching and discipline-enhancing practices such as pairing or mobbing</li>
-<li>To add tests to legacy code: nurture a habit of adding tests as part of working on any code</li>
-<li>To improve requirements code quality: involve customer representatives early in the process</li>
-<li>To improve non-functional quality: use a mix of real-world monitoring, fail-fast code, and specialized testbeds</li>
-<li>(TDD reflexion) Here&rsquo;s the thing about TDD: any code you want to cover is ipso facto covered. If you&rsquo;re still getting defects, something else is wrong.</li>
-</ul>
-<hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/659e7c7d2383a4d347fc8f85f12272e48ffbaadc" target="_blank" rel="noopener noreffer "><code>659e7c7</code></a> in My-Notes, improved in <a href="https://github.com/emecas/My-Notes/commit/6cc6d0e312c3631b64e5bc52a4393e9a60787946" target="_blank" rel="noopener noreffer "><code>6cc6d0e</code></a> (2026-11-23).</em></p>]]></description></item></channel></rss>
+We appreciate your comments so please let us know what sort of topics you&rsquo;d like to hear about.</p>]]></description></item></channel></rss>

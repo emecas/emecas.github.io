@@ -1,4 +1,11 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Databases - Category - My Notes</title><link>https://blog.emecas.net/categories/databases/</link><description>Databases - Category - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 16 Dec 2026 00:00:00 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/categories/databases/" rel="self" type="application/rss+xml"/><item><title>One clock for every coding agent</title><link>https://blog.emecas.net/posts/2026-12-16-one-clock-for-every-coding-agent/</link><pubDate>Wed, 16 Dec 2026 00:00:00 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-16-one-clock-for-every-coding-agent/</guid><description><![CDATA[<style>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Databases - Category - My Notes</title><link>https://blog.emecas.net/categories/databases/</link><description>Databases - Category - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 30 Dec 2026 20:17:43 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/categories/databases/" rel="self" type="application/rss+xml"/><item><title>Kestrel: native desktop client for databases, queues, and infrastructure</title><link>https://blog.emecas.net/posts/2026-12-30-kestrel-native-desktop-client-for-databases-queues-and-infra/</link><pubDate>Wed, 30 Dec 2026 20:17:43 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-30-kestrel-native-desktop-client-for-databases-queues-and-infra/</guid><description><![CDATA[<p>Kestrel: native desktop client for databases, queues, and infrastructure<br>
+<a href="https://usekestrel.dev/" target="_blank" rel="noopener noreffer ">https://usekestrel.dev/</a></p>
+<p>Databases, queues, and clusters in one native app.</p>
+<p>PostgreSQL, SQL Server, MongoDB, Redis, RabbitMQ, Kubernetes, MinIO, and Jenkins in one open source Rust client.</p>
+<p>Issue #229 in emecas/commitit, open, opened on 2026-12-30.<br>
+<a href="https://github.com/emecas/commitit/issues/229" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/229</a></p>
+<hr>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/229" target="_blank" rel="noopener noreffer ">#229</a> in emecas/commitit, opened on 2026-12-30.</em></p>]]></description></item><item><title>One clock for every coding agent</title><link>https://blog.emecas.net/posts/2026-12-16-one-clock-for-every-coding-agent/</link><pubDate>Wed, 16 Dec 2026 00:00:00 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-16-one-clock-for-every-coding-agent/</guid><description><![CDATA[<style>
 .single .content .lean2{--ink:currentColor;--muted:#4d5c56;--rule:#dfe6e2}
 [theme=dark] .single .content .lean2{--muted:#a3b2ab;--rule:#2c3d37}
 [theme=dark] .single .content .lean2 {color-scheme:dark}
@@ -235,10 +242,4 @@ From SATHP</p>
 <p>Issue #185 in emecas/commitit, open, opened on 2024-10-30.<br>
 <a href="https://github.com/emecas/commitit/issues/185" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/185</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/185" target="_blank" rel="noopener noreffer ">#185</a> in emecas/commitit, opened on 2024-10-30.</em></p>]]></description></item><item><title>utPLSQL/utPLSQL</title><link>https://blog.emecas.net/posts/2024-04-04-utplsql-utplsql/</link><pubDate>Thu, 04 Apr 2024 16:13:09 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2024-04-04-utplsql-utplsql/</guid><description><![CDATA[<p>utPLSQL/utPLSQL</p>
-<p><a class="note-image note-image-logo" href="https://www.utplsql.org/" title="https://www.utplsql.org/"></a></p>
-<p>Testing Framework for PL/SQL</p>
-<p>utPLSQL tests Oracle PL/SQL and SQL in the style of JUnit and RSpec: tests are packages marked with annotations, with matchers for comparing data, code coverage, and reports for SonarQube, Jenkins and TeamCity; a command-line client runs them without an Oracle client or IDE (its README).</p>
-<p>PLSQL repository by utPLSQL, created in 2016, with 623 stars and 190 forks. License: Apache-2.0. Starred on 2024-04-04.<br>
-Homepage: <a href="https://www.utplsql.org/" target="_blank" rel="noopener noreffer ">https://www.utplsql.org/</a><br>
-<a href="https://github.com/utPLSQL/utPLSQL" target="_blank" rel="noopener noreffer ">https://github.com/utPLSQL/utPLSQL</a></p>]]></description></item></channel></rss>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/185" target="_blank" rel="noopener noreffer ">#185</a> in emecas/commitit, opened on 2024-10-30.</em></p>]]></description></item></channel></rss>

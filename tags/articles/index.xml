@@ -1,4 +1,7 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Articles - Tag - My Notes</title><link>https://blog.emecas.net/tags/articles/</link><description>Articles - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Mon, 21 Dec 2026 12:11:02 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/articles/" rel="self" type="application/rss+xml"/><item><title>Chalarangelo/30-seconds-of-code</title><link>https://blog.emecas.net/posts/2026-12-21-chalarangelo-30-seconds-of-code/</link><pubDate>Mon, 21 Dec 2026 12:11:02 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-21-chalarangelo-30-seconds-of-code/</guid><description><![CDATA[<p>Chalarangelo/30-seconds-of-code</p>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Articles - Tag - My Notes</title><link>https://blog.emecas.net/tags/articles/</link><description>Articles - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 30 Dec 2026 19:44:38 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/articles/" rel="self" type="application/rss+xml"/><item><title>joho/awesome-code-review</title><link>https://blog.emecas.net/posts/2026-12-30-joho-awesome-code-review/</link><pubDate>Wed, 30 Dec 2026 19:44:38 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-30-joho-awesome-code-review/</guid><description><![CDATA[<p>joho/awesome-code-review</p>
+<p><a class="note-image note-image-logo" href="https://github.com/joho/awesome-code-review" title="https://github.com/joho/awesome-code-review"></a></p>
+<p>An &ldquo;Awesome&rdquo; list of code review resources - articles, papers, tools, etc</p>
+<p>Each entry comes with a line on what it says or does. The papers go from a 1997 experiment on code inspections to studies of how Google and Microsoft review code; the articles, books and talks are as much about people as about process: giving feedback kindly, building a review culture, keeping changes small. The tools include Gerrit, Review Board and services that work on GitHub pull requests (its README).</p>]]></description></item><item><title>Chalarangelo/30-seconds-of-code</title><link>https://blog.emecas.net/posts/2026-12-21-chalarangelo-30-seconds-of-code/</link><pubDate>Mon, 21 Dec 2026 12:11:02 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-21-chalarangelo-30-seconds-of-code/</guid><description><![CDATA[<p>Chalarangelo/30-seconds-of-code</p>
 <p><a class="note-image note-image-logo" href="https://30secondsofcode.org/" title="https://30secondsofcode.org/"></a></p>
 <p>Coding articles to level up your development skills</p>
 <p>Short articles on JavaScript, CSS, HTML, React, Python and Git, each with code snippets, an explanation and examples, grouped in collections and searchable on the website. Angelos Chalaris maintains it; it takes problem reports but no new content from contributors (its README and the repository).</p>
@@ -75,34 +78,4 @@ Makes a great reference</p>
 <a href="http://blog.testproject.io/" target="_blank" rel="noopener noreffer ">http://blog.testproject.io/</a><br>
 TestProject’s blog is about providing you everything you need to know about test automation. We created this helpful platform in order to share interesting yet informative articles for any test automation enthusiast. Starting today, you can stay updated with news and latest trends, researches and best practice magazine articles on JavaScript, Selenium, Appium, unit testing, API, mobile testing etc.</p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/261889cf4e953a6fc45bda68112831079f98e47f" target="_blank" rel="noopener noreffer "><code>261889c</code></a> in My-Notes.</em></p>]]></description></item><item><title>Program Creek</title><link>https://blog.emecas.net/posts/2017-02-09-program-creek/</link><pubDate>Thu, 09 Feb 2017 15:42:07 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2017-02-09-program-creek/</guid><description><![CDATA[<p>Program Creek<br>
-<a href="http://www.programcreek.com/" target="_blank" rel="noopener noreffer ">http://www.programcreek.com/</a><br>
-A place to submit articles</p>
-<p>Articles about:<br>
-Additional Categories<br>
-R<br>
-Research<br>
-Machine Learning<br>
-Simple Java<br>
-Java 8<br>
-Coding Interview<br>
-Java<br>
-Basics<br>
-Object-oriented Features<br>
-Collection &amp; Generics<br>
-Thread, Concurrency, and Synchronization<br>
-File I/O<br>
-Database<br>
-Advanced Topics<br>
-DP Stories<br>
-Java Examples<br>
-Frameworks<br>
-Struts 2<br>
-GWT(Google Web Toolkit)<br>
-Spring<br>
-Eclipse<br>
-RCP<br>
-JDT<br>
-Python Examples</p>
-<hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/3465d5af2132f0d924c705aacdcebaac20643c68" target="_blank" rel="noopener noreffer "><code>3465d5a</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/261889cf4e953a6fc45bda68112831079f98e47f" target="_blank" rel="noopener noreffer "><code>261889c</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>

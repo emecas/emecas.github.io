@@ -1,4 +1,14 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Kubernetes - Tag - My Notes</title><link>https://blog.emecas.net/tags/kubernetes/</link><description>Kubernetes - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sun, 29 Nov 2026 11:49:01 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/tags/kubernetes/" rel="self" type="application/rss+xml"/><item><title>Local Kubernetes for development: Kind and Tilt</title><link>https://blog.emecas.net/posts/2026-11-29-local-kubernetes-for-development-kind-and-tilt/</link><pubDate>Sun, 29 Nov 2026 11:49:01 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-29-local-kubernetes-for-development-kind-and-tilt/</guid><description><![CDATA[<p>Two tools in my notes deal with the same problem from opposite ends: having Kubernetes on my own
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Kubernetes - Tag - My Notes</title><link>https://blog.emecas.net/tags/kubernetes/</link><description>Kubernetes - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 16 Dec 2026 14:51:28 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/kubernetes/" rel="self" type="application/rss+xml"/><item><title>A Governed Lakehouse on Kubernetes: Apache Hive, Iceberg, Polaris, Ozone (Kerberos + STS) and Ranger</title><link>https://blog.emecas.net/posts/2026-12-16-a-governed-lakehouse-on-kubernetes-apache-hive-iceberg-polar/</link><pubDate>Wed, 16 Dec 2026 14:51:28 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-16-a-governed-lakehouse-on-kubernetes-apache-hive-iceberg-polar/</guid><description><![CDATA[<p>A Governed Lakehouse on Kubernetes: Apache Hive, Iceberg, Polaris, Ozone (Kerberos + STS) and Ranger</p>
+<p><a class="note-image note-image-logo" href="https://medium.com/@ayushtkn/a-governed-lakehouse-on-kubernetes-apache-hive-iceberg-polaris-ozone-kerberos-sts-and-6866468e6881" title="https://medium.com/@ayushtkn/a-governed-lakehouse-on-kubernetes-apache-hive-iceberg-polaris-ozone-kerberos-sts-and-6866468e6881"></a></p>
+<p>Ref:<br>
+<a href="https://x.com/ApacheHive/status/2133196814618882170" target="_blank" rel="noopener noreffer ">https://x.com/ApacheHive/status/2133196814618882170</a><span class="embed embed-x">
+            <span class="embed-text">🚀 Build a Governed Lakehouse on Kubernetes! 🐝✨<br>Wiring  @ApacheHive, @ApacheIceberg, @ApachePolaris, @ApacheOzone, and @ApacheRanger with Vault &amp; KDC.<br><br>Dive into the hands-on guide:<br>👉 https://t.co/OrVS3gGiBr#Kubernetes #Lakehouse #BigData</span>
+            <span class="embed-meta">— Apache Hive (@ApacheHive) · December 16, 2026 · copied 2027-01-01</span>
+        </span></p>
+<p>Ref:<br>
+<a href="https://medium.com/@ayushtkn/a-governed-lakehouse-on-kubernetes-apache-hive-iceberg-polaris-ozone-kerberos-sts-and-6866468e6881" target="_blank" rel="noopener noreffer ">https://medium.com/@ayushtkn/a-governed-lakehouse-on-kubernetes-apache-hive-iceberg-polaris-ozone-kerberos-sts-and-6866468e6881</a></p>
+<p>Build a Governed Lakehouse on Kubernetes! 🐝✨<br>
+Wiring  @ApacheHive, @ApacheIceberg, @ApachePolaris, @ApacheOzone, and @ApacheRanger with Vault &amp; KDC.</p>]]></description></item><item><title>Local Kubernetes for development: Kind and Tilt</title><link>https://blog.emecas.net/posts/2026-11-29-local-kubernetes-for-development-kind-and-tilt/</link><pubDate>Sun, 29 Nov 2026 11:49:01 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-29-local-kubernetes-for-development-kind-and-tilt/</guid><description><![CDATA[<p>Two tools in my notes deal with the same problem from opposite ends: having Kubernetes on my own
 machine while I develop. Kind gives me the cluster. Tilt keeps my app running on a cluster while I
 change the code.</p>
 <h2 id="kind">Kind</h2>
@@ -68,10 +78,4 @@ machine learning, analytics and application data workloads.</p>
 <p>The defacto standard for Amazon S3 compatibility.</p>
 <p><a href="https://github.com/minio/minio" target="_blank" rel="noopener noreffer ">https://github.com/minio/minio</a></p>
 <hr>
-<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/83cd25f395f96a5f8678b05a1ececbbd4cd47e7d" target="_blank" rel="noopener noreffer "><code>83cd25f</code></a> in My-Notes.</em></p>]]></description></item><item><title>tilt</title><link>https://blog.emecas.net/posts/2020-03-24-tilt/</link><pubDate>Tue, 24 Mar 2020 19:08:24 -0400</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2020-03-24-tilt/</guid><description><![CDATA[<p>Tilt<br>
-<a href="https://tilt.dev/" target="_blank" rel="noopener noreffer ">https://tilt.dev/</a><br>
-Tilt Up and Get Stuff Done<br>
-Tilt manages local development instances for teams that deploy to Kubernetes.</p>
-<p>Transition easily from any setup<br>
-Tilt is super fast to set up for greenfield projects, but it really shines when your setup requires some “extra love”<br>
-(and even then it’s still pretty quick!) Any setup, any architecture, no matter how complex. Any engineer can run tilt up to see the app live instantly.</p>]]></description></item></channel></rss>
+<p><em>Source: commit <a href="https://github.com/emecas/My-Notes/commit/83cd25f395f96a5f8678b05a1ececbbd4cd47e7d" target="_blank" rel="noopener noreffer "><code>83cd25f</code></a> in My-Notes.</em></p>]]></description></item></channel></rss>

@@ -1,0 +1,9 @@
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Gate - Tag - My Notes</title><link>https://blog.emecas.net/tags/gate/</link><description>Gate - Tag - My Notes</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Sat, 19 Dec 2026 20:53:15 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/tags/gate/" rel="self" type="application/rss+xml"/><item><title>ward-ai</title><link>https://blog.emecas.net/posts/2026-12-19-ward-ai/</link><pubDate>Sat, 19 Dec 2026 20:53:15 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-19-ward-ai/</guid><description><![CDATA[<p>ward-ai</p>
+<p><a class="note-image note-image-logo" href="https://ricardorb.github.io/ward-ai/" title="https://ricardorb.github.io/ward-ai/"></a></p>
+<p>ward-ai</p>
+<p><a href="https://github.com/RicardoRB/ward-ai" target="_blank" rel="noopener noreffer ">https://github.com/RicardoRB/ward-ai</a></p>
+<p>The quality gate for Al coding agents. Your agent says it&rsquo;s done; Ward checks every edit against your tests, linters and architecture rules, and the agent fixes what fails.</p>
+<p>Issue #228 in emecas/commitit, open, opened on 2026-12-19.<br>
+<a href="https://github.com/emecas/commitit/issues/228" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/228</a></p>
+<hr>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/228" target="_blank" rel="noopener noreffer ">#228</a> in emecas/commitit, opened on 2026-12-19.</em></p>]]></description></item></channel></rss>

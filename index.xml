@@ -1,4 +1,20 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>My Notes</title><link>https://blog.emecas.net/</link><description>Personal notes and links, curated since 2013</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 30 Dec 2026 00:00:00 -0500</lastBuildDate><atom:link href="https://blog.emecas.net/index.xml" rel="self" type="application/rss+xml"/><item><title>Teaching three agents one standard: design trails beyond a single agent</title><link>https://blog.emecas.net/posts/2026-12-30-teaching-three-agents-one-standard-design-trails-beyond-a-si/</link><pubDate>Wed, 30 Dec 2026 00:00:00 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-30-teaching-three-agents-one-standard-design-trails-beyond-a-si/</guid><description><![CDATA[<style>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>My Notes</title><link>https://blog.emecas.net/</link><description>Personal notes and links, curated since 2013</description><generator>Hugo -- gohugo.io</generator><language>en</language><lastBuildDate>Wed, 30 Dec 2026 21:54:23 +0000</lastBuildDate><atom:link href="https://blog.emecas.net/index.xml" rel="self" type="application/rss+xml"/><item><title>specular-org/Specular</title><link>https://blog.emecas.net/posts/2026-12-30-specular-org-specular/</link><pubDate>Wed, 30 Dec 2026 21:54:23 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-30-specular-org-specular/</guid><description><![CDATA[<p>specular-org/Specular</p>
+<p><a class="note-image note-image-logo" href="https://specularhq.ai" title="https://specularhq.ai"></a></p>
+<p>Specular: An agentic tool for finding deep bugs in system code using TLA+</p>
+<p>Coding agents such as Claude Code or Codex read the code of a concurrent or distributed system and write TLA+ specs of it: models of the implementation and the properties that must always hold. Specular then model-checks the specs and reproduces the violations in the code itself; it can also run in CI, checking later changes incrementally. It was called Specula before, and it warns that model providers may block the step that replays bugs as a cybersecurity risk, so that step can be given to another model (its README).</p>]]></description></item><item><title>Kestrel: native desktop client for databases, queues, and infrastructure</title><link>https://blog.emecas.net/posts/2026-12-30-kestrel-native-desktop-client-for-databases-queues-and-infra/</link><pubDate>Wed, 30 Dec 2026 20:17:43 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-30-kestrel-native-desktop-client-for-databases-queues-and-infra/</guid><description><![CDATA[<p>Kestrel: native desktop client for databases, queues, and infrastructure<br>
+<a href="https://usekestrel.dev/" target="_blank" rel="noopener noreffer ">https://usekestrel.dev/</a></p>
+<p>Databases, queues, and clusters in one native app.</p>
+<p>PostgreSQL, SQL Server, MongoDB, Redis, RabbitMQ, Kubernetes, MinIO, and Jenkins in one open source Rust client.</p>
+<p>Issue #229 in emecas/commitit, open, opened on 2026-12-30.<br>
+<a href="https://github.com/emecas/commitit/issues/229" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/229</a></p>
+<hr>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/229" target="_blank" rel="noopener noreffer ">#229</a> in emecas/commitit, opened on 2026-12-30.</em></p>]]></description></item><item><title>sequester0/kestrel</title><link>https://blog.emecas.net/posts/2026-12-30-sequester0-kestrel/</link><pubDate>Wed, 30 Dec 2026 20:14:12 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-30-sequester0-kestrel/</guid><description><![CDATA[<p>sequester0/kestrel</p>
+<p><a class="note-image note-image-logo" href="https://usekestrel.dev" title="https://usekestrel.dev"></a></p>
+<p>Native Rust + GPUI desktop client for PostgreSQL, SQL Server, MongoDB, Redis, RabbitMQ, Kubernetes, MinIO, and Jenkins.</p>
+<p>It also connects to MySQL, MariaDB and, for reading only, Elasticsearch. Besides running queries, you can follow foreign keys and draw ER diagrams, peek at queued messages, read live pod and build logs, and open a terminal set to a Kubernetes cluster; passwords stay in the system&rsquo;s keyring, there is a read-only mode, and writes to production ask for confirmation. It runs on Windows, macOS and Linux, imports connections from DataGrip and DBeaver, and has a demo mode with sample data (its README).</p>]]></description></item><item><title>joho/awesome-code-review</title><link>https://blog.emecas.net/posts/2026-12-30-joho-awesome-code-review/</link><pubDate>Wed, 30 Dec 2026 19:44:38 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-30-joho-awesome-code-review/</guid><description><![CDATA[<p>joho/awesome-code-review</p>
+<p><a class="note-image note-image-logo" href="https://github.com/joho/awesome-code-review" title="https://github.com/joho/awesome-code-review"></a></p>
+<p>An &ldquo;Awesome&rdquo; list of code review resources - articles, papers, tools, etc</p>
+<p>Each entry comes with a line on what it says or does. The papers go from a 1997 experiment on code inspections to studies of how Google and Microsoft review code; the articles, books and talks are as much about people as about process: giving feedback kindly, building a review culture, keeping changes small. The tools include Gerrit, Review Board and services that work on GitHub pull requests (its README).</p>]]></description></item><item><title>Teaching three agents one standard: design trails beyond a single agent</title><link>https://blog.emecas.net/posts/2026-12-30-teaching-three-agents-one-standard-design-trails-beyond-a-si/</link><pubDate>Wed, 30 Dec 2026 00:00:00 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-30-teaching-three-agents-one-standard-design-trails-beyond-a-si/</guid><description><![CDATA[<style>
 .single .content .lean3{--ink:currentColor;--muted:#4d5c56;--rule:#dfe6e2;--mark:#00463c}
 [theme=dark] .single .content .lean3{--muted:#a3b2ab;--rule:#2c3d37;--mark:#9fd8b4}
 [theme=dark] .single .content .lean3 {color-scheme:dark}
@@ -219,148 +235,4 @@
 <p>The omp command is a fork of Pi, Mario Zechner&rsquo;s coding agent, with much more built in: it renames code through language servers, steps through programs in a real debugger, runs Python and JavaScript, drives a browser, and splits work among subagents. A second model can review every turn, and a live session can be shared by link. It runs on macOS, Linux and Windows, with more than 60 model providers, and also inside the Zed editor (its README).</p>]]></description></item><item><title>capcom6/android-sms-gateway</title><link>https://blog.emecas.net/posts/2026-12-24-capcom6-android-sms-gateway/</link><pubDate>Thu, 24 Dec 2026 07:53:51 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-24-capcom6-android-sms-gateway/</guid><description><![CDATA[<p>capcom6/android-sms-gateway</p>
 <p><a class="note-image note-image-logo" href="https://docs.sms-gate.app" title="https://docs.sms-gate.app"></a></p>
 <p>The SMS Gateway for Android™ app enables sending and receiving SMS messages through an API that can be accessed directly on the device or via a cloud server when direct device access is not possible.</p>
-<p>An Android phone (6.0 or later) becomes the gateway: programs send SMS and MMS through it, follow each message&rsquo;s status, and get a webhook when one arrives. Messages can be scheduled, limited in rate, end-to-end encrypted and spread over several phones, and the server can be your own; using the phone directly needs no account. It suits login codes, reminders and notifications, but its author advises against bulk sending, which mobile operators may restrict (its README).</p>]]></description></item><item><title>LadybirdBrowser/ladybird</title><link>https://blog.emecas.net/posts/2026-12-24-ladybirdbrowser-ladybird/</link><pubDate>Thu, 24 Dec 2026 04:52:25 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-24-ladybirdbrowser-ladybird/</guid><description><![CDATA[<p>LadybirdBrowser/ladybird</p>
-<p><a class="note-image note-image-logo" href="https://ladybird.org" title="https://ladybird.org"></a></p>
-<p>Truly independent web browser</p>
-<p>Ladybird has its own new engine, based on web standards, with LibWeb to render pages and LibJS to run JavaScript; each site runs in its own sandboxed process, apart from networking and image decoding. It runs on Linux, macOS and Windows (with WSL2), with downloads for the first two. It is alpha software: some websites don&rsquo;t work and it sometimes crashes (its README). Many of its libraries come from SerenityOS, another star: <a href="https://github.com/SerenityOS/serenity" target="_blank" rel="noopener noreffer ">https://github.com/SerenityOS/serenity</a> <a class="star-note-link" href="/posts/2020-03-16-serenityos-serenity/" title="SerenityOS/serenity: my star note">★&nbsp;star&nbsp;note</a>.</p>]]></description></item><item><title>cuthbertLab/music21</title><link>https://blog.emecas.net/posts/2026-12-23-cuthbertlab-music21/</link><pubDate>Wed, 23 Dec 2026 23:30:25 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-23-cuthbertlab-music21/</guid><description><![CDATA[<p>cuthbertLab/music21</p>
-<p>music21: a Toolkit for Computer-Aided Musical Analysis and Computational Musicology</p>
-<p>With a few lines of Python you can write a melody, see it as notation, hear it as MIDI, plot which pitches a piece uses, or search a set of scores for a pattern such as every Bach chorale in 3/4. It comes with a corpus of thousands of pieces, all the Bach chorales among them, and is also used to teach music theory and to compose. Michael Scott Asato Cuthbert created it, and the 21 comes from MIT, where it was developed and music courses carry that number (its README and documentation).</p>]]></description></item><item><title>open-metadata/OpenMetadata</title><link>https://blog.emecas.net/posts/2026-12-23-open-metadata-openmetadata/</link><pubDate>Wed, 23 Dec 2026 13:27:41 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-23-open-metadata-openmetadata/</guid><description><![CDATA[<p>open-metadata/OpenMetadata</p>
-<p><a class="note-image note-image-logo" href="https://open-metadata.org" title="https://open-metadata.org"></a></p>
-<p>The Open Context Layer for Data and AI , OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents.</p>
-<p>It is a data catalog: more than 150 connectors collect metadata from warehouses, dashboards, pipelines and other systems into one graph that shows what data exists, what it means, who owns it, where it comes from, down to the column, and whether it passes its quality tests. People search it by keyword or by meaning, and AI assistants read and update it through its MCP server. It can be tried in an online sandbox; Collate is the managed version (its README).</p>]]></description></item><item><title>Design trails: how each design came about, step by step</title><link>https://blog.emecas.net/posts/2026-12-23-design-trails-how-each-design-came-about-step-by-step/</link><pubDate>Wed, 23 Dec 2026 00:00:00 -0500</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-23-design-trails-how-each-design-came-about-step-by-step/</guid><description><![CDATA[<style>
-.single .content .lean3{--ink:currentColor;--muted:#4d5c56;--rule:#dfe6e2;--mark:#00463c}
-[theme=dark] .single .content .lean3{--muted:#a3b2ab;--rule:#2c3d37;--mark:#9fd8b4}
-[theme=dark] .single .content .lean3 {color-scheme:dark}
-.single .content .lean3 *{box-sizing:border-box;min-width:0}
-.single .content .lean3 figure{margin:0}
-.single .content .lean3 .tl{list-style:none;margin:0;padding:0;position:relative;max-width:860px}
-.single .content .lean3 .tl::before{content:"";position:absolute;left:62px;top:8px;bottom:8px;border-left:2px solid rgba(255,255,255,.25)}
-.single .content .lean3 .tl li{display:grid;grid-template-columns:48px 28px minmax(0,1fr);align-items:start;padding:7px 0}
-.single .content .lean3 .tl time{font:500 14px/1.5 ui-monospace,Menlo,Consolas,monospace;color:var(--lime)}
-.single .content .lean3 .tl .dot{width:12px;height:12px;border-radius:50%;margin:5px 0 0 9px;box-shadow:0 0 0 3px var(--field)}
-.single .content .lean3 .tl .k{display:inline-block;font:600 11px/1 Inter,sans-serif;letter-spacing:.03em;border:1px solid currentColor;border-radius:4px;padding:3px 6px;margin-right:8px;vertical-align:2px}
-.single .content .lean3 .tl p{margin:0;font-size:16px;line-height:1.45}
-.single .content .lean3 .q{color:#c9c4ff}
-.single .content .lean3 .e{color:#7fe0d2}
-.single .content .lean3 .pr{color:#ffcf7a}
-.single .content .lean3 .d{color:#9cc8ff}
-.single .content .lean3 .b{color:#b6e8a0}
-.single .content .lean3 .q.dot{background:#c9c4ff}
-.single .content .lean3 .e.dot{background:#7fe0d2}
-.single .content .lean3 .pr.dot{background:#ffcf7a}
-.single .content .lean3 .d.dot{background:#9cc8ff}
-.single .content .lean3 .b.dot{background:#b6e8a0}
-@media(max-width:600px){.single .content .lean3 .krow{grid-template-columns:minmax(0,9em) minmax(0,1fr) 3em}.single .content .lean3 .tl li{grid-template-columns:44px 24px minmax(0,1fr)}.single .content .lean3 .tl::before{left:53px}.single .content .lean3 .tl .dot{margin-left:6px}.single .content .lean3 .tl p{font-size:15px}}
-.single .content .lean3 .next{margin:0 0 1.4em;padding-left:1.3em}
-.single .content .lean3 .next li{margin:0 0 .8em;padding-left:.2em}
-.single .content .lean3 .next li::marker{font-weight:700;color:var(--mark)}
-.single .content .lean3 .nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:12px;margin:4px 0 1.4em}
-.single .content .lean3 .num{border-top:2px solid var(--ink);padding-top:8px}
-.single .content .lean3 .num b{display:block;font:700 26px/1.1 "Inter Tight",Inter,sans-serif;white-space:nowrap}
-.single .content .lean3 .num span{font-size:13px;color:var(--muted)}
-.single .content .lean3 .bml{border:1px solid rgba(127,140,135,.4);border-radius:12px;padding:16px 18px 14px;margin:8px 0 1.8em;background:rgba(0,70,60,.04)}
-.single .content .lean3 .bml h3{font:700 17px/1.3 "Inter Tight",Inter,sans-serif;margin:0 0 12px}
-.single .content .lean3 .bml ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;list-style:none;padding:0;margin:0 0 12px}
-.single .content .lean3 .bml li{border-top:3px solid #00463c;padding-top:8px;font-size:14.5px;line-height:1.45}
-.single .content .lean3 .bml li:nth-child(2){border-top-color:#1f8a7a}
-.single .content .lean3 .bml li:nth-child(3){border-top-color:#ff6f59}
-.single .content .lean3 .bml li b{display:block;font:700 13px/1.3 Inter,sans-serif;letter-spacing:.02em;margin-bottom:4px}
-.single .content .lean3 .bml li time{font:500 12px/1 ui-monospace,Menlo,Consolas,monospace;color:var(--muted);margin-left:6px;font-weight:400}
-.single .content .lean3 .bml .cost{font-size:13.5px;color:var(--muted);margin:0;border-top:1px dashed rgba(127,140,135,.45);padding-top:8px}
-.single .content .lean3 .bml .cost b{color:var(--ink);font-variant-numeric:tabular-nums}
-@media(max-width:600px){.single .content .lean3 .bml ol{grid-template-columns:minmax(0,1fr)}}
-.single .content .lean3 .waffle{display:grid;grid-template-rows:repeat(5,auto);grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:3px;margin:10px 0 12px}
-.single .content .lean3 .waffle i{display:block;aspect-ratio:1;border-radius:3px}
-.single .content .lean3 .fam{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:8px 18px;margin:0 0 1.4em;padding:0;list-style:none}
-.single .content .lean3 .fam li{display:grid;grid-template-columns:14px minmax(0,1fr) auto;gap:8px;align-items:baseline;font-size:14px;border-bottom:1px solid rgba(127,140,135,.25);padding-bottom:6px}
-.single .content .lean3 .fam i{width:12px;height:12px;border-radius:3px;align-self:center}
-.single .content .lean3 .fam b{font-variant-numeric:tabular-nums;font-weight:600}
-.single .content .lean3 .fam small{display:block;color:var(--muted);font-size:12px}
-.single .content .lean3 .c-ship{background:#3c8f3c}
-.single .content .lean3 .c-evi{background:#1f8a7a}
-.single .content .lean3 .c-bug{background:#d0453a}
-.single .content .lean3 .c-dec{background:#2c5d8a}
-.single .content .lean3 .c-think{background:#6b63c4}
-.single .content .lean3 .c-fb{background:#c2457a}
-.single .content .lean3 .c-try{background:#c08a2b}
-.single .content .lean3 .burst{margin:14px 0 1.6em}
-.single .content .lean3 .burst .row{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:4px 14px;align-items:center;margin:0 0 10px}
-.single .content .lean3 .burst .who{font-size:14px;line-height:1.3}
-.single .content .lean3 .burst .who b{display:block;font:600 14px/1.25 "Inter Tight",Inter,sans-serif}
-.single .content .lean3 .burst .who span{color:var(--muted);font-size:12.5px}
-.single .content .lean3 .burst .track{position:relative;height:26px;border-left:1px dashed rgba(127,140,135,.45);border-right:1px dashed rgba(127,140,135,.45)}
-.single .content .lean3 .burst .piece{position:absolute;top:0;bottom:0;border-radius:5px;color:#fff;font:600 12.5px/26px Inter,sans-serif;padding:0 7px;white-space:nowrap}
-.single .content .lean3 .burst .grew{position:absolute;top:4px;bottom:4px;border-radius:0 5px 5px 0;opacity:.35}
-.single .content .lean3 .burst .grewlbl{position:absolute;top:0;font:500 12px/26px Inter,sans-serif;color:var(--muted);white-space:nowrap;padding-left:6px}
-.single .content .lean3 .burst .whole .piece{background:#14201c}
-.single .content .lean3 .burst .gap{height:1px;margin:2px 0 12px;background:rgba(127,140,135,.3)}
-.single .content .lean3 .burst .note{font-size:12.5px;color:var(--muted);margin:2px 0 0}
-@media(max-width:600px){.single .content .lean3 .waffle{grid-template-rows:repeat(10,auto)}.single .content .lean3 .burst .row{grid-template-columns:minmax(0,1fr);margin-bottom:12px}}
-.single .content .lean3 .fb{margin:22px 0 8px}
-.single .content .lean3 .fb .r{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 5.5em;gap:12px;align-items:center;margin:0 0 12px}
-.single .content .lean3 .fb .r b{font-size:15px;font-weight:600;line-height:1.3}
-.single .content .lean3 .fb .r small{display:block;font-size:13px;font-weight:400;color:#4d5c56}
-.single .content .lean3 .fb .t{position:relative;height:18px;background:#eef3f1;border-radius:3px}
-.single .content .lean3 .fb .t i{position:absolute;top:0;bottom:0;border-radius:3px}
-.single .content .lean3 .fb .v{font:600 15px/1 Inter,sans-serif;text-align:right}
-.single .content .lean3 .fb .ax{margin:-4px 0 0}
-.single .content .lean3 .fb .sc{display:flex;justify-content:space-between;font-size:12px;color:#4d5c56}
-.single .content .lean3 .fb{margin-bottom:24px}
-@media(max-width:600px){.single .content .lean3 .fb .r{grid-template-columns:minmax(0,1fr) 4.5em}.single .content .lean3 .fb .r b{grid-column:1/-1}.single .content .lean3 .fb .ax>span:first-child{display:none}}
-.single .content .lean3 .fbx{width:100%;border-collapse:collapse;font-size:15px;line-height:1.45;margin:4px 0 26px}
-.single .content .lean3 .fbx th,.single .content .lean3 .fbx td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid #dfe6e2}
-.single .content .lean3 .fbx thead th{font:600 13px/1.3 Inter,sans-serif;color:#4d5c56}
-.single .content .lean3 .fbx tbody th{font-weight:600;white-space:nowrap}
-.single .content .lean3 .fbx tbody th small{display:block;font-weight:400;color:#4d5c56}
-.single .content .lean3 .fbx ul{margin:0;padding-left:1.1em}
-.single .content .lean3 .fbx li{margin:0 0 6px}
-@media(max-width:600px){.single .content .lean3 .fbx,.single .content .lean3 .fbx tbody,.single .content .lean3 .fbx tr,.single .content .lean3 .fbx td,.single .content .lean3 .fbx th{display:block}.single .content .lean3 .fbx thead{display:none}.single .content .lean3 .fbx td{padding-top:4px}.single .content .lean3 .fbx td::before{display:block;font:600 12px/1.3 Inter,sans-serif;color:#4d5c56;margin-bottom:4px}.single .content .lean3 .fbx td:nth-of-type(1)::before{content:"From the records"}.single .content .lean3 .fbx td:nth-of-type(2)::before{content:"Added by the chat (three of them)"}}
-.single .content figure.lean3,.single .content .lean3 figure{text-align:left;margin:6px 0 1.6em}
-.single .content .lean3 figcaption{color:var(--muted);font-size:13px;margin-top:8px;text-align:left}
-.single .content .lean3 table{display:table;width:100%;overflow:visible;background:none;border:0}
-.single .content .lean3 thead,.single .content .lean3 th,.single .content .lean3 td,.single .content .lean3 tr{background:none;border-left:0;border-right:0;border-top:0}
-.single .content .lean3 pre.term{margin:0}
-.single .content .lean3 .bml .bml-title{font-weight:700;font-size:17px;line-height:1.3;margin:0 0 12px}
-[theme=dark] .single .content .lean3 table,[theme=dark] .single .content .lean3 thead,[theme=dark] .single .content .lean3 th,[theme=dark] .single .content .lean3 td,[theme=dark] .single .content .lean3 tr{background:none}
-[theme=dark] .single .content .lean3 .card{background:#111d19}
-[theme=dark] .single .content .lean3 .bml li:first-child{border-top-color:#9fd8b4}
-[theme=dark] .single .content .lean3 .cmp .grp th,[theme=dark] .single .content .lean3 .next li::marker{color:#9fd8b4}
-[theme=dark] .single .content .lean3 .reqs svg rect[fill="#00463c"]{fill:#2f8f7a}
-[theme=dark] .single .content .lean3 .fb .t{background:#1d2b26}
-[theme=dark] .single .content .lean3 .fb .r small,[theme=dark] .single .content .lean3 .fb .sc,[theme=dark] .single .content .lean3 .fbx thead th,[theme=dark] .single .content .lean3 .fbx tbody th small,[theme=dark] .single .content .lean3 .fbx td::before{color:#a3b2ab}
-[theme=dark] .single .content .lean3 .fbx th,[theme=dark] .single .content .lean3 .fbx td{border-bottom-color:#2c3d37}
-[theme=dark] .single .content .lean3 .burst .whole .piece{background:#3a4a44}
-.single .content .lean3 .num{border-top-color:currentColor}
-[theme=dark] .single .content .lean3 [style*="background:#00463c"]{background:#2f8f7a!important}
-.single .content figure.lean3.hdrB{text-align:left;margin:0 0 1.6em;--muted:#4d5c56;--rule:#dfe6e2;--mark:#00463c;--box:#00463c;--boxInk:#ffffff}
-[theme=dark] .single .content figure.lean3.hdrB{--muted:#a3b2ab;--rule:#2c3d37;--mark:#9fd8b4;--box:#9fd8b4;--boxInk:#0d1613}
-.single .content .lean3.hdrB .top{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;align-items:end;margin-bottom:24px}
-.single .content .lean3.hdrB .big{display:block;font-weight:700;font-size:64px;line-height:.95;letter-spacing:-.02em;color:var(--mark);margin-bottom:6px}
-.single .content .lean3.hdrB .bigsub{font-size:14px;line-height:1.4;color:var(--muted)}
-.single .content .lean3.hdrB .dek{font-size:1.1em;line-height:1.5;margin:0}
-.single .content .lean3.hdrB figcaption{font-size:13px;line-height:1.5;color:var(--muted);border-top:1px solid var(--rule);padding-top:10px;margin-top:14px;text-align:left}
-@media(max-width:600px){.single .content .lean3.hdrB .top{grid-template-columns:minmax(0,1fr);gap:12px}.single .content .lean3.hdrB .big{font-size:48px}}
-.single .content .lean3.hdrB .tl::before{border-left-color:var(--rule)}
-.single .content .lean3.hdrB .tl time{color:var(--muted)}
-.single .content .lean3.hdrB .tl p{color:inherit}
-.single .content .lean3.hdrB .tl .dot{box-shadow:0 0 0 3px #ffffff;position:relative}
-[theme=dark] .single .content .lean3.hdrB .tl .dot{box-shadow:0 0 0 3px #292a2d}
-.single .content .lean3.hdrB .q{color:#5b4fc4}.single .content .lean3.hdrB .e{color:#1f7a6c}.single .content .lean3.hdrB .pr{color:#9a6a08}.single .content .lean3.hdrB .d{color:#2c5d8a}.single .content .lean3.hdrB .b{color:#3c7f2c}
-.single .content .lean3.hdrB .q.dot{background:#5b4fc4}.single .content .lean3.hdrB .e.dot{background:#1f7a6c}.single .content .lean3.hdrB .pr.dot{background:#9a6a08}.single .content .lean3.hdrB .d.dot{background:#2c5d8a}.single .content .lean3.hdrB .b.dot{background:#3c7f2c}
-[theme=dark] .single .content .lean3.hdrB .q{color:#c9c4ff}[theme=dark] .single .content .lean3.hdrB .e{color:#7fe0d2}[theme=dark] .single .content .lean3.hdrB .pr{color:#ffcf7a}[theme=dark] .single .content .lean3.hdrB .d{color:#9cc8ff}[theme=dark] .single .content .lean3.hdrB .b{color:#b6e8a0}
-[theme=dark] .single .content .lean3.hdrB .q.dot{background:#c9c4ff}[theme=dark] .single .content .lean3.hdrB .e.dot{background:#7fe0d2}[theme=dark] .single .content .lean3.hdrB .pr.dot{background:#ffcf7a}[theme=dark] .single .content .lean3.hdrB .d.dot{background:#9cc8ff}[theme=dark] .single .content .lean3.hdrB .b.dot{background:#b6e8a0}
-</style>
-<p class="series-line"><b class="series-name"><a href="/series/lean-with-ai-coding-agents/">Lean with AI coding agents</a></b> · part 3: <b class="series-this">Design trails: how each design came about, step by step</b> <span class="series-rest">· <a href="/posts/2026-12-09-where-did-my-time-go/">Where did my time go?</a> · <a href="/posts/2026-12-16-one-clock-for-every-coding-agent/">One clock for every coding agent</a> · <a href="/posts/2026-12-30-teaching-three-agents-one-standard-design-trails-beyond-a-si/">Teaching three agents one standard</a> · Who checks the meter? · Toward a software factory</span></p>
-<figure class="lean3 hdrB">
-<div class="top"><div><span class="big">2,234 steps</span><span class="bigsub">in 26 trails, one per design</span></div><p class="dek">The decisions behind my software were written down, but not the order they came in or what set them off. A design trail keeps both, one step at a time, as the work happens.</p></div>
-<ol class="tl">
-        <li><time>1</time><span class="dot q"></span><p><span class="k q">QUESTION</span>How traceable is today's work, from the idea until now?</p></li>
-        <li><time>2</time><span class="dot e"></span><p><span class="k e">MEASURE</span>The design docs hold the decisions, but not their order or what triggered them; the changelog has one squeezed row</p></li>
-        <li><time>3</time><span class="dot d"></span><p><span class="k d">DECISION</span>A timeline for each design, the prototypes kept, and a page that tells the story</p></li>
-        <li><time>4</time><span class="dot pr"></span><p><span class="k pr">PROTOTYPE</span>One page for both designs, filtered by kind, with the screenshots at their steps</p></li>
-        <li><time>5</time><span class="dot q"></span><p><span class="k q">IDEA</span>A page like that for every piece of work from now on</p></li>
-        <li><time>6</time><span class="dot d"></span><p><span class="k d">DECISION</span>One folder per project and design, a registry, and the page generator</p></li>
-        <li><time>7</time><span class="dot b"></span><p><span class="k b">BUILD</span>The repository created, and the first trails moved into it</p></li>
-      </ol>
-<figcaption>The first 37 minutes of the design trails' own trail: the question that started it, and the repository that answered it.</figcaption>
-</figure>]]></description></item></channel></rss>
+<p>An Android phone (6.0 or later) becomes the gateway: programs send SMS and MMS through it, follow each message&rsquo;s status, and get a webhook when one arrives. Messages can be scheduled, limited in rate, end-to-end encrypted and spread over several phones, and the server can be your own; using the phone directly needs no account. It suits login codes, reminders and notifications, but its author advises against bulk sending, which mobile operators may restrict (its README).</p>]]></description></item></channel></rss>

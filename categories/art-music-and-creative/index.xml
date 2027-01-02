@@ -6,7 +6,15 @@
 <p>Emil Kowalski, who made the Sonner toast library and has worked at companies like Vercel and Linear, wrote these skills to correct the mistakes agents make in user interfaces, above all in animation: building, reviewing, coordinating or removing motion. Others cover gestures, layout shifts, testing a screen with worst-case data, making a web app feel native on a phone, and choosing a UI library (its README). They install with the skills command-line tool, another star: <a href="https://github.com/vercel-labs/skills" target="_blank" rel="noopener noreffer ">https://github.com/vercel-labs/skills</a> <a class="star-note-link" href="/posts/2026-12-21-vercel-labs-skills/" title="vercel-labs/skills: my star note">★&nbsp;star&nbsp;note</a>.</p>]]></description></item><item><title>glincker/thesvg</title><link>https://blog.emecas.net/posts/2026-12-18-glincker-thesvg/</link><pubDate>Fri, 18 Dec 2026 05:35:25 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-18-glincker-thesvg/</guid><description><![CDATA[<p>glincker/thesvg</p>
 <p><a class="note-image note-image-logo" href="https://thesvg.org/" title="https://thesvg.org/"></a></p>
 <p>The open SVG brand library: 8,100+ brand logos and cloud icons (AWS, Azure, GCP) as official SVG. Search, copy, ship via npm, CDN, CLI, React, Vue, Svelte, Figma, VS Code, Raycast and MCP. Free, MIT, no gatekeeping.</p>
-<p>Each logo is taken unmodified from the brand&rsquo;s own kit or site, with its license and guidelines linked, in default, mono, light, dark and wordmark variants; a validator checks every file, and when a brand changes its logo the old one stays as a -legacy entry. The library also has 263 country and region flags and its own UI icons; it started when the logo of its makers&rsquo; product was declined by another open logo library (its README).</p>]]></description></item><item><title>penpot/penpot</title><link>https://blog.emecas.net/posts/2026-11-18-penpot-penpot/</link><pubDate>Wed, 18 Nov 2026 15:10:46 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-18-penpot-penpot/</guid><description><![CDATA[<p>penpot/penpot<br>
+<p>Each logo is taken unmodified from the brand&rsquo;s own kit or site, with its license and guidelines linked, in default, mono, light, dark and wordmark variants; a validator checks every file, and when a brand changes its logo the old one stays as a -legacy entry. The library also has 263 country and region flags and its own UI icons; it started when the logo of its makers&rsquo; product was declined by another open logo library (its README).</p>]]></description></item><item><title>tarpetos/mimvox: Clone your own voice on your own computer</title><link>https://blog.emecas.net/posts/2026-12-12-tarpetos-mimvox-clone-your-own-voice-on-your-own-computer/</link><pubDate>Sat, 12 Dec 2026 03:00:06 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-12-tarpetos-mimvox-clone-your-own-voice-on-your-own-computer/</guid><description><![CDATA[<p>tarpetos/mimvox: Clone your own voice on your own computer</p>
+<p><a href="https://blog.emecas.net/note-images/mimvox-logo.png" target="_blank" rel="noopener noreffer ">https://blog.emecas.net/note-images/mimvox-logo.png</a><a class="note-image" href="/note-images/mimvox-logo.png"></a></p>
+<p><a href="https://bestgithubrepositories.com/tarpetos/mimvox" target="_blank" rel="noopener noreffer ">https://bestgithubrepositories.com/tarpetos/mimvox</a></p>
+<p>Mimvox: Clone your own voice on your own computer (841 stars)</p>
+<h2 id="what-it-does">What it does</h2>
+<p>All text below is quoted directly from the project README.</p>
+<blockquote>
+<p>Clone your own voice on your own computer: speak any text in 60+ languages and dub videos into another language in your voice. Fully local. Early version.</p>
+</blockquote>]]></description></item><item><title>penpot/penpot</title><link>https://blog.emecas.net/posts/2026-11-18-penpot-penpot/</link><pubDate>Wed, 18 Nov 2026 15:10:46 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-11-18-penpot-penpot/</guid><description><![CDATA[<p>penpot/penpot<br>
 Penpot: The open-source design platform for Product teams that need scalable collaboration.<br>
 Clojure repository by penpot, created in 2015, with 62,590 stars and 4,434 forks. License: MPL-2.0. Starred on 2026-11-18.<br>
 Homepage: <a href="https://penpot.app" target="_blank" rel="noopener noreffer ">https://penpot.app</a><br>
@@ -44,16 +52,4 @@ Krita is a free and open source painting program for new and experienced artists
 <p>Issue #177 in emecas/commitit, open, opened on 2024-09-25.<br>
 <a href="https://github.com/emecas/commitit/issues/177" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/177</a></p>
 <hr>
-<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/177" target="_blank" rel="noopener noreffer ">#177</a> in emecas/commitit, opened on 2024-09-25.</em></p>]]></description></item><item><title>[Research] Chewie II</title><link>https://blog.emecas.net/posts/2022-08-20-research-chewie-ii/</link><pubDate>Sat, 20 Aug 2022 03:04:38 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2022-08-20-research-chewie-ii/</guid><description><![CDATA[<p>[Research] Chewie II<br>
-References:</p>
-<p>Ed Sheeran’s Loop Pedal, Chewie II<br>
-How we helped to create Ed Sheeran’s infamous super loop pedal.<br>
-<a href="https://www.wearemobilefirst.com/projects/ed-sheerans-loop-pedal-chewie-ii" target="_blank" rel="noopener noreffer ">https://www.wearemobilefirst.com/projects/ed-sheerans-loop-pedal-chewie-ii</a></p>
-<p>Pedal power What is a loop station? Ed Sheeran’s live pedal setup explained<br>
-<a href="https://www.thesun.co.uk/tech/3887749/loop-station-ed-sheeran-live-pedal-glastonbury-brits/" target="_blank" rel="noopener noreffer ">https://www.thesun.co.uk/tech/3887749/loop-station-ed-sheeran-live-pedal-glastonbury-brits/</a></p>
-<p>REVEALED: How Does Ed Sheeran Use Loop Pedals?<br>
-<a href="https://www.happynewguitarday.com/how-does-ed-sheeran-use-loop-pedals/" target="_blank" rel="noopener noreffer ">https://www.happynewguitarday.com/how-does-ed-sheeran-use-loop-pedals/</a></p>
-<p>The man who taught Ed Sheeran how to use a loop pedal<br>
-<a href="https://www.bbc.com/news/newsbeat-40418376" target="_blank" rel="noopener noreffer ">https://www.bbc.com/news/newsbeat-40418376</a></p>
-<p>Originally Ed Sheeran’s Looper Pedal – The Boss RC-20XL<br>
-<a href="https://www.theguitarjournal.com/ed-sheerans-looper-pedal/" target="_blank" rel="noopener noreffer ">https://www.theguitarjournal.com/ed-sheerans-looper-pedal/</a></p>]]></description></item></channel></rss>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/177" target="_blank" rel="noopener noreffer ">#177</a> in emecas/commitit, opened on 2024-09-25.</em></p>]]></description></item></channel></rss>

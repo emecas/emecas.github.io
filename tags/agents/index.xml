@@ -311,7 +311,12 @@
 <div class="card ag ag-junie"><span class="tag">Junie</span><h3>Read before it was installed</h3><p class="was">The code looked in Junie’s own folder first, eleven days before Junie arrived.</p><p class="now">Its first local sessions were stored with no change, and then its unread answers found.</p></div>
 </div>
 <figcaption>Four kinds of agent work from one week, what each was missing, and what the work log does now.</figcaption>
-</figure>]]></description></item><item><title>KnockOutEZ/wigolo</title><link>https://blog.emecas.net/posts/2026-12-18-knockoutez-wigolo/</link><pubDate>Fri, 18 Dec 2026 05:38:34 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-18-knockoutez-wigolo/</guid><description><![CDATA[<p>KnockOutEZ/wigolo</p>
-<p><a class="note-image note-image-logo" href="https://wigolo.app" title="https://wigolo.app"></a></p>
-<p>The go-to web for your AI coding agent — local-first search, fetch, crawl &amp; research over MCP. No API keys, no cloud, $0/query. Public beta.</p>
-<p>Its tools search across 18 engines with rank fusion, fetch pages (switching to a headless browser on anti-bot pages or single-page apps), crawl, extract tables and structured data, query the local cache, find similar pages, and write cited research reports. Results carry verbatim excerpts with citation IDs; the research tools need an LLM, a free Gemini key or a local model with Ollama, and everything else works with no key. It runs as an MCP server, over REST or from the command line, under the AGPL-3.0 (its README).</p>]]></description></item></channel></rss>
+</figure>]]></description></item><item><title>ward-ai</title><link>https://blog.emecas.net/posts/2026-12-19-ward-ai/</link><pubDate>Sat, 19 Dec 2026 20:53:15 +0000</pubDate><author>emecas</author><guid>https://blog.emecas.net/posts/2026-12-19-ward-ai/</guid><description><![CDATA[<p>ward-ai</p>
+<p><a class="note-image note-image-logo" href="https://ricardorb.github.io/ward-ai/" title="https://ricardorb.github.io/ward-ai/"></a></p>
+<p>ward-ai</p>
+<p><a href="https://github.com/RicardoRB/ward-ai" target="_blank" rel="noopener noreffer ">https://github.com/RicardoRB/ward-ai</a></p>
+<p>The quality gate for Al coding agents. Your agent says it&rsquo;s done; Ward checks every edit against your tests, linters and architecture rules, and the agent fixes what fails.</p>
+<p>Issue #228 in emecas/commitit, open, opened on 2026-12-19.<br>
+<a href="https://github.com/emecas/commitit/issues/228" target="_blank" rel="noopener noreffer ">https://github.com/emecas/commitit/issues/228</a></p>
+<hr>
+<p><em>Source: issue <a href="https://github.com/emecas/commitit/issues/228" target="_blank" rel="noopener noreffer ">#228</a> in emecas/commitit, opened on 2026-12-19.</em></p>]]></description></item></channel></rss>
